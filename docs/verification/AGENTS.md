@@ -166,6 +166,7 @@ desktop-1.4.8-acceptance.md: 1.4.8 技能备注来源修复、校对批次、公
 desktop-1.4.6-acceptance.md: 1.4.6 校对批次、公开签名与 ZimaBoard2 部署验收。
 desktop-1.4.9-acceptance.md: 1.4.9 校对、公开签名验证与待管理员登录的设备离线导入。
 desktop-1.4.10-acceptance.md: 1.4.10 校对、公开验签、设备离线导入与升级验收。
+desktop-1.5.0-acceptance.md: 1.5.0 校对、桌面验签、Cloudflare、双架构镜像及 ZimaOS 升级验收。
 traditional-chinese.md: 繁体迁移、审查修复、中文证据、资源兼容与发布部署验收。
 
 full-text-proofreading-pass-155.md: 第155輪優越之習根因修復；8新owner、2原位重審、4項回歸與10例Chrome。

@@ -1,0 +1,623 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "If that attack strikes a foe using a skill that skill is interrupted and is disabled for an additional 20 seconds",
+      "text": "若該攻擊命中正在使用技能的敵人，則中斷該技能，並額外停用 20 秒。",
+      "reason": "使用技能者是被寵物命中的敵人；不是寵物使用技能擊中，Notes下一次寵物攻擊的時機保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2507/variants/skill-version:gww:2507/effects/fixed:1/condition",
+          "englishHash": "68f53a87ec01f6e2e0bb96e7b134a1710f4cdd8d3d07e60c7dd774e4772c5c02",
+          "evidenceHash": "77574bfa12ebc5e79b661e69df653de5d60ae5ed21f97a4641e302dbb31f172b"
+        }
+      ]
+    },
+    {
+      "source": "If that attack strikes a foe whose Health is below 50%, that foe takes an additional +5…29…35 damage",
+      "text": "若該攻擊命中體力低於 50% 的敵人，該敵人額外受到 +5…29…35 點傷害。",
+      "reason": "低體力敵人為命中條件；加號與前句另一段額外傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2023/variants/skill-version:gww:2023/effects/fixed:1/label",
+          "englishHash": "6a2bfe0778e4e922729c5e48fd873a0b61c150983e6fa6ec69cc49e704024d1c",
+          "evidenceHash": "bb531a3920bc5516282dcdc731a67dac9c5bbee7f8ede70518b4f99c5283dd12"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2023/variants/skill-version:gww:2023/effects/fixed:1/condition",
+          "englishHash": "6a2bfe0778e4e922729c5e48fd873a0b61c150983e6fa6ec69cc49e704024d1c",
+          "evidenceHash": "bb531a3920bc5516282dcdc731a67dac9c5bbee7f8ede70518b4f99c5283dd12"
+        }
+      ]
+    },
+    {
+      "source": "If that attack strikes a foe with an enchantment, that foe and all adjacent foes take +5…29…35 additional damage",
+      "text": "若該攻擊命中受到加持影響的敵人，該敵人及與其相鄰的所有敵人額外受到 +5…29…35 點傷害。",
+      "reason": "只選PvP版本；加持檢查目標，範圍以該敵人為中心，前句傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:215110/effects/growth:0:var2/condition",
+          "englishHash": "a97be3e671c59b0f8b4280d165c071fa8f80872104b4f224283fb38c1d921638",
+          "evidenceHash": "bfa7bca230d1ecd1221ea594b198dccda4bc51c09c85fd26cd79aed0cbade68a"
+        }
+      ]
+    },
+    {
+      "source": "If that foe dies while hexed with Reaper's Mark, you gain 5…13…15 Energy",
+      "text": "若該敵人在受索命印記降咒影響時死亡，你獲得 5…13…15 點能量。",
+      "reason": "死亡時仍受降咒，不是敵人正在施法；能量由施法者獲得。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4325/variants/skill-version:gww:4325/effects/growth:0:var2/condition",
+          "englishHash": "13641b42abd0c2984c5f03f9a869cbe116e226069a8f1dfe1d230f208cb33e01",
+          "evidenceHash": "27c0d303488f7de95df3d13a06d22773efebbdf8d80f7c8ad368624e3a5721ae"
+        }
+      ]
+    },
+    {
+      "source": "If that foe dies while under the effects of this hex, all nearby foes take 25…73…85 damage",
+      "text": "若該敵人在受此降咒影響時死亡，附近所有敵人受到 25…73…85 點傷害。",
+      "reason": "死亡期間須受此降咒；附近範圍不改成相鄰，前句衰減保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51857/variants/skill-version:gww:51857/effects/growth:0:var3/condition",
+          "englishHash": "498fbf8b696022327888badb6f44f1efc5c2c97813bfcdf5961b03648935c381",
+          "evidenceHash": "ceb7de504134e874ea72ec0d6af807b7065ec250019108f802ed52ed1a7cefa3"
+        }
+      ]
+    },
+    {
+      "source": "If that foe has more Health than you, that foe suffers from a Deep Wound for 5…17…20 seconds",
+      "text": "若該敵人的體力高於你，該敵人陷入重傷，持續 5…17…20 秒。",
+      "reason": "比較敵我體力值，不補百分比；前句命中傷害與本句病症分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2634/variants/skill-version:gww:2634/effects/growth:0:var2/condition",
+          "englishHash": "4d694cefbd3814de9357ba44d730005ef67847de25b5cd2e5f5c8af2d8d81e0b",
+          "evidenceHash": "64a9075f70146826709641ec018f6bbb613a5c09eb76eb3dfd234442f9c50694"
+        }
+      ]
+    },
+    {
+      "source": "If that foe has more Health than you, you are healed for 65…173…200",
+      "text": "若該敵人的體力高於你，你受到 65…173…200 點治療。",
+      "reason": "治療受益者是施法者；前句暗影步不併入條件，體力值不改百分比。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14744/variants/skill-version:gww:14744/effects/growth:0:var1/condition",
+          "englishHash": "269443891c70e33e918179e3d01fa8a11e2039e0839dde6d8f6aa89f9b32a13d",
+          "evidenceHash": "ea43ea7131e016c7725902282567d4bbc4382df05f82d9b39643f83aeaca6c05"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is knocked down, that foe becomes Poisoned for 5…17…20 seconds",
+      "text": "若該敵人被擊倒，該敵人中毒，持續 5…17…20 秒。",
+      "reason": "中毒要求既有擊倒狀態；不宣稱本技能擊倒，前句冰冷傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16022/variants/skill-version:gww:16022/effects/growth:0:var2/condition",
+          "englishHash": "b19ace0b5c0c0839f99004923216e5dee8d5ea413b66116c537584164448601d",
+          "evidenceHash": "924c7eb76851e7b9aeba1add5875994b126bc27b53606e3f57aa6774aecfe7bc"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is moving when Enduring Toxin would end, Enduring Toxin is renewed for another 5 seconds",
+      "text": "若持續毒素即將結束時該敵人正在移動，持續毒素續期 5 秒。",
+      "reason": "在即將結束時檢查移動並續期；不是移動時重新施加或持續增加期限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16295/variants/skill-version:gww:16295/effects/fixed:2/condition",
+          "englishHash": "04741d375290035ff6d4f6226c794df1610f30cb300284b98253f3ee185495c6",
+          "evidenceHash": "aed202d2e88b9380c23e878a53d32d80fdd851147d588331d0492ade5b5158ef"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is under the effects of a hex or enchantment, foes adjacent to your target take 5…41…50 damage",
+      "text": "若該敵人受到降咒或加持影響，與你的目標相鄰的敵人受到 5…41…50 點傷害。",
+      "reason": "降咒或加持任一即可；簡述指其他相鄰敵人，前句目標傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1509/variants/skill-version:gww:1509/effects/growth:0:var2/condition",
+          "englishHash": "b8e064d206c451a7d4e7f63726ba1ac65c5120082305fb0232d5610d1219096d",
+          "evidenceHash": "ea3cb525b6ceb8433ebd23ad05ad8177de921da0de92902bfa2fe2c123e72345"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is under the effects of a hex or enchantment, that foe becomes Poisoned for 10…22…25 seconds",
+      "text": "若該敵人受到降咒或加持影響，該敵人中毒，持續 10…22…25 秒。",
+      "reason": "Notes先造成傷害再檢查降咒或加持；本句不擅加時序，原文與Notes分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4323/variants/skill-version:gww:4323/effects/growth:0:var2/condition",
+          "englishHash": "bdf8ad1f72c4e878a7e4d2d7d123669bcd8904894c465eed370d9d47d5bad447",
+          "evidenceHash": "f6293b83dc8c0398e83ab9f89663b7163cb0b01bd51ec836b6d84b954a696069"
+        }
+      ]
+    },
+    {
+      "source": "If that foe was attacking, that foe suffers Weakness for 3…10…12 seconds",
+      "text": "若該敵人正在攻擊，該敵人陷入虛弱，持續 3…10…12 秒。",
+      "reason": "攻擊者是敵人；前句竊取體力與虛弱病症分開，不要求敵人命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1741/variants/skill-version:gww:1741/effects/growth:0:var2/condition",
+          "englishHash": "14ae462b8cffd93984a18a6b42290c56ed573d66c7b8d1fd75df0b17146f13fa",
+          "evidenceHash": "c92e1ada59cc7ab36c88ab8667a18c5db979f820c6f0cb795d8c9f2511c6153f"
+        }
+      ]
+    },
+    {
+      "source": "If that foe was casting a spell, that foe is Dazed for 15 seconds",
+      "text": "若該敵人正在施放魔法，該敵人陷入暈眩，持續 15 秒。",
+      "reason": "前句命中中斷行動；Notes即使中斷被防止仍施加暈眩，不加成功中斷條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4082/variants/skill-version:gww:4082/effects/fixed:0/condition",
+          "englishHash": "628314eea896aea4ccbd94808f8264745f378b253856ced8b8dd2dc37b729106",
+          "evidenceHash": "02052ddeb9cbbb9c98dc390147ff69548d5edc3ed2890f2eb0b98aae1ba203f8"
+        }
+      ]
+    },
+    {
+      "source": "If that foe's Health is above 50%, you steal up to 12…41…48 Health",
+      "text": "若該敵人的體力高於 50%，你便從其身上竊取最多 12…41…48 點體力",
+      "reason": "沿用兩個既有owner全文；兩技能六字段閉包，嚴格高於門檻、最多與竊取主體保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1753/variants/skill-version:gww:1753/effects/fixed:2/label",
+          "englishHash": "ebda88ca99025fec9fa966da114d4dab724ec74720d3196073df39a9ad54e772",
+          "evidenceHash": "f639dd63a809d49acd0f388207771011a1c9199e6e24f8944c54a885173078fa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1772/variants/skill-version:gww:1772/effects/fixed:2/label",
+          "englishHash": "ebda88ca99025fec9fa966da114d4dab724ec74720d3196073df39a9ad54e772",
+          "evidenceHash": "a393b37d3775ef75398af481dc158895ef52baa0375bf3490add5f7494a71479"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1753/variants/skill-version:gww:1753/effects/fixed:2/condition",
+          "englishHash": "ebda88ca99025fec9fa966da114d4dab724ec74720d3196073df39a9ad54e772",
+          "evidenceHash": "f639dd63a809d49acd0f388207771011a1c9199e6e24f8944c54a885173078fa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1772/variants/skill-version:gww:1772/effects/fixed:2/condition",
+          "englishHash": "ebda88ca99025fec9fa966da114d4dab724ec74720d3196073df39a9ad54e772",
+          "evidenceHash": "a393b37d3775ef75398af481dc158895ef52baa0375bf3490add5f7494a71479"
+        }
+      ]
+    },
+    {
+      "source": "If that skill is a Binding Ritual, it recharges 10…50…60% faster and Ritual Lord recharges instantly",
+      "text": "若該技能是縛靈儀式，其回充速度提高 10…50…60%，且祭祀之主立即完成回充。",
+      "reason": "前句下一個技能為對象；正文保留速度百分比，Notes實際縮短回充時間的差異不反寫正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4226/variants/skill-version:gww:4226/effects/growth:0:var3/condition",
+          "englishHash": "c2d5c7fba1c1e699820af742e4cea0e802b86b93512e29843133f4baa85794d7",
+          "evidenceHash": "8fef791d8e9c62dc828cc118cb3932696262655939569dac90adf987e4f656cf"
+        }
+      ]
+    },
+    {
+      "source": "If that skill was elite, gain 250 XP for every level you have earned",
+      "text": "若該技能是精英技能，你每獲得一個等級便獲得 250 點經驗值。",
+      "reason": "以前句捕捉到的技能是否精英為前提；經驗依已獲得等級計算，不擅加等級上限或新等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1005/variants/skill-version:gww:1005/effects/fixed:0/label",
+          "englishHash": "4e50e23046a621f9fc549937e85363690ac5c53f8b212fff1815ecf23db9eb3b",
+          "evidenceHash": "f2161cd4ca42d9e49e1cc2067bde0a5f633877ec133deb5b2382ab26d040759c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1005/variants/skill-version:gww:1005/effects/fixed:0/condition",
+          "englishHash": "4e50e23046a621f9fc549937e85363690ac5c53f8b212fff1815ecf23db9eb3b",
+          "evidenceHash": "f2161cd4ca42d9e49e1cc2067bde0a5f633877ec133deb5b2382ab26d040759c"
+        }
+      ]
+    },
+    {
+      "source": "If the attack strikes a foe who is attacking, that foe suffers from Bleeding for 5…21…25 seconds",
+      "text": "若該攻擊命中正在攻擊的敵人，該敵人陷入流血，持續 5…21…25 秒。",
+      "reason": "寵物命中與敵人正在攻擊須同時成立；不是寵物受到攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2570/variants/skill-version:gww:2570/effects/growth:0:var2/condition",
+          "englishHash": "4ed3a217699e9330b0f712bac547aa9c74aad762ab5bf329caff094506981285",
+          "evidenceHash": "ae5cf36ca7f2f8135ed106b9f5f901b9dedf735edd9466e56abebadceb7de265"
+        }
+      ]
+    },
+    {
+      "source": "If the attack strikes a foe who is suffering a condition, you gain 3…13…15 Energy",
+      "text": "若該攻擊命中受到病症影響的敵人，你獲得 3…13…15 點能量。",
+      "reason": "任一病症即可，不限疾病；回能由主人獲得，不是動物夥伴。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6509/variants/skill-version:gww:6509/effects/growth:0:var2/condition",
+          "englishHash": "b02ddc9913684ea5dc60a0d80dd9b8aa284f5faa172039cfcc2dacc65e4b8f1e",
+          "evidenceHash": "a7233b35105734b60dbe918234ef506fab8d691931adc883a91af6fb63d58622"
+        }
+      ]
+    },
+    {
+      "source": "If the attack strikes a knocked-down foe, that foe is Dazed for 4…9…10 seconds",
+      "text": "若該攻擊命中被擊倒的敵人，該敵人陷入暈眩，持續 4…9…10 秒。",
+      "reason": "命中被擊倒敵人為前提；寵物攻擊本身不造成擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2021/variants/skill-version:gww:2021/effects/growth:0:var2/condition",
+          "englishHash": "2ca503de43dd5839ba911002c53be958ae46c9d2f3ddfdba004a2a799683be64",
+          "evidenceHash": "aec6a45daa01a901cd105e2d3019490caa65b708f71cd979e6edaa2e5651ca2a"
+        }
+      ]
+    },
+    {
+      "source": "If the interrupted action was a skill, that skill is disabled for an additional 20 seconds",
+      "text": "若被中斷的行動是技能，該技能額外停用 20 秒。",
+      "reason": "額外停用不是再次停用；Notes防中斷及其他效果先中斷時不停用保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6516/variants/skill-version:gww:6516/effects/fixed:1/condition",
+          "englishHash": "54b0600f2501d3a657a35c59f30b68b5aeaf5de9565a8b509159178ae6474d35",
+          "evidenceHash": "8210b522da279327f88a79aec928ac3afb3e535a77d0aec2682476af596b2d5f"
+        }
+      ]
+    },
+    {
+      "source": "If there are any dead allies within earshot, your party moves 33% faster for 5…10…11 seconds",
+      "text": "若聽覺範圍內有死亡盟友，你的隊伍移動速度提高 33%，持續 5…10…11 秒。",
+      "reason": "死亡盟友觸發與受益隊伍分開；Notes全羅盤隊員受益、死僕從異常及簡述範圍差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14883/variants/skill-version:gww:14883/effects/fixed:1/label",
+          "englishHash": "8c286f22252428a65fd7a91e5540d81aaf1855898874f56c705568ed45300bef",
+          "evidenceHash": "080c3e105f2c2f0cfdf989488f803bf63bbd7cf09e1438eeb2262eaa45f12f24"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14883/variants/skill-version:gww:14883/effects/growth:0:var1/condition",
+          "englishHash": "8c286f22252428a65fd7a91e5540d81aaf1855898874f56c705568ed45300bef",
+          "evidenceHash": "080c3e105f2c2f0cfdf989488f803bf63bbd7cf09e1438eeb2262eaa45f12f24"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14883/variants/skill-version:gww:14883/effects/fixed:1/condition",
+          "englishHash": "8c286f22252428a65fd7a91e5540d81aaf1855898874f56c705568ed45300bef",
+          "evidenceHash": "080c3e105f2c2f0cfdf989488f803bf63bbd7cf09e1438eeb2262eaa45f12f24"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a Bleeding foe, you strike for 5…17…20 more damage and that foe suffers a Deep Wound, lowering that foe's maximum Health by 20% for 5…17…20 seconds",
+      "text": "若此攻擊命中正在流血的敵人，你造成 5…17…20 點額外傷害，並使其受到重傷影響，最大體力降低 20%，持續 5…17…20 秒",
+      "reason": "沿用兩個既有owner全文；降低最大體力不是當前體力傷害，完整句兩段範圍保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13124/variants/skill-version:gww:13124/effects/fixed:2/label",
+          "englishHash": "edd26c47498bfc9f5b1e68278b1dc7e9f647bd412bb6b3795791b28c8ab6613f",
+          "evidenceHash": "9751281ba1a18b4cf4919540399deebba34de0e84bc760831e8f42dcfd1c5467"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13124/variants/skill-version:gww:13124/effects/fixed:2/condition",
+          "englishHash": "edd26c47498bfc9f5b1e68278b1dc7e9f647bd412bb6b3795791b28c8ab6613f",
+          "evidenceHash": "9751281ba1a18b4cf4919540399deebba34de0e84bc760831e8f42dcfd1c5467"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe suffering from Weakness, that foe is knocked down and you strike for +1…24…30 damage",
+      "text": "若此攻擊命中受到虛弱影響的敵人，該敵人被擊倒，且你造成 +1…24…30 點傷害。",
+      "reason": "攻擊者造成傷害，不是受到傷害；Notes凋零靈氣可擊倒但無額外傷害的異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6671/variants/skill-version:gww:6671/effects/growth:0:var1/condition",
+          "englishHash": "b37a2a99a8298f5e0b1508b0d35395fe5c6df157efcccd79859b63720133306f",
+          "evidenceHash": "fa58355e72c189fa4c7d6e971c32e0ecfbba96bcd91816a7146ce2189fff5e96"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe suffering from a Deep Wound, you strike for +4…14…16 damage, and that foe becomes Crippled for 15 seconds",
+      "text": "若此攻擊命中受到重傷影響的敵人，你造成 +4…14…16 點傷害，且該敵人陷入殘廢，持續 15 秒。",
+      "reason": "重傷為前提、殘廢為結果；固定期限與成長傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5226/variants/skill-version:gww:5226/effects/growth:0:var1/condition",
+          "englishHash": "912dea8f83b3841d067655589340e3d04bfd31e3caefda78e0d2400977c8e2e2",
+          "evidenceHash": "b613b65a01259567909d7a51b683e7a8f7608de33636d6e4e1203057f365b9ba"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5226/variants/skill-version:gww:5226/effects/fixed:1/condition",
+          "englishHash": "912dea8f83b3841d067655589340e3d04bfd31e3caefda78e0d2400977c8e2e2",
+          "evidenceHash": "b613b65a01259567909d7a51b683e7a8f7608de33636d6e4e1203057f365b9ba"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe suffering from a Deep Wound, you strike for 5…21…25 more damage and that foe suffers from Weakness for 20 seconds",
+      "text": "若此攻擊命中受到重傷影響的敵人，你造成 5…21…25 點額外傷害，且該敵人陷入虛弱，持續 20 秒。",
+      "reason": "重傷前提同時限定額外傷害及虛弱；固定期限不併入傷害範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7824/variants/skill-version:gww:7824/effects/growth:0:var1/condition",
+          "englishHash": "d03c7b1bc0960b5c9f52e1193b380037a52322f283dd28e1fcce457f41b2c55d",
+          "evidenceHash": "bd4193c1415173892c44e25d24763ccf5c86b396438ef6c8b2f7239bce9af3fa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7824/variants/skill-version:gww:7824/effects/fixed:1/condition",
+          "englishHash": "d03c7b1bc0960b5c9f52e1193b380037a52322f283dd28e1fcce457f41b2c55d",
+          "evidenceHash": "bd4193c1415173892c44e25d24763ccf5c86b396438ef6c8b2f7239bce9af3fa"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe suffering from a condition, you deal +10…26…30 damage and this attack results in a critical hit",
+      "text": "若此攻擊命中受到病症影響的敵人，你造成 +10…26…30 點傷害，且此攻擊形成致命一擊。",
+      "reason": "病症不限疾病；Notes塗毒與尖銳匕首先施加病症仍觸發的界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14601/variants/skill-version:gww:14601/effects/growth:0:var1/condition",
+          "englishHash": "21679ee202eac1c22c9a1fc848f3ef2fad4e35aa72d9785f24d167eefdc9bf9b",
+          "evidenceHash": "d04a65252ee3b074f074d5ba2c55ace007c730a6077100de98166d398f26f946"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe suffering from a condition, you gain 3…6 strikes of adrenaline",
+      "text": "若此攻擊命中受到病症影響的敵人，你獲得 3…6 格怒氣。",
+      "reason": "稱號兩端範圍是怒氣格數，不是攻擊次數；Notes聖歌先觸發保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41157/variants/skill-version:gww:41157/effects/growth:0:var2/condition",
+          "englishHash": "56c4d0ee2ec96c0cc1d752749c3f551804a9b69f33a59b036cc228100e1a62fa",
+          "evidenceHash": "8da2b46c9c3bee012d52f440fd0dd4a11deab9583ec3cf3149fb70cf0fa15ccc"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe with less than 50% Health, that foe suffers from a Deep Wound for 5…17…20 seconds",
+      "text": "若此攻擊命中體力低於 50% 的敵人，該敵人陷入重傷，持續 5…17…20 秒。",
+      "reason": "嚴格低於50%門檻與命中須同時成立；重傷期限不改為傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15254/variants/skill-version:gww:15254/effects/fixed:1/label",
+          "englishHash": "53d0e91a32c8d34ce2260b631c8271bc3dfe9a3dffe0ec0f033aa15402879cb6",
+          "evidenceHash": "b1889e2580fb55ce7acee25cc264f611c0e893ed68892660bae2178244fa84b7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15254/variants/skill-version:gww:15254/effects/growth:0:var1/condition",
+          "englishHash": "53d0e91a32c8d34ce2260b631c8271bc3dfe9a3dffe0ec0f033aa15402879cb6",
+          "evidenceHash": "b1889e2580fb55ce7acee25cc264f611c0e893ed68892660bae2178244fa84b7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15254/variants/skill-version:gww:15254/effects/fixed:1/condition",
+          "englishHash": "53d0e91a32c8d34ce2260b631c8271bc3dfe9a3dffe0ec0f033aa15402879cb6",
+          "evidenceHash": "b1889e2580fb55ce7acee25cc264f611c0e893ed68892660bae2178244fa84b7"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe, that foe is Crippled for 3…10…12 seconds",
+      "text": "若此攻擊命中敵人，該敵人陷入殘廢，持續 3…10…12 秒。",
+      "reason": "命中即施加殘廢；後句移動時額外傷害不加成本句前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12240/variants/skill-version:gww:12240/effects/growth:0:var1/condition",
+          "englishHash": "a94e66dc778f93c30c483e5ad95794b50cea942db1589cbced73a86861c1524b",
+          "evidenceHash": "9ddb9f750cee21d727462442712672650b09b37bf3de20877f48f973fb851f17"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe, that foe is Crippled for 3…7…8 seconds",
+      "text": "若此攻擊命中敵人，該敵人陷入殘廢，持續 3…7…8 秒。",
+      "reason": "Notes每個命中敵人均受殘廢；後句敵我體力比較不加成本句前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51899/variants/skill-version:gww:51899/effects/growth:0:var1/condition",
+          "englishHash": "79bbb1d2dabf90f2e7ca7d1f1f2e0b7691c4dd175f7524c3e74b5d7e2cdd6273",
+          "evidenceHash": "5925778c2b21e790988c357b8b2396a45d9d1f081960cfafdb9d08202002f4c8"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a moving foe, it deals an additional 5…33…40 damage",
+      "text": "若此攻擊命中正在移動的敵人，額外造成 5…33…40 點傷害。",
+      "reason": "兩版本同文閉包；移動與命中限制此段額外傷害，前句基礎加成分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15253/variants/skill-version:gww:15253/effects/growth:0:var2/condition",
+          "englishHash": "77645b22ed29470bb0d094ff1baa7b9824f44f81471c6c5c0df85ac314c5dbb0",
+          "evidenceHash": "bcdd2f10602aa4329b6267603b901261497bc1f2be0fd61fbb6767840ae58a19"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15253/variants/skill-version:gww:136085/effects/growth:0:var2/condition",
+          "englishHash": "77645b22ed29470bb0d094ff1baa7b9824f44f81471c6c5c0df85ac314c5dbb0",
+          "evidenceHash": "b7b2646f5f3e7ec157eb18bf3f174a2e4667e06b52d75ceed85a76c11dc740d3"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a moving foe, that foe is Dazed for 10 seconds",
+      "text": "若此攻擊命中正在移動的敵人，該敵人陷入暈眩，持續 10 秒。",
+      "reason": "暈眩要求目標移動；不改為擊倒或要求施法，前句傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3611/variants/skill-version:gww:3611/effects/fixed:1/condition",
+          "englishHash": "5770aeb4d650f63b78b3dfb8ab6b977605da014e80ad0175d1ddafb83420ef72",
+          "evidenceHash": "4381b598e41752a1ad44e85ce5a092155d077f4456a7351426d8a1e6f098f900"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a moving foe, you strike for +5…25…30 damage, and your target is knocked down",
+      "text": "若此攻擊命中正在移動的敵人，你造成 +5…25…30 點傷害，且目標被擊倒。",
+      "reason": "造成傷害與擊倒均要求命中移動者；不是攻擊者受到傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6728/variants/skill-version:gww:6728/effects/growth:0:var1/condition",
+          "englishHash": "144f2623e047d8a0d4e5fc6a0c1cb07aea157c26439d9f648e3e1fa603bbaa31",
+          "evidenceHash": "a0a18b23d9b7c07973e3e74e7a74c09df37097a3f01b893af60ba07869dc23b0"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, it deals +5…17…20 damage, and any stance being used by your target ends",
+      "text": "若此攻擊命中，造成 +5…17…20 點傷害，並結束目標正在使用的態勢。",
+      "reason": "命中同時限定傷害及態勢結束；後句不可格擋與非矛攻擊停用分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15262/variants/skill-version:gww:15262/effects/growth:0:var1/condition",
+          "englishHash": "03202991e7f94f5ecacb85caf4fc66286efd0e0419b71cdb89839f5e1d7bb2df",
+          "evidenceHash": "7f4c85e6539ff71c2a93f8937a024987b8f90b9cb80e1c61b9321baa07076545"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, it deals +6…9 damage for each adjacent foe (maximum 60 damage)",
+      "text": "若此攻擊命中，每有一名相鄰敵人，便造成 +6…9 點傷害，傷害上限為 60 點。",
+      "reason": "相鄰敵人數決定傷害，不是對每個敵人各造成此數值；Notes非人類擊倒可在未命中時觸發保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58322/variants/skill-version:gww:58322/effects/growth:0:var1/condition",
+          "englishHash": "db72169be6471554d92ce6de5f17cc027a4d349ece0032d714af4deeb010b0b4",
+          "evidenceHash": "568316f2c5c942737526a7b436326d0278987da4699baba76389a62499130684"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58322/variants/skill-version:gww:58322/effects/fixed:1/condition",
+          "englishHash": "db72169be6471554d92ce6de5f17cc027a4d349ece0032d714af4deeb010b0b4",
+          "evidenceHash": "568316f2c5c942737526a7b436326d0278987da4699baba76389a62499130684"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, target foe is Crippled for 5…13…15 seconds and begins Bleeding for 10…22…25 seconds",
+      "text": "若此攻擊命中，目標敵人陷入殘廢，持續 5…13…15 秒，並流血 10…22…25 秒。",
+      "reason": "殘廢與流血各自期限分開；Notes流血覆蓋殘廢及怒氣單位保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4264/variants/skill-version:gww:4264/effects/growth:0:var1/condition",
+          "englishHash": "2d5d88a519f60ac966f23b42e8ce527936829805b9d18bca0139d80341439a67",
+          "evidenceHash": "6ed643002d6888e8e3ba392d554e47f24f2b0de49f553cdb4c8fa0a5a09c278a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4264/variants/skill-version:gww:4264/effects/growth:0:var2/condition",
+          "englishHash": "2d5d88a519f60ac966f23b42e8ce527936829805b9d18bca0139d80341439a67",
+          "evidenceHash": "6ed643002d6888e8e3ba392d554e47f24f2b0de49f553cdb4c8fa0a5a09c278a"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, target foe is Dazed and Blinded for 1…8…10 seconds, and if target foe is casting a spell, that foe is interrupted",
+      "text": "若此攻擊命中，目標敵人陷入暈眩與盲目，持續 1…8…10 秒；若目標敵人正在施放魔法，則中斷其行動。",
+      "reason": "施法條件只限定中斷；兩病症不要求施法，前句起手銜接與Notes覆蓋順序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4406/variants/skill-version:gww:4406/effects/growth:0:var1/condition",
+          "englishHash": "7e95c7462412f4cd6b5d62b6f445a8928432aafaa4d5df8a21a2eedc1066adea",
+          "evidenceHash": "e9bed779e8e6520392921ca7ed44af30ffd24788a4c2e7e5a1504fb024ac1f41"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, target foe suffers from Bleeding for 5…17…20 seconds, and you lose 1 Dervish enchantment",
+      "text": "若此攻擊命中，目標敵人陷入流血，持續 5…17…20 秒，且你失去 1 項神喚使加持。",
+      "reason": "只選PvP；加持由施法者失去，不是敵人，移除後重傷分支屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:280169/effects/fixed:1/label",
+          "englishHash": "d7492ef7ade71246a06f9df5c63c5e3589628874e9285e8637ad94cc5be04024",
+          "evidenceHash": "b72647e0b5cabd2ac2f81cbb5ea027d7f0c8312d65c219a46930fe0bcd57d9ca"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:280169/effects/fixed:1/condition",
+          "englishHash": "d7492ef7ade71246a06f9df5c63c5e3589628874e9285e8637ad94cc5be04024",
+          "evidenceHash": "b72647e0b5cabd2ac2f81cbb5ea027d7f0c8312d65c219a46930fe0bcd57d9ca"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, the opponent begins Bleeding for 5…21…25 seconds, losing Health over time",
+      "text": "若此攻擊命中，對手流血 5…21…25 秒，隨時間失去體力。",
+      "reason": "保留正文對流血的補述；Notes稱末段多餘不作刪句授權，不加額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12400/variants/skill-version:gww:12400/effects/growth:0:var1/condition",
+          "englishHash": "8a6ddc7a67b13f9afed0238a99c666d9fd69da9d23bd63f700ba1b2a7d60fd4f",
+          "evidenceHash": "98b62851309d92abad6105a61f16699082b9e228cf74926b019cf7e02b672b3a"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, you Cripple your target for 3…13…15 seconds",
+      "text": "若此攻擊命中，使目標殘廢，持續 3…13…15 秒。",
+      "reason": "命中觸發殘廢；失去自己的神喚使加持及移除後擊倒屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4550/variants/skill-version:gww:4550/effects/growth:0:var1/condition",
+          "englishHash": "ac85e5641dfe0f1e0d1ae440538cb6cafee0765342bd75477394fd5d98207eff",
+          "evidenceHash": "7d47e56409355719215920ff08d46d3026d650f50701c7317f7d2c06d2d399fd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Health loss per foe affected",
+      "text": "每名受影響敵人造成的靈體力損失",
+      "reason": "Agony兩版本此欄計算靈對每名敵人造成體力損失時，自身損失的體力；不是敵人額外損失。聽力範圍、每秒頻率及不同召喚等級分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:51860/effects/growth:0:var3/label",
+          "englishHash": "63ab1cadf119e96b10a1a9ad72126aeeb3ea55528fd27d8d0b7ed1a8f1b566be",
+          "evidenceHash": "773e93756af74a3fdb343251d5ba03d1cca70f003533e6fd604704cdbbc6f64c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:207518/effects/growth:0:var3/label",
+          "englishHash": "63ab1cadf119e96b10a1a9ad72126aeeb3ea55528fd27d8d0b7ed1a8f1b566be",
+          "evidenceHash": "baf9d8e66eb8231fe6dff45f03e4576329e6b80d0f7b8402b04a50507054c6c0"
+        }
+      ]
+    },
+    {
+      "source": "Lightning damage reduction %",
+      "text": "承受閃電傷害降低（%）",
+      "reason": "Mantra of Lightning表值是承受閃電傷害的降低幅度，與每次受傷回能分開；不是剩餘傷害比例。沿用第104輪其他元素標籤。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1660/variants/skill-version:gww:1660/effects/growth:0:var2/label",
+          "englishHash": "dc268b579d403ff89ae182095cfa6de073d4f6f0d0fbacabcb7930cb96fdb46d",
+          "evidenceHash": "6d48d422af9ac8036e850ec7e428e97e8b4360144f74527cac53888ed50207cc"
+        }
+      ]
+    },
+    {
+      "source": "Poison and Weakness duration",
+      "text": "中毒和虛弱持續時間",
+      "reason": "Oppressive Gaze在敵人已有病症時施加中毒與虛弱，兩者期限相同；虛弱覆蓋中毒。現有標籤正確保持；shadow與typeless的正文簡述差異不批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1760/variants/skill-version:gww:1760/effects/growth:0:var2/label",
+          "englishHash": "4fa360be10e5104833d9bd10c180777a30e1e0cb2f05ae85070f1823c35e210f",
+          "evidenceHash": "79de8f7fb74552362b11751359cdc16ee56098cf6f39bbcbfdd50435dc9cf396"
+        }
+      ]
+    },
+    {
+      "source": "Condition duration reduction %",
+      "text": "自身病症到期加快（%）",
+      "reason": "Pure Was Li Ming正文與簡述均為持骨灰時自身病症到期加快，不將加快率換算成相同百分比期限縮短。放下骨灰移除盟友病症是另一效果，與本欄分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51885/variants/skill-version:gww:51885/effects/growth:0:var2/label",
+          "englishHash": "57770e95ae7c4ce08a7601640f494c9c2bff11de138259edabc10d3ecc8922bb",
+          "evidenceHash": "8ab87e35ed78472427023f43373641378df50292b45426d619da82bf1feefda0"
+        }
+      ]
+    },
+    {
+      "source": "- Armor against physical damage",
+      "text": "對物理傷害的護甲減少量",
+      "reason": "Elemental Resistance此欄是物理護甲減少量，以正數列出負面效果；不是物理減傷加成。對元素傷害固定加40護甲另列，Notes的護甲下限與特殊不生效bug保持。既有damage分類未新增批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/effects/growth:0:var2/label",
+          "englishHash": "1d52464dc48279ace10e1fcf3b06ffd3d8cae05b77afaa03a4e0c450d466fcab",
+          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
+        }
+      ]
+    },
+    {
+      "source": "- Armor against elemental damage",
+      "text": "對元素傷害的護甲減少量",
+      "reason": "Physical Resistance此欄是元素護甲減少量，以正數列出負面效果；不是元素減傷加成。對物理傷害固定加40護甲另列，Notes的護甲下限與特殊不生效bug保持。既有damage分類未新增批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1664/variants/skill-version:gww:1664/effects/growth:0:var2/label",
+          "englishHash": "857c56f9392c4d7c4b6d5d24206b01fd446309a3e4f86be69b011c9b9fff4151",
+          "evidenceHash": "5cf938d9628319eb384505e97f66d5889480443b3d4722c36248ea2d009adb7c"
+        }
+      ]
+    },
+    {
+      "source": "Armor-ignoring damage per energy",
+      "text": "每點能量的無視護甲傷害",
+      "reason": "Energy Blast按施法完成且扣除基本5能量後的現有能量點數計算，每點傷害與整次130傷害上限分開。此欄不是能量消耗或總傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51881/variants/skill-version:gww:51881/effects/growth:0:var1/label",
+          "englishHash": "d1ce80ba4813f7406afdb33d0a09eaa78182c1b06564b0ec8a0689e827e3f414",
+          "evidenceHash": "01e42127a4b51d08c8d77fe6217bad59fbc26bfd6a21290cfd6969cf50666e66"
+        }
+      ]
+    },
+    {
+      "source": "Effective PvE recharge time (%)1",
+      "text": "PvE幻術法術冷卻時間比例（%）〔1〕",
+      "reason": "Mantra of Recovery表與註1是本態勢和Fast Casting在PvE對幻術法術的合併剩餘冷卻時間比例，不是加快百分比。保留註1；表0級67與Notes寫剩餘66的差異明列，不重算數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1518/variants/skill-version:gww:1518/effects/growth:0:var2/label",
+          "englishHash": "c2cac07624dc6da32556b396a2e6df954b6ac9f6d0f9f911bad0d2f97e56578c",
+          "evidenceHash": "3337d67a123fd9ca03a5b1e57725a74b9d578939d85d6052dd0d3828ce82d885"
+        }
+      ]
+    },
+    {
+      "source": "Health degeneration/regeneration",
+      "text": "敵方體力衰減／自身體力再生",
+      "reason": "Life Transfer對每名受降咒敵人施加體力衰減，施法者按每名敵人獲得同值體力再生；不是一次直接體力交換。再生格數、疊加及目標降咒結束時停止的Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1752/variants/skill-version:gww:1752/effects/growth:0:var2/label",
+          "englishHash": "bcc5ed6454a2511698ff2c60f7a4b26c7c851e6458e5fb36d56e9024834dd125",
+          "evidenceHash": "bc3ef404feddc8fbf54ca9a53dee7d72b75231187e3252f8992ebf36e1600311"
+        }
+      ]
+    },
+    {
+      "source": "Weakness and Deep Wound duration",
+      "text": "虛弱和重傷持續時間",
+      "reason": "Pulverizing Smash命中已被擊倒敵人時施加虛弱與重傷，期限相同；重傷覆蓋虛弱。現有標籤正確保持，不省略既有命中前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51896/variants/skill-version:gww:51896/effects/growth:0:var1/label",
+          "englishHash": "991539cb9b2fe80df45035712c9d9045d8bdd751df038e3c3140d432fef1265f",
+          "evidenceHash": "0d0b9f5ee2f7202f7b326d934e1feecdd613186e5926b9135a653fb15e79541d"
+        }
+      ]
+    },
+    {
+      "source": "Additional health gain\nper second",
+      "text": "每秒額外獲得體力",
+      "reason": "Spirit Light Weapon目標盟友在靈的聽力範圍內，每秒額外獲得此體力；不是治療或再生格數。簡述healing用詞的bug明列，既有healing分類不新增批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4221/variants/skill-version:gww:4221/effects/growth:0:var2/label",
+          "englishHash": "c51df6eb8ad2039d4db8013a8349777c906eb40f16957245f011ee84768d5e86",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        }
+      ]
+    },
+    {
+      "source": "Damage converted to life stealing",
+      "text": "造成傷害減少及偷取生命量",
+      "reason": "Spiritleech Aura以同一表值減少靈的攻擊傷害並增加偷取生命，偷取生命類靈仍能受益；不是按最終傷害比例換算。效果只在啟用時施加給當時聽力範圍內的靈，之後召喚或移入不補施加。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51869/variants/skill-version:gww:51869/effects/growth:0:var2/label",
+          "englishHash": "575efd3279a21b6ce96892bafc4f2748ca061e40803d96ae74002fa3434f33c1",
+          "evidenceHash": "d50f6bbd565770a7563653e788d9fabc8ce4ae344194838a482ffb764170cac2"
+        }
+      ]
+    },
+    {
+      "source": "Longer duration of conditions (%)",
+      "text": "傳播病症的期限延長（%）",
+      "reason": "Extend Conditions延長傳播至附近敵人的病症期限，不延長原目標病症。30秒上限先於其他延長效果套用；表值是增幅，不是延長後總比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1642/variants/skill-version:gww:1642/effects/growth:0:var1/label",
+          "englishHash": "ffbc6f69ce38e3ad1dbe64925cb44d32ab2dfa077f81d332f7b987c5c3c074d3",
+          "evidenceHash": "ed36fee4504c7c126c2b34d807e9656617627d3d30248332188dae901ea54c70"
+        }
+      ]
+    },
+    {
+      "source": "Life stealing and damage reduction",
+      "text": "偷取生命與造成傷害減少量",
+      "reason": "Grenth’s Aura以同值減少自身鐮刀命中造成傷害並偷取生命，初始對相鄰敵人偷取生命另有觸發。不是降低承受傷害；偷取量不受原可造成傷害影響。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51909/variants/skill-version:gww:51909/effects/growth:0:var1/label",
+          "englishHash": "5ace9ee81a22dbcc5376a7cdb721aa6c48fb5ed31235434a9599239bf58f6174",
+          "evidenceHash": "0b270e9dfbd420cb387d23da3376cba1e53870d4aa4b7031950b5814d14b57fc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Touch Skill. Deals 45…70 damage; causes knock-down.",
+      "text": "觸碰技能。造成 45…70 點傷害，並擊倒敵人。",
+      "reason": "保留簡述的傷害45至70及擊倒，不把觸碰技能誤譯為觸控。簡述未明寫命中條件，不額外移入完整說明的條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:311/skill/conciseDescription",
+          "englishHash": "3f2d67f893319315d8cf6fe6870c4bb6a6aab6f7dd77fef100eeaadc8b9e8f8d",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63119/variants/skill-version:gww:63119/conciseDescription",
+          "englishHash": "3f2d67f893319315d8cf6fe6870c4bb6a6aab6f7dd77fef100eeaadc8b9e8f8d",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. Deals 50…70 piercing damage and inflicts Bleeding condition (15…25 seconds).",
+      "text": "觸碰技能。造成 50…70 點穿刺傷害，並施加流血病症（15…25 秒）。",
+      "reason": "保留穿刺傷害50至70、流血15至25秒及觸碰技能分類。病症不是一般狀態，不從備註額外加入簡述未寫的無視護甲。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:315/skill/conciseDescription",
+          "englishHash": "0fadb48dcb0650f9858821d58afc903d5e340c1ef1dcef96d627fd3400a12ea1",
+          "evidenceHash": "65ec1618b06d4fb326fe4cc79841d8340771d3d082448af72aea02673c20e64f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63159/variants/skill-version:gww:63159/conciseDescription",
+          "englishHash": "0fadb48dcb0650f9858821d58afc903d5e340c1ef1dcef96d627fd3400a12ea1",
+          "evidenceHash": "65ec1618b06d4fb326fe4cc79841d8340771d3d082448af72aea02673c20e64f"
+        }
+      ]
+    },
+    {
+      "source": "You headbutt target touched foe dealing 45…70 damage and knocking down that foe if it hits",
+      "text": "以頭槌撞擊接觸範圍內的目標敵人；若命中，造成 45…70 點傷害並擊倒該敵人。",
+      "reason": "touched指接觸範圍內的目標，不是目標所觸碰的另一名敵人。if it hits同時限制傷害與擊倒；保留45至70，不改為無條件擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63119/variants/skill-version:gww:63119/effects/growth:0:var1/condition",
+          "englishHash": "079b8caeee5aaf63e9bd1034418970954eda6a4312dc55ab0cebd64800eee410",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe takes 50…70 piercing damage and begins Bleeding for 15…25 seconds",
+      "text": "接觸範圍內的目標敵人受到 50…70 點穿刺傷害，並流血 15…25 秒。",
+      "reason": "兩個效果共用完整條件句，逐項綁定且不拆成不同條件。保留同一敵人、穿刺、傷害範圍和流血秒數，不顛倒接觸主體。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63159/variants/skill-version:gww:63159/effects/growth:0:var1/condition",
+          "englishHash": "87b0254c2910410d39a7397e2138de285e9ffe254209c496ef0e2b4421c200cd",
+          "evidenceHash": "65ec1618b06d4fb326fe4cc79841d8340771d3d082448af72aea02673c20e64f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63159/variants/skill-version:gww:63159/effects/growth:0:var2/condition",
+          "englishHash": "87b0254c2910410d39a7397e2138de285e9ffe254209c496ef0e2b4421c200cd",
+          "evidenceHash": "65ec1618b06d4fb326fe4cc79841d8340771d3d082448af72aea02673c20e64f"
+        }
+      ]
+    },
+    {
+      "source": "Strike target foe for 45…70 damage",
+      "text": "對目標敵人造成 45…70 點傷害。",
+      "reason": "Strike是傷害動作，不授予攻擊技能分類。此字段只描述基礎傷害，已審條件傷害與碎甲字段保持原綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/effects/growth:0:var1/condition",
+          "englishHash": "5802ba787c733924cd8da682be89667bb86fdec14b1e6996a1076d0af472106c",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    },
+    {
+      "source": "Punch the Clown (from Kilroy Stonekin in Gunnar's Hold)",
+      "text": "打小丑（由甘拿的佔領地的基羅伊石族提供）",
+      "reason": "固定技能取得章節將任務列為Skill quest，from指任務提供者，非直接購買技能。任務、人物與地點使用直接中文對照；兩包同文均綁定。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:311/skill/acquisition/0/text",
+          "englishHash": "d4c394e683d0b1672a5ad4590dd617a4530efca804db5557d9f12abc6be2952f",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63119/variants/skill-version:gww:63119/acquisition/0/text",
+          "englishHash": "d4c394e683d0b1672a5ad4590dd617a4530efca804db5557d9f12abc6be2952f",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        }
+      ]
+    },
+    {
+      "source": "The Throwdown in a Norn Town (Gunnar's Hold)",
+      "text": "在諾恩城市中的打鬥 (甘拿的佔領地)",
+      "reason": "現譯正確，保留完整任務名及括號內地點，不為純標點新增改文。兩項技能及目錄同文的英文修訂各自綁定，不由共享句子混同技能身份。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:315/skill/acquisition/0/text",
+          "englishHash": "8d14ff73dbafa98f2dad063f6a47e62663cbb6b595dd31b0d66906a54b70ffe7",
+          "evidenceHash": "65ec1618b06d4fb326fe4cc79841d8340771d3d082448af72aea02673c20e64f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63159/variants/skill-version:gww:63159/acquisition/0/text",
+          "englishHash": "8d14ff73dbafa98f2dad063f6a47e62663cbb6b595dd31b0d66906a54b70ffe7",
+          "evidenceHash": "65ec1618b06d4fb326fe4cc79841d8340771d3d082448af72aea02673c20e64f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/acquisition/0/text",
+          "englishHash": "8d14ff73dbafa98f2dad063f6a47e62663cbb6b595dd31b0d66906a54b70ffe7",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    },
+    {
+      "source": "* When used by an Assassin who's not wielding a ranged weapon, the skill uses the falling attack animation similar to that of Falling Spider, instead of a normal skill activation animation. \n* This skill has excellent synergy with adrenaline gain increase skills and Stonefist Insignia. With Dragon Slash and \"For Great Justice!\" in the same build as this skill, one can keep a foe continuously knocked down for over 20 seconds. With the addition of an IAS, you don't even need \"For Great Justice!\", making it useful for shutting down high damage output bosses.\n* This skill deals armor-ignoring physical damage.\nThis skill has no aftercast delay.",
+      "text": "* 當未持用遠程武器的暗殺者使用本技能時，會使用類似毒蛛墜殺的下墜攻擊動畫，而非一般技能啟動動畫。\n* 本技能與提高怒氣獲得量的技能及石拳徽記搭配效果極佳。將龍斬、「為了正義！」與本技能放在同一套技能配置中，可使一名敵人連續被擊倒超過 20 秒。若再加入攻擊速度提升效果（IAS），甚至不需要「為了正義！」，因此適合壓制高傷害輸出的首領。\n* 本技能造成無視護甲的物理傷害。\n本技能沒有技能後搖。",
+      "reason": "保留暗殺者且未持遠程武器的動畫條件；只比較動畫，不把觸碰技能改為攻擊技能。專名使用直接對照。保留提高怒氣獲得量、同配置、連續超過20秒及額外IAS後可省去指定戰嚎；壓制不是關閉首領。無視護甲仍為物理傷害，無後搖不代表無施放時間。原文末句與獨立異常字段分別綁定，不去重或改來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63119/variants/skill-version:gww:63119/notes/0",
+          "englishHash": "356835621a048f2620ca4c3d5d5d4ef4cafcf463b8bb5d8d41869a28e2ede4d7",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill has no aftercast delay.",
+      "text": "異常：本技能沒有技能後搖。",
+      "reason": "保留anomaly來源類型。aftercast delay指技能啟動完成後的後搖，不是施放時間、冷卻或延遲施法。四份不同固定修訂各核對同文，不批准各頁其他備註或機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63119/variants/skill-version:gww:63119/notes/1",
+          "englishHash": "81c6a54aba23c6fff7a59dd1c525831c9d033fac6a3e51af8452f441c82046d0",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63422/variants/skill-version:gww:63422/notes/2",
+          "englishHash": "81c6a54aba23c6fff7a59dd1c525831c9d033fac6a3e51af8452f441c82046d0",
+          "evidenceHash": "95dc7faf1ad029753e2bb911f18874f2f5522c844592b2e23092480ccb45db57"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4252/variants/skill-version:gww:4252/notes/1",
+          "englishHash": "81c6a54aba23c6fff7a59dd1c525831c9d033fac6a3e51af8452f441c82046d0",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/notes/4",
+          "englishHash": "81c6a54aba23c6fff7a59dd1c525831c9d033fac6a3e51af8452f441c82046d0",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "* Ear Bite is a touch skill, not an attack. Therefore, you gain no adrenaline after use.\n* The damage dealt is armor-ignoring.",
+      "text": "* Ear Bite 是觸碰技能，並非攻擊，因此使用後不會獲得怒氣。\n* 造成的傷害會無視護甲。",
+      "reason": "保留非攻擊所以使用後不獲得怒氣，不能誤作不消耗怒氣；資源值4保持原資料。獨立保留無視護甲的傷害。Ear Bite沿用第45輪缺證完整英文，不以中文圖示旁證授予名稱身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63159/variants/skill-version:gww:63159/notes/0",
+          "englishHash": "be72982b7bdc954d6ba3868d1190f5531dbc272aa9be81d9bdf698b3d3626fd5",
+          "evidenceHash": "65ec1618b06d4fb326fe4cc79841d8340771d3d082448af72aea02673c20e64f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although no damage type is specified in the skill descriptions, the damage does not ignore armor.",
+      "text": "異常：雖然技能說明未指定傷害類型，其傷害仍會受到護甲影響。",
+      "reason": "保留anomaly與未指定傷害類型，does not ignore armor是否定無視護甲。不能補成物理或穿刺傷害，亦不能由名稱猜測傷害類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/notes/1",
+          "englishHash": "cb5441eb6b1167605e294f26556506ff98742761e89d41bca9307f7727f83d8f",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    },
+    {
+      "source": "* Low Blow is a touch skill, not an attack. Therefore, you gain no adrenaline after use.\n* Brawling Headbutt, this skill and Body Blow could be chained.\n* The Cracked Armor condition is applied before any damage from this skill.\nAlthough no damage type is specified in the skill descriptions, the damage does not ignore armor.",
+      "text": "* Low Blow 是觸碰技能，並非攻擊，因此使用後不會獲得怒氣。\n* 可將 Brawling Headbutt、本技能及 Body Blow 串連使用。\n* 此技能在造成任何傷害前，先施加碎甲。\n技能說明雖未指定傷害類型，其傷害仍會受到護甲影響。",
+      "reason": "重審舊owner：第45輪已釐清中文圖示未直接綁定Low Blow及Brawling Headbutt的英文身份，舊reason依該旁證授予名稱不成立，改用完整英文。Body Blow缺直接名稱證據，保留英文。逐句保留非攻擊、不獲得怒氣、可連用而非強制順序、碎甲先於任意傷害及傷害受護甲影響；不擴大為不消耗怒氣。只遷移此單字段，不改舊檔其他條目。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/notes/0",
+          "englishHash": "bc7da624fec734c38dab06b25a1b21c321f51801e6639c619dc5332e61c9331b",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    }
+  ]
+}

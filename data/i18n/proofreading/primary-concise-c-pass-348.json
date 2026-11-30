@@ -1,0 +1,1046 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Elite Spell. Deals 10…74…90 lightning damage. Hits two foes near target. 25% armor penetration.",
+      "text": "精英咒文魔法。造成 10…74…90 點閃電傷害。也命中目標附近最多兩名敵人。具有 25% 護甲穿透。",
+      "reason": "Invoke Lightning 1936/r2629431。完整說明確認額外敵人最多兩名，保留傷害種類與護甲穿透。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:82/skill/conciseDescription",
+          "englishHash": "92d76d28deadd5b5161f6d0fbdfdba9ed9c6443db77dc4ac8624d46a078f3c4d",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1936/variants/skill-version:gww:1936/conciseDescription",
+          "englishHash": "92d76d28deadd5b5161f6d0fbdfdba9ed9c6443db77dc4ac8624d46a078f3c4d",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. (3 seconds.) All damage you take is reduced by 75%. End effect: gain 5…17…20 Energy.",
+      "text": "精英技能。持續 3 秒，受到的所有傷害減少 75%。結束時，獲得 5…17…20 點能量。",
+      "reason": "Ether Prism 4339/r2726539。減傷在效果期間生效，能量在結束時取得。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:85/skill/conciseDescription",
+          "englishHash": "79be2311cca66602d4d0e2144547cbd75035360d325b501f02609e2479e76160",
+          "evidenceHash": "0476cc1f34e0d960484a6b6e241c7281efcbb3ed8d677780b086a47a8abfc2ee"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4339/variants/skill-version:gww:4339/conciseDescription",
+          "englishHash": "79be2311cca66602d4d0e2144547cbd75035360d325b501f02609e2479e76160",
+          "evidenceHash": "0476cc1f34e0d960484a6b6e241c7281efcbb3ed8d677780b086a47a8abfc2ee"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Hits foes near your target. Deals 10…82…100 fire damage to foes already Burning. Inflicts Burning condition (1…6…7 seconds) to foes not Burning.",
+      "text": "精英咒文魔法。命中目標附近的敵人。對已燃燒的敵人造成 10…82…100 點火焰傷害，使尚未燃燒的敵人燃燒 1…6…7 秒。",
+      "reason": "Searing Flames 3058/r2629958。各敵人依原先是否燃燒走其中一條分支。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:89/skill/conciseDescription",
+          "englishHash": "f186a4e7910e28efda707e7848f4017ef6a5da7bb0d2fe8161ee0c4cfda40769",
+          "evidenceHash": "84318c15579198f8177e73c5678be8297af740d16ffd8af7527087a26528ffe2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3058/variants/skill-version:gww:3058/conciseDescription",
+          "englishHash": "f186a4e7910e28efda707e7848f4017ef6a5da7bb0d2fe8161ee0c4cfda40769",
+          "evidenceHash": "84318c15579198f8177e73c5678be8297af740d16ffd8af7527087a26528ffe2"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. Removes all enchantments. Must follow a dual attack.",
+      "text": "精英技能。移除所有加持。須接在雙重攻擊之後。",
+      "reason": "Assault Enchantments 4428/r2628517。保留移除範圍和連段前提。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:91/skill/conciseDescription",
+          "englishHash": "50ff08d1f16e0e48cbcb7674fab189450ceec2e8108c8124e7b5f6dfc7a86718",
+          "evidenceHash": "10aaf3f52a24cb345a22073c01df827928ad5ff97e4e6557d7118313e1f0cc34"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4428/variants/skill-version:gww:4428/conciseDescription",
+          "englishHash": "50ff08d1f16e0e48cbcb7674fab189450ceec2e8108c8124e7b5f6dfc7a86718",
+          "evidenceHash": "10aaf3f52a24cb345a22073c01df827928ad5ff97e4e6557d7118313e1f0cc34"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (5…17…20 seconds.) Your dagger attacks are unblockable. Ends the next time you fail to hit.",
+      "text": "精英加持魔法。持續 5…17…20 秒，你的匕首攻擊無法被格擋。下次未命中時，此加持結束。",
+      "reason": "Fox's Promise 4430/r2629035。不可格擋只作用於匕首攻擊，未命中仍可結束。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:92/skill/conciseDescription",
+          "englishHash": "334bcc8adffb77de0f2895970f194e8850ab3af36960f955955581af50c62536",
+          "evidenceHash": "1ed9bb9b08d0a00c7a02e77c88385189a7643279245a2c5558b2f1d312270b22"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4430/variants/skill-version:gww:4430/conciseDescription",
+          "englishHash": "334bcc8adffb77de0f2895970f194e8850ab3af36960f955955581af50c62536",
+          "evidenceHash": "1ed9bb9b08d0a00c7a02e77c88385189a7643279245a2c5558b2f1d312270b22"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. (20 seconds.) While wielding daggers, you attack 5…17…20% faster and have +5…29…35% chance to land a critical hit.",
+      "text": "精英態勢。持續 20 秒，手持匕首時，攻擊速度提高 5…17…20%，致命一擊機率提高 +5…29…35%。",
+      "reason": "Way of the Assassin 4432/r2732884。兩項效果都受持匕首條件限制。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:93/skill/conciseDescription",
+          "englishHash": "3c00b03b9874ad34115e2550431b22f82942be8fe70209b92771d3e4eb9091bb",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4432/variants/skill-version:gww:4432/conciseDescription",
+          "englishHash": "3c00b03b9874ad34115e2550431b22f82942be8fe70209b92771d3e4eb9091bb",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Dual Attack. Deals 5…41…50 damage. Removes one enchantment. Unblockable. Must follow an off-hand attack.",
+      "text": "精英雙重攻擊。造成 5…41…50 點傷害，並移除一項加持。無法被格擋。須接在副手攻擊之後。",
+      "reason": "Shattering Assault 4435/r2720676。原文傷害沒有額外加值前綴，並保留格擋和連段條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:94/skill/conciseDescription",
+          "englishHash": "cfd2a80a798ae4cc074fb90cc14780e469ca2640e788b6b5a9e7c271f8055f30",
+          "evidenceHash": "1f779c0128219b7dede71d5dd33f151a2c856872280f4fb203156d4cfca2c793"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4435/variants/skill-version:gww:4435/conciseDescription",
+          "englishHash": "cfd2a80a798ae4cc074fb90cc14780e469ca2640e788b6b5a9e7c271f8055f30",
+          "evidenceHash": "1f779c0128219b7dede71d5dd33f151a2c856872280f4fb203156d4cfca2c793"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. Shadow Step to target ally. End effect: return to your original location. Cannot self-target.",
+      "text": "精英加持魔法。以暗影步移到目標盟友身旁。加持結束時，回到原位。無法以自己為目標。",
+      "reason": "Shadow Meld 4442/r2738345。暗影步往盟友移動，結束效果帶回原位。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:99/skill/conciseDescription",
+          "englishHash": "0a1d11f55a5872db73bc417f1e4939929bbf19ca2522b35d5e740a0782768fa0",
+          "evidenceHash": "7c955462417b297521107efd4221efab2b3bae82d45140126fa0b80d6ba6854e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4442/variants/skill-version:gww:4442/conciseDescription",
+          "englishHash": "0a1d11f55a5872db73bc417f1e4939929bbf19ca2522b35d5e740a0782768fa0",
+          "evidenceHash": "7c955462417b297521107efd4221efab2b3bae82d45140126fa0b80d6ba6854e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 20…72…85 lightning damage. You gain 7 Energy and 5…41…50 Health if you are holding an item.",
+      "text": "精英咒文魔法。造成 20…72…85 點閃電傷害。若你持有物品，獲得 7 點能量及 5…41…50 點體力。",
+      "reason": "Caretaker's Charge 3056/r2739060。持物條件只約束兩項資源取得。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:101/skill/conciseDescription",
+          "englishHash": "018c9ea528712bd730795459d7cd1bd383370c4774975a3be8418646c2882c69",
+          "evidenceHash": "a2a36c4d9bcc01a097de18202e96fce776d03d157c7752ad80bc3aed7a1cc81f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3056/variants/skill-version:gww:3056/conciseDescription",
+          "englishHash": "018c9ea528712bd730795459d7cd1bd383370c4774975a3be8418646c2882c69",
+          "evidenceHash": "a2a36c4d9bcc01a097de18202e96fce776d03d157c7752ad80bc3aed7a1cc81f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Item Spell. (30…54…60 seconds.) Your Ritualist skills have 20% armor penetration. Drop effect: deals 15…71…85 lightning damage to all foes in the area.",
+      "text": "精英物品魔法。持續 30…54…60 秒，你的祭祀者技能具備 20% 護甲穿透。放下灰燼時，對區域內所有敵人造成 15…71…85 點閃電傷害。",
+      "reason": "Destructive Was Glaive 3064/r2686523。護甲穿透限定祭祀者技能，放下灰燼才觸發閃電傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:102/skill/conciseDescription",
+          "englishHash": "08ef8be7d5ababd5847292b82d026b8c745ef605b3ed2c7851ed883d2705bb10",
+          "evidenceHash": "25aba6773c69ec2e8d68fecd9e98117c77ffc9c202c8bc86d8f785ecae774873"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:3064/conciseDescription",
+          "englishHash": "08ef8be7d5ababd5847292b82d026b8c745ef605b3ed2c7851ed883d2705bb10",
+          "evidenceHash": "25aba6773c69ec2e8d68fecd9e98117c77ffc9c202c8bc86d8f785ecae774873"
+        }
+      ]
+    },
+    {
+      "source": "Elite Weapon Spell. (5…17…20 seconds.) 100% more adrenaline gain and +1 Energy whenever target ally hits with an attack.",
+      "text": "精英武裝魔法。持續 5…17…20 秒，目標盟友每次攻擊命中時，獲得的怒氣增加 100%，並獲得 +1 點能量。",
+      "reason": "Weapon of Fury 4216/r2738733。兩項資源都由該盟友命中觸發。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:104/skill/conciseDescription",
+          "englishHash": "44806fa1a070ac4b6a026a7a8e5b3c4d837e9530f94ba9615f295fb7294c7b49",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4216/variants/skill-version:gww:4216/conciseDescription",
+          "englishHash": "44806fa1a070ac4b6a026a7a8e5b3c4d837e9530f94ba9615f295fb7294c7b49",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        }
+      ]
+    },
+    {
+      "source": "Elite Signet. (5…17…20 seconds.) All spirits you control within earshot attack 33% faster and deal +5…9…10 damage.",
+      "text": "精英紋章。持續 5…17…20 秒，你控制且在音量所及範圍內的所有精魂攻擊速度提高 33%，額外造成 +5…9…10 點傷害。",
+      "reason": "Signet of Ghostly Might 4347/r2733269。同時保留控制權、音量範圍、攻速與傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:105/skill/conciseDescription",
+          "englishHash": "b638012851cbb65b88162022e1bb5ca77ffc11e4d0a77d7b3127c8ce9dc20d3e",
+          "evidenceHash": "ac945e4780676914217c7115c8ffc2e02dd6bd64139423d52169a44de5c98e79"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4347/variants/skill-version:gww:4347/conciseDescription",
+          "englishHash": "b638012851cbb65b88162022e1bb5ca77ffc11e4d0a77d7b3127c8ce9dc20d3e",
+          "evidenceHash": "ac945e4780676914217c7115c8ffc2e02dd6bd64139423d52169a44de5c98e79"
+        }
+      ]
+    },
+    {
+      "source": "Elite Weapon Spell. (8 seconds.) The next time target ally takes damage or life steal from a foe, this ally steals 20…68…80 Health from that foe and loses 2 conditions.",
+      "text": "精英武裝魔法。接下來 8 秒內，目標盟友下次受到敵人傷害或被敵人竊取體力時，會從該敵人竊取 20…68…80 點體力，並移除自身 2 項病症。",
+      "reason": "Weapon of Remedy 4088/r2740841。傷害或遭竊取體力皆可觸發，兩項效果作用於該盟友。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:107/skill/conciseDescription",
+          "englishHash": "ab550bf705bfc09185ca9abae1e9a18c2c8a5418f851e96d631ab592ef64453b",
+          "evidenceHash": "a396e95734a39773b952ba53b5bfe37457962e0a94544ebacf01d3f0f2cc1ec0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4088/variants/skill-version:gww:4088/conciseDescription",
+          "englishHash": "ab550bf705bfc09185ca9abae1e9a18c2c8a5418f851e96d631ab592ef64453b",
+          "evidenceHash": "a396e95734a39773b952ba53b5bfe37457962e0a94544ebacf01d3f0f2cc1ec0"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (15…51…60 seconds.) Your attacks deal +5…29…35 damage if you are under a weapon spell.",
+      "text": "精英加持魔法。持續 15…51…60 秒，你受到武裝魔法影響時，攻擊額外造成 +5…29…35 點傷害。",
+      "reason": "Spirit's Strength 4213/r2733268。加持期間仍須有武裝魔法效果。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:109/skill/conciseDescription",
+          "englishHash": "035b4c5a78a5d05ac422941904a0754233102706a4adead3b6111d960f368d38",
+          "evidenceHash": "ebec2e39d52315fd2b7210de184f73c4e3bb194b670945cc74bdcfa67f2261a4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4213/variants/skill-version:gww:4213/conciseDescription",
+          "englishHash": "035b4c5a78a5d05ac422941904a0754233102706a4adead3b6111d960f368d38",
+          "evidenceHash": "ebec2e39d52315fd2b7210de184f73c4e3bb194b670945cc74bdcfa67f2261a4"
+        }
+      ]
+    },
+    {
+      "source": "Elite Shout. (4…9…10 seconds) Allies in earshot move 33% faster and gain 5…13…15 Health while moving.",
+      "text": "精英戰嚎。持續 4…9…10 秒，音量所及範圍內的盟友移動速度提高 33%，並在移動時獲得 5…13…15 點體力。",
+      "reason": "\"Incoming!\" 2616/r2733390。移動前提作用於體力取得。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:111/skill/conciseDescription",
+          "englishHash": "b693389b77058f1b892ccaf54a6885ca1f7a6ed4264d989fd2b01678cc478086",
+          "evidenceHash": "e3e166f2cef4bdb9e3097f86b213552dd3e7e7228221fe7ab9d764425c1b621d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:2616/conciseDescription",
+          "englishHash": "b693389b77058f1b892ccaf54a6885ca1f7a6ed4264d989fd2b01678cc478086",
+          "evidenceHash": "e3e166f2cef4bdb9e3097f86b213552dd3e7e7228221fe7ab9d764425c1b621d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. (10 seconds.) Party members in earshot are unblockable with their next attack skill.",
+      "text": "精英聖歌。持續 10 秒，音量所及範圍內的隊伍成員，下次使用攻擊技能時無法被格擋。",
+      "reason": "Anthem of Guidance 4460/r2720692。保留隊伍成員限制和下一次攻擊技能。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:112/skill/conciseDescription",
+          "englishHash": "ae0b9e5441d1f2da339cf910ee5f2fe90472c998426844153ad26c652a084890",
+          "evidenceHash": "aeb5a8491d7e879f50fc43ac06b75178ec0229b6307bb7eba3bd04a4f8bab636"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4460/variants/skill-version:gww:4460/conciseDescription",
+          "englishHash": "ae0b9e5441d1f2da339cf910ee5f2fe90472c998426844153ad26c652a084890",
+          "evidenceHash": "aeb5a8491d7e879f50fc43ac06b75178ec0229b6307bb7eba3bd04a4f8bab636"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. (10 seconds.) Allies in earshot inflict Crippled condition (5…13…15 seconds) with their next attack skill.",
+      "text": "精英聖歌。接下來 10 秒內，音量所及範圍內的盟友使用下一個攻擊技能時，使敵人殘廢 5…13…15 秒。",
+      "reason": "Crippling Anthem 4468/r2738755。聖歌持續時間和病症持續時間分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:113/skill/conciseDescription",
+          "englishHash": "9096bf1f68070f0a57953e7e3ac7b90523d5e4524d7e0de2937faa7d5f0d7cb2",
+          "evidenceHash": "a90c692a2b314097e434e68bb2845df83eb8b289ac13127f7ff70c359ba06e85"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4468/variants/skill-version:gww:4468/conciseDescription",
+          "englishHash": "9096bf1f68070f0a57953e7e3ac7b90523d5e4524d7e0de2937faa7d5f0d7cb2",
+          "evidenceHash": "a90c692a2b314097e434e68bb2845df83eb8b289ac13127f7ff70c359ba06e85"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. (10 seconds.) The next time an ally within earshot would take fatal damage, that damage is negated and that ally is healed for 20…164…200. Ends on other allies.",
+      "text": "精英技能。接下來 10 秒內，音量所及範圍內的盟友首次將受到致命傷害時，抵銷該次傷害，並為該盟友恢復 20…164…200 點體力。其他盟友身上的效果隨即結束。",
+      "reason": "Angelic Bond 5111/r2739144。同時核對致命傷害、抵銷、治療與其他盟友結束條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:114/skill/conciseDescription",
+          "englishHash": "81a872eb807b38cbc2792852dd8b52007ecdefa766596f2ebbbc5c95139d5a22",
+          "evidenceHash": "5a9b6a977655cda7fcf74e01b034a7bc83650ae5991e23749755bd4720054a81"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5111/variants/skill-version:gww:5111/conciseDescription",
+          "englishHash": "81a872eb807b38cbc2792852dd8b52007ecdefa766596f2ebbbc5c95139d5a22",
+          "evidenceHash": "5a9b6a977655cda7fcf74e01b034a7bc83650ae5991e23749755bd4720054a81"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. (10 seconds.) Party members in earshot gain 2…4…5 adrenaline with their next attack skill.",
+      "text": "精英聖歌。接下來 10 秒內，音量所及範圍內的隊伍成員使用下一個攻擊技能時，獲得 2…4…5 格怒氣。",
+      "reason": "Anthem of Fury 4508/r2738945。限隊伍成員與下一次攻擊技能。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:115/skill/conciseDescription",
+          "englishHash": "5ccdc43119473201c0a9a81f822e07619afdd9d078a9fba94a50a887bacd7579",
+          "evidenceHash": "67c724efed065b0862f95c93b9497e0479802eb93b96075caa9ab8cb8c416911"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4508/variants/skill-version:gww:4508/conciseDescription",
+          "englishHash": "5ccdc43119473201c0a9a81f822e07619afdd9d078a9fba94a50a887bacd7579",
+          "evidenceHash": "67c724efed065b0862f95c93b9497e0479802eb93b96075caa9ab8cb8c416911"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. (4…9…10 seconds.) Party members in earshot have 50% chance to block. Ends when hitting with an attack skill.",
+      "text": "精英聖歌。持續 4…9…10 秒，音量所及範圍內的隊伍成員有 50% 機率格擋攻擊。個別成員以攻擊技能命中時，自身的聖歌效果結束。",
+      "reason": "Defensive Anthem 4509/r2738947。完整說明確認按隊伍成員各自判定結束條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:116/skill/conciseDescription",
+          "englishHash": "9262b76f83d9e4a4ee9c7af43ddb06be7f5691ca8bcf32cf41e54289375b80b6",
+          "evidenceHash": "63df7e2a443b05abdc82a0db28cdeec8a6292646cab367a4391309e53b2c2a56"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4509/variants/skill-version:gww:4509/conciseDescription",
+          "englishHash": "9262b76f83d9e4a4ee9c7af43ddb06be7f5691ca8bcf32cf41e54289375b80b6",
+          "evidenceHash": "63df7e2a443b05abdc82a0db28cdeec8a6292646cab367a4391309e53b2c2a56"
+        }
+      ]
+    },
+    {
+      "source": "Elite Shout. Remove all conditions from target ally. That ally moves 25% faster (1…8…10 seconds) if a condition was removed. Cannot self-target.",
+      "text": "精英戰嚎。移除目標盟友的所有病症。若移除了病症，該盟友的移動速度提高 25%，持續 1…8…10 秒。無法以自己為目標。",
+      "reason": "\"It's Just a Flesh Wound.\" 4512/r2733924。成功移除病症才觸發移速提升。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:119/skill/conciseDescription",
+          "englishHash": "7285c3e644b29fe8ee84a811e26ad385b7d7a9af3f3338dced5c3dad1bdc8a41",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/variants/skill-version:gww:4512/conciseDescription",
+          "englishHash": "7285c3e644b29fe8ee84a811e26ad385b7d7a9af3f3338dced5c3dad1bdc8a41",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Shout. (2…4…4 seconds.) Allies within earshot gain 1…2…2 Energy regeneration.",
+      "text": "精英戰嚎。持續 2…4…4 秒，音量所及範圍內的盟友獲得 1…2…2 點能量再生。",
+      "reason": "\"The Power Is Yours!\" 4520/r2732018。保留範圍、時間與能量再生數值。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:120/skill/conciseDescription",
+          "englishHash": "4016ebace4a7094a25c0f413f14f813a61a75387344aee9b5db14d4f86642ce6",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4520/variants/skill-version:gww:4520/conciseDescription",
+          "englishHash": "4016ebace4a7094a25c0f413f14f813a61a75387344aee9b5db14d4f86642ce6",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. (10 seconds.) Party members in earshot gain 45…97…110 Health with their next skill.",
+      "text": "精英聖歌。接下來 10 秒內，音量所及範圍內的隊伍成員使用下一個技能時，獲得 45…97…110 點體力。",
+      "reason": "Song of Restoration 4529/r2731054。原文指定下一個技能與體力取得。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:122/skill/conciseDescription",
+          "englishHash": "04a806c8df2fddc3c803311ee79095b4f335c74f3f0f92d5fb314587e50cf07e",
+          "evidenceHash": "7353348e4ca6809a4e34cae99f7296f358906e69c781a417b148557acbf2d9a9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4529/variants/skill-version:gww:4529/conciseDescription",
+          "englishHash": "04a806c8df2fddc3c803311ee79095b4f335c74f3f0f92d5fb314587e50cf07e",
+          "evidenceHash": "7353348e4ca6809a4e34cae99f7296f358906e69c781a417b148557acbf2d9a9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spear Attack. Deals +10…42…50 damage. Inflicts Deep Wound condition (5…17…20 seconds) if target is not moving.",
+      "text": "精英矛術技能。額外造成 +10…42…50 點傷害。若目標沒有移動，使其重傷 5…17…20 秒。",
+      "reason": "Cruel Spear 2626/r2733244。重傷需要目標未移動，額外傷害獨立。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:123/skill/conciseDescription",
+          "englishHash": "42d07e878a683e35fd522aef3175701d86aadd14fb10066b26e631f3351ac289",
+          "evidenceHash": "627aaa9eb4e7c4db9321d137710e03b0ff766e6a5797d29612efe025ce4fd2fa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2626/variants/skill-version:gww:2626/conciseDescription",
+          "englishHash": "42d07e878a683e35fd522aef3175701d86aadd14fb10066b26e631f3351ac289",
+          "evidenceHash": "627aaa9eb4e7c4db9321d137710e03b0ff766e6a5797d29612efe025ce4fd2fa"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (15 seconds.) When you attack with a scythe, deals 10…22…25 slashing damage to adjacent foes.",
+      "text": "精英加持魔法。持續 15 秒，每次你以鐮刀攻擊時，對相鄰敵人造成 10…22…25 點砍擊傷害。",
+      "reason": "Vow of Strength 4539/r2691165。以鐮刀攻擊觸發，保留相鄰範圍和傷害種類。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:127/skill/conciseDescription",
+          "englishHash": "c1b4e42adff223454d544b1d764c54779660ea657dcba9e6b98e08ad96d7609c",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4539/variants/skill-version:gww:4539/conciseDescription",
+          "englishHash": "c1b4e42adff223454d544b1d764c54779660ea657dcba9e6b98e08ad96d7609c",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (10 seconds.) You gain 2 Energy (maximum 2…6…7) for each enchantment on you whenever you cast a spell.",
+      "text": "精英加持魔法。持續 10 秒，每當你施放魔法，身上每項加持使你獲得 2 點能量，合計最多 2…6…7 點。",
+      "reason": "Arcane Zeal 4541/r2737290。各項加持提供固定能量，加總受上限限制。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:128/skill/conciseDescription",
+          "englishHash": "b369bc6a3d728e3fa0afdfd5ce683ae79d74678589c00ee75d8fb1d4e071f29c",
+          "evidenceHash": "305470305619baec2078ed9b4684a41dfea3ef73157650b4c8e100bee5777915"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4541/variants/skill-version:gww:4541/conciseDescription",
+          "englishHash": "b369bc6a3d728e3fa0afdfd5ce683ae79d74678589c00ee75d8fb1d4e071f29c",
+          "evidenceHash": "305470305619baec2078ed9b4684a41dfea3ef73157650b4c8e100bee5777915"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. (10…74…90 seconds.) You gain +20 armor against physical damage, you gain adrenaline 25% faster, your attacks deal holy damage, you inflict Burning (1…3…3 seconds) on nearby foes whenever you lose a Dervish enchantment. This skill is disabled for 45 seconds.",
+      "text": "精英型態。持續 10…74…90 秒，你對物理傷害的護甲提高 +20，獲得怒氣的速度提高 25%，攻擊造成神聖傷害。每當你失去一項神喚使加持，使附近敵人燃燒 1…3…3 秒。此技能停用 45 秒。",
+      "reason": "Avatar of Balthazar 2216/r2693176。核對物理傷害護甲、怒氣速度、攻擊傷害類型及失去加持效果。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:129/skill/conciseDescription",
+          "englishHash": "0de03d2f947598965e68182ada333139e8f3e5c79b5c2224f6b9dca3cb7c61e5",
+          "evidenceHash": "e2181ea143e162274f64ce86882c2f406f9335a2b053e31565845e266c9482c2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2216/variants/skill-version:gww:2216/conciseDescription",
+          "englishHash": "0de03d2f947598965e68182ada333139e8f3e5c79b5c2224f6b9dca3cb7c61e5",
+          "evidenceHash": "e2181ea143e162274f64ce86882c2f406f9335a2b053e31565845e266c9482c2"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. (10…74…90 seconds.) Your scythe attacks deal dark damage and steal 0…10…12 Health. You are immune to Disease. Apply Disease to all adjacent foes (3 seconds) when you lose a Dervish enchantment. This skill is disabled for 45 seconds.",
+      "text": "精英型態。持續 10…74…90 秒，你的鐮刀攻擊造成黑暗傷害並竊取 0…10…12 點體力。你免疫疾病。每當你失去一項神喚使加持，使所有相鄰敵人染病 3 秒。此技能停用 45 秒。",
+      "reason": "Avatar of Grenth 2024/r2723117。兩種疾病作用分屬施放者與相鄰敵人。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:131/skill/conciseDescription",
+          "englishHash": "6dbf7e893314b0ec90835e7ff68c4e6981b1dbd18f03446be7a7b15e0d12906e",
+          "evidenceHash": "a43597372b17593cfa16d278ba2096a2792c0e6584563c1b2030a2c8c6883b24"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2024/variants/skill-version:gww:2024/conciseDescription",
+          "englishHash": "6dbf7e893314b0ec90835e7ff68c4e6981b1dbd18f03446be7a7b15e0d12906e",
+          "evidenceHash": "a43597372b17593cfa16d278ba2096a2792c0e6584563c1b2030a2c8c6883b24"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. (10…74…90 seconds.) Your Dervish enchantments recharge 50% faster and deal chaos damage with attacks. Steal 1 Energy from nearby foes when you lose a Dervish enchantment. This skill is disabled for 45 seconds.",
+      "text": "精英型態。持續 10…74…90 秒，你的神喚使加持冷卻速度提高 50%，你的攻擊造成混沌傷害。每當你失去一項神喚使加持，從附近敵人各竊取 1 點能量。此技能停用 45 秒。",
+      "reason": "Avatar of Lyssa 2217/r2664510。完整說明確認混沌傷害由攻擊造成，能量從各附近敵人竊取。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:132/skill/conciseDescription",
+          "englishHash": "defb7ddb09bdae7d91fa7f405cc63791970ea7ba714c6fff0add1de9684b21dd",
+          "evidenceHash": "42c7c25e38f8f2d6c85c833f02899d40d1fdad4ef69b059c199e9cf14c5b1ef8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2217/variants/skill-version:gww:2217/conciseDescription",
+          "englishHash": "defb7ddb09bdae7d91fa7f405cc63791970ea7ba714c6fff0add1de9684b21dd",
+          "evidenceHash": "42c7c25e38f8f2d6c85c833f02899d40d1fdad4ef69b059c199e9cf14c5b1ef8"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (5…9…10 seconds.) Spells cannot target you. You cannot cast spells.",
+      "text": "精英加持魔法。持續 5…9…10 秒，你無法成為魔法的目標，也無法施放魔法。",
+      "reason": "Vow of Silence 4549/r2721018。分開承受指定魔法與自身施法的限制。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:135/skill/conciseDescription",
+          "englishHash": "f3f02d317b36e4e72b9674c4149e4c6101e085d156a557cfaedfe618278e87f3",
+          "evidenceHash": "42e2cb5789fe73a3d088f4773577f94fe4c65464dcf7c80603bda723ef54c38f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4549/variants/skill-version:gww:4549/conciseDescription",
+          "englishHash": "f3f02d317b36e4e72b9674c4149e4c6101e085d156a557cfaedfe618278e87f3",
+          "evidenceHash": "42e2cb5789fe73a3d088f4773577f94fe4c65464dcf7c80603bda723ef54c38f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Scythe Attack. (3…13…15 seconds.) Cause Cripple. Lose 1 Dervish enchantment. Removal Effect: cause knockdown for 2…3…3 seconds.",
+      "text": "精英鐮刀攻擊。使目標殘廢 3…13…15 秒。你失去 1 項神喚使加持。成功移除加持時，擊倒目標 2…3…3 秒。",
+      "reason": "Reaper's Sweep 4550/r2726548。殘廢與成功移除所觸發的擊倒各有時間。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:136/skill/conciseDescription",
+          "englishHash": "ba730f2c2dfcfad9508d36bffd6fb35b6f80459b5e289a3003a95930c43df217",
+          "evidenceHash": "7d47e56409355719215920ff08d46d3026d650f50701c7317f7d2c06d2d399fd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4550/variants/skill-version:gww:4550/conciseDescription",
+          "englishHash": "ba730f2c2dfcfad9508d36bffd6fb35b6f80459b5e289a3003a95930c43df217",
+          "evidenceHash": "7d47e56409355719215920ff08d46d3026d650f50701c7317f7d2c06d2d399fd"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. Projectile: deals 400 earth damage and causes knock-down. Cannot be used on nearby foes.",
+      "text": "精英技能。投射物造成 400 點大地傷害，並擊倒目標。無法對附近的敵人使用。",
+      "reason": "Junundu Siege 8280/r2629505。保留投射物、傷害類型、擊倒與距離限制。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:292/skill/conciseDescription",
+          "englishHash": "f61b8eaa75726eb1f467e6aef90cee0ed4be995ae3da852f010c60a97aabbd29",
+          "evidenceHash": "d9386a5a07e64436baff53fd724e97466a9eeeb2688d6964007752d59a551a6d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Echo. (3…13…15 seconds.) Target ally gains +1…3…3 to all attributes. Renewal: every time a chant or shout ends on this ally. Cannot target spirits. PvE Skill",
+      "text": "精英回響。持續 3…13…15 秒，目標盟友所有屬性提高 +1…3…3。每當該盟友身上的聖歌或戰嚎結束時，效果更新。無法以精魂為目標。PvE 技能。",
+      "reason": "Heroic Refrain 313308/r2740457。保留屬性總類、更新事件、目標限制與 PvE。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:341/skill/conciseDescription",
+          "englishHash": "3cab9d9207b1b26560c18b4d22f3360d5c2c28e535377c2f10f410d9504700d0",
+          "evidenceHash": "ca31723f2754ee11e37d4ac9d3391776984b2e3bad7ef61a9cc060f35d5ac8f7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313308/variants/skill-version:gww:313308/conciseDescription",
+          "englishHash": "3cab9d9207b1b26560c18b4d22f3360d5c2c28e535377c2f10f410d9504700d0",
+          "evidenceHash": "ca31723f2754ee11e37d4ac9d3391776984b2e3bad7ef61a9cc060f35d5ac8f7"
+        }
+      ]
+    },
+    {
+      "source": "Elite Melee Attack. Attacks target and adjacent foes for +13…27…30 Holy damage. Causes knock down on attacking foes. PvE Skill",
+      "text": "精英近身攻擊技能。攻擊目標及其相鄰敵人，額外造成 +13…27…30 點神聖傷害。擊倒正在攻擊的敵人。PvE 技能。",
+      "reason": "Judgment Strike 313305/r2733321。擊倒受敵人攻擊狀態限制，並保留神聖傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:342/skill/conciseDescription",
+          "englishHash": "d0c96cc043a8cc4b79ef5f013092ffb24a9c8d4448133ad5de2d604ea87453ba",
+          "evidenceHash": "9e072b3848279cad2fcdbed0bc4a50f7355c930cc52464ec021eb5739a920819"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313305/variants/skill-version:gww:313305/conciseDescription",
+          "englishHash": "d0c96cc043a8cc4b79ef5f013092ffb24a9c8d4448133ad5de2d604ea87453ba",
+          "evidenceHash": "9e072b3848279cad2fcdbed0bc4a50f7355c930cc52464ec021eb5739a920819"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (4 seconds plus 1 second for each rank of Critical Strikes.) You attack 33% faster and gain +15…25 armor. Renewal: every time you land a critical hit.",
+      "text": "加持魔法。持續 4 秒，致命攻擊屬性每級延長 1 秒。你的攻擊速度提高 33%，護甲提高 +15…25。每當你造成致命一擊時，效果更新。",
+      "reason": "Critical Agility 41120/r2742816。區分屬性延長初始時間與命中後更新。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:371/skill/conciseDescription",
+          "englishHash": "8a1b3d6fce34eb8ab037a67402b6940046979099676afc7f306f90372a0fb231",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41120/variants/skill-version:gww:41120/conciseDescription",
+          "englishHash": "8a1b3d6fce34eb8ab037a67402b6940046979099676afc7f306f90372a0fb231",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (10 seconds.) The next time you deal elemental damage with a spell, other targets in the area take 60…70% of that damage.",
+      "text": "技能。接下來 10 秒內，下次你以魔法造成元素傷害時，區域內其他目標受到相當於該傷害 60…70% 的傷害。",
+      "reason": "Intensity 41117/r2740702。保留下一次元素傷害與其他目標的比例。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:374/skill/conciseDescription",
+          "englishHash": "f0a8281aac7fdcf4c4c8329dabbd1d86241a3b6c91ffd5904066b1fcc4ae44ea",
+          "evidenceHash": "5a96b9add5245deadf886bd5e59e0a7b5743e7998d328fd045b7c90ad57bc023"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41117/variants/skill-version:gww:41117/conciseDescription",
+          "englishHash": "f0a8281aac7fdcf4c4c8329dabbd1d86241a3b6c91ffd5904066b1fcc4ae44ea",
+          "evidenceHash": "5a96b9add5245deadf886bd5e59e0a7b5743e7998d328fd045b7c90ad57bc023"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Deals 60…90 damage if target foe has a condition or hex.",
+      "text": "技能。若目標敵人受到病症或降咒影響，對其造成 60…90 點傷害。",
+      "reason": "Necrosis 41103/r2640672。兩種前提任一成立即可。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:375/skill/conciseDescription",
+          "englishHash": "5ad1be2c3971961a74adde285c15944f8cb92977681c41a27580cba0922f4f68",
+          "evidenceHash": "b253f55a7f1676624db8afc53e48393b60e509e4ad99bbe38ac4f566c6870520"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41103/variants/skill-version:gww:41103/conciseDescription",
+          "englishHash": "5ad1be2c3971961a74adde285c15944f8cb92977681c41a27580cba0922f4f68",
+          "evidenceHash": "b253f55a7f1676624db8afc53e48393b60e509e4ad99bbe38ac4f566c6870520"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +13…20 damage to target and adjacent foes.",
+      "text": "近身攻擊技能。對目標及其相鄰敵人額外造成 +13…20 點傷害。",
+      "reason": "Whirlwind Attack 41097/r2732694。保留相鄰範圍與額外傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:379/skill/conciseDescription",
+          "englishHash": "3e8c0e92839092160a535b0da7c3c1496521bc1a54868e7babc859613ee02ee0",
+          "evidenceHash": "af20a5a01cfb28c0597299faf01dc49172ab613b621bc58d839a2a4c2ab73512"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41097/variants/skill-version:gww:41097/conciseDescription",
+          "englishHash": "3e8c0e92839092160a535b0da7c3c1496521bc1a54868e7babc859613ee02ee0",
+          "evidenceHash": "af20a5a01cfb28c0597299faf01dc49172ab613b621bc58d839a2a4c2ab73512"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. You lose all effects and take on the aspect of the Raven (60 seconds). All your attributes are set to 0 and raven attacks replace your skills, and you have 80 armor, 660…700 Health, and a 20…30% block chance.",
+      "text": "精英型態。你失去所有效果，化為渡鴉型態，持續 60 秒。所有屬性設為 0，渡鴉攻擊取代原有技能。你的護甲為 80，體力為 660…700，格擋機率為 20…30%。",
+      "reason": "Raven Blessing 58324/r2707357。逐項保留變身後屬性、技能、護甲、體力與格擋。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:294/skill/conciseDescription",
+          "englishHash": "cd1abf25f5de4b232727d26b9e000baad4c74f2cfc0f2b0e75dbb30d12e88421",
+          "evidenceHash": "bcfa9c774b1d7b603a2caba7354212d1747956a999e105e71eb9ca113e2269ce"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58324/variants/skill-version:gww:58324/conciseDescription",
+          "englishHash": "cd1abf25f5de4b232727d26b9e000baad4c74f2cfc0f2b0e75dbb30d12e88421",
+          "evidenceHash": "bcfa9c774b1d7b603a2caba7354212d1747956a999e105e71eb9ca113e2269ce"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. You lose all effects and take on the aspect of the bear (60 seconds). All your attributes are set to 0 and bear attacks replace your skills, and you have 100 armor and 750…790…800 Health.",
+      "text": "精英型態。你失去所有效果，化為熊的型態，持續 60 秒。所有屬性設為 0，熊的攻擊取代原有技能。你的護甲為 100，體力為 750…790…800。",
+      "reason": "Ursan Blessing 58325/r2743607。逐項保留變身後屬性、技能、護甲與體力。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:295/skill/conciseDescription",
+          "englishHash": "872f2002e9c6654234f85a5302f9ba2dd011c3f74cfd75fde62272eb133756ff",
+          "evidenceHash": "3b29516407517aea6fecc2fd64de52c898444f8f828abbacb2b001383684c349"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58325/variants/skill-version:gww:58325/conciseDescription",
+          "englishHash": "872f2002e9c6654234f85a5302f9ba2dd011c3f74cfd75fde62272eb133756ff",
+          "evidenceHash": "3b29516407517aea6fecc2fd64de52c898444f8f828abbacb2b001383684c349"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (20…30 seconds). Gain a random Asura benefit every time you earn experience from killing an enemy.",
+      "text": "技能。持續 20…30 秒，每次因擊殺敵人而獲得經驗值時，隨機獲得一項阿蘇拉增益。",
+      "reason": "Air of Superiority 58328/r2680287。觸發前提包含擊殺與取得經驗值。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:297/skill/conciseDescription",
+          "englishHash": "0f151959151351302c61ff3bc5a26014c771067fd83b1ab17d23c591e616c6f3",
+          "evidenceHash": "afdd7c303b15b1e3261f340cf203f80c300ab00fbf4718ac1bd3bb53f2bf5baa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58328/variants/skill-version:gww:58328/conciseDescription",
+          "englishHash": "0f151959151351302c61ff3bc5a26014c771067fd83b1ab17d23c591e616c6f3",
+          "evidenceHash": "afdd7c303b15b1e3261f340cf203f80c300ab00fbf4718ac1bd3bb53f2bf5baa"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (6…10 seconds.) Deals 100…140% of the damage (maximum 80) back to target foe every time it does damage.",
+      "text": "降咒魔法。持續 6…10 秒，目標敵人每次造成傷害時，反受相當於該傷害 100…140% 的傷害，最高 80 點。",
+      "reason": "Pain Inverter 58305/r2728795。保留反傷逐次觸發與單次上限。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:301/skill/conciseDescription",
+          "englishHash": "e911bcb489557ef216797cf944a34e5074f9aee376c145bf3e44a727cba0b1cb",
+          "evidenceHash": "90e4740a5e1254078f3920c2f4f2ffb19d408629483afb2160fdcad924bfad17"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58305/variants/skill-version:gww:58305/conciseDescription",
+          "englishHash": "e911bcb489557ef216797cf944a34e5074f9aee376c145bf3e44a727cba0b1cb",
+          "evidenceHash": "90e4740a5e1254078f3920c2f4f2ffb19d408629483afb2160fdcad924bfad17"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 30…40 damage to target and adjacent foes. Inflicts Dazed condition (3…5 seconds) on these foes if target was not a boss.",
+      "text": "咒文魔法。對目標及相鄰敵人造成 30…40 點傷害。若目標沒有頭目身分，使這些敵人暈眩 3…5 秒。",
+      "reason": "Technobabble 58312/r2680290。暈眩取決於指定目標是否是頭目，包含相鄰敵人。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:308/skill/conciseDescription",
+          "englishHash": "379925231478e168d8e1b8e2844b7f16e8eeb3f59ac7e40f817a0344ba368f94",
+          "evidenceHash": "adf10a844bb5bed39c48618e9d151f0ada735ee6075e891ad91ca949eb7306ed"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58312/variants/skill-version:gww:58312/conciseDescription",
+          "englishHash": "379925231478e168d8e1b8e2844b7f16e8eeb3f59ac7e40f817a0344ba368f94",
+          "evidenceHash": "adf10a844bb5bed39c48618e9d151f0ada735ee6075e891ad91ca949eb7306ed"
+        }
+      ]
+    },
+    {
+      "source": "Trap. (90 seconds.) Affects nearby foes. Deals 20…30 damage. Inflicts Blindness and Bleeding conditions (7…10 seconds). Easily interrupted.",
+      "text": "陷阱。持續 90 秒，影響附近敵人。造成 20…30 點傷害，並使其盲目和流血 7…10 秒。施放時容易被中斷。",
+      "reason": "Black Powder Mine 64161/r2684371。保留簡述中兩種病症與時間標記，施放中斷與陷阱作用分列。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:310/skill/conciseDescription",
+          "englishHash": "51337c8840ed54da4e9ac20f6c74422743517e850ad97e38fe17acc563c8924f",
+          "evidenceHash": "aab5486a73bf4620046175b52cc5aa92414966e5ee63f9e8384c048985a0f0ef"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64161/variants/skill-version:gww:64161/conciseDescription",
+          "englishHash": "51337c8840ed54da4e9ac20f6c74422743517e850ad97e38fe17acc563c8924f",
+          "evidenceHash": "aab5486a73bf4620046175b52cc5aa92414966e5ee63f9e8384c048985a0f0ef"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (72…90 seconds.) You move and attack 10…15% faster if you are not drunk. You move and attack 25…33% faster if you are drunk.",
+      "text": "態勢。持續 72…90 秒。未醉時，移動及攻擊速度提高 10…15%。醉酒時，移動及攻擊速度提高 25…33%。",
+      "reason": "Drunken Master 65948/r2721144。清醒與醉酒各有自己的移動、攻擊速度數列。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:313/skill/conciseDescription",
+          "englishHash": "93302dc46968e8933f8bd5cb6014b7b0569f12650902336724a8dfc887b5ffb7",
+          "evidenceHash": "467b87dbfb448a81970d5196798ae1a48ad112a2e5ec700a56a5ab26e1ed22a1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65948/variants/skill-version:gww:65948/conciseDescription",
+          "englishHash": "93302dc46968e8933f8bd5cb6014b7b0569f12650902336724a8dfc887b5ffb7",
+          "evidenceHash": "467b87dbfb448a81970d5196798ae1a48ad112a2e5ec700a56a5ab26e1ed22a1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 55…80 holy damage to foes in the area. Pings hidden objects within the area on the compass.",
+      "text": "咒文魔法。對區域內敵人造成 55…80 點神聖傷害，並在指南針上標出區域內的隱藏物件。",
+      "reason": "Light of Deldrimor 18427/r2684506。此簡述列明傷害和指南針標記。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:317/skill/conciseDescription",
+          "englishHash": "fe7fc09a04f118950e8d347b3acf42d6bea8ddc0d50ac0f05379411e6d27a849",
+          "evidenceHash": "918357d5440cf2844f44e0188e4ae88c60a16328b14007617c65effaf754deae"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:18427/variants/skill-version:gww:18427/conciseDescription",
+          "englishHash": "fe7fc09a04f118950e8d347b3acf42d6bea8ddc0d50ac0f05379411e6d27a849",
+          "evidenceHash": "918357d5440cf2844f44e0188e4ae88c60a16328b14007617c65effaf754deae"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 30…40 cold damage each second (5 seconds). Hits foes adjacent to target foe's initial location.",
+      "text": "咒文魔法。每秒造成 30…40 點冰冷傷害，持續 5 秒。會命中與目標敵人初始位置相鄰的敵人。",
+      "reason": "Snow Storm 65949/r2733887。綁定固定地點、每秒傷害與總持續時間。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:318/skill/conciseDescription",
+          "englishHash": "35bfecf2acd53dfd1571bb34e716fd98405d8efff3b3631d87dc5ab58f05cf12",
+          "evidenceHash": "29e1748f383c354aafd0b5c7f2eed5b9578bb763f2d74dcc3a219c39f0afae56"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65949/variants/skill-version:gww:65949/conciseDescription",
+          "englishHash": "35bfecf2acd53dfd1571bb34e716fd98405d8efff3b3631d87dc5ab58f05cf12",
+          "evidenceHash": "29e1748f383c354aafd0b5c7f2eed5b9578bb763f2d74dcc3a219c39f0afae56"
+        }
+      ]
+    },
+    {
+      "source": "Ebon Vanguard Ritual. Creates a level 4…10 spirit (54…90 second lifespan.) Affects foes within range. 15% chance to miss with ranged attacks.",
+      "text": "黑檀先鋒隊儀式。創造一個 4…10 級精魂，存活 54…90 秒。其範圍內的敵人進行遠程攻擊時，有 15% 機率未命中。",
+      "reason": "Winds 63118/r2743523。保留精魂等級、壽命和遠程攻擊失手機率。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:325/skill/conciseDescription",
+          "englishHash": "83badac416d997073356b44cc21df6f29d6d627bbb360cdbce780ba011365ff2",
+          "evidenceHash": "028a38845c14d45b8279dc8a703f3b43cf3e40a66ccbbd0bbaa2e897b3452698"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63118/variants/skill-version:gww:63118/conciseDescription",
+          "englishHash": "83badac416d997073356b44cc21df6f29d6d627bbb360cdbce780ba011365ff2",
+          "evidenceHash": "028a38845c14d45b8279dc8a703f3b43cf3e40a66ccbbd0bbaa2e897b3452698"
+        }
+      ]
+    },
+    {
+      "source": "Touch Hex Spell. Deals 44…80 damage. Target foe cannot attack (5…7…8 seconds) if it was knocked-down.",
+      "text": "觸碰降咒魔法。造成 44…80 點傷害。若目標敵人已被擊倒，則使其在 5…7…8 秒內無法攻擊。",
+      "reason": "A Touch of Guile 58321/r2674048。固定簡述含三個數值，觸發前提為目標已被擊倒。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:332/skill/conciseDescription",
+          "englishHash": "4d7194f2b68c0b07613f0412c82154f8d13381fb59bb1d94fccad23a841c6cf6",
+          "evidenceHash": "c419243431212b0301a9d87b320e5b127c9294129e43376cba400e60151bd59d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58321/variants/skill-version:gww:58321/conciseDescription",
+          "englishHash": "4d7194f2b68c0b07613f0412c82154f8d13381fb59bb1d94fccad23a841c6cf6",
+          "evidenceHash": "c419243431212b0301a9d87b320e5b127c9294129e43376cba400e60151bd59d"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +6…9 damage for each adjacent foe (maximum 60 damage). Causes knock-down if target foe is non-human.",
+      "text": "近身攻擊技能。每有一名相鄰敵人，額外造成 +6…9 點傷害，最高 60 點。若目標敵人並非人類，將其擊倒。",
+      "reason": "Club of a Thousand Bears 58322/r2732703。額外傷害按相鄰敵人數量計算，擊倒以目標種族為前提。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:333/skill/conciseDescription",
+          "englishHash": "81fca7d03125f9081fa5fa6a2e0a63d4351cc8e6ded223904d585a3b1500d830",
+          "evidenceHash": "568316f2c5c942737526a7b436326d0278987da4699baba76389a62499130684"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58322/variants/skill-version:gww:58322/conciseDescription",
+          "englishHash": "81fca7d03125f9081fa5fa6a2e0a63d4351cc8e6ded223904d585a3b1500d830",
+          "evidenceHash": "568316f2c5c942737526a7b436326d0278987da4699baba76389a62499130684"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (16…20 seconds.) Your next attack is unblockable and deals +14…20 damage.",
+      "text": "戰嚎。接下來 16…20 秒內，你的下一次攻擊無法被格擋，並額外造成 +14…20 點傷害。",
+      "reason": "\"Dodge This!\" 58314/r2732700。兩項效果作用於持續時間內的下一次攻擊。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:334/skill/conciseDescription",
+          "englishHash": "a2a161fdecfb22514edb9832a69322342c30298e93a56257198319044a181079",
+          "evidenceHash": "aa68f6937339588bfeaa581dfead222a0362be1ef863a3476b851b3e6de4dd13"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58314/variants/skill-version:gww:58314/conciseDescription",
+          "englishHash": "a2a161fdecfb22514edb9832a69322342c30298e93a56257198319044a181079",
+          "evidenceHash": "aa68f6937339588bfeaa581dfead222a0362be1ef863a3476b851b3e6de4dd13"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Your next 5…8 attacks deal +14…20 damage.",
+      "text": "戰嚎。你接下來的 5…8 次攻擊額外造成 +14…20 點傷害。",
+      "reason": "\"I Am the Strongest!\" 58317/r2732701。數量指攻擊次數，傷害為每次額外加值。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:336/skill/conciseDescription",
+          "englishHash": "e752001de023ec12f6424db611878740e549dadf6666d163351997472dffcabd",
+          "evidenceHash": "aa957c80a478ab1a33035da938ead1891cae7a6be990a903f751606ffdcf6cf7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58317/variants/skill-version:gww:58317/conciseDescription",
+          "englishHash": "e752001de023ec12f6424db611878740e549dadf6666d163351997472dffcabd",
+          "evidenceHash": "aa957c80a478ab1a33035da938ead1891cae7a6be990a903f751606ffdcf6cf7"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (16…20 seconds.) You have +24 armor and cannot be knocked-down or Crippled.",
+      "text": "戰嚎。持續 16…20 秒，你的護甲提高 +24，且免疫擊倒與殘廢。",
+      "reason": "\"I Am Unstoppable!\" 58318/r2716553。保留護甲與兩項免疫。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:337/skill/conciseDescription",
+          "englishHash": "013b835a4c7870ce42c17a372b20e08c0aa7f44a481303cf700bbd23354ccdc2",
+          "evidenceHash": "1785d53259b03b6dadeb9b255439bf970d0a04a88d25a25bd29a5fa75703f017"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58318/variants/skill-version:gww:58318/conciseDescription",
+          "englishHash": "013b835a4c7870ce42c17a372b20e08c0aa7f44a481303cf700bbd23354ccdc2",
+          "evidenceHash": "1785d53259b03b6dadeb9b255439bf970d0a04a88d25a25bd29a5fa75703f017"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Inflicts Weakness condition (8…12 seconds). Also affects adjacent foes.",
+      "text": "戰嚎。使目標敵人虛弱 8…12 秒。也影響其相鄰敵人。",
+      "reason": "\"You Are All Weaklings!\" 58327/r2719028。病症時間與相鄰範圍完整保留。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:338/skill/conciseDescription",
+          "englishHash": "aca4cb53bf19e8e5f3c5f2dce1cca25fa3863feceb263dbaf4b5e2c743fe9f8d",
+          "evidenceHash": "a7b860c466f4d046806190914a668412159f14014ead5e2870558429d352c46a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58327/variants/skill-version:gww:58327/conciseDescription",
+          "englishHash": "aca4cb53bf19e8e5f3c5f2dce1cca25fa3863feceb263dbaf4b5e2c743fe9f8d",
+          "evidenceHash": "a7b860c466f4d046806190914a668412159f14014ead5e2870558429d352c46a"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Deals 44…80 damage, causes knock-down, and inflicts Crippled condition (8…15 seconds).",
+      "text": "戰嚎。造成 44…80 點傷害，擊倒目標，並使其殘廢 8…15 秒。",
+      "reason": "\"You Move Like a Dwarf!\" 58320/r2743533。區分即時傷害、擊倒和病症時長。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:339/skill/conciseDescription",
+          "englishHash": "16e28ace41e8e278430ac5a5a6531414e28a156a74c8ff1a1bb298fdfa579439",
+          "evidenceHash": "a807b8be8e509a4d504dfe6212d366c8e139f24a9fe04587147e171752582674"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58320/variants/skill-version:gww:58320/conciseDescription",
+          "englishHash": "16e28ace41e8e278430ac5a5a6531414e28a156a74c8ff1a1bb298fdfa579439",
+          "evidenceHash": "a807b8be8e509a4d504dfe6212d366c8e139f24a9fe04587147e171752582674"
+        }
+      ]
+    }
+  ]
+}

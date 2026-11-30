@@ -1,0 +1,2443 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Elite Hex Spell. After 3 seconds, target foe is knocked down and struck for 14…83…100 lightning damage, and has Cracked Armor for 5…17…20 seconds. This spell has 25% armor penetration.",
+      "text": "精英降咒魔法。3 秒後，目標敵人被擊倒，受到 14…83…100 點閃電傷害，並受到碎甲影響，持續 5…17…20 秒。此魔法具有 25% 護甲穿透。",
+      "reason": "核對1958固定完整說明與先碎甲後傷害備註；三秒延遲、擊倒和病症時長分列，兩處鏡像保持同義。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:26/description",
+          "englishHash": "670c03a9211a505512c7500a05e90810a8d1b0ec91e3ba5d3d826917c8fb8f7f",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:26/skill/description",
+          "englishHash": "670c03a9211a505512c7500a05e90810a8d1b0ec91e3ba5d3d826917c8fb8f7f",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/description",
+          "englishHash": "670c03a9211a505512c7500a05e90810a8d1b0ec91e3ba5d3d826917c8fb8f7f",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Remove all conditions (Poison, Disease, Blindness, Dazed, Bleeding, Crippled, Burning, Weakness, Cracked Armor, and Deep Wound) from target other ally. For each condition removed, that ally is healed for 10…58…70 Health.",
+      "text": "精英咒文魔法。移除目標其他盟友的所有病症（中毒、疾病、盲目、暈眩、流血、殘廢、燃燒、虛弱、碎甲和重傷）。每移除一項病症，該盟友恢復 10…58…70 點體力。",
+      "reason": "逐項核對4108的十種病症；other ally排除自身，治療按實際移除數量計算，不是剩餘數量。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:169/description",
+          "englishHash": "e6830f4d6fa413ba08a286551d0149be23ef066c47b7ebaffcaddc868a9460b7",
+          "evidenceHash": "ca174fda65823e4f6815e71c0c1b493465da4e4fb1f3c6a5811f127291fb18a7"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:169/skill/description",
+          "englishHash": "e6830f4d6fa413ba08a286551d0149be23ef066c47b7ebaffcaddc868a9460b7",
+          "evidenceHash": "ca174fda65823e4f6815e71c0c1b493465da4e4fb1f3c6a5811f127291fb18a7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4108/variants/skill-version:gww:4108/description",
+          "englishHash": "e6830f4d6fa413ba08a286551d0149be23ef066c47b7ebaffcaddc868a9460b7",
+          "evidenceHash": "ca174fda65823e4f6815e71c0c1b493465da4e4fb1f3c6a5811f127291fb18a7"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Create a massive shockwave at target foe's location. Deals 10…42…50 lightning damage to target and all nearby foes. Struck foes are interrupted and suffer from Cracked Armor and Weakness for 5…17…20 seconds. This spell has 25% armor penetration.",
+      "text": "精英咒文魔法。在目標敵人的位置產生巨大的衝擊波，對目標及附近所有敵人造成 10…42…50 點閃電傷害。被擊中的敵人會被打斷，並受到碎甲與虛弱影響，持續 5…17…20 秒。此魔法具有 25% 護甲穿透。",
+      "reason": "2403完整說明限定附近敵人；先傷害後病症與擊倒不同，不把interrupt譯成擊倒。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:193/description",
+          "englishHash": "770269471c5041acddb19150ed7acb5fe22fbaa4104ff856f3b596d4c5f70972",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:193/skill/description",
+          "englishHash": "770269471c5041acddb19150ed7acb5fe22fbaa4104ff856f3b596d4c5f70972",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/description",
+          "englishHash": "770269471c5041acddb19150ed7acb5fe22fbaa4104ff856f3b596d4c5f70972",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. All foes in the area take 15…51…60 earth damage and are Weakened for 1…8…10 seconds. Nearby foes also take +15…51…60 earth damage and have Cracked Armor for 1…8…10 seconds. Adjacent foes suffer the previous effects, take +15…51…60 earth damage, and are Blinded for 1…8…10 seconds.",
+      "text": "精英咒文魔法。區域內所有敵人受到 15…51…60 點土系傷害及虛弱，持續 1…8…10 秒。附近敵人另受 +15…51…60 點土系傷害及碎甲，持續 1…8…10 秒。緊鄰敵人承受前述效果，再受 +15…51…60 點土系傷害及盲目，持續 1…8…10 秒。",
+      "reason": "3068三層範圍傷害累加；區域、附近、緊鄰不混成同一半徑，三組病症各保留時長。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:253/description",
+          "englishHash": "54b9f34a9633981326d92630ec3173a1eb6d67ffb6e4456036e36af6046b7406",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:253/skill/description",
+          "englishHash": "54b9f34a9633981326d92630ec3173a1eb6d67ffb6e4456036e36af6046b7406",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/description",
+          "englishHash": "54b9f34a9633981326d92630ec3173a1eb6d67ffb6e4456036e36af6046b7406",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Throw Alkar's Alchemical Acid at target foe. Target and adjacent foes are struck for 40…50 damage. Destroyers take an additional 45…70 damage and they have Cracked Armor for 14…20 seconds.",
+      "text": "咒文魔法。向目標敵人投擲阿爾卡的煉金藥劑。目標及其緊鄰敵人受到 40…50 點傷害。破壞者額外受到 45…70 點傷害，並受到碎甲影響，持續 14…20 秒。",
+      "reason": "63802核對額外傷害與碎甲均限破壞者；17181/37721同條確認阿爾卡的煉金藥劑、破壞者與碎甲，數值沿用現行英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:309/description",
+          "englishHash": "4291706ce7558de58e671c0861dd6f5ce226b60029aaccb67985dbcbe051630f",
+          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:309/skill/description",
+          "englishHash": "4291706ce7558de58e671c0861dd6f5ce226b60029aaccb67985dbcbe051630f",
+          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63802/variants/skill-version:gww:63802/description",
+          "englishHash": "4291706ce7558de58e671c0861dd6f5ce226b60029aaccb67985dbcbe051630f",
+          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
+        }
+      ]
+    },
+    {
+      "source": "Ranged Attack. If this attack hits, target foe takes 18…30 damage. If that foe has Cracked Armor, it begins Bleeding for 18…30 seconds.",
+      "text": "遠距攻擊技能。若此攻擊命中，目標敵人受到 18…30 點傷害。若該敵人帶有碎甲，使其流血，持續 18…30 秒。",
+      "reason": "63082命中造成固定數列傷害；既有碎甲才觸發流血，碎甲本身不是本技能施加。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:319/description",
+          "englishHash": "d69a0dc48cd30e7ede28a490cb7558f131cbc4b0ef2587a903db495854b5c444",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:319/skill/description",
+          "englishHash": "d69a0dc48cd30e7ede28a490cb7558f131cbc4b0ef2587a903db495854b5c444",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63082/variants/skill-version:gww:63082/description",
+          "englishHash": "d69a0dc48cd30e7ede28a490cb7558f131cbc4b0ef2587a903db495854b5c444",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        }
+      ]
+    },
+    {
+      "source": "Shout. If target foe has less than 50% Health, that foe takes 44…80 damage and suffers from Cracked Armor and a Deep Wound for 12…20 seconds.",
+      "text": "戰嚎。若目標敵人的體力低於 50%，使其受到 44…80 點傷害，以及碎甲和重傷，持續 12…20 秒。",
+      "reason": "58315的低於50%限制涵蓋傷害與兩項病症；17181/37721使用碎甲，不能把破甲攻擊技能名當病症。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:335/description",
+          "englishHash": "46407dee3f674742bea6c4afa38b60fbe7c1318ca4347d5dc7a07221ba9e2c7b",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:335/skill/description",
+          "englishHash": "46407dee3f674742bea6c4afa38b60fbe7c1318ca4347d5dc7a07221ba9e2c7b",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/description",
+          "englishHash": "46407dee3f674742bea6c4afa38b60fbe7c1318ca4347d5dc7a07221ba9e2c7b",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (3 seconds.) End effect: deals 14…83…100 lightning damage, causes knock-down, and inflicts Cracked Armor (5…17…20 seconds). 25% armor penetration.",
+      "text": "精英降咒魔法。持續 3 秒。結束效果：造成 14…83…100 點閃電傷害及擊倒，並施加碎甲，持續 5…17…20 秒。具有 25% 護甲穿透。",
+      "reason": "1958簡述的結束效果對應三秒降咒到期，碎甲時長不延長擊倒；保留穿透比例。 交叉審讀明確只將5…17…20秒歸於碎甲，避免誤作擊倒時長。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:26/skill/conciseDescription",
+          "englishHash": "ee131f51a12eb6ab15f61c9c6b1102e81589298d1f6214e6b10ba2cd183020f8",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/conciseDescription",
+          "englishHash": "ee131f51a12eb6ab15f61c9c6b1102e81589298d1f6214e6b10ba2cd183020f8",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 10…42…50 lightning damage. Also strikes nearby foes. Inflicts Cracked Armor and Weakness (5…17…20 seconds). Causes interrupt. 25% armor penetration.",
+      "text": "精英咒文魔法。造成 10…42…50 點閃電傷害，也擊中附近敵人。施加碎甲與虛弱，持續 5…17…20 秒，並打斷敵人。具有 25% 護甲穿透。",
+      "reason": "2403簡述與完整說明相互核對；病症為並列兩項，interrupt是打斷而非中止自身施法。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:193/skill/conciseDescription",
+          "englishHash": "85b972029933403df9cfd3ec1c08fd50d35cdcac106797503d61dee52bfb65b1",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/conciseDescription",
+          "englishHash": "85b972029933403df9cfd3ec1c08fd50d35cdcac106797503d61dee52bfb65b1",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Foes in the area take 15…51…60 earth damage and are Weakened (1…8…10 seconds). Nearby foes also take +15…51…60 earth damage and have Cracked Armor (1…8…10 seconds). Adjacent foes also take +15…51…60 earth damage and are Blinded (1…8…10 seconds).",
+      "text": "精英咒文魔法。區域內敵人受到 15…51…60 點土系傷害及虛弱，持續 1…8…10 秒。附近敵人另受 +15…51…60 點土系傷害及碎甲，持續 1…8…10 秒。緊鄰敵人再受 +15…51…60 點土系傷害及盲目，持續 1…8…10 秒。",
+      "reason": "3068簡述按由外向內三層累加；保留兩個額外傷害正號，避免地球與削弱的字面誤譯。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:253/skill/conciseDescription",
+          "englishHash": "c7761326ce73e056f78aef8c8688519973ecd2376840c1293fb68eb82bbf88c8",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/conciseDescription",
+          "englishHash": "c7761326ce73e056f78aef8c8688519973ecd2376840c1293fb68eb82bbf88c8",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Projectile: deals 40…50 damage to target and adjacent foes. Deals 45…70 more damage and inflicts Cracked Armor condition (14…20 seconds) to Destroyers.",
+      "text": "咒文魔法。投射物：對目標及其緊鄰敵人造成 40…50 點傷害。對破壞者額外造成 45…70 點傷害，並施加碎甲，持續 14…20 秒。",
+      "reason": "63802簡述投射物與範圍保留；17181/37721確認破壞者身份，額外效果不施加於所有敵人。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:309/skill/conciseDescription",
+          "englishHash": "83f51b1939120624e1e9abc3fc91f3e77b723cb5ace72cbf1f7fd5d2eb2abf6f",
+          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63802/variants/skill-version:gww:63802/conciseDescription",
+          "englishHash": "83f51b1939120624e1e9abc3fc91f3e77b723cb5ace72cbf1f7fd5d2eb2abf6f",
+          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
+        }
+      ]
+    },
+    {
+      "source": "Ranged Attack. Deals 18…30 damage. Inflicts Bleeding condition (18…30 seconds) if target foe has Cracked Armor.",
+      "text": "遠距攻擊技能。造成 18…30 點傷害。若目標敵人帶有碎甲，使其流血，持續 18…30 秒。",
+      "reason": "63082簡述的碎甲是流血前提，傷害不依賴此病症；流血數列按現行英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:319/skill/conciseDescription",
+          "englishHash": "d34d2a56e9f32d5904f35ed84031a2e1eab84a363e5ecb280575842e912ef323",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63082/variants/skill-version:gww:63082/conciseDescription",
+          "englishHash": "d34d2a56e9f32d5904f35ed84031a2e1eab84a363e5ecb280575842e912ef323",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Deals 44…80 damage and inflicts Cracked Armor and Deep Wound conditions (12…20 seconds). No effect unless target foe has less than 50% Health.",
+      "text": "戰嚎。造成 44…80 點傷害，並施加碎甲和重傷，持續 12…20 秒。目標敵人的體力須低於 50%，否則無效。",
+      "reason": "58315簡述完整保留無效分支；低於50%比較的是目標體力，不是力量或傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:335/skill/conciseDescription",
+          "englishHash": "e314121c660d0245a6e5b1f85855f8b62ee48e8b44418d1286867b88231e165c",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/conciseDescription",
+          "englishHash": "e314121c660d0245a6e5b1f85855f8b62ee48e8b44418d1286867b88231e165c",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "The skill description implies that Blind covers Cracked Armor which covers Weakness, while in actuality Blind covers Weakness which covers Cracked Armor.",
+      "text": "技能說明暗示：盲目覆蓋碎甲，碎甲覆蓋虛弱；實際上則是盲目覆蓋虛弱，虛弱覆蓋碎甲。",
+      "reason": "3068異常的cover指病症施加與移除順序，不是格擋或護甲；依原文完整保留兩種三層順序。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:253/skill/warnings/0/text",
+          "englishHash": "dea25782bc92fa8c81dd5a569a224701c3694c2fe1d864e118004ff46fb4f79d",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Similar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.",
+      "text": "與碎甲相同，此技能不會使你的護甲值低於 60；若你的「核心」護甲值原本低於 60，則不會低於該核心值。",
+      "reason": "4511固定Bug描述下限取60與較低核心值；不能解讀成核心值完全不變或額外減少60。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:118/skill/warnings/0/text",
+          "englishHash": "2df4f5c3c904dc574b809a260bea6e8831b7174db22e0e82045adea1840c4033",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        }
+      ]
+    },
+    {
+      "source": "Skeleton Sorcerers can inflict blind and cracked Armor;",
+      "text": "骷髏巫師能施加盲目和碎甲；",
+      "reason": "12181固定任務正文將Skeleton Sorcerers列為兩種病症來源；修正失明與破碎防禦混譯，保留分號分項。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:12181/sections/walkthrough-1/blocks/walkthrough-1-7-6/text",
+          "englishHash": "5682d7102d8c6c155e8abfbc62f43fc9969d360a9f36afe73d0611089de886d6",
+          "evidenceHash": "2cdfbfe0b4ae20576066feefa8e109becfcb25c623b3113105cf87f1cdd9f868"
+        }
+      ]
+    },
+    {
+      "source": "Skills that benefit from Cracked Armor synergize well with Master Togo's Spirit Rift.",
+      "text": "能從碎甲獲益的技能，適合配合藤吾大師的生靈裂縫。",
+      "reason": "6576固定正文與中文名稱對照，benefit指利用敵人已帶碎甲的技能，不是提高玩家護甲。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:6576/sections/walkthrough-1/blocks/walkthrough-1-6-4/text",
+          "englishHash": "d63b3766b937360ca902dfe0d0c332dbc2799982717eb91e60cbf6dfff07da96",
+          "evidenceHash": "552c572e0d6da0ac64510343733ee6099541948725b4e12959736118d163f4b1"
+        }
+      ]
+    },
+    {
+      "source": "Conditions are effective. Extend Conditions and Plague Signet can be spammed to spread and manage conditions, such as Burning, Cracked Armor, and Deep Wound; the latter of which triggers Miku's Venom Fang.",
+      "text": "病症很有效。可反覆使用病症延長與疫病紋章，傳播並控制燃燒、碎甲和重傷等病症；其中重傷會觸發 Miku 的 Venom Fang。",
+      "reason": "295229攻略的spam是反覆施放；latter指重傷，Miku與Venom Fang缺可靠中文身份時保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295229/sections/walkthrough-1/blocks/walkthrough-1-4-3/text",
+          "englishHash": "1243ec2c819fa4d071e0bea198650867fa7041bf9fd5a58443afd0857137f9f8",
+          "evidenceHash": "aa3baef6e1261e5b0328d82051c7bdc5b5cc3e2dde9a2011f1980a6cb94ea28d"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295333/sections/shared-quest:gww:295229-walkthrough-1/blocks/shared-quest:gww:295229-walkthrough-1-4-3/text",
+          "englishHash": "1243ec2c819fa4d071e0bea198650867fa7041bf9fd5a58443afd0857137f9f8",
+          "evidenceHash": "2c8d813d4d9aa490bf0032fdeb4762f2f78638f3b4d4521198448cd1ceaedf36"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack hits, you inflict Bleeding for 5…13…15 seconds. If you are enchanted, you also inflict Cracked Armor for 1…8…10 seconds.",
+      "text": "近身攻擊技能。若此攻擊命中，使敵人流血，持續 5…13…15 秒。若你身上有加持，另使敵人受到碎甲影響，持續 1…8…10 秒。",
+      "reason": "51913及321736兩版本逐頁核對相同正文；加持限制碎甲，並不限制流血。17937/29119也用碎甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:51913/description",
+          "englishHash": "fdc04116fa2873dd7a1580e48d8b735b16b9571d0917c193abc9adf008838296",
+          "evidenceHash": "4460d09cbefc04b1d340ec775d0ead0dfb6ab44ce09685a5afb67ff02b336b72"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:321736/description",
+          "englishHash": "fdc04116fa2873dd7a1580e48d8b735b16b9571d0917c193abc9adf008838296",
+          "evidenceHash": "45c00e3d34dc8b8228d2de9f55cbc13fbef3871e37b1f5c8599a0c6f941d6ba6"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack hits, target foe takes +10…34…40 damage. If target foe has Cracked Armor, that foe suffers from a Deep Wound for 0…12…15 seconds.",
+      "text": "近身攻擊技能。若此攻擊命中，目標敵人受到 +10…34…40 點傷害。若目標帶有碎甲，使其重傷，持續 0…12…15 秒。",
+      "reason": "51912傷害正號與0秒成長下限保留；碎甲只控制重傷效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51912/variants/skill-version:gww:51912/description",
+          "englishHash": "a177735bd63dcc1db28fb06859b72cd50fd8e3166c3b972f08488673733caeba",
+          "evidenceHash": "21f65bfa2ab8416f4154c5b87717c33a01da5e563446eb9ddcecd849a563a167"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. If this attack hits, you deal +5…17…20 damage. If it hits a foe with Cracked Armor, you gain 5…9…10 Energy.",
+      "text": "弓術攻擊技能。若此攻擊命中，造成 +5…17…20 點傷害。若命中的敵人帶有碎甲，你獲得 5…9…10 點能量。",
+      "reason": "51921兩個命中條件區分傷害和能量；能量歸使用者，碎甲歸敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51921/variants/skill-version:gww:51921/description",
+          "englishHash": "57fb41fd4e82be8f4659f5a3deb4b191c5cd156693c8578d420fd1a3273782ff",
+          "evidenceHash": "6caf733619171ce779717efa5f3da2e01123f0063897ff43cd3ec160597ccb5a"
+        }
+      ]
+    },
+    {
+      "source": "Spear Attack. If this attack hits a foe with Cracked Armor, that foe suffers a Deep Wound for 5…17…20 seconds.",
+      "text": "矛術攻擊技能。若此攻擊命中帶有碎甲的敵人，使其重傷，持續 5…17…20 秒。",
+      "reason": "51849完整說明須命中且已有碎甲，才施加重傷；未擴大為施加碎甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51849/variants/skill-version:gww:51849/description",
+          "englishHash": "740d30ced50b36395e99cb65b04fe2d2de73519e73d830e49457b1fe6c96053f",
+          "evidenceHash": "30ab9bdc87b5e1a22f425a3822cb0f090f7cbc5e6850b0dea78695a6889e7229"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If Distracting Strike hits, it deals no damage and interrupts target foe's action. If target foe has Cracked Armor, that skill is disabled for 30 seconds.",
+      "text": "近身攻擊技能。若分心之擊命中，不造成傷害，並打斷目標敵人的動作。若目標帶有碎甲，被打斷的技能停用 30 秒。",
+      "reason": "51907正文與14291中文更新表核對分心之擊；現行停用30秒優先於舊中文20秒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51907/variants/skill-version:gww:51907/description",
+          "englishHash": "3c9465059281c0a1a0d2acd058f558a67df8212b7463a5ad49cc9927dffd6682",
+          "evidenceHash": "98487438f576e02c5a5f521a88b98c65bcc11fae4fec836702b2c71c62638f37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51907/variants/skill-version:gww:51907/descriptionTemplate",
+          "englishHash": "3c9465059281c0a1a0d2acd058f558a67df8212b7463a5ad49cc9927dffd6682",
+          "evidenceHash": "98487438f576e02c5a5f521a88b98c65bcc11fae4fec836702b2c71c62638f37"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for 10…82…100 lightning damage and applies Cracked Armor for 5…17…20 seconds. Lightning Hammer has 25% armor penetration.",
+      "text": "咒文魔法。對目標敵人造成 10…82…100 點閃電傷害，並施加碎甲，持續 5…17…20 秒。閃電之鎚具有 25% 護甲穿透。",
+      "reason": "1940備註明確否定目標對另一目標施病症；依完整上下文釐清applies主語，不傳播英文語病。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/description",
+          "englishHash": "ba4c70645e340650f71335c4da4e67bc52e7cd9c39aed2fe7f454fd84c7aa71b",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Target touched foe and all adjacent foes are struck for 10…50…60 lightning damage, are Blinded for 1…3…4 seconds, and have Cracked Armor for 1…8…10 seconds. This skill has 25% armor penetration.",
+      "text": "技能。對碰觸的目標敵人及其緊鄰所有敵人造成 10…50…60 點閃電傷害，施加盲目，持續 1…3…4 秒，以及碎甲，持續 1…8…10 秒。此技能具有 25% 護甲穿透。",
+      "reason": "1962碰觸目標與緊鄰範圍分清；盲目和碎甲各有不同時長，類型仍為技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/description",
+          "englishHash": "070793008b6c5d65fcf91589e89188330f31bc00f3ac4e5b94ca465b3d319b0c",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Strike target foe for 45…70 damage. If target foe is knocked down, that foe takes an additional 30…50 damage and suffers from Cracked Armor for 14…20 seconds.",
+      "text": "技能。對目標敵人造成 45…70 點傷害。若目標已倒地，額外造成 30…50 點傷害，並施加碎甲，持續 14…20 秒。",
+      "reason": "63161正文和備註確認不是攻擊技能；倒地是使用時前提，不是本技能造成的擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/description",
+          "englishHash": "5702fd82652e3e525da76d6a057f40b61c89db5b486d520c19401e30ffbda3a5",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 5 seconds, allies hitting target foe gain 0…2…2 strikes of adrenaline. When this hex ends, that foe suffers from Cracked Armor for 1…12…15 seconds.",
+      "text": "降咒魔法。持續 5 秒，盟友命中目標敵人時，獲得 0…2…2 次攻擊所累積的怒氣。此降咒結束時，該敵人受到碎甲影響，持續 1…12…15 秒。",
+      "reason": "1754完整說明區分持續期間怒氣與結束病症；strikes為怒氣計量，不是額外攻擊次數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1754/variants/skill-version:gww:1754/description",
+          "englishHash": "35af1287e235c7c19e0ec8fbe6a079719599ddbcc08d479786be4ac5f0162935",
+          "evidenceHash": "bc723e7d04b4d1d7047c9d6fede3c1e959d12ffbecf955e1c74590e957f298a0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove one condition (Poison, Disease, Blindness, Dazed, Bleeding, Crippled, Burning, Weakness, Cracked Armor, or Deep Wound) from target ally. For each remaining Condition, that ally is healed for 5…57…70 Health.",
+      "text": "咒文魔法。移除目標盟友的一項病症（中毒、疾病、盲目、暈眩、流血、殘廢、燃燒、虛弱、碎甲或重傷）。該盟友每剩下一項病症，恢復 5…57…70 點體力。",
+      "reason": "1221與其他移除病症技能不同，治療按剩餘病症而非移除數量；十種列表逐項對照。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1221/variants/skill-version:gww:1221/description",
+          "englishHash": "875cab6092812c1c7b87a1e2083b29c8898b8f432b70a5a3bf111de5ab1ac4e1",
+          "evidenceHash": "f8448384ed1f3f15a75e49fe93e003dbacfa46a18db81f1a21a821e0fd722bc5"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove one condition (Poison, Disease, Blindness, Dazed, Bleeding, Crippled, Burning, Weakness, Cracked Armor, or Deep Wound) from target other ally. If a condition is removed, that ally is healed for 5…57…70 Health.",
+      "text": "咒文魔法。移除目標其他盟友的一項病症（中毒、疾病、盲目、暈眩、流血、殘廢、燃燒、虛弱、碎甲或重傷）。若成功移除病症，該盟友恢復 5…57…70 點體力。",
+      "reason": "13877的other排除自身，治療要求成功移除一項，不依剩餘病症數量計算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13877/variants/skill-version:gww:13877/description",
+          "englishHash": "c2e677eda3f55833881b500115cbacb03473692d39e914a1eb0166ab181bf2ac",
+          "evidenceHash": "3134783d5832e5b8cea458310f251fbe7cc48827e5a35657dfb4f0f413e0fc21"
+        }
+      ]
+    },
+    {
+      "source": "Trap. When Piercing Trap is triggered, all nearby foes are struck for 5…41…50 piercing damage. Any foes with Cracked Armor are struck for an additional 15…51…60 damage. Piercing Trap ends after 90 seconds. While activating this skill, you are easily interrupted.",
+      "text": "陷阱。穿刺陷阱觸發時，附近所有敵人受到 5…41…50 點穿刺傷害。帶有碎甲的敵人額外受到 15…51…60 點傷害。穿刺陷阱在 90 秒後結束。啟動此技能時，你容易被打斷。",
+      "reason": "51917兩次傷害分開，首段不需碎甲；90秒為陷阱壽命，容易打斷限啟動期間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51917/variants/skill-version:gww:51917/description",
+          "englishHash": "862e00449e561c9e56e49c9d41ec2a3b754b7a2f60d555205eb46e7255111efc",
+          "evidenceHash": "61a9149f265f05de89210f568cfce748d6b70d0580d30ee7959c9084b47210de"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove all conditions (Poison, Disease, Blindness, Dazed, Bleeding, Crippled, Burning, Weakness, Cracked Armor, and Deep Wound) from target ally.",
+      "text": "咒文魔法。移除目標盟友的所有病症（中毒、疾病、盲目、暈眩、流血、殘廢、燃燒、虛弱、碎甲和重傷）。",
+      "reason": "1525十項病症逐項核對，未附加治療或其他盟友限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1525/variants/skill-version:gww:1525/description",
+          "englishHash": "81d5a87ac7c5decf2b8a1a63fd9d2d9ddd258ec91463d6cb167d2047bd5f4434",
+          "evidenceHash": "e8213e4fb62a837a3117001afd48111e8adb3bf2d3d49d0b52e3080a0fe3e65d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1525/variants/skill-version:gww:1525/descriptionTemplate",
+          "englishHash": "81d5a87ac7c5decf2b8a1a63fd9d2d9ddd258ec91463d6cb167d2047bd5f4434",
+          "evidenceHash": "e8213e4fb62a837a3117001afd48111e8adb3bf2d3d49d0b52e3080a0fe3e65d"
+        }
+      ]
+    },
+    {
+      "source": "Flash Enchantment Spell. When you cast this enchantment, all nearby foes take 10…34…40 cold damage. For 30 seconds, your attack skills remove enchantments from knocked-down foes. When this enchantment ends, nearby foes are affected by Cracked Armor for 1…8…10 seconds.",
+      "text": "閃現加持魔法。施放此加持時，附近所有敵人受到 10…34…40 點冰凍傷害。持續 30 秒，你的攻擊技能會移除倒地敵人的加持。此加持結束時，附近敵人受到碎甲影響，持續 1…8…10 秒。",
+      "reason": "14391初始傷害、持續拆加持及結束碎甲三階段分清；統一冰凍傷害，不擴大至一般攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14391/variants/skill-version:gww:14391/description",
+          "englishHash": "d0aa793f41a225027d64ab3c0bf995102e28e1be533cc89f9fe2f07573d86b05",
+          "evidenceHash": "f6f95a20598fc5c61f6cee98c04345280397cb4aaf6e16236856862e8ea4691b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for 10…26…30 lightning damage and has Cracked Armor for 5…17…20 seconds. This spell has 25% armor penetration. If you are Overcast, this spell strikes adjacent foes.",
+      "text": "咒文魔法。對目標敵人造成 10…26…30 點閃電傷害，並施加碎甲，持續 5…17…20 秒。此魔法具有 25% 護甲穿透。若你處於過載狀態，也擊中目標的緊鄰敵人。",
+      "reason": "51868過載屬施法者，條件控制緊鄰範圍；傷害後才施碎甲的備註另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/description",
+          "englishHash": "0b794b56654040636289dcfb4d3fff3b119e845335eaa3abb92f471820ce13ad",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Send out a shocking arrow that flies swiftly toward target foe, striking for 5…41…50 lightning damage. If Shock Arrow strikes a foe suffering from Cracked Armor, you gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage. Shock Arrow has 25% armor penetration.",
+      "text": "咒文魔法。射出電擊之箭，迅速飛向目標敵人，造成 5…41…50 點閃電傷害。若命中帶有碎甲的敵人，你獲得 5 點能量，且能量儲存每 2 級再獲得 1 點能量。電擊之箭具有 25% 護甲穿透。",
+      "reason": "2396回能為固定5加每2級1點，不是每2級都獲得5加1；快速指投射物飛行速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/description",
+          "englishHash": "f2257076f7511d117ea6b2f7b03b79773683aac1dc04404e43bbdb56dbcb71df",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 10 seconds, target foe suffers from -1…3…4 Health degeneration. When this hex ends, that foe has Cracked Armor for 5…17…20 seconds.",
+      "text": "降咒魔法。持續 10 秒，目標敵人受到 −1…3…4 體力衰減。此降咒結束時，該敵人受到碎甲影響，持續 5…17…20 秒。",
+      "reason": "51840衰減是持續效果，碎甲在降咒結束時才施加；保留來源負號與各自時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51840/variants/skill-version:gww:51840/description",
+          "englishHash": "92eb9ce8f2de2f2e39ffc650bb44eab7e5aae2bdbe7e2e566913c2214c8c5169",
+          "evidenceHash": "3730f64ee53260333d384e57d7f3aec179482f651109767dfd5d40b633ce7546"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Open a Spirit Rift at target foe's location. After 3 seconds, all adjacent foes are struck for 25…105…125 lightning damage and suffer from Cracked Armor for 1…16…20 seconds.",
+      "text": "咒文魔法。在目標敵人的位置開啟生靈裂縫。3 秒後，緊鄰該位置的所有敵人受到 25…105…125 點閃電傷害及碎甲，持續 1…16…20 秒。",
+      "reason": "8437完整及簡述確認範圍固定於目標起始位置；不是三秒後跟隨目標的位置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/description",
+          "englishHash": "d6330c34a8cac249c81fe44ff8bd4c0ecec23ff0c18b3844a1a51bed43137702",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        }
+      ]
+    },
+    {
+      "source": "Flash Enchantment Spell. All nearby foes are struck for 10…34…40 earth damage. For 30 seconds, your attacks deal earth damage. When this enchantment ends, all nearby foes have Cracked Armor for 1…8…10 seconds.",
+      "text": "閃現加持魔法。附近所有敵人受到 10…34…40 點土系傷害。持續 30 秒，你的攻擊造成土系傷害。此加持結束時，附近所有敵人受到碎甲影響，持續 1…8…10 秒。",
+      "reason": "12256初始範圍傷害、攻擊轉土系及結束病症各自保留；不把攻擊改為僅攻擊技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/description",
+          "englishHash": "44716fd2d5e4c2da8b64639e4c459d42803752c539fd9e5f4c79b69ac634bc43",
+          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For 4…9…10 seconds, target ally's next 3 attacks have 10% armor penetration and cause Cracked Armor for 5…17…20 seconds.",
+      "text": "武裝魔法。持續 4…9…10 秒，目標盟友接下來 3 次攻擊具有 10% 護甲穿透，並施加碎甲，持續 5…17…20 秒。",
+      "reason": "51879與15588/23762中文神諭表核對武裝魔法、碎甲；三次是攻擊次數，兩組時長不互換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/description",
+          "englishHash": "3f0813630d285d8b9e0f7428203e761d39f377b31232fb54c0492adc202c81f9",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe takes 20…36…40 damage. If target foe has a Water Magic hex, this spell strikes target and nearby foes for an additional 20…36…40 damage, and nearby foes also suffer Cracked Armor for 5…13…15 seconds.",
+      "text": "咒文魔法。目標敵人受到 20…36…40 點傷害。若目標帶有水系魔法降咒，對目標及附近敵人額外造成 20…36…40 點傷害，並使附近敵人受到碎甲影響，持續 5…13…15 秒。",
+      "reason": "14401完整說明將碎甲對象寫為附近敵人；額外傷害含主目標，未把碎甲任意擴至主目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14401/variants/skill-version:gww:14401/description",
+          "englishHash": "3716500f7bc43222507f4445fcd37864876ffb92e6849610dab544d5c2bdcd59",
+          "evidenceHash": "4b396e7b86ac908ca268c2fa7784cbcc2aa51f1549b7933c5fefe6ff5e748269"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 1…7…8 seconds, target foe's legs are encased in ice, causing the foe to move 66% slower. If that foe has Cracked Armor, the chill seeps through causing 5…8…9 Health degeneration.",
+      "text": "降咒魔法。持續 1…7…8 秒，以冰封住目標敵人的雙腿，使其移動速度降低 66%。若該敵人同時帶有碎甲，寒氣便會滲入，造成 5…8…9 體力衰減。",
+      "reason": "16269與備註核對兩種狀態同時存在即可，不要求先施碎甲；衰減不是一次傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16269/variants/skill-version:gww:16269/description",
+          "englishHash": "9eb811258606198b6f78cae1a2fc50be0b807a3f5e7ebf4fc62aa134fcc7c6a3",
+          "evidenceHash": "5c4f2010d3e2a197e7888a237a8dc965ba786777b0b156c105817fde4be437bd"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe and foes adjacent to your target have Cracked Armor for 5…17…20 seconds.",
+      "text": "咒文魔法。使目標敵人及其緊鄰敵人受到碎甲影響，持續 5…17…20 秒。",
+      "reason": "5183完整說明包含主目標和緊鄰敵人；沒有直接傷害或破壞護甲裝備。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5183/variants/skill-version:gww:5183/description",
+          "englishHash": "8f2596cc1a0adfc40dd31a6828714633460a388fab1b5244efbd092bda5966be",
+          "evidenceHash": "7f64b05cb898a84e3db2717a2b8816721a5f6925221cc7d3ddfe52b7b0ac87f5"
+        }
+      ]
+    },
+    {
+      "source": "Well Spell. Exploit nearest corpse or sacrifice 66% health to create a Well of Ruin at its location. For 5…25…30 seconds, whenever a foe in the well takes physical damage, that foe has Cracked Armor for 5…17…20 seconds.",
+      "text": "湧泉魔法。利用最近的屍體，或犧牲 66% 體力，在該處建立 Well of Ruin。持續 5…25…30 秒，湧泉內的敵人每次受到物理傷害，便受到碎甲影響，持續 5…17…20 秒。",
+      "reason": "51864完整說明保留屍體或體力犧牲二選一；15688/23870確認Well類型湧泉魔法，技能專名缺固定中文對應時保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/description",
+          "englishHash": "fb317518e4ca72d9987af25bf95ef7b4f3c06cd2d970fd38f5710176beaa1510",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. (5…13…15 seconds.)Inflicts Bleeding condition. Also inflicts Cracked Armor (1…8…10 seconds) if you are enchanted.",
+      "text": "近身攻擊技能。施加流血，持續 5…13…15 秒。若你身上有加持，也會施加碎甲，持續 1…8…10 秒。",
+      "reason": "51913及321736簡述逐頁核對；刪除sic空格提示不刪時長，碎甲仍以自身加持為前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:51913/conciseDescription",
+          "englishHash": "fc7930f175bf7317f53325a41fd4641aef63cae426a01086650d9f9d78bb8ecc",
+          "evidenceHash": "4460d09cbefc04b1d340ec775d0ead0dfb6ab44ce09685a5afb67ff02b336b72"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:321736/conciseDescription",
+          "englishHash": "fc7930f175bf7317f53325a41fd4641aef63cae426a01086650d9f9d78bb8ecc",
+          "evidenceHash": "45c00e3d34dc8b8228d2de9f55cbc13fbef3871e37b1f5c8599a0c6f941d6ba6"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +10…34…40 damage. Inflicts Deep Wound (0…12…15 seconds) if target foe has Cracked Armor.",
+      "text": "近身攻擊技能。造成 +10…34…40 點傷害。若目標敵人帶有碎甲，施加重傷，持續 0…12…15 秒。",
+      "reason": "51912簡述傷害、病症及0秒下限保持；碎甲是先決病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51912/variants/skill-version:gww:51912/conciseDescription",
+          "englishHash": "3025562ea9f0a48a5080b83382f6d0841ee6aa590921f14a96fe6424f7d52348",
+          "evidenceHash": "21f65bfa2ab8416f4154c5b87717c33a01da5e563446eb9ddcecd849a563a167"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Deals +5…17…20 damage. You gain 5…9…10 Energy if target foe has Cracked Armor.",
+      "text": "弓術攻擊技能。造成 +5…17…20 點傷害。若目標敵人帶有碎甲，你獲得 5…9…10 點能量。",
+      "reason": "51921簡述保留額外傷害正號；回能對象是使用者，不是帶碎甲的敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51921/variants/skill-version:gww:51921/conciseDescription",
+          "englishHash": "b74d6942e1573db962ac702fd9396ea56ba172a3974a6fe352c3d4ab23255f4f",
+          "evidenceHash": "6caf733619171ce779717efa5f3da2e01123f0063897ff43cd3ec160597ccb5a"
+        }
+      ]
+    },
+    {
+      "source": "Spear Attack. Inflicts Deep Wound condition (5…17…20 seconds) if target foe has Cracked Armor.",
+      "text": "矛術攻擊技能。若目標敵人帶有碎甲，施加重傷，持續 5…17…20 秒。",
+      "reason": "51849簡述的條件只判斷目標碎甲；按攻擊類型理解命中前提，不新增傷害數字。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51849/variants/skill-version:gww:51849/conciseDescription",
+          "englishHash": "81e3e7bfaaa83cc2c3d8fad838392a9cb030e80b5afb34fe86cdbf1586b8c557",
+          "evidenceHash": "30ab9bdc87b5e1a22f425a3822cb0f090f7cbc5e6850b0dea78695a6889e7229"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Interrupts an action. Interruption effect: Disables interrupted skill (30 seconds) if target foe has Cracked Armor. Deals no damage.",
+      "text": "近身攻擊技能。打斷目標的動作。打斷效果：若目標敵人帶有碎甲，被打斷的技能停用 30 秒。不造成傷害。",
+      "reason": "51907簡述的disable作用於被打斷技能；30秒不是本技能冷卻，也不是停止所有動作。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51907/variants/skill-version:gww:51907/conciseDescription",
+          "englishHash": "202583e78f86c0de03dc13fdcaeb8ed71262297665f86686e27cae713da1def3",
+          "evidenceHash": "98487438f576e02c5a5f521a88b98c65bcc11fae4fec836702b2c71c62638f37"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…82…100 lightning damage. Applies Cracked Armor (5…17…20 seconds). 25% armor penetration.",
+      "text": "咒文魔法。造成 10…82…100 點閃電傷害，並施加碎甲，持續 5…17…20 秒。具有 25% 護甲穿透。",
+      "reason": "1940簡述和完整語病備註互證；病症施於受擊敵人，穿透值不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/conciseDescription",
+          "englishHash": "4d30b56460bb52626d8cb29a95ca26370aa38f7d6c2013c5c848d350545c6fcd",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. Deals 10…50…60 lightning damage. Also hits foes adjacent to target foe. Inflicts Blind (1…3…4 seconds) and Cracked Armor (1…8…10 seconds) on all struck foes. 25% armor penetration.",
+      "text": "碰觸技能。造成 10…50…60 點閃電傷害，也擊中目標敵人的緊鄰敵人。對所有被擊中的敵人施加盲目，持續 1…3…4 秒，以及碎甲，持續 1…8…10 秒。具有 25% 護甲穿透。",
+      "reason": "1962Touch非觸控介面；簡述範圍以敵方目標為中心，兩項病症分開計時。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/conciseDescription",
+          "englishHash": "bbc392ac1ae877e75d1ac0ca88dafbe6ac9c86f20320613b075d75c2d8272e9e",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. Deals 45…70 damage. Inflicts 30…50 damage and Cracked Armor (14…20 seconds) if target foe is knocked down.",
+      "text": "碰觸技能。造成 45…70 點傷害。若目標敵人已倒地，額外造成 30…50 點傷害，並施加碎甲，持續 14…20 秒。",
+      "reason": "63161簡述的30…50由完整說明確認為額外傷害；碰觸技能不是攻擊，不授予怒氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/conciseDescription",
+          "englishHash": "f4ea4496410ec0029fea0afb45ba2f588956c50971dcd259183bf6ec207d450e",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (5 seconds.) Allies hitting target foe gain 0…2…2 strikes of adrenaline. End effect: inflicts Cracked Armor (1…12…15 seconds.)",
+      "text": "降咒魔法。持續 5 秒，盟友命中目標敵人時，獲得 0…2…2 次攻擊所累積的怒氣。結束效果：施加碎甲，持續 1…12…15 秒。",
+      "reason": "1754簡述保留怒氣計量與結束病症，不能譯成盟友額外攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1754/variants/skill-version:gww:1754/conciseDescription",
+          "englishHash": "a5e6f96c3c9176cc560a488176e61a2ec45d04d5cd8133f30d3d2a1204bb25b2",
+          "evidenceHash": "bc723e7d04b4d1d7047c9d6fede3c1e959d12ffbecf955e1c74590e957f298a0"
+        }
+      ]
+    },
+    {
+      "source": "Trap. (90 seconds.) Affects nearby foes. Deals 5…41…50 piercing damage. Deals 15…51…60 more damage to any foes with Cracked Armor. Easily interrupted.",
+      "text": "陷阱。持續 90 秒，影響附近敵人，造成 5…41…50 點穿刺傷害。對帶有碎甲的敵人額外造成 15…51…60 點傷害。啟動時容易被打斷。",
+      "reason": "51917簡述與完整說明互證；容易打斷限布置，不是觸發後持續90秒造成傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51917/variants/skill-version:gww:51917/conciseDescription",
+          "englishHash": "d213d7b6244b90f013cf40abd844736d922bd48f8f3fd2ad8822ee192d83caa2",
+          "evidenceHash": "61a9149f265f05de89210f568cfce748d6b70d0580d30ee7959c9084b47210de"
+        }
+      ]
+    },
+    {
+      "source": "Flash Enchantment Spell. (30 seconds.) Your attack skills remove enchantments from knocked-down foes. Initial effect: deals 10…34…40 cold damage to all nearby foes. End effect: nearby foes have Cracked Armor for 1…8…10 seconds.",
+      "text": "閃現加持魔法。持續 30 秒，你的攻擊技能會移除倒地敵人的加持。初始效果：對附近所有敵人造成 10…34…40 點冰凍傷害。結束效果：附近敵人受到碎甲影響，持續 1…8…10 秒。",
+      "reason": "14391簡述完整保留三階段和倒地限制；沒有把移除加持變成打斷施法。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14391/variants/skill-version:gww:14391/conciseDescription",
+          "englishHash": "d34a4d8309fe3c1b2878900bd04fdf6586ea9935a7d941fce0833c5b77abab02",
+          "evidenceHash": "f6f95a20598fc5c61f6cee98c04345280397cb4aaf6e16236856862e8ea4691b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…26…30 lightning damage. Inflicts Cracked Armor condition (5…17…20 seconds). 25% armor penetration. If Overcast, strikes adjacent.",
+      "text": "咒文魔法。造成 10…26…30 點閃電傷害，施加碎甲，持續 5…17…20 秒。具有 25% 護甲穿透。若你處於過載狀態，也擊中目標的緊鄰敵人。",
+      "reason": "51868簡述省略的主語由完整說明確認為使用者過載；緊鄰範圍有條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/conciseDescription",
+          "englishHash": "58a27eea31651726306316a9515df8ab83ff68876b9804d146bbfb9dd0537759",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Rapid projectile: deals 5…41…50 lightning damage. Gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage if you hit a foe suffering from Cracked Armor. 25% armor penetration.",
+      "text": "咒文魔法。快速投射物：造成 5…41…50 點閃電傷害。若命中帶有碎甲的敵人，你獲得 5 點能量，且能量儲存每 2 級再獲得 1 點能量。具有 25% 護甲穿透。",
+      "reason": "2396簡述回能按5加每2級1計算；保留原文數字順序的變化供quantity-order核對，無數值增減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/conciseDescription",
+          "englishHash": "02309e10badf32ff305cc0580b25ea59ee203e5f33ddffafe61ff2b6392784df",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. After 3 seconds, affects foes adjacent to target's initial location. Deals 25…105…125 lightning damage and inflicts Cracked Armor (1…16…20 seconds).",
+      "text": "咒文魔法。3 秒後，影響目標起始位置的緊鄰敵人，造成 25…105…125 點閃電傷害及碎甲，持續 1…16…20 秒。",
+      "reason": "8437簡述明確initial location；避免理解成跟隨目標移動的範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/conciseDescription",
+          "englishHash": "8ba03868e8461827307ee1eb3b8b071c6706ca017cdc1159d0d4ba9dcb363371",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        }
+      ]
+    },
+    {
+      "source": "Flash Enchantment Spell. (30 seconds.) Your attacks deal earth damage. Initial effect: deals 10…34…40 earth damage to nearby foes. End effect: inflicts Cracked Armor condition (1…8…10 seconds) on nearby foes.",
+      "text": "閃現加持魔法。持續 30 秒，你的攻擊造成土系傷害。初始效果：對附近敵人造成 10…34…40 點土系傷害。結束效果：對附近敵人施加碎甲，持續 1…8…10 秒。",
+      "reason": "12256簡述的土系轉換作用於攻擊，初始與結束效果作用於附近敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/conciseDescription",
+          "englishHash": "9b5c466fe93ebcd9cb31c4fbac15710c6b27abcd15f06da6959ca147003b083d",
+          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. (4…9…10 seconds.) Target ally's next 3 attacks inflict Cracked Armor condition (5…17…20 seconds) and have 10% armor penetration.",
+      "text": "武裝魔法。持續 4…9…10 秒，目標盟友接下來 3 次攻擊會施加碎甲，持續 5…17…20 秒，並具有 10% 護甲穿透。",
+      "reason": "51879簡述維持原文次序；三次攻擊、武裝時長及病症時長分明。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/conciseDescription",
+          "englishHash": "51ed7ae124e04464dfb047a9d95acccd884711d8b8667f061575399f76481472",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 20…36…40 damage to target. Deals +20…36…40 more damage and causes Cracked Armor (5…13…15 seconds) nearby if that foe had a Water Magic hex.",
+      "text": "咒文魔法。對目標造成 20…36…40 點傷害。若該敵人帶有水系魔法降咒，對目標及附近敵人額外造成 +20…36…40 點傷害，並使附近敵人受到碎甲影響，持續 5…13…15 秒。",
+      "reason": "14401簡述的more加正號沿用來源；附近碎甲和主目標額外傷害不混合。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14401/variants/skill-version:gww:14401/conciseDescription",
+          "englishHash": "9c1c8b652832bd2c3f763da0783dfd28785d5a56fa9e33a9b02be75a98cb8de6",
+          "evidenceHash": "4b396e7b86ac908ca268c2fa7784cbcc2aa51f1549b7933c5fefe6ff5e748269"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (1…7…8 seconds.) Target foe moves 66% slower. Foes with Cracked Armor have 5…8…9 Health degeneration.",
+      "text": "降咒魔法。持續 1…7…8 秒，目標敵人的移動速度降低 66%。若該敵人同時帶有碎甲，還會受到 5…8…9 體力衰減。",
+      "reason": "16269簡述Foes不擴為範圍；完整說明只作用於目標敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16269/variants/skill-version:gww:16269/conciseDescription",
+          "englishHash": "8e1c64cad9bd456d4d6ea657863eca74d1627c1dfb13c9c2c21937d86fa3535c",
+          "evidenceHash": "5c4f2010d3e2a197e7888a237a8dc965ba786777b0b156c105817fde4be437bd"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Also affects adjacent foes. Inflicts Cracked Armor condition (5…17…20 seconds).",
+      "text": "咒文魔法。也影響目標的緊鄰敵人。施加碎甲，持續 5…17…20 秒。",
+      "reason": "5183簡述Also包含主目標，並未新增傷害；緊鄰以目標為中心。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5183/variants/skill-version:gww:5183/conciseDescription",
+          "englishHash": "0fea038ff7fbbb970c6660b08bcc82dc22214e7b3cb6fcf5963de102e2baaea3",
+          "evidenceHash": "7f64b05cb898a84e3db2717a2b8816721a5f6925221cc7d3ddfe52b7b0ac87f5"
+        }
+      ]
+    },
+    {
+      "source": "Well Spell. (5…25…30 seconds.) Inflicts Cracked Armor condition (5…17…20 seconds) to any foe in the well that takes physical damage. Exploits a fresh corpse or sacrifices 66% health.",
+      "text": "湧泉魔法。持續 5…25…30 秒，湧泉內的敵人每次受到物理傷害，便受到碎甲影響，持續 5…17…20 秒。利用新鮮屍體，或犧牲 66% 體力。",
+      "reason": "51864簡述由物理傷害觸發病症；湧泉本身不直接造成物理傷害，兩組時長不同。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/conciseDescription",
+          "englishHash": "aa4399498465a7e6ce64a38cd0de8c4b934ecbcee120b8e8157077732b6e3199",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    },
+    {
+      "source": "Shout. If target foe has less than 50% Health, that foe takes [[MO:growth:0:var1]] damage and suffers from Cracked Armor and a Deep Wound for [[MO:growth:0:var2]] seconds.",
+      "text": "戰嚎。若目標敵人的體力低於 50%，使其受到 [[MO:growth:0:var1]] 點傷害，以及碎甲和重傷，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "58315動態完整說明逐欄核對，50%固定門檻不替換；兩個MO身份與數量保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/descriptionTemplate",
+          "englishHash": "683e36550f1fa187b21324975fb6005beda10c4406f7ebf04f97d03bece633e5",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Throw Alkar's Alchemical Acid at target foe. Target and adjacent foes are struck for [[MO:growth:0:var1]] damage. Destroyers take an additional [[MO:growth:0:var2]] damage and they have Cracked Armor for [[MO:growth:0:var3]] seconds.",
+      "text": "咒文魔法。向目標敵人投擲阿爾卡的煉金藥劑。目標及其緊鄰敵人受到 [[MO:growth:0:var1]] 點傷害。破壞者額外受到 [[MO:growth:0:var2]] 點傷害，並受到碎甲影響，持續 [[MO:growth:0:var3]] 秒。",
+      "reason": "63802動態三軸為一般傷害、破壞者額外傷害與碎甲時長；17181/37721確認名稱與病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63802/variants/skill-version:gww:63802/descriptionTemplate",
+          "englishHash": "df95dcc2837c2554ce00fe667420fda8881c6fbbc60834a98065841c6a1bd077",
+          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack hits, you inflict Bleeding for [[MO:growth:0:var1]] seconds. If you are enchanted, you also inflict Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "近身攻擊技能。若此攻擊命中，使敵人流血，持續 [[MO:growth:0:var1]] 秒。若你身上有加持，另使敵人受到碎甲影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "51913與321736動態正文分別核對；var1是流血時長、var2是碎甲時長，加持條件不套用流血。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:51913/descriptionTemplate",
+          "englishHash": "95c1757fb16c7ae789f2ad0b6cbc0fbea864ad038eb307e58e2685d85fc57df2",
+          "evidenceHash": "4460d09cbefc04b1d340ec775d0ead0dfb6ab44ce09685a5afb67ff02b336b72"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:321736/descriptionTemplate",
+          "englishHash": "95c1757fb16c7ae789f2ad0b6cbc0fbea864ad038eb307e58e2685d85fc57df2",
+          "evidenceHash": "45c00e3d34dc8b8228d2de9f55cbc13fbef3871e37b1f5c8599a0c6f941d6ba6"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack hits, target foe takes [[MO:growth:0:var1]] damage. If target foe has Cracked Armor, that foe suffers from a Deep Wound for [[MO:growth:0:var2]] seconds.",
+      "text": "近身攻擊技能。若此攻擊命中，目標敵人受到 [[MO:growth:0:var1]] 點額外傷害。若目標帶有碎甲，使其重傷，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "51912動態傷害值為bonus，重傷時長獨立；不把碎甲條件限制所有傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51912/variants/skill-version:gww:51912/descriptionTemplate",
+          "englishHash": "c249cc73d2825daabcbe6a70866664b15fde03f5be96626c4d5e4f3a93dcadd5",
+          "evidenceHash": "21f65bfa2ab8416f4154c5b87717c33a01da5e563446eb9ddcecd849a563a167"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. If this attack hits, you deal [[MO:growth:0:var1]] damage. If it hits a foe with Cracked Armor, you gain [[MO:growth:0:var2]] Energy.",
+      "text": "弓術攻擊技能。若此攻擊命中，造成 [[MO:growth:0:var1]] 點額外傷害。若命中的敵人帶有碎甲，你獲得 [[MO:growth:0:var2]] 點能量。",
+      "reason": "51921動態兩軸各自綁定額外傷害與能量；碎甲在敵方，回能在使用者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51921/variants/skill-version:gww:51921/descriptionTemplate",
+          "englishHash": "60acf25682d7771fe4e3da861d09714076031dd5560294731d95b0467c13b170",
+          "evidenceHash": "6caf733619171ce779717efa5f3da2e01123f0063897ff43cd3ec160597ccb5a"
+        }
+      ]
+    },
+    {
+      "source": "Spear Attack. If this attack hits a foe with Cracked Armor, that foe suffers a Deep Wound for [[MO:growth:0:var1]] seconds.",
+      "text": "矛術攻擊技能。若此攻擊命中帶有碎甲的敵人，使其重傷，持續 [[MO:growth:0:var1]] 秒。",
+      "reason": "51849動態唯一成長值為重傷秒數；碎甲本身不是新施加的效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51849/variants/skill-version:gww:51849/descriptionTemplate",
+          "englishHash": "9e72b8f998bd94a418cec891afa792cd5c5babfb4ce679314889430f061b9cf4",
+          "evidenceHash": "30ab9bdc87b5e1a22f425a3822cb0f090f7cbc5e6850b0dea78695a6889e7229"
+        }
+      ]
+    },
+    {
+      "source": "Ranged Attack. If this attack hits, target foe takes [[MO:growth:0:var1]] damage. If that foe has Cracked Armor, it begins Bleeding for [[MO:growth:0:var2]] seconds.",
+      "text": "遠距攻擊技能。若此攻擊命中，目標敵人受到 [[MO:growth:0:var1]] 點傷害。若該敵人帶有碎甲，使其流血，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "63082動態值分別是傷害和流血時長，碎甲限制第二項；保留兩個不同身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63082/variants/skill-version:gww:63082/descriptionTemplate",
+          "englishHash": "eaa519c19081e8d60c8d99a1742a5cd4d76155a46476d7fabd0867788dc920fa",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] lightning damage and applies Cracked Armor for [[MO:growth:0:var2]] seconds. Lightning Hammer has 25% armor penetration.",
+      "text": "咒文魔法。對目標敵人造成 [[MO:growth:0:var1]] 點閃電傷害，並施加碎甲，持續 [[MO:growth:0:var2]] 秒。閃電之鎚具有 25% 護甲穿透。",
+      "reason": "1940動態正文依固定備註釐清applies語病；病症不是由敵人傳播給另一目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/descriptionTemplate",
+          "englishHash": "caed602c7852ecf7208be1e2cea85eca8e80c9ecf6e18229583ffcd7b576aeaa",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. After 3 seconds, target foe is knocked down and struck for [[MO:growth:0:var1]] lightning damage, and has Cracked Armor for [[MO:growth:0:var2]] seconds. This spell has 25% armor penetration.",
+      "text": "精英降咒魔法。3 秒後，目標敵人被擊倒，受到 [[MO:growth:0:var1]] 點閃電傷害，並受到碎甲影響，持續 [[MO:growth:0:var2]] 秒。此魔法具有 25% 護甲穿透。",
+      "reason": "1958動態延遲3秒與25%固定值保留；傷害與病症時長標記不互換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/descriptionTemplate",
+          "englishHash": "ca911ea51c98ecd1900855a1a92ce49ed97e5bf378a90610040d686d9aced0bc",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Target touched foe and all adjacent foes are struck for [[MO:growth:0:var1]] lightning damage, are Blinded for [[MO:growth:0:var2]] seconds, and have Cracked Armor for [[MO:growth:0:var3]] seconds. This skill has 25% armor penetration.",
+      "text": "技能。對碰觸的目標敵人及其緊鄰所有敵人造成 [[MO:growth:0:var1]] 點閃電傷害，施加盲目，持續 [[MO:growth:0:var2]] 秒，以及碎甲，持續 [[MO:growth:0:var3]] 秒。此技能具有 25% 護甲穿透。",
+      "reason": "1962動態三軸分別為傷害、盲目與碎甲時長；所有受擊對象均受兩種病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/descriptionTemplate",
+          "englishHash": "183f74a4f691ef499addb92d23d2b86594ae3c709a0bccba109f94dd02f1dd97",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Strike target foe for [[MO:growth:0:var1]] damage. If target foe is knocked down, that foe takes an additional [[MO:growth:0:var2]] damage and suffers from Cracked Armor for [[MO:growth:0:var3]] seconds.",
+      "text": "技能。對目標敵人造成 [[MO:growth:0:var1]] 點傷害。若目標已倒地，額外造成 [[MO:growth:0:var2]] 點傷害，並施加碎甲，持續 [[MO:growth:0:var3]] 秒。",
+      "reason": "63161動態正文保留倒地前提和額外傷害，沒有把本技能改為擊倒攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/descriptionTemplate",
+          "englishHash": "ce895cde7eb729e951d000eb57615c56f4b4c9e9fa2091d36403de2c73a47d99",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 5 seconds, allies hitting target foe gain [[MO:growth:0:var1]] strikes of adrenaline. When this hex ends, that foe suffers from Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "降咒魔法。持續 5 秒，盟友命中目標敵人時，獲得 [[MO:growth:0:var1]] 次攻擊所累積的怒氣。此降咒結束時，該敵人受到碎甲影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "1754動態怒氣單位不是攻擊次數；五秒固定時長與碎甲動態秒數分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1754/variants/skill-version:gww:1754/descriptionTemplate",
+          "englishHash": "ef606f765cb6dbaa907041adc77e051e8348a0d7e250f18f0599cd56ef29aab5",
+          "evidenceHash": "bc723e7d04b4d1d7047c9d6fede3c1e959d12ffbecf955e1c74590e957f298a0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove one condition (Poison, Disease, Blindness, Dazed, Bleeding, Crippled, Burning, Weakness, Cracked Armor, or Deep Wound) from target ally. For each remaining Condition, that ally is healed for [[MO:growth:0:var1]] Health.",
+      "text": "咒文魔法。移除目標盟友的一項病症（中毒、疾病、盲目、暈眩、流血、殘廢、燃燒、虛弱、碎甲或重傷）。該盟友每剩下一項病症，恢復 [[MO:growth:0:var1]] 點體力。",
+      "reason": "1221動態治療按剩餘病症計算；十項列表不缺項，MO僅替換每項治療量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1221/variants/skill-version:gww:1221/descriptionTemplate",
+          "englishHash": "fadef756262c2e315e494fdaff21f48ee2713567546e6ddb0b613f035dd8f49d",
+          "evidenceHash": "f8448384ed1f3f15a75e49fe93e003dbacfa46a18db81f1a21a821e0fd722bc5"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove one condition (Poison, Disease, Blindness, Dazed, Bleeding, Crippled, Burning, Weakness, Cracked Armor, or Deep Wound) from target other ally. If a condition is removed, that ally is healed for [[MO:growth:0:var1]] Health.",
+      "text": "咒文魔法。移除目標其他盟友的一項病症（中毒、疾病、盲目、暈眩、流血、殘廢、燃燒、虛弱、碎甲或重傷）。若成功移除病症，該盟友恢復 [[MO:growth:0:var1]] 點體力。",
+      "reason": "13877動態治療以成功移除為條件；other ally仍排除自身，未套用1221的剩餘數量公式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13877/variants/skill-version:gww:13877/descriptionTemplate",
+          "englishHash": "af461d52fa6169a77ca42cba71eca022a60dd7723d7f118a53be3dd3623a31f7",
+          "evidenceHash": "3134783d5832e5b8cea458310f251fbe7cc48827e5a35657dfb4f0f413e0fc21"
+        }
+      ]
+    },
+    {
+      "source": "Trap. When Piercing Trap is triggered, all nearby foes are struck for [[MO:growth:0:var1]] piercing damage. Any foes with Cracked Armor are struck for an additional [[MO:growth:0:var2]] damage. Piercing Trap ends after 90 seconds. While activating this skill, you are easily interrupted.",
+      "text": "陷阱。穿刺陷阱觸發時，附近所有敵人受到 [[MO:growth:0:var1]] 點穿刺傷害。帶有碎甲的敵人額外受到 [[MO:growth:0:var2]] 點傷害。穿刺陷阱在 90 秒後結束。啟動此技能時，你容易被打斷。",
+      "reason": "51917動態兩傷害軸保留；90秒固定壽命及容易打斷時機按完整說明。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51917/variants/skill-version:gww:51917/descriptionTemplate",
+          "englishHash": "1bb7e3a3ec297eb3ac518407cf317ae51d434a8a60fc1f8eb5a68c21b031eebe",
+          "evidenceHash": "61a9149f265f05de89210f568cfce748d6b70d0580d30ee7959c9084b47210de"
+        }
+      ]
+    },
+    {
+      "source": "Flash Enchantment Spell. When you cast this enchantment, all nearby foes take [[MO:growth:0:var1]] cold damage. For 30 seconds, your attack skills remove enchantments from knocked-down foes. When this enchantment ends, nearby foes are affected by Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "閃現加持魔法。施放此加持時，附近所有敵人受到 [[MO:growth:0:var1]] 點冰凍傷害。持續 30 秒，你的攻擊技能會移除倒地敵人的加持。此加持結束時，附近敵人受到碎甲影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "14391動態首軸冰凍傷害、次軸碎甲時長；30秒作用於移除加持階段。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14391/variants/skill-version:gww:14391/descriptionTemplate",
+          "englishHash": "e42df53a9762b75235a16aaf57ee77101a80873cccc158078b98546b101eaf3b",
+          "evidenceHash": "f6f95a20598fc5c61f6cee98c04345280397cb4aaf6e16236856862e8ea4691b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Remove all conditions (Poison, Disease, Blindness, Dazed, Bleeding, Crippled, Burning, Weakness, Cracked Armor, and Deep Wound) from target other ally. For each condition removed, that ally is healed for [[MO:growth:0:var1]] Health.",
+      "text": "精英咒文魔法。移除目標其他盟友的所有病症（中毒、疾病、盲目、暈眩、流血、殘廢、燃燒、虛弱、碎甲和重傷）。每移除一項病症，該盟友恢復 [[MO:growth:0:var1]] 點體力。",
+      "reason": "4108動態按移除數量治療，不是1221的剩餘病症；other ally和十項列表保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4108/variants/skill-version:gww:4108/descriptionTemplate",
+          "englishHash": "513e42fad57cd2882150dcd115d63fbe4d7e656092f21c546ba44e3dbf6a3f19",
+          "evidenceHash": "ca174fda65823e4f6815e71c0c1b493465da4e4fb1f3c6a5811f127291fb18a7"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] lightning damage and has Cracked Armor for [[MO:growth:0:var2]] seconds. This spell has 25% armor penetration. If you are Overcast, this spell strikes adjacent foes.",
+      "text": "咒文魔法。對目標敵人造成 [[MO:growth:0:var1]] 點閃電傷害，並施加碎甲，持續 [[MO:growth:0:var2]] 秒。此魔法具有 25% 護甲穿透。若你處於過載狀態，也擊中目標的緊鄰敵人。",
+      "reason": "51868動態值綁定傷害與病症秒數，過載只改變範圍，不把過載套到目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/descriptionTemplate",
+          "englishHash": "974b8b2cb113d523dde2187151f854aefddb55522a72e3dddbabaaf02bb3b8f6",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Send out a shocking arrow that flies swiftly toward target foe, striking for [[MO:growth:0:var1]] lightning damage. If Shock Arrow strikes a foe suffering from Cracked Armor, you gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage. Shock Arrow has 25% armor penetration.",
+      "text": "咒文魔法。射出電擊之箭，迅速飛向目標敵人，造成 [[MO:growth:0:var1]] 點閃電傷害。若命中帶有碎甲的敵人，你獲得 5 點能量，且能量儲存每 2 級再獲得 1 點能量。電擊之箭具有 25% 護甲穿透。",
+      "reason": "2396動態僅傷害成長；5加每2級1點回能仍為固定公式，飛行速度非施法速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/descriptionTemplate",
+          "englishHash": "82e7a96caa70ce32bd77e82ddb9e140d0947e398dc3ec3a25ece5e3e063bd30a",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. All foes in the area take [[MO:growth:0:var1]] earth damage and are Weakened for [[MO:growth:0:var4]] seconds. Nearby foes also take [[MO:growth:0:var1]] earth damage and have Cracked Armor for [[MO:growth:0:var4]] seconds. Adjacent foes suffer the previous effects, take [[MO:growth:0:var1]] earth damage, and are Blinded for [[MO:growth:0:var4]] seconds.",
+      "text": "精英咒文魔法。區域內所有敵人受到 [[MO:growth:0:var1]] 點土系傷害及虛弱，持續 [[MO:growth:0:var4]] 秒。附近敵人另受 [[MO:growth:0:var1]] 點土系傷害及碎甲，持續 [[MO:growth:0:var4]] 秒。緊鄰敵人承受前述效果，再受 [[MO:growth:0:var1]] 點土系傷害及盲目，持續 [[MO:growth:0:var4]] 秒。",
+      "reason": "3068動態三次同傷害標記與三次同時長標記全部保留；同一數值重用不表示只施加一次。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/descriptionTemplate",
+          "englishHash": "4de89fadb32da0dd21759112e2a10f5a73310f4b46a2d81952da6b9f7d4fe208",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 10 seconds, target foe suffers from [[MO:growth:0:var1]] Health degeneration. When this hex ends, that foe has Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "降咒魔法。持續 10 秒，目標敵人受到 [[MO:growth:0:var1]] 體力衰減。此降咒結束時，該敵人受到碎甲影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "51840動態衰減與病症時長兩軸不同，十秒降咒到期才施碎甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51840/variants/skill-version:gww:51840/descriptionTemplate",
+          "englishHash": "4153f2edef6eadd8edd14f6f18e1f91302e8e4fc146d5896f88d3f365714e1c5",
+          "evidenceHash": "3730f64ee53260333d384e57d7f3aec179482f651109767dfd5d40b633ce7546"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Open a Spirit Rift at target foe's location. After 3 seconds, all adjacent foes are struck for [[MO:growth:0:var1]] lightning damage and suffer from Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "咒文魔法。在目標敵人的位置開啟生靈裂縫。3 秒後，緊鄰該位置的所有敵人受到 [[MO:growth:0:var1]] 點閃電傷害及碎甲，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "8437動態與簡述固定起始位置互證；三秒延遲固定，不挪入成長標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/descriptionTemplate",
+          "englishHash": "7f8c40e70e4372e5fb2ebaf95a51144316e79d8e5916b79f003ae8f755597ea9",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        }
+      ]
+    },
+    {
+      "source": "Flash Enchantment Spell. All nearby foes are struck for [[MO:growth:0:var1]] earth damage. For 30 seconds, your attacks deal earth damage. When this enchantment ends, all nearby foes have Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "閃現加持魔法。附近所有敵人受到 [[MO:growth:0:var1]] 點土系傷害。持續 30 秒，你的攻擊造成土系傷害。此加持結束時，附近所有敵人受到碎甲影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "12256動態初始傷害與結束碎甲各用對應標記；三十秒攻擊轉換期間保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/descriptionTemplate",
+          "englishHash": "dc3838ef3ac33e984a220c34cd16e6514efc1fcb246a5fc5655cf16d07253fca",
+          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For [[MO:growth:0:var1]] seconds, target ally's next 3 attacks have 10% armor penetration and cause Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "武裝魔法。持續 [[MO:growth:0:var1]] 秒，目標盟友接下來 3 次攻擊具有 10% 護甲穿透，並施加碎甲，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "51879動態武裝時長與病症時長不互換；固定3次與10%仍保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/descriptionTemplate",
+          "englishHash": "5ed9a8e98261eabaa05d8a34f491180e5ae49e802582a03186e97f058caa7e2d",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe takes [[MO:growth:0:var1]] damage. If target foe has a Water Magic hex, this spell strikes target and nearby foes for an additional [[MO:growth:0:var2]] damage, and nearby foes also suffer Cracked Armor for [[MO:growth:0:var3]] seconds.",
+      "text": "咒文魔法。目標敵人受到 [[MO:growth:0:var1]] 點傷害。若目標帶有水系魔法降咒，對目標及附近敵人額外造成 [[MO:growth:0:var2]] 點傷害，並使附近敵人受到碎甲影響，持續 [[MO:growth:0:var3]] 秒。",
+      "reason": "14401動態三軸逐個核對，附近病症與主目標傷害作用邊界不擴大。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14401/variants/skill-version:gww:14401/descriptionTemplate",
+          "englishHash": "3fc0e0e79ba26af3d5625da2d4ffdc6749b204e25b57a4cdeb2dee623036c89d",
+          "evidenceHash": "4b396e7b86ac908ca268c2fa7784cbcc2aa51f1549b7933c5fefe6ff5e748269"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For [[MO:growth:0:var1]] seconds, target foe's legs are encased in ice, causing the foe to move 66% slower. If that foe has Cracked Armor, the chill seeps through causing [[MO:growth:0:var2]] Health degeneration.",
+      "text": "降咒魔法。持續 [[MO:growth:0:var1]] 秒，以冰封住目標敵人的雙腿，使其移動速度降低 66%。若該敵人同時帶有碎甲，寒氣便會滲入，造成 [[MO:growth:0:var2]] 體力衰減。",
+      "reason": "16269動態時長和衰減分開，66%固定減速與同時狀態前提保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16269/variants/skill-version:gww:16269/descriptionTemplate",
+          "englishHash": "2c15b322c19381a564f57e6bebf75b377adf1563b50ec4f0f2844cdbd979ab62",
+          "evidenceHash": "5c4f2010d3e2a197e7888a237a8dc965ba786777b0b156c105817fde4be437bd"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Create a massive shockwave at target foe's location. Deals [[MO:growth:0:var1]] lightning damage to target and all nearby foes. Struck foes are interrupted and suffer from Cracked Armor and Weakness for [[MO:growth:0:var2]] seconds. This spell has 25% armor penetration.",
+      "text": "精英咒文魔法。在目標敵人的位置產生巨大的衝擊波，對目標及附近所有敵人造成 [[MO:growth:0:var1]] 點閃電傷害。被擊中的敵人會被打斷，並受到碎甲與虛弱影響，持續 [[MO:growth:0:var2]] 秒。此魔法具有 25% 護甲穿透。",
+      "reason": "2403動態傷害與共同病症時長保留，打斷不誤為擊倒，固定穿透未改。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/descriptionTemplate",
+          "englishHash": "4050b5bfa551c8724c0bdda2175ece0774ddee853a38e5e4495c3842aedcc235",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe and foes adjacent to your target have Cracked Armor for [[MO:growth:0:var1]] seconds.",
+      "text": "咒文魔法。使目標敵人及其緊鄰敵人受到碎甲影響，持續 [[MO:growth:0:var1]] 秒。",
+      "reason": "5183動態單一時長涵蓋主目標與其緊鄰敵人，沒有傷害量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5183/variants/skill-version:gww:5183/descriptionTemplate",
+          "englishHash": "e94f8d06a714c88e17ea6ee1eef114fac42dbd3633df18d4875013a9fd7e098b",
+          "evidenceHash": "7f64b05cb898a84e3db2717a2b8816721a5f6925221cc7d3ddfe52b7b0ac87f5"
+        }
+      ]
+    },
+    {
+      "source": "Well Spell. Exploit nearest corpse or sacrifice 66% health to create a Well of Ruin at its location. For [[MO:growth:0:var1]] seconds, whenever a foe in the well takes physical damage, that foe has Cracked Armor for [[MO:growth:0:var2]] seconds.",
+      "text": "湧泉魔法。利用最近的屍體，或犧牲 66% 體力，在該處建立 Well of Ruin。持續 [[MO:growth:0:var1]] 秒，湧泉內的敵人每次受到物理傷害，便受到碎甲影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "51864動態兩種時長區分，屍體或66%犧牲仍為建立條件；湧泉用詞有15688/23870類型證據。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/descriptionTemplate",
+          "englishHash": "d5c65c94fe172355eebd00e00c5c7744863f312037e760cb0cf1975863be3415",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    },
+    {
+      "source": "Cracked Armor and Deep Wound duration",
+      "text": "碎甲與重傷持續時間",
+      "reason": "58315效果標籤是共用時長，不是兩個獨立傷害量；17181中文原文兩病症並列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/effects/growth:0:var2/label",
+          "englishHash": "d5f98395e07eb784bfa48660fb0a5d7917d552789a2e15f05cfeb2a187da3636",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "If target foe has less than 50% Health, that foe takes 44…80 damage and suffers from Cracked Armor and a Deep Wound for 12…20 seconds",
+      "text": "若目標敵人的體力低於 50%，使其受到 44…80 點傷害，以及碎甲和重傷，持續 12…20 秒",
+      "reason": "58315固定效果上下文兩個◆分別為傷害與病症時長；修正50%少於體力的顛倒比較。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/effects/fixed:2/label",
+          "englishHash": "bb94c77df816cf7a01b8f9907a609964fd204d17d6d759005f9142c51c3a3b79",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/effects/fixed:2/condition",
+          "englishHash": "bb94c77df816cf7a01b8f9907a609964fd204d17d6d759005f9142c51c3a3b79",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "Cracked Armor duration",
+      "text": "碎甲持續時間",
+      "reason": "逐頁核對13份固定技能成長欄；duration是病症秒數，與護甲減損數值不同，保留每個修訂綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:51913/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "4460d09cbefc04b1d340ec775d0ead0dfb6ab44ce09685a5afb67ff02b336b72"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:321736/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "45c00e3d34dc8b8228d2de9f55cbc13fbef3871e37b1f5c8599a0c6f941d6ba6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/effects/growth:0:var3/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/effects/growth:0:var3/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1754/variants/skill-version:gww:1754/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "bc723e7d04b4d1d7047c9d6fede3c1e959d12ffbecf955e1c74590e957f298a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14401/variants/skill-version:gww:14401/effects/growth:0:var3/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "4b396e7b86ac908ca268c2fa7784cbcc2aa51f1549b7933c5fefe6ff5e748269"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/effects/growth:0:var2/label",
+          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    },
+    {
+      "source": "If Shock Arrow strikes a foe suffering from Cracked Armor, you gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage",
+      "text": "若電擊之箭命中帶有碎甲的敵人，你獲得 5 點能量，且能量儲存每 2 級再獲得 1 點能量",
+      "reason": "2396效果上下文保持固定5加每2級1公式，修正模糊的每個2等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/effects/fixed:4/label",
+          "englishHash": "e9622e34162d3684dc5c3f3a2d847d1fbfa7842c596a5aabb37a08ae094a27f2",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/effects/fixed:2/condition",
+          "englishHash": "e9622e34162d3684dc5c3f3a2d847d1fbfa7842c596a5aabb37a08ae094a27f2",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/effects/fixed:3/condition",
+          "englishHash": "e9622e34162d3684dc5c3f3a2d847d1fbfa7842c596a5aabb37a08ae094a27f2",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/effects/fixed:4/condition",
+          "englishHash": "e9622e34162d3684dc5c3f3a2d847d1fbfa7842c596a5aabb37a08ae094a27f2",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        }
+      ]
+    },
+    {
+      "source": "Weakness, Cracked Armor, and Blind duration",
+      "text": "虛弱、碎甲和盲目持續時間",
+      "reason": "3068成長軸同時提供三項病症的秒數，不表示病症套用順序，順序由備註另述。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/effects/growth:0:var4/label",
+          "englishHash": "546127a2d3ef6f9755f93b3bc498adcb0ec10de2283f58ac45e53e679f14b605",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "For 4…9…10 seconds, target ally's next 3 attacks have 10% armor penetration and cause Cracked Armor for 5…17…20 seconds",
+      "text": "持續 4…9…10 秒，目標盟友接下來 3 次攻擊具有 10% 護甲穿透，並施加碎甲，持續 5…17…20 秒",
+      "reason": "51879固定效果上下文兩個◆分開對應武裝及病症時長，3次與10%保留。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/effects/fixed:2/label",
+          "englishHash": "5f35fb5634199a3233ae9c7c13820dcae5f6259d9d47feeb3363e3caa4d79590",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/effects/fixed:3/label",
+          "englishHash": "5f35fb5634199a3233ae9c7c13820dcae5f6259d9d47feeb3363e3caa4d79590",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/effects/fixed:2/condition",
+          "englishHash": "5f35fb5634199a3233ae9c7c13820dcae5f6259d9d47feeb3363e3caa4d79590",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/effects/fixed:3/condition",
+          "englishHash": "5f35fb5634199a3233ae9c7c13820dcae5f6259d9d47feeb3363e3caa4d79590",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        }
+      ]
+    },
+    {
+      "source": "Cracked Armor and Weakness durations",
+      "text": "碎甲與虛弱持續時間",
+      "reason": "2403成長欄提供兩項病症共用秒數，沒有傷害或護甲值的含義。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/effects/growth:0:var2/label",
+          "englishHash": "86937c04ecce6912c7985c727c28d70412b7959c230d68150c6a851bf069eb58",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        }
+      ]
+    },
+    {
+      "source": "If target foe has less than 50% Health, that foe takes 44…80 damage and suffers from Cracked Armor and a Deep Wound for 12…20 seconds",
+      "text": "若目標敵人的體力低於 50%，使其受到 44…80 點傷害，以及碎甲和重傷，持續 12…20 秒",
+      "reason": "58315效果上下文的門檻、傷害與病症時長逐項核對；不是目標體力小於傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/effects/growth:0:var1/condition",
+          "englishHash": "bb94c77df816cf7a01b8f9907a609964fd204d17d6d759005f9142c51c3a3b79",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/effects/growth:0:var2/condition",
+          "englishHash": "bb94c77df816cf7a01b8f9907a609964fd204d17d6d759005f9142c51c3a3b79",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "If you are enchanted, you also inflict Cracked Armor for 1…8…10 seconds",
+      "text": "若你身上有加持，另使敵人受到碎甲影響，持續 1…8…10 秒",
+      "reason": "51913及321736效果條件核對完整正文；加持在使用者身上，碎甲在受擊敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:51913/effects/growth:0:var2/condition",
+          "englishHash": "f3f3dfffb60b836b3ee6a3dcaf090dc4d81013f7e67e32952bfa3bd7de7d78cd",
+          "evidenceHash": "4460d09cbefc04b1d340ec775d0ead0dfb6ab44ce09685a5afb67ff02b336b72"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:321736/effects/growth:0:var2/condition",
+          "englishHash": "f3f3dfffb60b836b3ee6a3dcaf090dc4d81013f7e67e32952bfa3bd7de7d78cd",
+          "evidenceHash": "45c00e3d34dc8b8228d2de9f55cbc13fbef3871e37b1f5c8599a0c6f941d6ba6"
+        }
+      ]
+    },
+    {
+      "source": "If target foe has Cracked Armor, that foe suffers from a Deep Wound for 0…12…15 seconds",
+      "text": "若目標敵人帶有碎甲，使其重傷，持續 0…12…15 秒",
+      "reason": "51912效果條件保留碎甲前提與0秒下限，不讓額外傷害受到此條件限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51912/variants/skill-version:gww:51912/effects/growth:0:var2/condition",
+          "englishHash": "1e8c9af09ad6cecbb6138ba26b33aa93b39307368732fec901419a2325cfab85",
+          "evidenceHash": "21f65bfa2ab8416f4154c5b87717c33a01da5e563446eb9ddcecd849a563a167"
+        }
+      ]
+    },
+    {
+      "source": "If it hits a foe with Cracked Armor, you gain 5…9…10 Energy",
+      "text": "若命中的敵人帶有碎甲，你獲得 5…9…10 點能量",
+      "reason": "51921效果上下文it指攻擊，敵人帶有碎甲，並非用碎甲攻擊敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51921/variants/skill-version:gww:51921/effects/growth:0:var2/condition",
+          "englishHash": "6349900c3108d200aa88852bb92ff3890af87398aae26ecab3fdd6cd725dc046",
+          "evidenceHash": "6caf733619171ce779717efa5f3da2e01123f0063897ff43cd3ec160597ccb5a"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits a foe with Cracked Armor, that foe suffers a Deep Wound for 5…17…20 seconds",
+      "text": "若此攻擊命中帶有碎甲的敵人，使其重傷，持續 5…17…20 秒",
+      "reason": "51849效果條件要求命中，重傷持續時間不誤作傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51849/variants/skill-version:gww:51849/effects/growth:0:var1/condition",
+          "englishHash": "a1fb94a4f5e3089bae26b0b9f472b5a2a43db56d550947f79024eeaa8047cb03",
+          "evidenceHash": "30ab9bdc87b5e1a22f425a3822cb0f090f7cbc5e6850b0dea78695a6889e7229"
+        }
+      ]
+    },
+    {
+      "source": "If that foe has Cracked Armor, it begins Bleeding for 18…30 seconds",
+      "text": "若該敵人帶有碎甲，使其流血，持續 18…30 秒",
+      "reason": "63082效果條件只描述流血，十八至三十秒依現行固定英文而非舊中文數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63082/variants/skill-version:gww:63082/effects/growth:0:var2/condition",
+          "englishHash": "fd932fdca277a9dfbb4447b206c2b0b9a53dd7b919a5bd1a79de06c762fbeec3",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        }
+      ]
+    },
+    {
+      "source": "If target foe has Cracked Armor, that skill is disabled for 30 seconds",
+      "text": "若目標敵人帶有碎甲，被打斷的技能停用 30 秒",
+      "reason": "51907效果上下文從前句確認that skill為被打斷技能，停用不是冷卻或所有技能鎖定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51907/variants/skill-version:gww:51907/effects/fixed:0/condition",
+          "englishHash": "bce3d0c3dba3c7749687f201c1df905d0853f844a91cc8b74bc614036364680a",
+          "evidenceHash": "98487438f576e02c5a5f521a88b98c65bcc11fae4fec836702b2c71c62638f37"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 10…82…100 lightning damage and applies Cracked Armor for 5…17…20 seconds",
+      "text": "對目標敵人造成 10…82…100 點閃電傷害，並施加碎甲，持續 5…17…20 秒",
+      "reason": "1940固定效果依原頁備註修正applies語病，病症仍施在受擊目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/effects/growth:0:var1/condition",
+          "englishHash": "78613e63bfa1cf778ec1cfb904b74729a9cbeb67ab86ac3354d4f9f46a7f50a9",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/effects/growth:0:var2/condition",
+          "englishHash": "78613e63bfa1cf778ec1cfb904b74729a9cbeb67ab86ac3354d4f9f46a7f50a9",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        }
+      ]
+    },
+    {
+      "source": "After 3 seconds, target foe is knocked down and struck for 14…83…100 lightning damage, and has Cracked Armor for 5…17…20 seconds",
+      "text": "3 秒後，目標敵人被擊倒，受到 14…83…100 點閃電傷害，並受到碎甲影響，持續 5…17…20 秒",
+      "reason": "1958效果完整保留三秒延遲；碎甲時長不作擊倒時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/effects/growth:0:var1/condition",
+          "englishHash": "8d8edf6e9589e65c493ab37e2bba3f6763e18f670ff5cd1126ef631acac48fe2",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/effects/growth:0:var2/condition",
+          "englishHash": "8d8edf6e9589e65c493ab37e2bba3f6763e18f670ff5cd1126ef631acac48fe2",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        }
+      ]
+    },
+    {
+      "source": "After 3 seconds, target foe is knocked down and struck for 14…83…100 lightning damage, and has Cracked Armor for 5…17…20 seconds",
+      "text": "3 秒後，目標敵人被擊倒，受到 14…83…100 點閃電傷害，並受到碎甲影響，持續 5…17…20 秒",
+      "reason": "1958固定效果兩◆按傷害和碎甲時長排序；固定3秒保持。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/effects/fixed:2/condition",
+          "englishHash": "8d8edf6e9589e65c493ab37e2bba3f6763e18f670ff5cd1126ef631acac48fe2",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe and all adjacent foes are struck for 10…50…60 lightning damage, are Blinded for 1…3…4 seconds, and have Cracked Armor for 1…8…10 seconds",
+      "text": "對碰觸的目標敵人及其緊鄰所有敵人造成 10…50…60 點閃電傷害，施加盲目，持續 1…3…4 秒，以及碎甲，持續 1…8…10 秒",
+      "reason": "1962效果上下文保留碰觸及緊鄰範圍，各自病症時長沒有交換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/effects/growth:0:var1/condition",
+          "englishHash": "621d4504818fe395fb96324b554b35c1b7944f9f6b018e4c5fe85389c7f6fe5e",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/effects/growth:0:var2/condition",
+          "englishHash": "621d4504818fe395fb96324b554b35c1b7944f9f6b018e4c5fe85389c7f6fe5e",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/effects/growth:0:var3/condition",
+          "englishHash": "621d4504818fe395fb96324b554b35c1b7944f9f6b018e4c5fe85389c7f6fe5e",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is knocked down, that foe takes an additional 30…50 damage and suffers from Cracked Armor for 14…20 seconds",
+      "text": "若目標敵人已倒地，額外造成 30…50 點傷害，並施加碎甲，持續 14…20 秒",
+      "reason": "63161效果條件是已有倒地，額外傷害與碎甲都受此限制，不造成新的擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/effects/growth:0:var2/condition",
+          "englishHash": "4fd807cb0239cbd6ffbfcbef7f7157a10398ec80d50f3e46bc3812c10c27de15",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/effects/growth:0:var3/condition",
+          "englishHash": "4fd807cb0239cbd6ffbfcbef7f7157a10398ec80d50f3e46bc3812c10c27de15",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        }
+      ]
+    },
+    {
+      "source": "When this hex ends, that foe suffers from Cracked Armor for 1…12…15 seconds",
+      "text": "此降咒結束時，該敵人受到碎甲影響，持續 1…12…15 秒",
+      "reason": "1754效果上下文結束觸發，與持續五秒的怒氣效果分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1754/variants/skill-version:gww:1754/effects/growth:0:var2/condition",
+          "englishHash": "a9bf02c7b1a472435a82a4c3d40fd8b969d76a9f12b6cb7f3806c34c11a64a32",
+          "evidenceHash": "bc723e7d04b4d1d7047c9d6fede3c1e959d12ffbecf955e1c74590e957f298a0"
+        }
+      ]
+    },
+    {
+      "source": "Any foes with Cracked Armor are struck for an additional 15…51…60 damage",
+      "text": "帶有碎甲的敵人額外受到 15…51…60 點傷害",
+      "reason": "51917第二傷害段只判斷受擊敵人碎甲；不把護甲裝備破損當條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51917/variants/skill-version:gww:51917/effects/growth:0:var2/condition",
+          "englishHash": "8a83ea9366382253098b51e4ceca8301c705f63ef0ee810f23998c20d71f53b2",
+          "evidenceHash": "61a9149f265f05de89210f568cfce748d6b70d0580d30ee7959c9084b47210de"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 10…26…30 lightning damage and has Cracked Armor for 5…17…20 seconds",
+      "text": "對目標敵人造成 10…26…30 點閃電傷害，並施加碎甲，持續 5…17…20 秒",
+      "reason": "51868效果上下文首段不依賴過載；過載擴大範圍另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/effects/growth:0:var1/condition",
+          "englishHash": "e7dc3015934fb1c45a400936b61d7975dda9a45f3d9f3931df82128330c0ea95",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/effects/growth:0:var2/condition",
+          "englishHash": "e7dc3015934fb1c45a400936b61d7975dda9a45f3d9f3931df82128330c0ea95",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        }
+      ]
+    },
+    {
+      "source": "After 3 seconds, all adjacent foes are struck for 25…105…125 lightning damage and suffer from Cracked Armor for 1…16…20 seconds",
+      "text": "3 秒後，緊鄰該位置的所有敵人受到 25…105…125 點閃電傷害及碎甲，持續 1…16…20 秒",
+      "reason": "8437效果上下文補足前句生靈裂縫位置，不使緊鄰參照變成施法者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/effects/growth:0:var1/condition",
+          "englishHash": "8b9ade0c00ad84a53a04fff9e9c1e8f556a804ed0641e241967622d29de1da94",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/effects/growth:0:var2/condition",
+          "englishHash": "8b9ade0c00ad84a53a04fff9e9c1e8f556a804ed0641e241967622d29de1da94",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        }
+      ]
+    },
+    {
+      "source": "After 3 seconds, all adjacent foes are struck for 25…105…125 lightning damage and suffer from Cracked Armor for 1…16…20 seconds",
+      "text": "3 秒後，緊鄰該位置的所有敵人受到 25…105…125 點閃電傷害及碎甲，持續 1…16…20 秒",
+      "reason": "8437固定效果保持兩◆與三秒延遲；範圍參照由完整及簡述共同核對。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/effects/fixed:2/condition",
+          "englishHash": "8b9ade0c00ad84a53a04fff9e9c1e8f556a804ed0641e241967622d29de1da94",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        }
+      ]
+    },
+    {
+      "source": "When this enchantment ends, all nearby foes have Cracked Armor for 1…8…10 seconds",
+      "text": "此加持結束時，附近所有敵人受到碎甲影響，持續 1…8…10 秒",
+      "reason": "12256效果上下文限制於結束觸發，非啟動時同時施病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/effects/growth:0:var2/condition",
+          "englishHash": "35b0d7a3b7883c37f7f4a946eab8a0a09c73d95f10e7676778d08edf15b9b892",
+          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
+        }
+      ]
+    },
+    {
+      "source": "For 4…9…10 seconds, target ally's next 3 attacks have 10% armor penetration and cause Cracked Armor for 5…17…20 seconds",
+      "text": "持續 4…9…10 秒，目標盟友接下來 3 次攻擊具有 10% 護甲穿透，並施加碎甲，持續 5…17…20 秒",
+      "reason": "51879效果上下文保留三次、百分比及兩組時長，武裝魔法不是僅下一次攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/effects/growth:0:var1/condition",
+          "englishHash": "5f35fb5634199a3233ae9c7c13820dcae5f6259d9d47feeb3363e3caa4d79590",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/effects/growth:0:var2/condition",
+          "englishHash": "5f35fb5634199a3233ae9c7c13820dcae5f6259d9d47feeb3363e3caa4d79590",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        }
+      ]
+    },
+    {
+      "source": "If target foe has a Water Magic hex, this spell strikes target and nearby foes for an additional 20…36…40 damage, and nearby foes also suffer Cracked Armor for 5…13…15 seconds",
+      "text": "若目標敵人帶有水系魔法降咒，對目標及附近敵人額外造成 20…36…40 點傷害，並使附近敵人受到碎甲影響，持續 5…13…15 秒",
+      "reason": "14401效果條件限定水系魔法降咒，額外傷害含目標，碎甲文字只指附近敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14401/variants/skill-version:gww:14401/effects/growth:0:var2/condition",
+          "englishHash": "74ad3b0ce98e41b5a9bf869e624487708777b9d444b269b2305534b6c82cabf9",
+          "evidenceHash": "4b396e7b86ac908ca268c2fa7784cbcc2aa51f1549b7933c5fefe6ff5e748269"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14401/variants/skill-version:gww:14401/effects/growth:0:var3/condition",
+          "englishHash": "74ad3b0ce98e41b5a9bf869e624487708777b9d444b269b2305534b6c82cabf9",
+          "evidenceHash": "4b396e7b86ac908ca268c2fa7784cbcc2aa51f1549b7933c5fefe6ff5e748269"
+        }
+      ]
+    },
+    {
+      "source": "If that foe has Cracked Armor, the chill seeps through causing 5…8…9 Health degeneration",
+      "text": "若該敵人同時帶有碎甲，寒氣便會滲入，造成 5…8…9 體力衰減",
+      "reason": "16269效果上下文與備註核對同時狀態條件，沒有要求碎甲先於降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16269/variants/skill-version:gww:16269/effects/growth:0:var2/condition",
+          "englishHash": "0953217fd45141d2167f30d503ba369f238347a5d9abf8c8bcb1cba7e0445a2a",
+          "evidenceHash": "5c4f2010d3e2a197e7888a237a8dc965ba786777b0b156c105817fde4be437bd"
+        }
+      ]
+    },
+    {
+      "source": "Struck foes are interrupted and suffer from Cracked Armor and Weakness for 5…17…20 seconds",
+      "text": "被擊中的敵人會被打斷，並受到碎甲與虛弱影響，持續 5…17…20 秒",
+      "reason": "2403效果上下文將interrupt與兩種病症分開；時長不是打斷持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/effects/growth:0:var2/condition",
+          "englishHash": "f5e6e6bb6de18dde031e6d0fb0866db2d148c0c56fff8ccf190fa2c980f0acb1",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and foes adjacent to your target have Cracked Armor for 5…17…20 seconds",
+      "text": "目標敵人及其緊鄰敵人受到碎甲影響，持續 5…17…20 秒",
+      "reason": "5183效果上下文沒有直接傷害，緊鄰以目標為中心。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5183/variants/skill-version:gww:5183/effects/growth:0:var1/condition",
+          "englishHash": "89a9f1956453b8f664b4d1131b07e98a185a5a1ee6332660990cee8a9b3e2d45",
+          "evidenceHash": "7f64b05cb898a84e3db2717a2b8816721a5f6925221cc7d3ddfe52b7b0ac87f5"
+        }
+      ]
+    },
+    {
+      "source": "For 5…25…30 seconds, whenever a foe in the well takes physical damage, that foe has Cracked Armor for 5…17…20 seconds",
+      "text": "持續 5…25…30 秒，湧泉內的敵人每次受到物理傷害，便受到碎甲影響，持續 5…17…20 秒",
+      "reason": "51864效果上下文前組是湧泉存在秒數、後組是病症秒數；物理傷害是觸發條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/effects/growth:0:var1/condition",
+          "englishHash": "26111885ed9162058f395ff83bbde360f9a945d86a7e2675e05f65e9b86b7f05",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/effects/growth:0:var2/condition",
+          "englishHash": "26111885ed9162058f395ff83bbde360f9a945d86a7e2675e05f65e9b86b7f05",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike all other skills that inflict Deep Wound, the damage is dealt after Deep Wound is applied, so using \"Finish Him!\" on a near-death target will usually kill it.\n*Cracked armor covers deep wound. \nThis skill ignores the effects of skills that provide health bonuses, such as Endure Pain, when calculating 50% of the health; the target's health needs to be 50% of what it would be without the bonus.",
+      "text": "* 與其他施加重傷的技能不同，此技能會先施加重傷，再造成傷害，因此對瀕死目標使用「結束他！」通常能將其擊殺。\n* 碎甲覆蓋重傷。\n此技能計算體力的 50% 門檻時，會忽略忍耐痛苦等技能提供的體力加成；判定門檻以未加成體力的 50% 為準。",
+      "reason": "58315完整備註核對施加順序與Bug計算基準；17181/37721確認結束他，cover保留病症覆蓋含義，兩次50%不漏。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/notes/0",
+          "englishHash": "a7238337cfa8e1e0c7a73689eee8e48bfea621c55459586df2a326906a4f8b3c",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "* Anthem of Flame helps the AI renew this skill.\n\nSimilar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.\nIf you use a skill or combination of skills and effects that grant +46 or more armor rating, Aggressive Refrain's armor penalty does not function. See also armor calculation.",
+      "text": "* 火焰聖歌有助於 AI 刷新此技能的持續時間。\n\n與碎甲相同，此技能不會使你的護甲值低於 60；若你的「核心」護甲值原本低於 60，則不會低於該核心值。\n若使用某技能或多項技能與效果後，獲得 +46 或更高的護甲加成，侵略合聲的護甲懲罰便不會生效。詳見護甲計算。",
+      "reason": "15222備註的renew是刷新持續時間；護甲下限與+46加成失效Bug分開，未推定總護甲為46。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15222/variants/skill-version:gww:15222/notes/0",
+          "englishHash": "3527da7fe3106ad537f0bc8ff36082108eeaaac3adbf36cabc059233c63ea333",
+          "evidenceHash": "582560e8b40947e9629db555897ac0e80e1a4876537c676739b3672f7e9bf817"
+        }
+      ]
+    },
+    {
+      "source": "bug: Similar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.",
+      "text": "錯誤：與碎甲相同，此技能不會使你的護甲值低於 60；若你的「核心」護甲值原本低於 60，則不會低於該核心值。",
+      "reason": "逐頁核對15222、1641、1664、4511共用Bug原文；60下限與較低核心下限分清，保留Bug身份而非正規設計保證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15222/variants/skill-version:gww:15222/notes/1",
+          "englishHash": "bd3c55e3edfcbcc5978a008f4e65ff2e240929ff682d8e394c50be690ee0f642",
+          "evidenceHash": "582560e8b40947e9629db555897ac0e80e1a4876537c676739b3672f7e9bf817"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/notes/1",
+          "englishHash": "bd3c55e3edfcbcc5978a008f4e65ff2e240929ff682d8e394c50be690ee0f642",
+          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1664/variants/skill-version:gww:1664/notes/1",
+          "englishHash": "bd3c55e3edfcbcc5978a008f4e65ff2e240929ff682d8e394c50be690ee0f642",
+          "evidenceHash": "5cf938d9628319eb384505e97f66d5889480443b3d4722c36248ea2d009adb7c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4511/variants/skill-version:gww:4511/notes/1",
+          "englishHash": "bd3c55e3edfcbcc5978a008f4e65ff2e240929ff682d8e394c50be690ee0f642",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        }
+      ]
+    },
+    {
+      "source": "*Cracked armor covers bleeding.\n*Cracked armor is applied after the attack's damage.",
+      "text": "* 碎甲覆蓋流血。\n* 此攻擊先造成傷害，之後才施加碎甲。",
+      "reason": "51913與321736兩版本備註逐頁核對，cover是病症順序；後施病症不讓本次攻擊享其降甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:51913/notes/0",
+          "englishHash": "c903a95010e98066c028e04ecd39486186dff1f153e8b6934c4856a8dd73d4ef",
+          "evidenceHash": "4460d09cbefc04b1d340ec775d0ead0dfb6ab44ce09685a5afb67ff02b336b72"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:321736/notes/0",
+          "englishHash": "c903a95010e98066c028e04ecd39486186dff1f153e8b6934c4856a8dd73d4ef",
+          "evidenceHash": "45c00e3d34dc8b8228d2de9f55cbc13fbef3871e37b1f5c8599a0c6f941d6ba6"
+        }
+      ]
+    },
+    {
+      "source": "* -40 armor results in double damage from skills that are affected by armor rating.\nThe armor penalty from this skill is applied after the armor cap and the effects of Cracked Armor and armor penetration.",
+      "text": "* −40 護甲會使受護甲值影響的技能造成雙倍傷害。\n此技能的護甲懲罰，在護甲上限、碎甲及護甲穿透效果計算完畢後才套用。",
+      "reason": "3714備註−40不是40%減傷；計算順序在上限及其他降甲後，沒有改成先扣懲罰再穿透。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3714/variants/skill-version:gww:3714/notes/0",
+          "englishHash": "aaa067de9898316704ab743015fe75353adb1ea4ead253c63b85299375ddb203",
+          "evidenceHash": "ec49f9e38d6e2c19f6c3c10f5264315b87994fa09ed18438618cc2a15af17acb"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The armor penalty from this skill is applied after the armor cap and the effects of Cracked Armor and armor penetration.",
+      "text": "異常：此技能的護甲懲罰，在護甲上限、碎甲及護甲穿透效果計算完畢後才套用。",
+      "reason": "3714與4146固定異常逐頁核對相同計算順序，保留異常身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3714/variants/skill-version:gww:3714/notes/1",
+          "englishHash": "f4d3cdbcb33b4eb219c83caabcb63b0804c4479c15d6519cb4db9917ca5f1164",
+          "evidenceHash": "ec49f9e38d6e2c19f6c3c10f5264315b87994fa09ed18438618cc2a15af17acb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4146/variants/skill-version:gww:4146/notes/1",
+          "englishHash": "f4d3cdbcb33b4eb219c83caabcb63b0804c4479c15d6519cb4db9917ca5f1164",
+          "evidenceHash": "61fd4724b1c910910fb13c788ed732105b4ba7130159fcdbc442fd73f4a8f3c3"
+        }
+      ]
+    },
+    {
+      "source": "* This skill requires exactly 160 units of adrenaline to be fully charged, so 6 strikes and 10 units.\n*This skill works very well with Sundering Weapon, as the Cracked Armor from the weapon spell will apply first, thus applying the Deep Wound. \n* The skill also works well with Mark of Fury, as the hex helps build adrenaline and applies Cracked Armor.",
+      "text": "* 此技能充滿怒氣正好需要 160 單位，也就是 6 次攻擊所累積的怒氣再加 10 單位。\n* 此技能適合配合分離武裝，因為該武裝魔法會先施加碎甲，因而能觸發重傷。\n* 也適合配合狂暴印記，因為該降咒有助於累積怒氣，並會施加碎甲。",
+      "reason": "51912完整備註核對160=6次加10單位，並非6次與10次攻擊；15588/23762確認分離武裝，先施碎甲可讓同次攻擊觸發重傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51912/variants/skill-version:gww:51912/notes/0",
+          "englishHash": "9db82333433c94a795d44c203f093411c8b6cdd76a352f985c9aa2eb15df238f",
+          "evidenceHash": "21f65bfa2ab8416f4154c5b87717c33a01da5e563446eb9ddcecd849a563a167"
+        }
+      ]
+    },
+    {
+      "source": "*There are no Ranger skills which inflict Cracked Armor.\n*Great synergy with Sundering Weapon.",
+      "text": "* 沒有遊俠技能會施加碎甲。\n* 適合配合分離武裝。",
+      "reason": "51921保留固定原頁無遊俠技能的敘述，不誤為沒有任何技能；分離武裝依15588/23762中文表。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51921/variants/skill-version:gww:51921/notes/0",
+          "englishHash": "210b35d5fb9be4eac3bc9152816da6967fad1e46c10b0ac0a4d71bb25253f7aa",
+          "evidenceHash": "6caf733619171ce779717efa5f3da2e01123f0063897ff43cd3ec160597ccb5a"
+        }
+      ]
+    },
+    {
+      "source": "* Greater Conflagration or Stone Striker can be used to eliminate the downside of this skill.\n* Heroes do not maintain this stance and rarely use it, so it may require micromanagement. This differs from the otherwise similar stances Mantra of Flame, Mantra of Frost, Mantra of Earth, and Mantra of Lightning, which are all maintained permanently by heroes and hence easier to use against elemental damage.\nSimilar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.\nIf you use a skill or combination of skills and effects that, after subtraction of the penalty from Elemental Resistance, still grants +26 or more armor rating against physical damage, Elemental Resistance's armor penalty does not function. See also armor calculation.",
+      "text": "* 可用 Greater Conflagration 或石之打擊消除此技能的負面效果。\n* 英雄不會持續維持此態勢，也很少使用，因此可能需要手動操作。火焰頌歌、冰霜頌歌、大地頌歌及閃電頌歌雖然類似，英雄卻會持續維持，因而更容易用來對抗元素傷害。\n與碎甲相同，此技能不會使你的護甲值低於 60；若你的「核心」護甲值原本低於 60，則不會低於該核心值。\n若使用某技能或多項技能與效果後，即使扣除元素抵抗的懲罰，仍對物理傷害提供 +26 或更高的護甲加成，元素抵抗的護甲懲罰便不會生效。詳見護甲計算。",
+      "reason": "1641逐句重核英雄行為及物理護甲條件；+26在扣除懲罰後計算，不與物理抵抗的元素傷害條件顛倒。Greater Conflagration無可靠中文時保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/notes/0",
+          "englishHash": "cbf9299b2dedc28c2ab234690d066c246dca189867ec5b77470a96b1be3cffa0",
+          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes and henchmen retreat from combat in order to use this skill.\n* -40 armor results in double damage from skills that are affected by armor rating.\nThe armor penalty from this skill is applied after the armor cap and the effects of Cracked Armor and armor penetration.\nContrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "* 英雄和傭兵會退出戰鬥，以使用此技能。\n* −40 護甲會使受護甲值影響的技能造成雙倍傷害。\n此技能的護甲懲罰，在護甲上限、碎甲及護甲穿透效果計算完畢後才套用。\n與技能說明不同，此技能產生的是治療效果，而非直接獲得體力的效果。",
+      "reason": "4146備註區分healing與health gain兩種機制；不是沒有回復體力，−40與護甲計算先後保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4146/variants/skill-version:gww:4146/notes/0",
+          "englishHash": "1fa2194f2fdd3b29fb743cb815f5f768904cbcb6c4a920b84e2d77665fb7b947",
+          "evidenceHash": "61fd4724b1c910910fb13c788ed732105b4ba7130159fcdbc442fd73f4a8f3c3"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with Foul Feast, Cautery Signet and Martyr.\n* Combines well with Cultist's Fervor and Signet of Suffering.\n* You do not gain conditions, but you do lose them. Thus you trigger Fragility only once, and do not trigger abilities like Contagion.\n* This skill is the only way to prevent Dazed and the interrupt from its application. This is also the only way for a player to become immune to Poison, Deep Wound, Weakness, Bleeding and Cracked Armor.\nThis skill does transfer Bleeding, Disease, and Poison to minions, despite them being non-fleshy.",
+      "text": "* 適合配合 Foul Feast、淨潔紋章及殉教。\n* 適合配合異教儀式與苦難紋章。\n* 你不會獲得病症，但仍會失去病症，因此只會觸發脆弱一次，也不會觸發病症蔓延等效果。\n* 依此固定頁記載，此技能是唯一能防止暈眩及其施加時打斷效果的方法，也是玩家免疫中毒、重傷、虛弱、流血及碎甲的唯一方法。\n此技能確實會將流血、疾病及中毒轉移給僕從，儘管僕從並非血肉生物。",
+      "reason": "14332完整備註回讀，獲得與失去病症兩種事件有別，打斷不是應用程式中斷；唯一性明示固定來源說法，未聲稱本輪遊戲實測。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14332/variants/skill-version:gww:14332/notes/0",
+          "englishHash": "02473cf67a725eff292d7a239f3f3c8c861fc23f8654790d7cfb4441623ef49d",
+          "evidenceHash": "3765ec2b8bc1b305aac9dc25f03c3fa5b8bb477d4aea70a470b163ce641748c4"
+        }
+      ]
+    },
+    {
+      "source": "*Intensity's area of effect damage triggers on one elemental damage packet done by a spell after Intensity is activated.\n**The concise description is correct; untargeted spells such as Inferno can still trigger Intensity.\n**High damage packets from spells such as Fireball, Rodgort's Invocation, Lightning Orb, Lightning Surge or Lightning Hammer are usually better to optimize intensity's effect. \n**Try to target foes with the lowest armor rating, typically casters and foes affected with Cracked Armor.\n**Conjure spells do not trigger Intensity (nor does any non-spell source of damage, such as attacks, regardless of damage type).\n*The damage ignores armor.\n*This skill can be activated while moving or activating a skill; you can also use it after you cast the spell to be intensified if there is a delay between the end of the casting and the damage packet, e.g. Meteor Shower → Intensity.\n*Outside of elementalist skills, high elemental damage is mostly found in Death Magic (Deathly Swarm and Icy Veins being of note), and Spawning Power/Channeling Magic (Rupture Soul, Spirit Rift and Destructive was Glaive being of note). Some PvE skills are also eligible, namely Snow Storm and (combined with other effects to convert it to elemental damage) Ebon Vanguard Sniper Support.\n\nWhen sorting skills by campaign, this is listed under Core although it's a Nightfall skill.",
+      "text": "* Intensity 啟動後，魔法造成的一段元素傷害會觸發其範圍傷害。\n** 簡短說明正確；地獄火等不指定目標的魔法仍能觸發 Intensity。\n** 使用單段傷害較高的魔法通常更能發揮效果，例如火球、洛葛特的魔咒、閃電球、閃電震盪或閃電之鎚。\n** 優先選擇護甲值最低的敵人，通常是施法者及帶有碎甲的敵人。\n** Conjure 系列魔法不會觸發 Intensity；任何非魔法來源的傷害也不會觸發，例如攻擊，不論其傷害類型為何。\n* 此技能的傷害無視護甲。\n* 移動中或正在啟動其他技能時，都能啟動此技能。若魔法施放完畢與傷害結算之間有延遲，也可先施放要強化的魔法，再使用 Intensity，例如「隕石雨 → Intensity」。\n* 除元素使技能外，較高的元素傷害也常見於死亡魔法（尤其是致命蟲群與冰冷紋理），以及召喚／導引魔法（尤其是生靈迸裂、生靈裂縫與毀滅者葛雷薇）。部分 PvE 技能也符合條件，包括雪風暴，以及搭配其他效果將傷害轉為元素傷害的黑檀先鋒隊狙擊手支援。\n\n按篇章排序技能時，此技能雖屬黑暗逆襲，卻會列在核心分類。",
+      "reason": "41117整段重核單段觸發、無目標魔法及施放後啟動時機；17181/37721確認雪風暴和狙擊手支援，未知Intensity保留英文，排除非魔法傷害而非所有非咒文魔法。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41117/variants/skill-version:gww:41117/notes/0",
+          "englishHash": "934f51baa117122e487d3f3ffb44f5eef001d7b263f867f4a904ad7b9447548a",
+          "evidenceHash": "5a96b9add5245deadf886bd5e59e0a7b5743e7998d328fd045b7c90ad57bc023"
+        }
+      ]
+    },
+    {
+      "source": "*Like Shell Shock, Cracked Armor is applied after calculating damage.\n*Provided that the prerequisites for additional damage of the skills are met, Lightning Bolt, Lightning Orb, and Mind Shock deal the same amount of damage from Air Magic rank 14 to 16.\n*Unlike the full description states, this skill will not cause the target to apply Cracked Armor to another target.",
+      "text": "* 與 Shell Shock 相同，先計算傷害，之後才施加碎甲。\n* 若符合各技能額外傷害的前提，雷光之箭、閃電球與心靈震暴在風系魔法等級 14 至 16 時造成的傷害相同。\n* 與完整說明的字面敘述不同，此技能不會使目標對另一個目標施加碎甲。",
+      "reason": "1940逐句回讀原頁明列applies的語病；14至16是風系等級而非傷害值，Shell Shock無可靠中文身份時保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/notes/0",
+          "englishHash": "08463c82a5ed9bb742d42d98d1b1264ef3312375513fdeaf400f83fbcccfd953",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        }
+      ]
+    },
+    {
+      "source": "* Cracked armor is applied before the damage is dealt.\n* Primary PvP-only Elementalists will be able to use this skill, even if it is not unlocked on their account.",
+      "text": "* 先施加碎甲，之後才造成傷害。\n* 主職業為元素使的 PvP 專用角色，即使帳號尚未解鎖此技能，也能使用它。",
+      "reason": "1958primary指主職業，不是初級；PvP-only指角色種類，第一條明示病症先於傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/notes/0",
+          "englishHash": "2d9eb47b9bbd34fe3a639ab36402b00db74b6557d5e74b71d4f5680689d21a4c",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        }
+      ]
+    },
+    {
+      "source": "* Blind covers cracked armor.\n* Because this is not a spell, this will not count for the 10 spell count in Glyph of Elemental Power or 1…3…3 spell count in Glyph of Energy, but will still get the stat boost.\n* Cracked armor is applied after the damage is dealt.",
+      "text": "* 盲目覆蓋碎甲。\n* 此技能不是魔法，因此不會消耗元素力量符號的 10 次魔法額度，或能量符號的 1…3…3 次魔法額度，但仍會獲得屬性加成。\n* 先造成傷害，之後才施加碎甲。",
+      "reason": "1962備註三條完整核對，blind非百葉窗，stat boost是屬性加成；不消耗符號次數不代表無加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/notes/0",
+          "englishHash": "a77d093eae0968ebb54bcd5a4c44eb8e078c07608f9ed256e69497ea1bd82495",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        }
+      ]
+    },
+    {
+      "source": "* In PvP, most physical damage characters carry an elemental damage weapon for use against Warriors (who often have less armor against elemental damage). This stance can be quite dangerous to use since, upon seeing it used, attackers can simply swap weapons.\n* This skill is often used by Warriors when farming in the Underworld.\nSimilar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.\nIf you use a skill or combination of skills and effects that, after subtraction of the penalty from Physical Resistance, still grants +26 or more armor rating against elemental damage, Physical Resistance's armor penalty does not function. See also armor calculation.",
+      "text": "* PvP 中，多數物理輸出角色會攜帶元素傷害武器，用來對付元素護甲通常較低的戰士。使用此態勢可能很危險，因為敵人看到後，只須切換武器就能利用其弱點。\n* 戰士在地下世界刷取時常使用此技能。\n與碎甲相同，此技能不會使你的護甲值低於 60；若你的「核心」護甲值原本低於 60，則不會低於該核心值。\n若使用某技能或多項技能與效果後，即使扣除物理抵抗的懲罰，仍對元素傷害提供 +26 或更高的護甲加成，物理抵抗的護甲懲罰便不會生效。詳見護甲計算。",
+      "reason": "1664與1641對照，物理抵抗的懲罰針對元素護甲，+26條件不反轉；固定中文模板4878/6737確認The Underworld為地下世界。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1664/variants/skill-version:gww:1664/notes/0",
+          "englishHash": "748acbdf4fd93d2fe8e80fd1804dbb8f03b38e59af785d612df91d7972ecfc23",
+          "evidenceHash": "5cf938d9628319eb384505e97f66d5889480443b3d4722c36248ea2d009adb7c"
+        }
+      ]
+    },
+    {
+      "source": "*There are no traps, nor any ranger skills, that apply cracked armor.\n**Therefore, consider selectively laying Piercing Trap next to a foe that has just received cracked armor, either from a secondary profession skill or a fellow party member.\n*Damage is dealt in two packets. First the trap is triggered and deals unconditional damage, then the second packet is dealt only to enemies who have cracked armor. If an enemy is in a Well of Ruin when the trap is triggered, the initial damage will inflict cracked armor, causing the bonus damage to trigger as well.",
+      "text": "* 沒有陷阱或其他遊俠技能會施加碎甲。\n** 因此，可選擇剛被副職業技能或隊友施加碎甲的敵人，在其身旁布置穿刺陷阱。\n* 傷害分成兩段。陷阱先觸發並造成無條件傷害，第二段則只傷害帶有碎甲的敵人。若觸發陷阱時敵人位於 Well of Ruin 內，初始的物理傷害就會施加碎甲，因而也能觸發額外傷害。",
+      "reason": "51917逐句核對兩段傷害與湧泉的同次連鎖；packet不是網路資料包，party member不是黨員，技能名缺可靠中文保持英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51917/variants/skill-version:gww:51917/notes/0",
+          "englishHash": "5232f14d7607b9745a5056c59088b31fd598131f5d284b632de58e41ada4f2cb",
+          "evidenceHash": "61a9149f265f05de89210f568cfce748d6b70d0580d30ee7959c9084b47210de"
+        }
+      ]
+    },
+    {
+      "source": "The armor penalty from this skill is applied after the armor cap and the effects of Cracked Armor and Armor Penetration.",
+      "text": "此技能的護甲懲罰，在護甲上限、碎甲及護甲穿透效果計算完畢後才套用。",
+      "reason": "16278異常正文與3714相同機制，大小寫Armor Penetration不改含義，保留計算先後。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16278/variants/skill-version:gww:16278/notes/0",
+          "englishHash": "824206f93888615e191f0aa56d370a543f884cc85823a4ec4f729de534aef08b",
+          "evidenceHash": "16558437cf0df48e112431a4e41ff0c76d010ddc4f3a1847d813af5679a48e72"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The armor penalty from this skill is applied after the armor cap and the effects of Cracked Armor and Armor Penetration.",
+      "text": "異常：此技能的護甲懲罰，在護甲上限、碎甲及護甲穿透效果計算完畢後才套用。",
+      "reason": "16278獨立anomaly欄逐項核對，保留異常標籤與原文順序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16278/variants/skill-version:gww:16278/notes/1",
+          "englishHash": "52ce56565911d93c1c4541bb65e93764f1bc3d88fe5c229e9a00630182a520c8",
+          "evidenceHash": "16558437cf0df48e112431a4e41ff0c76d010ddc4f3a1847d813af5679a48e72"
+        }
+      ]
+    },
+    {
+      "source": "* Like Lightning Hammer, Cracked Armor is applied after calculating damage.",
+      "text": "* 與閃電之鎚相同，先計算傷害，之後才施加碎甲。",
+      "reason": "51868備註同1940先傷害後病症，沒有把本次傷害按碎甲降甲重算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/notes/0",
+          "englishHash": "df9072e78717f47083f962e8858346e6350c9d7340d7a9b3eef3e80c596e0568",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        }
+      ]
+    },
+    {
+      "source": "*The damage is delivered in three independent packets. Adjacent foes are hit three times, nearby foes twice, and foes in the area only once.\n**One-time damage reduction skills, such as Reversal of Fortune, and damage cappers, such Protective Spirit, do not fully protect against this skill, however skills that protect against multiple packets, such as Union, are more effective.\n**Pain Inverter will deal damage back for each packet.\n*Cracked Armor is applied before any damage.\nThe skill description implies that Blind covers Cracked Armor which covers Weakness, while in actuality Blind covers Weakness which covers Cracked Armor.",
+      "text": "* 傷害分成三段獨立結算。緊鄰敵人受擊三次，附近敵人兩次，區域內其餘敵人一次。\n** 幸運逆轉等只抵擋單次傷害的技能，以及精神守護等限制單次傷害上限的技能，無法完全防住此技能；能抵擋多段傷害的聯合等技能則更有效。\n** 苦痛倒轉會對每一段傷害各自反擊。\n* 先施加碎甲，之後才造成任何傷害。\n技能說明暗示：盲目覆蓋碎甲，碎甲覆蓋虛弱；實際上則是盲目覆蓋虛弱，虛弱覆蓋碎甲。",
+      "reason": "3068整段核對三層獨立傷害與三種覆蓋順序；17181/37721確認苦痛倒轉，沒有把傷害包譯成損壞物件，三層不互斥。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/notes/0",
+          "englishHash": "3a4059b3c31fbb3c4cd338564e108834fef37a6056c7636c6232efaba20ae923",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The skill description implies that Blind covers Cracked Armor which covers Weakness, while in actuality Blind covers Weakness which covers Cracked Armor.",
+      "text": "異常：技能說明暗示盲目覆蓋碎甲，碎甲覆蓋虛弱；實際上則是盲目覆蓋虛弱，虛弱覆蓋碎甲。",
+      "reason": "3068獨立異常欄保留正文與實際病症覆蓋順序的差異，不能僅交換名稱而漏掉其中一次覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/notes/1",
+          "englishHash": "7542775152a7dff974a0d34edb34b4ed521ac6733f4c504c58275f4728863c93",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "* The total adrenaline gain increase from the increased attack speed and the adrenaline gain boost is exactly +99.5%, so slightly less than +100%.\nSimilar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.\nIf you use a skill or combination of skills and effects that grant +46 or more armor rating, Soldier's Fury's armor penalty does not function. See also armor calculation.",
+      "text": "* 攻擊速度提升與怒氣獲取加成合計，使怒氣獲取量正好增加 +99.5%，略低於 +100%。\n與碎甲相同，此技能不會使你的護甲值低於 60；若你的「核心」護甲值原本低於 60，則不會低於該核心值。\n若使用某技能或多項技能與效果後，獲得 +46 或更高的護甲加成，士兵的狂暴的護甲懲罰便不會生效。詳見護甲計算。",
+      "reason": "4511整段核對增益正號與百分比、60核心下限及+46護甲Bug；怒氣不是腎上腺素商品詞。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4511/variants/skill-version:gww:4511/notes/0",
+          "englishHash": "c0773939a4e236ecfcd8241771a28f0c29b6fa32ddb8cae8cfbcf3e96681fe3d",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        }
+      ]
+    },
+    {
+      "source": "* The Cracked Armor is applied after the damage.\n* This skill has a distinguishable animation during the 3 seconds before it takes effect, which makes it easy for players to avoid the damage.\n* This spell will not fail if your target dies mid-cast.",
+      "text": "* 先造成傷害，之後才施加碎甲。\n* 此技能生效前的 3 秒內有明顯動畫，玩家容易據此避開傷害。\n* 若目標在施法期間死亡，此魔法仍不會失敗。",
+      "reason": "8437備註保留傷害後病症、三秒可見延遲及目標死亡仍成功三點，不把施法後移動誤為跟蹤命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/notes/0",
+          "englishHash": "b5ea6ddc1540bf485ab2e0599647154153ae3c7784ba270d9a3c78c62a33059d",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike Judge's Insight, this skill sets base armor penetration directly to 10%, and therefore does not stack with other sources that modify this value, such as the warrior's Strength bonus or that of a Penetrating Blow.\n* Good synergy with any attack skill requiring Cracked Armor (such as Body Blow, Body Shot and Chest Thumper), as Cracked Armor applies before the attack skill hits; this also means that the attack benefits from the armor rating reduction.",
+      "text": "* 與神之洞察不同，此技能會把基礎護甲穿透直接設為 10%，因此不會與其他改變此值的來源疊加，例如戰士的力量加成或破甲攻擊的加成。\n* 適合配合任何以碎甲為前提的攻擊技能，例如 Body Blow、Body Shot 和 Chest Thumper；因為攻擊技能命中前就會先施加碎甲，該次攻擊也能受益於護甲降低。",
+      "reason": "51879整段核對基礎穿透直接設定非額外加成；碎甲先於命中使同次技能滿足前提。三個技能無可靠中文身份維持完整英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/notes/0",
+          "englishHash": "5e28a37e314fcfcb983297a427bfc0b08268a6cf65b840ae8c3f700821d9ecd8",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        }
+      ]
+    },
+    {
+      "source": "* This is one of the few skills that can cause maximum health degeneration on its own.\n* Cracked Armor does not need to be pre-applied to trigger the secondary effect. Degeneration occurs whenever a target suffers from this hex at the same time as Cracked Armor.\n** For example, casting Teinai's Crystals after this skill will inflict all effects from both skills.",
+      "text": "* 這是少數能單獨造成最高程度體力衰減的技能之一。\n* 不必預先施加碎甲才可觸發次要效果；只要目標同時帶有此降咒與碎甲，就會產生衰減。\n** 例如先施放此技能，再施放邸內水晶，兩個技能的全部效果都會生效。",
+      "reason": "16269整段重核，不要求碎甲先施，兩技能順序例子仍成立；最大衰減不擅加數字。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16269/variants/skill-version:gww:16269/notes/0",
+          "englishHash": "b20f8006fdf5620026e80f8896c1a761467e0038e97cd652901198c6f4224713",
+          "evidenceHash": "5c4f2010d3e2a197e7888a237a8dc965ba786777b0b156c105817fde4be437bd"
+        }
+      ]
+    },
+    {
+      "source": "* Weakness covers Cracked Armor. \n* Unlike Shockwave, Cracked Armor and Weakness are applied after damage is dealt.\n* This skill can only be captured from Mursaat.",
+      "text": "* 虛弱覆蓋碎甲。\n* 與衝擊波不同，此技能先造成傷害，之後才施加碎甲與虛弱。\n* 此技能只能從馬賽特身上捕獲。",
+      "reason": "2403備註與3068相對照，傷害時序相反；Mursaat按已有中文身份馬賽特，capture不是捕捉NPC。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/notes/0",
+          "englishHash": "6c8b3f7d293c512f1a5f2237776bc89dc26255d987af932219bddecc7f074d64",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        }
+      ]
+    },
+    {
+      "source": "Cracked Armor",
+      "text": "碎甲",
+      "reason": "逐頁回讀20份固定技能的causes與完整說明，核實皆指Cracked Armor病症；17181/37721、14291/27941、17937/29119和15588/23762一致採碎甲，不是裝備破損或破甲攻擊技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63802/variants/skill-version:gww:63802/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:51913/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "4460d09cbefc04b1d340ec775d0ead0dfb6ab44ce09685a5afb67ff02b336b72"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51913/variants/skill-version:gww:321736/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "45c00e3d34dc8b8228d2de9f55cbc13fbef3871e37b1f5c8599a0c6f941d6ba6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/tags/2",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63161/variants/skill-version:gww:63161/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "da64fc7fe72a8fff597430453aa5019f8d1ff066303acef6ad65e1a29473ef33"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1754/variants/skill-version:gww:1754/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "bc723e7d04b4d1d7047c9d6fede3c1e959d12ffbecf955e1c74590e957f298a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14391/variants/skill-version:gww:14391/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "f6f95a20598fc5c61f6cee98c04345280397cb4aaf6e16236856862e8ea4691b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51840/variants/skill-version:gww:51840/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "3730f64ee53260333d384e57d7f3aec179482f651109767dfd5d40b633ce7546"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51879/variants/skill-version:gww:51879/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "6d332f312a50c8f21828b04d135e355732d25b21e36d33f6d2f4637271929d37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14401/variants/skill-version:gww:14401/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "4b396e7b86ac908ca268c2fa7784cbcc2aa51f1549b7933c5fefe6ff5e748269"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/tags/1",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5183/variants/skill-version:gww:5183/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "7f64b05cb898a84e3db2717a2b8816721a5f6925221cc7d3ddfe52b7b0ac87f5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/tags/0",
+          "englishHash": "c352e3277e16edd90e32787c95e5c573ab212dc720549f0ec8dc93760d448e73",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    }
+  ]
+}

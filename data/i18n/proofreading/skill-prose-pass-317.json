@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Signet. If you have less than 5…9…10 Energy, gain 10…18…20 Energy.",
+      "text": "紋章。若你的能量低於 5…9…10 點，便獲得 10…18…20 點能量。",
+      "reason": "固定英文為 Ether Signet 1643/r2683795；繁中頁 15344/r23366 支持精神紋章身份、紋章類型及能量低於門檻後獲得能量。門檻與獲得量完整沿用英文固定成長；MO var1 為門檻、var2 為獲得量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1643/variants/skill-version:gww:1643/description",
+          "englishHash": "c247b3c160a37cd650e592a7cbd885ab91b26157ee84c8de811fb3bb17a83af2",
+          "evidenceHash": "82acfb585efc95df199195871c5c634cd02340a02e5b173fc6306bf05524e99c"
+        }
+      ]
+    },
+    {
+      "source": "Signet. If you have less than [[MO:growth:0:var1]] Energy, gain [[MO:growth:0:var2]] Energy.",
+      "text": "紋章。若你的能量低於 [[MO:growth:0:var1]] 點，便獲得 [[MO:growth:0:var2]] 點能量。",
+      "reason": "固定英文為 Ether Signet 1643/r2683795；繁中頁 15344/r23366 支持精神紋章身份、紋章類型及能量低於門檻後獲得能量。門檻與獲得量完整沿用英文固定成長；MO var1 為門檻、var2 為獲得量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1643/variants/skill-version:gww:1643/descriptionTemplate",
+          "englishHash": "d216272b6f93fe8b6822e730b8eb3de5d9977b7d4b1034f3dcc42e84c52aaeb4",
+          "evidenceHash": "82acfb585efc95df199195871c5c634cd02340a02e5b173fc6306bf05524e99c"
+        }
+      ]
+    }
+  ]
+}

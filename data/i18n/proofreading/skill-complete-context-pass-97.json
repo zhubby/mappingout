@@ -1,0 +1,1138 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Target foe loses 1 enchantment",
+      "text": "目標敵人失去 1 項加持。",
+      "reason": "Expunge初始移除一項加持；後句按停用的非攻擊技能增加移除數，不把全量寫入此句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16305/variants/skill-version:gww:16305/effects/fixed:1/label",
+          "englishHash": "0c21ddb42cb2dba1a8175253bd4f5076cb1dcda82f504e804006a2ea5e544580",
+          "evidenceHash": "592c3fde7f402425e032527c7f761c1cee1b23a1eb132715a5430ea312866be0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16305/variants/skill-version:gww:16305/effects/fixed:1/condition",
+          "englishHash": "0c21ddb42cb2dba1a8175253bd4f5076cb1dcda82f504e804006a2ea5e544580",
+          "evidenceHash": "592c3fde7f402425e032527c7f761c1cee1b23a1eb132715a5430ea312866be0"
+        }
+      ]
+    },
+    {
+      "source": "Target foe loses 1…3…3 enchantments",
+      "text": "目標敵人失去 1…3…3 項加持。",
+      "reason": "Pain of Disenchantment移除數量與成功移除後的範圍體力損失分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4318/variants/skill-version:gww:4318/effects/growth:0:var1/condition",
+          "englishHash": "c62b1fec8fa1c4df7063ea2ea0723da41b6510deab67aa3ee7d60343471a9bef",
+          "evidenceHash": "ca6abefee295294ed2d8dfc70ea45e882e11edc11c6a1656fd3d5591bdd5033b"
+        }
+      ]
+    },
+    {
+      "source": "Target foe loses 3 Energy",
+      "text": "目標敵人失去 3 點能量。",
+      "reason": "Ether Feast由敵人失去能量；使用者按實際損失量獲治療，Notes治療而非直接獲得體力保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1638/variants/skill-version:gww:1638/effects/fixed:2/condition",
+          "englishHash": "90cac94d707cbaeb5fe1111d3a254b933ccaa87a373b39b4e79ab5a013ec536b",
+          "evidenceHash": "757d19ec8334199ea0ebd232c7868bc4f48d87a44bf67a15162483fd817ec763"
+        }
+      ]
+    },
+    {
+      "source": "Target foe loses 5…8 Energy",
+      "text": "目標敵人失去 5…8 點能量。",
+      "reason": "Ether Nightmare的能量損失不是竊取；Notes退化不依實際能量損失的異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41149/variants/skill-version:gww:41149/effects/growth:0:var1/condition",
+          "englishHash": "7d06bd735b69a331b3c41301b928aa0dab02d2625632b31c42a5de5e89682c38",
+          "evidenceHash": "5565ec65ca1021c8e727a549e74beb8cbc801257b28fe64098e9adee731af727"
+        }
+      ]
+    },
+    {
+      "source": "Target foe suffers from Weakness for 5…17…20 seconds",
+      "text": "目標敵人陷入虛弱，持續 5…17…20 秒。",
+      "reason": "Forceful Blow的Weakness為虛弱病症；姿態移除、命中加傷與不可格擋的相鄰句保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4242/variants/skill-version:gww:4242/effects/growth:0:var2/condition",
+          "englishHash": "144b59a13969548e9305b935153c8e495fbcd2f22596ba243998a228900ca487",
+          "evidenceHash": "a038a7e0d699b49c13d61cf0a6a744642d2b0ea6fae815546d61582a19af0b82"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 10…30…35 damage",
+      "text": "目標敵人受到 10…30…35 點傷害。",
+      "reason": "Accumulated Pain PvP初始傷害不要求兩項咒術；咒術門檻只限制重傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1540/variants/skill-version:gww:253905/effects/growth:0:var1/condition",
+          "englishHash": "8887d336ed71b3574c70bdfcd3d8e4691929c236e5ace2af1c8a313095d90398",
+          "evidenceHash": "2e0376040f00bda6c8597d21119b078ccc202c43af87eb33ede0231585833ab6"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 15…63…75 damage",
+      "text": "目標敵人受到 15…63…75 傷害",
+      "reason": "沿用Magnetic Surge舊owner原字；五技能同文初始傷害，各自過載、屍體、召喚物與鄰敵分支保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1540/variants/skill-version:gww:1540/effects/growth:0:var1/condition",
+          "englishHash": "cfd2490b1a6a710fbbeadd241e269698c0ad062b6ed9285f65e2982cd5ef24ad",
+          "evidenceHash": "f80e216d141a6d89628905bd958800f190faa5dec3150a7c106389a532fd29cf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7057/variants/skill-version:gww:7057/effects/growth:0:var1/condition",
+          "englishHash": "cfd2490b1a6a710fbbeadd241e269698c0ad062b6ed9285f65e2982cd5ef24ad",
+          "evidenceHash": "c0430bc38c12e90f5234b1ff332935fea53a62c6a65045b1d9b66bc10ac68367"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1508/variants/skill-version:gww:1508/effects/growth:0:var1/condition",
+          "englishHash": "cfd2490b1a6a710fbbeadd241e269698c0ad062b6ed9285f65e2982cd5ef24ad",
+          "evidenceHash": "c7cbbf555f77b1352642853097eab313326a46af19886fc02f593d5199df4972"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1509/variants/skill-version:gww:1509/effects/growth:0:var1/condition",
+          "englishHash": "cfd2490b1a6a710fbbeadd241e269698c0ad062b6ed9285f65e2982cd5ef24ad",
+          "evidenceHash": "ea3cb525b6ceb8433ebd23ad05ad8177de921da0de92902bfa2fe2c123e72345"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 20…56…65 holy damage",
+      "text": "目標敵人受到 20…56…65 點神聖傷害。",
+      "reason": "Banish神聖初始傷害與召喚生物加倍分開；Notes不死僕從四倍條件不帶入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1548/variants/skill-version:gww:1548/effects/growth:0:var1/condition",
+          "englishHash": "e2baf0e3acb549e60804db7cde703027577e8bca4370cdbd6a9a3dc9cb675e48",
+          "evidenceHash": "2b5b0a7e13df353e881f8808eaf8c893bb448d114610804daf93a7ca6f92f393"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 26…50…56 holy damage",
+      "text": "目標敵人受到 26…50…56 點神聖傷害。",
+      "reason": "Castigation Signet初始傷害與敵人原先攻擊中才由施法者回能分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51893/variants/skill-version:gww:51893/effects/growth:0:var1/condition",
+          "englishHash": "1727c1a10259bbb756a80cc2a7c1d4cf2c19ce8941fb39fb016ead5e4762d52f",
+          "evidenceHash": "f080f26251f50069581ca73df68376d49e20ef98849ca0a3145350e024ec4822"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 30…110…130 holy damage",
+      "text": "目標敵人受到 30…110…130 點神聖傷害。",
+      "reason": "Word of Censure初始傷害與低於50%體力才增加回充時間分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2974/variants/skill-version:gww:2974/effects/growth:0:var1/condition",
+          "englishHash": "c2e75d5aa5088913f925b11f7c1fc920be975ac33377dfbec448169a3c6845e8",
+          "evidenceHash": "d929f539ab260d4b0f885f600fa704f7c4b17829b2b1a58a207cdb1c764ff850"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 30…54…60 holy damage",
+      "text": "目標敵人受到 30…54…60 點神聖傷害。",
+      "reason": "Bane Signet初始傷害與目標原先攻擊中才擊倒分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1547/variants/skill-version:gww:1547/effects/growth:0:var1/condition",
+          "englishHash": "e3ab1b02fa73664df134990c3084c2ed5c7a24471ff7bbdc3a66f42246d6cc7b",
+          "evidenceHash": "049d0aaf1a08527fc3f2dd83a0bbb585a67cf57d9cd2b49a0953e685af560fe7"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 5…29…35 damage",
+      "text": "目標敵人受到 5…29…35 點傷害。",
+      "reason": "Signet of Shadows初始傷害不要求目盲；目盲前提只限制後句加傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16318/variants/skill-version:gww:16318/effects/growth:0:var1/condition",
+          "englishHash": "c7298f87712a759e831597a00f39e2f9bc118467b9a6731569fe02d25a495c56",
+          "evidenceHash": "2ca8ce96b14c3de5709d0864f2a0e1d26219f14d4720da305e16f5639f861c72"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 5…33…40 damage",
+      "text": "目標敵人受到 5…33…40 點傷害。",
+      "reason": "Spiritual Pain PvP初始傷害與目標範圍內敵方召喚生物傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1508/variants/skill-version:gww:253938/effects/growth:0:var1/condition",
+          "englishHash": "39c968a2ab85aaba914f1ac9f71adfbfa786e7871a0745d6e0eb4f37bbbc0e26",
+          "evidenceHash": "384715f21d8973b1f4b26f13b782e4f79546e3972179a855b97913428fe7d0c3"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 5…41…50 fire damage",
+      "text": "目標敵人受到 5…41…50 點火焰傷害。",
+      "reason": "Glowing Gaze初始火焰傷害與目標著火才由施法者回能分開；Notes施加順序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2791/variants/skill-version:gww:2791/effects/growth:0:var1/condition",
+          "englishHash": "483e080cad1950d184ddab099e72cf35fc6d23a641dad38805dfef937c068011",
+          "evidenceHash": "9d2bb27390b91d49acdbb149e3b3b4acb0120d8cac728af1c845a2a7f8d462b2"
+        }
+      ]
+    },
+    {
+      "source": "Target foe's elite skill is disabled for 1…13…16 seconds",
+      "text": "目標敵人的精英技能停用 1…13…16 秒。",
+      "reason": "Signet of Humility停用敵人的精英技能；Notes所有精英均受影響，使用者非幻術技能4秒代價屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1676/variants/skill-version:gww:1676/effects/growth:0:var1/condition",
+          "englishHash": "6d4b8b5ced36fdedf659c792de296535a10a75de513e2f84eee241783cac2b68",
+          "evidenceHash": "f51144fdc62e0c690ae199e8786b9912a25f4d4d0dca65f9cf452eb9960a55f6"
+        }
+      ]
+    },
+    {
+      "source": "Target non-spirit ally gains 15…75…90 Health",
+      "text": "非靈的目標盟友獲得 15…75…90 點體力。",
+      "reason": "Help PvE排除靈而非精神狀態；直接獲得體力不是治療，後句加速對象與Notes非魔法差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14931/variants/skill-version:gww:14931/effects/growth:0:var2/condition",
+          "englishHash": "8c2adb7b63fc32d755c560b788280227110ab710050d3e9f67ac435b8c6e3bae",
+          "evidenceHash": "e5bd146bf0237697bf8150e45b948a544f17fa53335c38b2d1266856e6633c7c"
+        }
+      ]
+    },
+    {
+      "source": "Target non-spirit ally gains 5…41…50 Health",
+      "text": "非靈的目標盟友獲得 5…41…50 點體力。",
+      "reason": "Help PvP排除靈；體力獲得數列獨立於PvE，後句魔法加速不帶入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14931/variants/skill-version:gww:207521/effects/growth:0:var2/condition",
+          "englishHash": "bf97b4219e083e3f8c66d1b06821f3cf6737dcfc047474c6370cca147a4652ad",
+          "evidenceHash": "cbbf5babdb123d11fc80b88eb83153172901c829b19aa0b2fecd2c7c430871b8"
+        }
+      ]
+    },
+    {
+      "source": "Target other ally is healed for 15…123…150 Health",
+      "text": "除你以外的目標盟友恢復 15…123…150 點體力。",
+      "reason": "Gift of Health不能以自身為目標；治療量不是盟友數，其他治療禱言停用屬前句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2930/variants/skill-version:gww:2930/effects/growth:0:var2/condition",
+          "englishHash": "1deada88a7426504db25302c5fea955f46daba433cab920db43c071e4675efe0",
+          "evidenceHash": "facc0b1f57c172f5b0d4a77d40f85e390e68a27ff2f8ad8622b3796a5c7ab3f8"
+        }
+      ]
+    },
+    {
+      "source": "Target other ally is healed for 20…92…110 Health",
+      "text": "除你以外的目標盟友恢復 20…92…110 點體力。",
+      "reason": "Healing Ribbon不能以自身為目標；初次治療與最多兩名附近盟友的另一治療量分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51887/variants/skill-version:gww:51887/effects/growth:0:var1/condition",
+          "englishHash": "bfdfffefb3ca46f363c46bdb2a74b7c4bd8b0e859d28b30f032d1fd500227510",
+          "evidenceHash": "19cfb02eb2d7666cac8f2af7e036f9b92c840eaafc2939e3e82c4d887222fdb1"
+        }
+      ]
+    },
+    {
+      "source": "Target other ally is healed for 40…88…100",
+      "text": "除你以外的目標盟友恢復 40…88…100 點體力。",
+      "reason": "Healing Whisper治療其他盟友而非自己；半施法距離屬後句，數列不是目標數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2942/variants/skill-version:gww:2942/effects/growth:0:var1/condition",
+          "englishHash": "17430f75a9781ac552f0e157aa04bc1fd4930724a931a11803755b7762b0c466",
+          "evidenceHash": "d2c3805dd0f4fa821336ea6b0be7f880063f980352fa82720a215307bcc38dbb"
+        }
+      ]
+    },
+    {
+      "source": "Target suffers from Weakness for 10…26…30 seconds",
+      "text": "目標陷入虛弱，持續 10…26…30 秒。",
+      "reason": "Enfeeble兩版本同文；來源只寫target，不擅加敵人限制，虛弱為病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:15397/effects/growth:0:var1/condition",
+          "englishHash": "6d902449f017d1d501f0f6f09912216bfae7c6c45f77b417952e060586de88e3",
+          "evidenceHash": "60bc079cb9f5a9da66205393a5b1b6bc55d5f09245f1ad7358e8eb0e5068730b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:136091/effects/growth:0:var1/condition",
+          "englishHash": "6d902449f017d1d501f0f6f09912216bfae7c6c45f77b417952e060586de88e3",
+          "evidenceHash": "d22be1d6634d682f9a5365a7708a1c72cd66aa34c052791259ce31f72812442f"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe takes 20…50…58 damage",
+      "text": "接觸的目標敵人受到 20…50…58 點傷害。",
+      "reason": "Wallow Bite保留接觸目標；正文未指明暗影傷害的Notes差異保持，不按連結暗加類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1784/variants/skill-version:gww:1784/effects/growth:0:var1/condition",
+          "englishHash": "6ca265d39e6945ced20cc173058c04383801da0203f37e4b7149e2d3d05f610e",
+          "evidenceHash": "8c366b5b975012734ecf9033ab627a9ff2c207db080c36f9f11ecdb01d3ca2ea"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe takes 20…50…58 shadow damage",
+      "text": "接觸的目標敵人受到 20…50…58 點暗影傷害。",
+      "reason": "Touch of Agony明列暗影傷害；不與Wallow Bite來源差異合併。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1777/variants/skill-version:gww:1777/effects/growth:0:var1/condition",
+          "englishHash": "f6d56e6566e4e304f2820276557ad75ef583a45210e5b7cde36bfe861e3a0996",
+          "evidenceHash": "fe0624d32a771d5f2bdacf207cc7699fd61539f752ff9c20aaf4efd3f9645a29"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe takes 40…88…100 damage",
+      "text": "接觸的目標敵人受到 40…88…100 點傷害。",
+      "reason": "Headbutt由接觸敵人受傷，使用者暈眩10秒是另一句的代價。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4261/variants/skill-version:gww:4261/effects/growth:0:var1/condition",
+          "englishHash": "7b92ac59a6059a9235734f7b4278262b7a1f51b059ef76bdd8d5252029aadfc8",
+          "evidenceHash": "72cbcaef8a2d8e35587c84dc1d828b99054c29d0e83713c647758f3a785e9d63"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe takes 44…80 damage",
+      "text": "接觸的目標敵人受到 44…80 點傷害。",
+      "reason": "A Touch of Guile初始接觸傷害不要求目標倒地；倒地只限制後句禁止攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58321/variants/skill-version:gww:58321/effects/growth:0:var1/condition",
+          "englishHash": "fad358a80da603cf42a3665f0e62cee2207280eddadcc2549d82fc53823c6298",
+          "evidenceHash": "c419243431212b0301a9d87b320e5b127c9294129e43376cba400e60151bd59d"
+        }
+      ]
+    },
+    {
+      "source": "The Flesh Golem leaves 1…3…4 exploitable corpse(s)",
+      "text": "鮮血高崙會留下 1…3…4 具可利用的屍體。",
+      "reason": "Flesh Golem數列表示可利用屍體數，不是高崙數或等級；沿用既有名稱，不另授予名稱批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3952/variants/skill-version:gww:3952/effects/growth:0:var2/condition",
+          "englishHash": "d0ec72b81e289b8a83ded53fdeec11c74fc06d8066164e9be86aecad17bcfc9b",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        }
+      ]
+    },
+    {
+      "source": "The damage you receive this way is reduced by 3…25…30",
+      "text": "你以此方式承受的傷害減少 3…25…30 點。",
+      "reason": "Life Bond減少的是轉移給使用者的傷害，不是盟友原始傷害；Notes無類型與非犧牲適用範圍保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1220/variants/skill-version:gww:1220/effects/growth:0:var1/condition",
+          "englishHash": "10dbe7adaf70c080a5041c436a44e9a1d96a244c1c28dca71eee3d99dc7e5504",
+          "evidenceHash": "04ab28f1e8cf8603c6f4b31258b0428dd6bd3d494e0976dfa7c70e6a02df24f9"
+        }
+      ]
+    },
+    {
+      "source": "The next time that ally dies within 120 seconds, so do you",
+      "text": "在 120 秒內，該盟友下次死亡時，你也會死亡。",
+      "reason": "沿用Death Pact PvP舊owner原字；120秒是連動死亡窗口，非120秒後必死。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5038/variants/skill-version:gww:5038/effects/fixed:1/condition",
+          "englishHash": "f3e23c4b4b525b4ba90bbae4ab3a60125124b2a620ad03e053226075b3c44f4a",
+          "evidenceHash": "7d6cca1a2505412ad13bbee6f4e49d73c6cbecb9e535350979a10f78744b78a1"
+        }
+      ]
+    },
+    {
+      "source": "The spirit nearest you loses 5…41…50 Health",
+      "text": "最靠近你的靈失去 5…41…50 點體力。",
+      "reason": "Spirit Transfer以使用者為最近距離中心；失去體力者是靈，Notes敵我皆可與以靈為目標的例外保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5104/variants/skill-version:gww:5104/effects/growth:0:var1/condition",
+          "englishHash": "2e7bda224eeb50758777221218950da7b5a8d33ab6f8021dcb5384716406b504",
+          "evidenceHash": "e42ee30efd969ec32b66b3be253b0e7cb996cadc043d91a11402bf55b0efa502"
+        }
+      ]
+    },
+    {
+      "source": "This Spirit dies after 30…198…240 seconds",
+      "text": "此靈會在 30…198…240 秒後死亡。",
+      "reason": "Brambles與Primal Echoes同文靈壽命，不是施法者死亡或靈等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6531/variants/skill-version:gww:6531/effects/growth:0:var3/condition",
+          "englishHash": "7f19c25fbb0652fb6e730ce1ffa32369face52a6318dcc966db0d97f2dfd8ef4",
+          "evidenceHash": "57e2da31e538976a180f5903b30936c8633ad75b77f9fc5b21f7481ebb3c0e63"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6503/variants/skill-version:gww:6503/effects/growth:0:var2/condition",
+          "englishHash": "7f19c25fbb0652fb6e730ce1ffa32369face52a6318dcc966db0d97f2dfd8ef4",
+          "evidenceHash": "f5dc00e8ad07dca23c7f8d217073d03fa403c0fb04c53efa47f073be23b71139"
+        }
+      ]
+    },
+    {
+      "source": "This arrow cannot be blocked, but it moves 50% slower",
+      "text": "此箭矢無法被格擋，但飛行速度降低 50%。",
+      "reason": "Arcing Shot的50%限制箭矢飛行速度，不是角色移速；不可格擋不等同必中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1232/variants/skill-version:gww:1232/effects/fixed:1/label",
+          "englishHash": "e655f7b7ef6c9c67b44462a88caa4af704e1dbe4f335cacfda420a4d2f58a9c5",
+          "evidenceHash": "d1d9b22a8d2371430e7b492b9200607f7467557ed9b6c22b4d8967e7def35288"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1232/variants/skill-version:gww:1232/effects/fixed:1/condition",
+          "englishHash": "e655f7b7ef6c9c67b44462a88caa4af704e1dbe4f335cacfda420a4d2f58a9c5",
+          "evidenceHash": "d1d9b22a8d2371430e7b492b9200607f7467557ed9b6c22b4d8967e7def35288"
+        }
+      ]
+    },
+    {
+      "source": "This attack deals +30…40 damage",
+      "text": "此攻擊造成額外 +30…40 點傷害。",
+      "reason": "Spear of Fury正號表示加傷；命中有病症敵人回怒氣是另一條件分支。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41157/variants/skill-version:gww:41157/effects/growth:0:var1/condition",
+          "englishHash": "d40e0e6ac520336fc794e56355eae78bb956c46c8c55024c0681c9f7d9981f7e",
+          "evidenceHash": "8da2b46c9c3bee012d52f440fd0dd4a11deab9583ec3cf3149fb70cf0fa15ccc"
+        }
+      ]
+    },
+    {
+      "source": "This attack deals only 1…13…16 damage",
+      "text": "此攻擊僅造成 1…13…16 點傷害。",
+      "reason": "Concussion Shot此數列是攻擊總傷害而非額外傷害；Notes暈眩引發中斷的異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1944/variants/skill-version:gww:1944/effects/growth:0:var2/condition",
+          "englishHash": "9dfab5eae0c57c74806990f101a32a48e15f9fe4b067cb8cd846cfc394fc0c13",
+          "evidenceHash": "c7a6b73ce2981f600479cc9b4116baf6dc7f5efb47c10b673485309a20b4fad8"
+        }
+      ]
+    },
+    {
+      "source": "This attack does 50% normal damage",
+      "text": "此攻擊造成平常傷害的 50%。",
+      "reason": "Lyssa Assault的50%限制正常傷害量；不是普通類型傷害或命中率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13460/variants/skill-version:gww:13460/effects/fixed:1/label",
+          "englishHash": "a339fa24db72777e7ec8f9b381003d28c5bf6d2fe1e55cf65e9a58728fe81c92",
+          "evidenceHash": "e0d7da50335b975c318ba63ec6a7f082ed958b9f4614eb6f36890deb7e1bfec5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13460/variants/skill-version:gww:13460/effects/fixed:1/condition",
+          "englishHash": "a339fa24db72777e7ec8f9b381003d28c5bf6d2fe1e55cf65e9a58728fe81c92",
+          "evidenceHash": "e0d7da50335b975c318ba63ec6a7f082ed958b9f4614eb6f36890deb7e1bfec5"
+        }
+      ]
+    },
+    {
+      "source": "This attack has 25% armor penetration",
+      "text": "此攻擊具有 25% 護甲穿透。",
+      "reason": "Spear of Lightning護甲穿透與直線多目標分開；Notes主目標攻擊與其他敵人獨立傷害差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15256/variants/skill-version:gww:15256/effects/fixed:1/label",
+          "englishHash": "e92141904fe51d995d2ca2d6af606c390e8bbea9f4c7151c90f2b655df909310",
+          "evidenceHash": "2584a1f955a6029ebb02617dde96d861ec8745b986e50954ce270c8a08b765dd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15256/variants/skill-version:gww:15256/effects/fixed:1/condition",
+          "englishHash": "e92141904fe51d995d2ca2d6af606c390e8bbea9f4c7151c90f2b655df909310",
+          "evidenceHash": "2584a1f955a6029ebb02617dde96d861ec8745b986e50954ce270c8a08b765dd"
+        }
+      ]
+    },
+    {
+      "source": "This attack strikes for +1…32…40 damage if it hits",
+      "text": "若此攻擊命中，便造成額外 +1…32…40 點傷害。",
+      "reason": "Galrath及Silverwing同文命中加傷；正號保留，不反轉為使用者受傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16227/variants/skill-version:gww:16227/effects/growth:0:var1/condition",
+          "englishHash": "6c77a8d7ed6bc0d5d76272d2aad678625aac7246f709f225208e0d3c88961cf6",
+          "evidenceHash": "13c4e331e5626f4c271a4c71802b80358a05abd9fddf0de97ef9ec5a5bcd7f17"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5275/variants/skill-version:gww:5275/effects/growth:0:var1/condition",
+          "englishHash": "6c77a8d7ed6bc0d5d76272d2aad678625aac7246f709f225208e0d3c88961cf6",
+          "evidenceHash": "c6aed71f71fc7fe75ae10c70a26f12cf8a478dae92922299a53a4664254380a9"
+        }
+      ]
+    },
+    {
+      "source": "This axe attack has 20% armor penetration",
+      "text": "此斧術攻擊具有 20% 護甲穿透。",
+      "reason": "Penetrating兩項斧術攻擊共用20%護甲穿透；不改傷害量或當成機率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7830/variants/skill-version:gww:7830/effects/fixed:1/label",
+          "englishHash": "e3a57556827ffc3e40d8e2751f562755853952acbc4a8e40303409bd51455384",
+          "evidenceHash": "67a825afde98c665e825d3c469c3b61cadb8a0c4a8835891c11d6bb58148fc89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7829/variants/skill-version:gww:7829/effects/fixed:1/label",
+          "englishHash": "e3a57556827ffc3e40d8e2751f562755853952acbc4a8e40303409bd51455384",
+          "evidenceHash": "34246bb1663f602b66b78e7c74d0d4fb0677e29bd0ac4fdfaf0ae7993328651b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7830/variants/skill-version:gww:7830/effects/fixed:1/condition",
+          "englishHash": "e3a57556827ffc3e40d8e2751f562755853952acbc4a8e40303409bd51455384",
+          "evidenceHash": "67a825afde98c665e825d3c469c3b61cadb8a0c4a8835891c11d6bb58148fc89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7829/variants/skill-version:gww:7829/effects/fixed:1/condition",
+          "englishHash": "e3a57556827ffc3e40d8e2751f562755853952acbc4a8e40303409bd51455384",
+          "evidenceHash": "34246bb1663f602b66b78e7c74d0d4fb0677e29bd0ac4fdfaf0ae7993328651b"
+        }
+      ]
+    },
+    {
+      "source": "This damage is doubled if your target was below 50% Health",
+      "text": "若目標原本的體力低於 50%，此傷害加倍",
+      "reason": "沿用Final Thrust舊owner原字；Notes只加倍技能額外傷害，不加倍基礎傷害與增益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2026/variants/skill-version:gww:2026/effects/fixed:2/label",
+          "englishHash": "dd0349b3177fe3dac0b8b0c237b8300f1024971dde46dacc4d6f7d5be5ee44c5",
+          "evidenceHash": "7fdcc85cb8d6dffa05d95b7d426f5b9591f9679f969aa408d687b12a3364b0b7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2026/variants/skill-version:gww:2026/effects/fixed:2/condition",
+          "englishHash": "dd0349b3177fe3dac0b8b0c237b8300f1024971dde46dacc4d6f7d5be5ee44c5",
+          "evidenceHash": "7fdcc85cb8d6dffa05d95b7d426f5b9591f9679f969aa408d687b12a3364b0b7"
+        }
+      ]
+    },
+    {
+      "source": "This enchantment ends after you apply Cripple 1…3…3 times",
+      "text": "此加持在你施加殘廢 1…3…3 次後結束。",
+      "reason": "Harrier Grasp施加病症次數不是持續秒數；PvE攻擊與PvP近戰限制保持各自前句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:14381/effects/growth:0:var3/condition",
+          "englishHash": "296c93473d933ee69199cff595bfa1166d5e74e161fb23165b8eeb3d02fb497a",
+          "evidenceHash": "45393f86279857454595b9e0785368c9dafd61899033913691adaed288d80e96"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:321799/effects/growth:0:var3/condition",
+          "englishHash": "296c93473d933ee69199cff595bfa1166d5e74e161fb23165b8eeb3d02fb497a",
+          "evidenceHash": "2a57478ba823c51dc56e706c1f18eccb2b23d3ff8abaebc23cb340844afa3629"
+        }
+      ]
+    },
+    {
+      "source": "This regeneration expires after 5…10…11 seconds",
+      "text": "此再生效果會在 5…10…11 秒後結束。",
+      "reason": "I Will Survive期限限制自身體力再生；每項病症+3格的前句保持，不把期限當再生量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1228/variants/skill-version:gww:1228/effects/growth:0:var1/condition",
+          "englishHash": "16f8aeeaafd6bb9e9fe629ea5cda4703d8041562a7dc9ca0a351ef6d92c6fad2",
+          "evidenceHash": "35bbec4ba5548318839a9f40adecdd12b32d767fca50ef4652d2fe4604c05da5"
+        }
+      ]
+    },
+    {
+      "source": "This shout ends after 10 incoming attacks",
+      "text": "此戰嚎在承受 10 次攻擊後結束。",
+      "reason": "Watch Yourself PvE以來源incoming attacks計次，不改成使用者攻擊或每10秒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:13477/effects/fixed:2/label",
+          "englishHash": "03c3bb132e9e8dbd595c9e592d12615c9bd0eb6ff28e1913811cfc45528e890f",
+          "evidenceHash": "76553c02f40f138032a5c3a695ab8e8e8b5fceb5b8c7d55622af655ec174c64d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:13477/effects/fixed:2/condition",
+          "englishHash": "03c3bb132e9e8dbd595c9e592d12615c9bd0eb6ff28e1913811cfc45528e890f",
+          "evidenceHash": "76553c02f40f138032a5c3a695ab8e8e8b5fceb5b8c7d55622af655ec174c64d"
+        }
+      ]
+    },
+    {
+      "source": "This shout ends after 1…3…3 incoming attacks",
+      "text": "此戰嚎在承受 1…3…3 次攻擊後結束。",
+      "reason": "Watch Yourself PvP來源寫承受攻擊；Notes實際按護甲計算傷害且逐盟友結束的差異明列，不靜默改來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:136097/effects/growth:0:var2/condition",
+          "englishHash": "c98bb06df3de649c34cd300f8c755a93747b159e0fd9f9b21984e236b3d1ef8a",
+          "evidenceHash": "47945de961f9ca659f7528c65b29d175a71d5acf8042cd50a1eabaf1e7bd4685"
+        }
+      ]
+    },
+    {
+      "source": "This skill has 25% armor penetration",
+      "text": "此技能具有 25% 護甲穿透",
+      "reason": "沿用Shock兩個舊owner原字；Lightning Touch同文補齊，兩者不是魔法，類型不混用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/effects/fixed:3/label",
+          "englishHash": "5a2fe4f20a90db7e3e51b1e6fa1a01990b2f9c9be75148fe367677d6c11bfb27",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1962/variants/skill-version:gww:1962/effects/fixed:3/condition",
+          "englishHash": "5a2fe4f20a90db7e3e51b1e6fa1a01990b2f9c9be75148fe367677d6c11bfb27",
+          "evidenceHash": "728b114742d0990599dc0c709ca789af0fc7c74007985073bb119b92775ea38e"
+        }
+      ]
+    },
+    {
+      "source": "This skill is disabled for 15 seconds after it is used",
+      "text": "此技能在使用後停用 15 秒。",
+      "reason": "Lightbringer Gaze的15秒是停用期間，非15秒內某時才停用；Notes回充效果能影響停用保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10654/variants/skill-version:gww:10654/effects/fixed:1/condition",
+          "englishHash": "d77f57ebfa25e05cb767e48f17051a8923747bb0704b299a6d8f27657f9f8472",
+          "evidenceHash": "abd9cabc89e318532534514c7c393c2e72c0c16d5c7b750d460aa0485ef0691f"
+        }
+      ]
+    },
+    {
+      "source": "This skill is disabled for 45 seconds",
+      "text": "此技能將被停用 45 秒",
+      "reason": "七種Avatar版本同文45秒停用；兩個已正確舊owner各自原字保持，不為統一措辭重寫。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2216/variants/skill-version:gww:2216/effects/fixed:4/condition",
+          "englishHash": "3f49a029a814b6ff04e52ac02793b78d8998ef990fd6d8f5ef6ee26bab695904",
+          "evidenceHash": "e2181ea143e162274f64ce86882c2f406f9335a2b053e31565845e266c9482c2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2024/variants/skill-version:gww:2024/effects/fixed:3/condition",
+          "englishHash": "3f49a029a814b6ff04e52ac02793b78d8998ef990fd6d8f5ef6ee26bab695904",
+          "evidenceHash": "a43597372b17593cfa16d278ba2096a2792c0e6584563c1b2030a2c8c6883b24"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2217/variants/skill-version:gww:2217/effects/fixed:3/condition",
+          "englishHash": "3f49a029a814b6ff04e52ac02793b78d8998ef990fd6d8f5ef6ee26bab695904",
+          "evidenceHash": "42c7c25e38f8f2d6c85c833f02899d40d1fdad4ef69b059c199e9cf14c5b1ef8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:2218/effects/fixed:4/condition",
+          "englishHash": "3f49a029a814b6ff04e52ac02793b78d8998ef990fd6d8f5ef6ee26bab695904",
+          "evidenceHash": "097d2ae6e93fa54826a8a4dbc692af0757ada32cc62577b038ad753b869da41b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:274757/effects/fixed:4/condition",
+          "englishHash": "3f49a029a814b6ff04e52ac02793b78d8998ef990fd6d8f5ef6ee26bab695904",
+          "evidenceHash": "bcf9010c42de577233ae415bb6477ab2c639d0d48790e5f571917178513665c6"
+        }
+      ]
+    },
+    {
+      "source": "This spell does not heal allies above 80% Health",
+      "text": "此魔法不會治療體力高於 80% 的盟友。",
+      "reason": "Mist Form PvP嚴格高於80%才排除，不擴大為等於80%；非靈與音量範圍屬前句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:293542/effects/fixed:7/label",
+          "englishHash": "8829eb0fd83905d2fefdbcca9499e460438bbd0e402cde90d4a1fa8bfde5afa5",
+          "evidenceHash": "602cd5b31c610f8cf6f5a0f9d98c2e30b430bf26b6f7b0c845fb80b73f8cb8dc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:293542/effects/fixed:7/condition",
+          "englishHash": "8829eb0fd83905d2fefdbcca9499e460438bbd0e402cde90d4a1fa8bfde5afa5",
+          "evidenceHash": "602cd5b31c610f8cf6f5a0f9d98c2e30b430bf26b6f7b0c845fb80b73f8cb8dc"
+        }
+      ]
+    },
+    {
+      "source": "This spell has 25% armor penetration",
+      "text": "此魔法具有 25% 護甲穿透",
+      "reason": "沿用16個舊owner原字；十四種閃電版本的護甲穿透同文補齊，Notes封包與施加時序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1793/variants/skill-version:gww:1793/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "0a54bf66d76563d4824d2b117fd6744ae0cf613eb0bee01765e9ef46dfcfbd98"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1795/variants/skill-version:gww:1795/effects/fixed:1/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "79a6dcae4d2d540ff7611c0b181e1486bc4adf94b50763b879c2a0c17cad5143"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1804/variants/skill-version:gww:1804/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "985d88ee46575c8a6abd8ced72229466368fd13f6dae8d06d2b9abb4a56ebd3f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1936/variants/skill-version:gww:1936/effects/fixed:1/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1937/variants/skill-version:gww:1937/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "3f67f16d146f99303d2f778f8237abeb78871148704496bc994a245dc68e3378"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1946/variants/skill-version:gww:1946/effects/fixed:1/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "3eafc8376a317e5f7849195b38100f2192f1d1600dc81743d1a0d6605aaffb22"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1958/variants/skill-version:gww:1958/effects/fixed:3/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "b58db244b619be95b2641b810dd8d22fa655885fdd56ae880bbf0c0133e49748"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:2390/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "29d161c9a9add5ef25586b4cffcd6215f0eea59e8efccc214b95b67077897412"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:293537/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "b2a460e977edd95a4789a8c4e395d2c7537784730c3f82fe45191fe2370042d8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2392/variants/skill-version:gww:2392/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "5d13a845a267e350d15978a5f6e457ca9754212ca10034a4a72c89fadafc1d80"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2392/variants/skill-version:gww:293543/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "430774a2b87c77eb99cf175b3766fa9ab09801ac126d1590d70513b1324b83c2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2403/variants/skill-version:gww:2403/effects/fixed:2/condition",
+          "englishHash": "204c389eb63eb8f2b827c6f2568c8bb39b09ddf867eefa18e7454790a0076727",
+          "evidenceHash": "b5db266dbb630cf344d068ea635e36defa2c2b9aa7e100e454a06ce0c53480bf"
+        }
+      ]
+    },
+    {
+      "source": "This spell is disabled for 20 seconds",
+      "text": "此魔法停用 20 秒。",
+      "reason": "Ward Against Harm PvE按固定正文保留20秒停用；Notes實際可被立即回充的異常不暗改為冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:4234/effects/fixed:4/condition",
+          "englishHash": "67b8d316156c6a0a184f894a63bd87e989e33a1c96b3ee17a3c40fbd78ecebe0",
+          "evidenceHash": "e013608bc37bcf632f8f0485c1fa514780e6966180f0ddcf1c9a7b3e87860535"
+        }
+      ]
+    },
+    {
+      "source": "This spell is disabled for 30 seconds",
+      "text": "此魔法停用 30 秒。",
+      "reason": "Ward Against Harm PvP來源30秒獨立於PvE；Notes實際可回充的異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:293522/effects/fixed:4/condition",
+          "englishHash": "a274ef7051e74fd7ee22a86ddccc05f8ea726a5f84685c4dc2bc4a185cbd57c3",
+          "evidenceHash": "2ace09638978b72101b9f442f98908b5f32be83ecf32e3532c7aaff96e4cd5b3"
+        }
+      ]
+    },
+    {
+      "source": "This spell recharges 50% faster if cast on a moving foe",
+      "text": "若對移動中的敵人施放，此魔法的回充速度提高 50%。",
+      "reason": "Siphon Speed的50%修飾回充速度及施放時移動前提，不是50%能量或自創回充算式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16320/variants/skill-version:gww:16320/effects/fixed:3/label",
+          "englishHash": "1615d7a3a4a576982c3aa7b2a5732ffdd3cc5e90ca72ac370617f8738270fa0a",
+          "evidenceHash": "c953490baad070f0622b90cc3733fcc9225e54306796fc0d2c59f29a0cfcca4c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16320/variants/skill-version:gww:16320/effects/fixed:3/condition",
+          "englishHash": "1615d7a3a4a576982c3aa7b2a5732ffdd3cc5e90ca72ac370617f8738270fa0a",
+          "evidenceHash": "c953490baad070f0622b90cc3733fcc9225e54306796fc0d2c59f29a0cfcca4c"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 10…22…25 seconds",
+      "text": "此靈會在 10…22…25 秒後死亡。",
+      "reason": "Dissonance兩版本同壽命，PvE/PvP靈等級差異不納入此秒數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6354/variants/skill-version:gww:6354/effects/growth:0:var3/condition",
+          "englishHash": "93bc108457c20afff677826d0373f2960b8f3bf73d8fc8d948dd38b56e59399d",
+          "evidenceHash": "6b50035ca08d08c5029e21757d2bb891f1938578796bc00befc7dbf6ea39aeb2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6354/variants/skill-version:gww:207730/effects/growth:0:var3/condition",
+          "englishHash": "93bc108457c20afff677826d0373f2960b8f3bf73d8fc8d948dd38b56e59399d",
+          "evidenceHash": "8e1ea9dd117352b4a2073f515aceb14250d655dec32bd117ed92badd7228d193"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 10…30…35 seconds",
+      "text": "此靈會在 10…30…35 秒後死亡。",
+      "reason": "Disenchantment的靈死亡期限不是每擊移除加持次數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6358/variants/skill-version:gww:6358/effects/growth:0:var3/condition",
+          "englishHash": "c1aea994cce8c3085db63b53ed75df2f8c37ee601598ea1116897aaf9e330acd",
+          "evidenceHash": "7c454f8744460f801fd9344e560142cb5a7a917e74bffb9975ae4e1ee2b7bbff"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 15…39…45 seconds",
+      "text": "此靈會在 15…39…45 秒後死亡。",
+      "reason": "八個縛靈版本共同壽命；將Anguish一個舊owner的精靈原位更正為靈，不增覆蓋，其他等級與效果差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6410/variants/skill-version:gww:207630/effects/growth:0:var3/condition",
+          "englishHash": "cab4676fa9f3fa2c340cd7a74ffb2f870d17ad2d8e83ef4a23824ba1b32a6214",
+          "evidenceHash": "1349764fc35c494d7b02ce3ac7de6119346b13467d1664be9b4d3a683465998c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6343/variants/skill-version:gww:6343/effects/growth:0:var3/condition",
+          "englishHash": "cab4676fa9f3fa2c340cd7a74ffb2f870d17ad2d8e83ef4a23824ba1b32a6214",
+          "evidenceHash": "3a92025857bb71a7db594ebe5c07cd806ca8037819668cfada2113b0cb150e71"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6343/variants/skill-version:gww:208126/effects/growth:0:var3/condition",
+          "englishHash": "cab4676fa9f3fa2c340cd7a74ffb2f870d17ad2d8e83ef4a23824ba1b32a6214",
+          "evidenceHash": "5a36dc2e472551ef9c50c009b511a451a90a54e9ce294b4708916f7fb1151ef8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5884/variants/skill-version:gww:5884/effects/growth:0:var3/condition",
+          "englishHash": "cab4676fa9f3fa2c340cd7a74ffb2f870d17ad2d8e83ef4a23824ba1b32a6214",
+          "evidenceHash": "9107f3919fa8d62817161d1261a77c692382187df5c86672fa507233bed5a79c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5884/variants/skill-version:gww:207696/effects/growth:0:var3/condition",
+          "englishHash": "cab4676fa9f3fa2c340cd7a74ffb2f870d17ad2d8e83ef4a23824ba1b32a6214",
+          "evidenceHash": "7841adb0347e3cf20139215f8acb6f9ea5dd73ceda781ca9d9e7fd3a6c5c7f60"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6331/variants/skill-version:gww:6331/effects/growth:0:var2/condition",
+          "englishHash": "cab4676fa9f3fa2c340cd7a74ffb2f870d17ad2d8e83ef4a23824ba1b32a6214",
+          "evidenceHash": "724fce8be928c13331051b38a713f63d294c88318d06c09141c351d732eb07ff"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6331/variants/skill-version:gww:207634/effects/growth:0:var2/condition",
+          "englishHash": "cab4676fa9f3fa2c340cd7a74ffb2f870d17ad2d8e83ef4a23824ba1b32a6214",
+          "evidenceHash": "f67b28fcb366f2718b608e74c7ff63aa5e6431b1ecc63b8f25c8aa66f67599fe"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 15…51…60 seconds",
+      "text": "此靈會在 15…51…60 秒後死亡。",
+      "reason": "Empowerment兩版本靈壽命同文；手持物品的最大體力與最大能量受益屬前句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5097/variants/skill-version:gww:5097/effects/growth:0:var3/condition",
+          "englishHash": "ce4da6524d23a73bb46ca3b7a55ace3db2f2746584b2f8d317f2eda344fea0b4",
+          "evidenceHash": "69261da992e4debb27775b6cc9474441d4766dca594c8fbe799e4a5209ae8d32"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5097/variants/skill-version:gww:207715/effects/growth:0:var3/condition",
+          "englishHash": "ce4da6524d23a73bb46ca3b7a55ace3db2f2746584b2f8d317f2eda344fea0b4",
+          "evidenceHash": "8c35233d116780c82c68ac8040762fedb4ef23d2067bbc089cb92e9671e8db66"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 15…75…90 seconds",
+      "text": "此靈會在 15…75…90 秒後死亡。",
+      "reason": "Fertile Season與Quickening Zephyr同文靈壽命；最大體力、護甲與回充機制不帶入此句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2830/variants/skill-version:gww:2830/effects/growth:0:var3/condition",
+          "englishHash": "e279a53eb73cc217b694fbfe03fa76587682b969e8189901fbb95e740f5191b3",
+          "evidenceHash": "9a023aa55886f5a06932ae20b1aa4894cb86a6c43954d2a8c055d2a29dbfbaa3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6588/variants/skill-version:gww:6588/effects/growth:0:var2/condition",
+          "englishHash": "e279a53eb73cc217b694fbfe03fa76587682b969e8189901fbb95e740f5191b3",
+          "evidenceHash": "435b15033e4760f4d5337b57473767b186dd7d2c76e69714343dc140c29e7c47"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 15…99…120 seconds",
+      "text": "此靈會在 15…99…120 秒後死亡。",
+      "reason": "Tranquility兩版本只有靈壽命共文；加持提前結束的歷史暫緩保持，未授予批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:6594/effects/growth:0:var3/condition",
+          "englishHash": "e6409a4d77655162f5c7b87e418904c7fa0d4e07112b55631dc78ca1e0dd56cd",
+          "evidenceHash": "b5a50dec5b8a6beae37c1b3f07d09c86266c9b95ca294093a27eb3bccccc7533"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:321744/effects/growth:0:var3/condition",
+          "englishHash": "e6409a4d77655162f5c7b87e418904c7fa0d4e07112b55631dc78ca1e0dd56cd",
+          "evidenceHash": "254c13114b66eba41cc15ac1a25ebc73413614244398135d901d1187de298b8b"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 1…48…60 seconds",
+      "text": "此靈會在 1…48…60 秒後死亡。",
+      "reason": "Energizing Wind靈壽命為秒數；能量下限與回充減緩屬前句，不改算式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2567/variants/skill-version:gww:2567/effects/growth:0:var2/condition",
+          "englishHash": "f14c0e83d1e38c4ef61c5f64419c77dd82e09bc8ee428fb40a72e74f4b2438b7",
+          "evidenceHash": "41a43b9bb7477858fa91fab3c7256197d4acfde6d927323148a879847e9e5c50"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 20 seconds",
+      "text": "此靈會在 20 秒後死亡。",
+      "reason": "Life兩版本固定20秒壽命；死亡治療與按存活秒數計量是獨立效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5888/variants/skill-version:gww:5888/effects/fixed:2/condition",
+          "englishHash": "ec3e06d95929f3ad89c317d6b1bb5a4c24ed9c72a35811c4ec7a55ac7bb8f33b",
+          "evidenceHash": "084fe2f74851c99db28f4db17177688a6e124f0b0c6b8817beb48b7cf3f8eee3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5888/variants/skill-version:gww:208132/effects/fixed:2/condition",
+          "englishHash": "ec3e06d95929f3ad89c317d6b1bb5a4c24ed9c72a35811c4ec7a55ac7bb8f33b",
+          "evidenceHash": "f580625cffba04d943c6830ad45351fdaf61103cf62513a065bffe5d5668a8eb"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 30 seconds",
+      "text": "此靈會在 30 秒後死亡。",
+      "reason": "Restoration及Shadowsong四版本固定壽命；復活或目盲分支保持各自來源，單複數異常不改快照。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6337/variants/skill-version:gww:6337/effects/fixed:2/condition",
+          "englishHash": "ad18c3df3a37dbe4e4fdaa1ca105826f87496e2dc222e1c379cb0f8d8570cd10",
+          "evidenceHash": "6c9d05d2ccc65d24bb32b61448441374f50635f8042ca61134ff587ed7aa2324"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6337/variants/skill-version:gww:207631/effects/fixed:2/condition",
+          "englishHash": "ad18c3df3a37dbe4e4fdaa1ca105826f87496e2dc222e1c379cb0f8d8570cd10",
+          "evidenceHash": "65e63c4cdc0054ea932ef7780ab74c4572e3af8b0c4d86eab74cf99f30c1ea20"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6333/variants/skill-version:gww:6333/effects/fixed:3/condition",
+          "englishHash": "ad18c3df3a37dbe4e4fdaa1ca105826f87496e2dc222e1c379cb0f8d8570cd10",
+          "evidenceHash": "01d60c75948d1f82a110657cf2cb38a998eefd24d53593700b95ec16881aed65"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6333/variants/skill-version:gww:207635/effects/fixed:3/condition",
+          "englishHash": "ad18c3df3a37dbe4e4fdaa1ca105826f87496e2dc222e1c379cb0f8d8570cd10",
+          "evidenceHash": "72f900ea9557dd07320ab9257d516e8b1becf7654da94e1703f7e1dca5d426b7"
+        }
+      ]
+    },
+    {
+      "source": "This spirit dies after 30…102…120 seconds",
+      "text": "此靈會在 30…102…120 秒後死亡。",
+      "reason": "Infuriating Heat兩版本共用壽命；怒氣倍率的來源與Notes差異及歷史暫緩保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:148278/variants/skill-version:gww:148278/effects/growth:0:var2/condition",
+          "englishHash": "012dc114b1675c2ee2e29aef01a061ee90e698e7944fccd721bd7934f550f11f",
+          "evidenceHash": "fb5872c9c9dc34ce78c50fbf13b08574b26f5b7b280b0c0280b39658c22cf6b4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:148278/variants/skill-version:gww:321772/effects/growth:0:var2/condition",
+          "englishHash": "012dc114b1675c2ee2e29aef01a061ee90e698e7944fccd721bd7934f550f11f",
+          "evidenceHash": "19e34a7e331bd974ea520b0abce44309f95b786a7c02dc0bebe6e274798d053c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Off-Hand Attack. If you are under the effects of an enchantment and this attack hits, target foe is Dazed 1…10…12 seconds.",
+      "text": "精英副手攻擊。若你受到加持影響且此攻擊命中，目標敵人陷入暈眩，持續 1…10…12 秒。",
+      "reason": "Golden Skull Strike的enchanted指受到加持；自身加持與命中限定暈眩，Notes未受加持不使攻擊失敗，正文、簡述與模板同文閉包對齊。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:95/description",
+          "englishHash": "c7211c4cb5938260a99c051f14152adb96ef3199b5951831132a04384a417de8",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:95/skill/description",
+          "englishHash": "c7211c4cb5938260a99c051f14152adb96ef3199b5951831132a04384a417de8",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4433/variants/skill-version:gww:4433/description",
+          "englishHash": "c7211c4cb5938260a99c051f14152adb96ef3199b5951831132a04384a417de8",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        }
+      ]
+    },
+    {
+      "source": "Elite Off-Hand Attack. If you are under the effects of an enchantment and this attack hits, target foe is Dazed [[MO:growth:0:var1]] seconds.",
+      "text": "精英副手攻擊。若你受到加持影響且此攻擊命中，目標敵人陷入暈眩，持續 [[MO:growth:0:var1]] 秒。",
+      "reason": "Golden Skull Strike的enchanted指受到加持；自身加持與命中限定暈眩，Notes未受加持不使攻擊失敗，正文、簡述與模板同文閉包對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4433/variants/skill-version:gww:4433/descriptionTemplate",
+          "englishHash": "9b697627c95e4b073a112f86e5718ca4f37f6167c07067c70a9f7f6bc18d988b",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        }
+      ]
+    },
+    {
+      "source": "Elite Off-Hand Attack. Inflicts Dazed condition (1…10…12 seconds). No effect unless you are enchanted.",
+      "text": "精英副手攻擊。施加暈眩病症（1…10…12 秒）。只有你受到加持影響時才會施加此病症。",
+      "reason": "Golden Skull Strike的enchanted指受到加持；自身加持與命中限定暈眩，Notes未受加持不使攻擊失敗，正文、簡述與模板同文閉包對齊。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:95/skill/conciseDescription",
+          "englishHash": "bf17ecd5f0a8bd848717c3ebd8813c6f2a9b98b9b1fac734f1d462b7470eddab",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4433/variants/skill-version:gww:4433/conciseDescription",
+          "englishHash": "bf17ecd5f0a8bd848717c3ebd8813c6f2a9b98b9b1fac734f1d462b7470eddab",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        }
+      ]
+    }
+  ]
+}

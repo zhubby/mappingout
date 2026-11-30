@@ -1,0 +1,540 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Using skills like Apply Poison and Sharpen Daggers will still result in a critical hit, because the condition is applied before the attack.",
+      "text": "* 使用塗毒或銳利匕首等技能時，也會造成暴擊，因為病症先於攻擊施加。",
+      "reason": "Malicious Strike 14601/r2733258。保留病症與攻擊順序及兩種搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14601/variants/skill-version:gww:14601/notes/0",
+          "englishHash": "60ccde6b36771bfb37cd00add52fda2c318767c2a2405c2e7c9826b92f3e0219",
+          "evidenceHash": "d04a65252ee3b074f074d5ba2c55ace007c730a6077100de98166d398f26f946"
+        }
+      ]
+    },
+    {
+      "source": "* Good synergy with Trampling Ox.\nAlthough the skill name implies that the target has to be touched to be affected, this is not the case. It is a normal skill, which can be activated at casting range.",
+      "text": "* 可搭配 Trampling Ox。\n雖然技能名含 Touch，但施展時可用一般施法距離，無需接觸目標。",
+      "reason": "Mantis Touch 16313/r2738342。保留搭配、原命名及實際距離。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16313/variants/skill-version:gww:16313/notes/0",
+          "englishHash": "de223b0b431a829f9080064cf55b504474eba4588dcb14969d3732675e55ee6c",
+          "evidenceHash": "56ecfee4fff51b2f34629d66ede579fb5503b3b8e194f4ce08f2f048ed67625a"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although the skill name implies that the target has to be touched to be affected, this is not the case. It is a normal skill, which can be activated at casting range.",
+      "text": "異常：雖然技能名含 Touch，但施展時可用一般施法距離，無需接觸目標。",
+      "reason": "Mantis Touch 16313/r2738342。名稱與技能的作用距離分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16313/variants/skill-version:gww:16313/notes/1",
+          "englishHash": "3eb1adec6247dfcb3b8ff616951545e08f0537f5c8651b43cac4ffc6d70015af",
+          "evidenceHash": "56ecfee4fff51b2f34629d66ede579fb5503b3b8e194f4ce08f2f048ed67625a"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: If the copied stance has an initial effect, the initial effect will not affect you. I.e. Bestial Fury/Tiger's Fury, Deadly Paradox, and Shadow Walk will not disable your skills; Shadow Walk will also not cause you to shadow step to a foe.",
+      "text": "異常：複製到有初始效果的態勢時，初始效果不會作用於你。複製獸性之怒、虎之怒、暗殺者之舞或暗影微步，不會停用你的技能。複製暗影微步也不會使你以暗影步移到敵人身旁。",
+      "reason": "Mirrored Stance 14762/r2684000。保留四個態勢和暗影微步的第二個初始效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14762/variants/skill-version:gww:14762/notes/1",
+          "englishHash": "1b506c6fb0e4edd6f53d213e69247c9a1d78e9fd84a58f6c9678726cf6d23916",
+          "evidenceHash": "2880522561e6939bf057b8fddc2e6ed73ba7907da5b710c6190072aebdde6797"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is used by Ebon Vanguard Assassins summoned via Ebon Vanguard Assassin Support.",
+      "text": "* 透過 Ebon Vanguard Assassin Support 召喚的黑檀先鋒隊刺客會使用此技能。",
+      "reason": "Nine Tail Strike 14525/r2733177。保留召喚來源與技能施展者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14525/variants/skill-version:gww:14525/notes/0",
+          "englishHash": "229dbab72fb1662fd1aa607beb413f137e5440a7ffa6462da304eb5563700781",
+          "evidenceHash": "24e26db304c49459d1ed8823f784163f07454031c1444694408a44ba9b801058"
+        }
+      ]
+    },
+    {
+      "source": "* Commonly used with Trampling Ox as bar compression to skip the lead attack and apply the required condition to knock down the target.",
+      "text": "* 常與 Trampling Ox 搭配。可跳過引導攻擊，節省技能欄空間，並施加擊倒目標所需的病症。",
+      "reason": "Palm Strike 3625/r2629776。保留連段跳過、欄位節省與病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3625/variants/skill-version:gww:3625/notes/0",
+          "englishHash": "b873831ca7fdc5f2a4960a498fdc48078c8343a981ae0e4ecbd3594515f1f827",
+          "evidenceHash": "595a697fa63bb54740628d3a941802b242880cb4498f3cdd4c71d34cf0091c03"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The full description does not state that this skill cannot self-target.",
+      "text": "異常：完整說明未交代此技能不能指定自己為目標。",
+      "reason": "Recall 14847/r2738702。保留目標限制及描述省略。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14847/variants/skill-version:gww:14847/notes/1",
+          "englishHash": "d6c1690fc8dfe26b8212b88ea325c401b32ab4c7f1b18c69e1fcf21d3f4a35e7",
+          "evidenceHash": "975b6335f7bc292d371f35da253fb333c0cccd455a231d051b0106a163c5df92"
+        }
+      ]
+    },
+    {
+      "source": "* When used with Way of the Empty Palm and Golden Phoenix Strike, this skill can be used repeatedly and without using any energy (except to cast Way of the Empty Palm).\n* Using this skill without a requisite off-hand attack will cause it to fail, and thus still recharge instantly.",
+      "text": "* 搭配無道與火鳳凰狙殺時，此技能可反覆使用而不耗能量。只有施放無道需要能量。\n* 若未先施展所需的副手攻擊，此技能會失敗，仍會立即完成冷卻。",
+      "reason": "Repeating Strike 14539/r2733175。保留零消耗例外及副手順序和冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14539/variants/skill-version:gww:14539/notes/0",
+          "englishHash": "3fd7dc4e94614d7910e3422e2a9200888d20286053d7ff6a15f85f973b4db25b",
+          "evidenceHash": "703edecde82626b2f02c666aadbe76cf193999d74ff6ea8927b639bf7c1366a0"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes tend to use this for the crippling and not the shadow step.\nThis spell does not have an aftercast delay.",
+      "text": "* 英雄通常為了使敵人殘廢而使用此技能。\n此魔法沒有施放後延遲。",
+      "reason": "Return 6706/r2684004。保留英雄重病症輕位移的傾向與延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6706/variants/skill-version:gww:6706/notes/0",
+          "englishHash": "05b2d8ca22bef2aa7c4a584873680e627c2aae815161448b233774bb67515f8e",
+          "evidenceHash": "0cc53b7282d52ace2f5903664e0d35ce03095cd791de8e68f04ff6535671c479"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This spell does not have an aftercast delay.",
+      "text": "異常：此魔法沒有施放後延遲。",
+      "reason": "Return 6706/r2684004。保留施放後延遲例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6706/variants/skill-version:gww:6706/notes/1",
+          "englishHash": "6400a67b167b657fd888207c73a1172a2aa0dd0061bf219b85245157382b3a39",
+          "evidenceHash": "0cc53b7282d52ace2f5903664e0d35ce03095cd791de8e68f04ff6535671c479"
+        }
+      ]
+    },
+    {
+      "source": "* As this is the only skill measured in feet, it can be hard to judge the wire’s range. 75' or 900\" is just slightly shorter than earshot range, shortbow and spear range, or the size of your aggro bubble.",
+      "text": "* 只有此技能用英尺表示距離，因此難以估計。75 英尺，也就是 900 英吋，略短於音量所及範圍、短弓和矛的射程，也略小於引敵範圍。",
+      "reason": "Scorpion Wire 16316/r2733885。保留兩種長度單位和所有距離對照。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16316/variants/skill-version:gww:16316/notes/0",
+          "englishHash": "3e24e2fbdacf4006e9ca0a7f85d073870436f85fed7cc79bada06140ad816ce1",
+          "evidenceHash": "35ded50a547de712f658a2cc4e0fbec4b92e495a306db8df8a5d182913ec29f7"
+        }
+      ]
+    },
+    {
+      "source": "* You cannot maintain multiple copies of Shadow Meld. \n* You shadow step when you return to your initial location.\nThis spell does not have an aftercast delay.",
+      "text": "* 同一時間只能維持一個暗影結合。\n* 返回初始位置時會以暗影步移動。\n此魔法沒有施放後延遲。",
+      "reason": "Shadow Meld 4442/r2738345。保留維持限制、回程位移及延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4442/variants/skill-version:gww:4442/notes/0",
+          "englishHash": "642731b34ec680b2f0950c2b8cc5b19e1818845ac1716155e9bddd2818062e38",
+          "evidenceHash": "7c955462417b297521107efd4221efab2b3bae82d45140126fa0b80d6ba6854e"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This spell does not have an aftercast delay.",
+      "text": "異常：此魔法沒有施放後延遲。",
+      "reason": "Shadow Meld 4442/r2738345。保持異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4442/variants/skill-version:gww:4442/notes/1",
+          "englishHash": "6400a67b167b657fd888207c73a1172a2aa0dd0061bf219b85245157382b3a39",
+          "evidenceHash": "7c955462417b297521107efd4221efab2b3bae82d45140126fa0b80d6ba6854e"
+        }
+      ]
+    },
+    {
+      "source": "* Use a cancel stance to control when this ends.\n* Re-using this skill before it ends resets the original location.",
+      "text": "* 可用另一個態勢取消此態勢，以掌控結束時機。\n* 在此技能結束前再次使用，會重新設定初始位置。",
+      "reason": "Shadow of Haste 16277/r2733052。保持取消與提前重施的不同效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16277/variants/skill-version:gww:16277/notes/0",
+          "englishHash": "a13aa3c38cfd50390653ad72b69a3e34c9a2c5b771406d11f9373cc6bdc4cf76",
+          "evidenceHash": "4532354c8c37f356f7d33974968ec1e21175ee427ca183c4e7ef650f23e8485d"
+        }
+      ]
+    },
+    {
+      "source": "Contrary to the full description, this skill causes healing and not health gain.",
+      "text": "完整說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Shadow Refuge 13045/r2733156。區分兩種體力事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13045/variants/skill-version:gww:13045/notes/0",
+          "englishHash": "f344934aa4337a54dbf1384ee95cd3d028e0002b405f4986cfd3f5b9e124aff6",
+          "evidenceHash": "763546555da0d761f9dadec4ed104b239c4dd5d1adabc3440631d3f5a18fd451"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the full description, this skill causes healing and not health gain.",
+      "text": "錯誤：完整說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Shadow Refuge 13045/r2733156。保持異常標記及治療事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13045/variants/skill-version:gww:13045/notes/1",
+          "englishHash": "6a846fdeac6484a27ba83fa29f6ce9e3c0b6a994e82e3937d74301432839748d",
+          "evidenceHash": "763546555da0d761f9dadec4ed104b239c4dd5d1adabc3440631d3f5a18fd451"
+        }
+      ]
+    },
+    {
+      "source": "* Shadow Theft can buff itself. This can be done at rank 16 by casting it just as it recharges, raising the duration to 25s and attribute increase to 6.\n* The attribute reduction effect persists if the caster dies.\n* With at least rank 14 Critical Strikes, Shadow Theft will push the Critical Strikes attribute over rank 18 which is the threshold to gain 4 energy per critical hit.\n* This skill only increases the primary profession's primary attribute and primary and secondary profession's secondary attributes, it doesn't increase attributes obtained through blessings or Seven Weapons Stance.",
+      "text": "* Shadow Theft 可以強化自身。以 16 級施放後，在冷卻完成時立即再用，便可將持續時間提高到 25 秒，屬性加成升到 6。\n* 施術者死亡後，降低屬性的效果仍會持續。\n* 致命攻擊至少 14 級時，Shadow Theft 會將該屬性推升至 18 級以上。這是每次暴擊可獲得 4 點能量的門檻。\n* 此技能只提高主職業的主要屬性，以及主、副職業的次要屬性。祝福和 Seven Weapons Stance 所提供的屬性不會提高。",
+      "reason": "Shadow Theft 313303/r2723543。保留各門檻、冷卻時點、死亡影響與屬性範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313303/variants/skill-version:gww:313303/notes/0",
+          "englishHash": "f0f3d8c9be29759cd8be25981ecacebe2bbcf8b2c3c9bef31c9f1914690e942d",
+          "evidenceHash": "847daea865a5dfb69c101be1f520aec985237119836fd2900f23c37fb203de63"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only player skill that increases the movement speed of a foe.",
+      "text": "* 這是唯一會提高敵人移速的玩家技能。",
+      "reason": "Shameful Fear 16317/r2733051。唯一性限定於玩家技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16317/variants/skill-version:gww:16317/notes/0",
+          "englishHash": "793e063ef33ac71e7a3baebef076d5fbfc27ac57884f1a2330c7a0c6d97f3eb1",
+          "evidenceHash": "3a5cec6e50ed5b13f238f01e36c9cf23dc41c21f49d879960722e27fc9e9628e"
+        }
+      ]
+    },
+    {
+      "source": "bug: If a ranged weapon is swapped for daggers after the attack was made and before the projectile hit, Sharpen Daggers will count this projectile hit as a dagger attack.",
+      "text": "錯誤：用遠程武器發動攻擊後，若在投射物命中前換成匕首，銳利匕首會把該次命中算作匕首攻擊。",
+      "reason": "Sharpen Daggers 14602/r2739311。保留換武器時點與命中歸類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14602/variants/skill-version:gww:14602/notes/1",
+          "englishHash": "83fa1beaaccc0d97d197eb8d12d7811a9fc8249926eb1d5704be6c0cf7688500",
+          "evidenceHash": "5b5247a3f3e0286985126d65866665ebb02c035250b6253865197ea1da6820e5"
+        }
+      ]
+    },
+    {
+      "source": "* Each of the two attacks removes an enchantment after dealing damage.\nThis skill replaces your dagger's attack damage with the stated damage, which is non-armor-ignoring damage (unlike other attack skills such as Distracting Shot and Needling Shot). This damage is affected by Dagger Mastery, critical hits, armor penetration, inscription and inscription-equivalent weapon damage bonuses and the target's armor rating, but does not benefit from the customization damage bonus.",
+      "text": "* 兩次攻擊各自在造成傷害後移除一項加持。\n此技能以所列傷害取代匕首攻擊傷害。和震暈之箭或刺針射擊等其他攻擊技能不同，這項傷害會受護甲減免。其傷害受匕首精通、暴擊、護甲穿透、銘文與類似銘文的武器傷害加成，以及目標護甲影響。武器客製化的傷害加成不適用。",
+      "reason": "Shattering Assault 4435/r2720676。保留各次移除時序、替換機制、修正清單和客製化例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4435/variants/skill-version:gww:4435/notes/0",
+          "englishHash": "ad43c4e255061c1e832b130b5814188c29e51fa91532e12f08762c3ea50a4ab5",
+          "evidenceHash": "1f779c0128219b7dede71d5dd33f151a2c856872280f4fb203156d4cfca2c793"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill replaces your dagger's attack damage with the stated damage, which is non-armor-ignoring damage (unlike other attack skills such as Distracting Shot and Needling Shot). This damage is affected by Dagger Mastery, critical hits, armor penetration, inscription and inscription-equivalent weapon damage bonuses and the target's armor rating, but does not benefit from the customization damage bonus.",
+      "text": "錯誤：此技能以所列傷害取代匕首攻擊傷害。和震暈之箭或刺針射擊等其他攻擊技能不同，這項傷害會受護甲減免。其傷害受匕首精通、暴擊、護甲穿透、銘文與類似銘文的武器傷害加成，以及目標護甲影響。武器客製化的傷害加成不適用。",
+      "reason": "Shattering Assault 4435/r2720676。保留相同傷害規則及異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4435/variants/skill-version:gww:4435/notes/1",
+          "englishHash": "c639c422a8196a579ab517a6d8c2ee9b3d21c3a7655291e344c1cca974a26e4f",
+          "evidenceHash": "1f779c0128219b7dede71d5dd33f151a2c856872280f4fb203156d4cfca2c793"
+        }
+      ]
+    },
+    {
+      "source": "*If the target has zero conditions, the skill will deal an instance of 0 damage.",
+      "text": "* 若目標沒有任何病症，此技能會產生一次 0 點傷害事件。",
+      "reason": "Signet of Deadly Corruption 51834/r2702495。保留零值仍發生傷害事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51834/variants/skill-version:gww:51834/notes/0",
+          "englishHash": "5366b4eff6f4d402e1dd1aa2cf7f0c77f1721c13e0c7030f5f93d76519e18a10",
+          "evidenceHash": "a432e037bca16934e3ab01b5c783c331e645f7dd3ba4caf7368f359301cb9b2b"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes will use this skill on any hexed foe regardless if they are enchanted or not.",
+      "text": "* 英雄會對任何受到降咒的敵人使用此技能，不論敵人是否受到加持。",
+      "reason": "Signet of Twilight 16273/r2739138。區分降咒前提及不檢查加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16273/variants/skill-version:gww:16273/notes/0",
+          "englishHash": "56557f7f40118862bb6296754093d212c752ed92e81a7159948fe37e78ca17d8",
+          "evidenceHash": "83cb9fd1e5e236f00dbaf0f4ec84a87a3e685660a09e75d0bb9a0467e2dd8493"
+        }
+      ]
+    },
+    {
+      "source": "* This hex will end on the target if the caster dies.",
+      "text": "* 若施法者死亡，此降咒會從目標身上消失。",
+      "reason": "Siphon Speed 16320/r2733056。死亡者與受降咒者不同。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16320/variants/skill-version:gww:16320/notes/0",
+          "englishHash": "a9cbd2718c10d6248b4add12f1f06a2e7a7eec22d850e12bb74509a2fa48c011",
+          "evidenceHash": "c953490baad070f0622b90cc3733fcc9225e54306796fc0d2c59f29a0cfcca4c"
+        }
+      ]
+    },
+    {
+      "source": "* This hex will end on the target if the caster dies.",
+      "text": "* 若施法者死亡，此降咒會從目標身上消失。",
+      "reason": "Siphon Strength 4417/r2720686。同一終止規則依固定技能頁分別綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4417/variants/skill-version:gww:4417/notes/0",
+          "englishHash": "a9cbd2718c10d6248b4add12f1f06a2e7a7eec22d850e12bb74509a2fa48c011",
+          "evidenceHash": "b6dfe5c6372fccead3ad04056cd11b4212208d3a650954a8c48c91a0c63e524c"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is triggered by any incoming damage (not conditions or life steal), ending the stance, causing AoE blind, and halving the first packet of damage received.",
+      "text": "* 任何所受傷害都會觸發此技能。病症和體力偷取不會。觸發時態勢結束，範圍內敵人失明，且首次受到的傷害減半。",
+      "reason": "Smoke Powder Defense 51833/r2664497。保留觸發、排除、態勢結束、範圍與首筆傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51833/variants/skill-version:gww:51833/notes/0",
+          "englishHash": "8eea6af2813a214001115e994c9e328eb251ac0899501bed3abad78f5f430a72",
+          "evidenceHash": "fe1eb2cb4514e247160049ac34d43493c2cc3a521415bd7b81a22173d647724c"
+        }
+      ]
+    },
+    {
+      "source": "This spell does not have an aftercast delay.",
+      "text": "此魔法沒有施放後延遲。",
+      "reason": "Spirit Walk 16274/r2736910。保留施放後延遲例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16274/variants/skill-version:gww:16274/notes/0",
+          "englishHash": "e5febc13c7dd96ade688ce1bcdd65a7ab76d055b55e8bd9bb7de2bc207e3e348",
+          "evidenceHash": "23d26020e57a28d8f8590ac9979cb223967b91574d8ab7fb33aa57ef026768ca"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This spell does not have an aftercast delay.",
+      "text": "異常：此魔法沒有施放後延遲。",
+      "reason": "Spirit Walk 16274/r2736910。保持異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16274/variants/skill-version:gww:16274/notes/1",
+          "englishHash": "6400a67b167b657fd888207c73a1172a2aa0dd0061bf219b85245157382b3a39",
+          "evidenceHash": "23d26020e57a28d8f8590ac9979cb223967b91574d8ab7fb33aa57ef026768ca"
+        }
+      ]
+    },
+    {
+      "source": "* This skill can be used to move spirits out of the way when confronting Duncan the Black in Slavers' Exile.\n* It can also be used to move clones and phantom copies of Reiko during The Final Confrontation.\nThis spell does not have an aftercast delay.",
+      "text": "* 在奴隸商人放逐地面對黑色 唐肯時，可用此技能把靈移到別處。\n* 在 The Final Confrontation 期間，也可用於移動 Reiko 的分身與幻影。\n此魔法沒有施放後延遲。",
+      "reason": "Swap 16275/r2736909。保留兩個場景、靈和分身種類及延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16275/variants/skill-version:gww:16275/notes/0",
+          "englishHash": "89df649d47072ca8de252e2faf94308dd68f14d22b4f5752359b0334a63deebf",
+          "evidenceHash": "3a5ede367fda622cfa93b0068825d06d3f4bf275dc222588e428aef90ff3112b"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This spell does not have an aftercast delay.",
+      "text": "異常：此魔法沒有施放後延遲。",
+      "reason": "Swap 16275/r2736909。保持異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16275/variants/skill-version:gww:16275/notes/1",
+          "englishHash": "6400a67b167b657fd888207c73a1172a2aa0dd0061bf219b85245157382b3a39",
+          "evidenceHash": "3a5ede367fda622cfa93b0068825d06d3f4bf275dc222588e428aef90ff3112b"
+        }
+      ]
+    },
+    {
+      "source": "* Blind covers dazed.\n* It is easier to capture this skill from the Assassin's Construct in Silent Surf than in Sunjiang District.",
+      "text": "* 失明覆蓋暈眩。\n* 向寂靜之浪的 Assassin's Construct 捕捉此技能，比在孫江行政區更容易。",
+      "reason": "Temple Strike 4406/r2692444。保留病症覆蓋與取得地點比較。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4406/variants/skill-version:gww:4406/notes/0",
+          "englishHash": "09df44d1f42a1f71417fb835feff5942df082d842a8aa5de5772893dd05f3e09",
+          "evidenceHash": "e9bed779e8e6520392921ca7ed44af30ffd24788a4c2e7e5a1504fb024ac1f41"
+        }
+      ]
+    },
+    {
+      "source": "* If cripple is applied with this skill (e.g. through Grenth's Grasp), the knock down will also trigger.\n* Good synergy with Mantis Touch and Palm Strike.",
+      "text": "* 若攻擊同時施加殘廢，例如受到古蘭斯之爪影響，也會觸發擊倒。\n* 可搭配 Mantis Touch 與 Palm Strike。",
+      "reason": "Trampling Ox 51832/r2733283。保留同一次攻擊施加及連段。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51832/variants/skill-version:gww:51832/notes/0",
+          "englishHash": "2fbf8bc6f96a3a793864e1afc07c4b0c80f441f540e2d1204f49bbc4e51104fc",
+          "evidenceHash": "337c5001696231e7bb3771c068be98ccc05adf043b5a4bad2bb6166bcbde4395"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only Assassin skill that steals health.\n* Can be used with Nightmare Weapon to cause a large life stealing spike on your target.",
+      "text": "* 這是唯一能偷取體力的刺客技能。\n* 可搭配夢魘武裝，對目標在短時間內大量偷取體力。",
+      "reason": "Vampiric Assault 51822/r2646578。保留職業唯一性與組合。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51822/variants/skill-version:gww:51822/notes/0",
+          "englishHash": "b903e03edb456c43d7756f087048871a682adc38c99fbffc078bafd8afefb213",
+          "evidenceHash": "12f5f2e62b51110e2b39b22642d9ca700c32192ffc2f42f0f30e683936a36778"
+        }
+      ]
+    },
+    {
+      "source": "* You can target any NPC, including allies, foes, or interactive objects.\n** You will shadow step directly away from your target.\n** When self-targeting, you will step to a random location within earshot distance.\n** If you self-target while adjacent to a charmable animal, it will be poisoned, but it will not turn hostile.\n\n* It can also be used to jump on or off bridges, shorter hills, or walls.\nThis spell does not have an aftercast delay.",
+      "text": "* 可指定任何 NPC 為目標，包含盟友、敵人和可互動物件。\n** 你會以暗影步朝遠離目標的方向直線移動。\n** 指定自己時，你會移到音量所及範圍內的隨機位置。\n** 若指定自己時與可馴服動物相鄰，動物會中毒，但不會轉為敵對。\n\n* 也可用來移上或移下橋樑、較低的山丘或牆面。\n此魔法沒有施放後延遲。",
+      "reason": "Viper's Defense 16282/r2733046。保留目標類別、方向、自選隨機位移、動物與地形例外及延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16282/variants/skill-version:gww:16282/notes/0",
+          "englishHash": "1dc87303b63806d3c913c547e1770aba957f35245ad7eadeb49c78caaedf8168",
+          "evidenceHash": "eab155e78e9d0041286553d8e84e9bb624a1e00d1c8267f00d1bbdb19dd20393"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This spell does not have an aftercast delay.",
+      "text": "異常：此魔法沒有施放後延遲。",
+      "reason": "Viper's Defense 16282/r2733046。保持異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16282/variants/skill-version:gww:16282/notes/1",
+          "englishHash": "6400a67b167b657fd888207c73a1172a2aa0dd0061bf219b85245157382b3a39",
+          "evidenceHash": "eab155e78e9d0041286553d8e84e9bb624a1e00d1c8267f00d1bbdb19dd20393"
+        }
+      ]
+    },
+    {
+      "source": "* This skill has a 0.75 second aftercast delay despite not being a spell, in line with any shadow step skill that has an activation time.\n* Wild Throw has a similar drawback, but instead disables non-spear attack skills.\n* Heroes will use this skill indiscriminately on the foes which cannot be knocked down because of Stun Immunity.",
+      "text": "* 此技能雖非魔法，仍有 0.75 秒施放後延遲，和其他有啟動時間的暗影步技能相同。\n* 野性投擲的副作用類似，但停用的是非矛術攻擊技能。\n* 即使敵人因 Stun Immunity 而無法被擊倒，英雄仍會對其使用此技能。",
+      "reason": "Wastrel's Collapse 4445/r2743328。保留啟動後延遲、技能比較和英雄無視免疫。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4445/variants/skill-version:gww:4445/notes/0",
+          "englishHash": "dff4799028e74c31b91a0f6a94becff31aa2985871a5c8f27a279a16a3eb6828",
+          "evidenceHash": "94f1f36ba0f9d5467eddc48146efc94a6d1a6f29f1de35f67aa621864a495d96"
+        }
+      ]
+    },
+    {
+      "source": "* In PvE, one may consider using a weapon upgrade of the Assassin to increase the chance for critical hits.\nContrary to the concise description, this skill's conditional effect causes health gain and not healing.",
+      "text": "* 在 PvE 中，可使用「of the Assassin」武器強化，提高暴擊機率。\n簡述寫的是治療，但此技能的條件效果會直接增加體力。",
+      "reason": "Way of Perfection 16283/r2733018。保留模式、物品、暴擊及體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16283/variants/skill-version:gww:16283/notes/0",
+          "englishHash": "bbfc6bc3032a74ad121cf37fa05f7ccad5d4be485701bc67ca46426335f41de5",
+          "evidenceHash": "b54dd416c877d6bbbbc7d78c53a792a0e39417b4c1f2e787d0ae6b442cdc0bc6"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the concise description, this skill's conditional effect causes health gain and not healing.",
+      "text": "錯誤：簡述寫的是治療，但此技能的條件效果會直接增加體力。",
+      "reason": "Way of Perfection 16283/r2733018。保持異常標記及條件效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16283/variants/skill-version:gww:16283/notes/1",
+          "englishHash": "5fe8a122a63189319db40e9cd093c72349e7063dfcbe9655debe0ad0b9a69b73",
+          "evidenceHash": "b54dd416c877d6bbbbc7d78c53a792a0e39417b4c1f2e787d0ae6b442cdc0bc6"
+        }
+      ]
+    },
+    {
+      "source": "* Makes it easier to maintain Critical Defenses or Critical Agility.\n* Can be used with Critical Eye to further increase the chance of critical hits. The real value to combining these skills is not in the extra damage, but the increased energy return at a mid-level Critical Strikes rank.\n* This is the only Assassin skill that increases attack speed in PvP.",
+      "text": "* 更容易維持致命防禦或薄暮之速。\n* 可搭配致命之眼進一步提高暴擊機率。當致命攻擊在中等屬性等級時，主要收益是返還更多能量，傷害提升居次。\n* 這是唯一能在 PvP 提高攻速的刺客技能。",
+      "reason": "Way of the Assassin 4432/r2732884。保留兩個維持技能、配合重點與 PvP 唯一性。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4432/variants/skill-version:gww:4432/notes/0",
+          "englishHash": "eca578ca5e89bda839239ab67082defed4224e1266aeb459c3e3c60a4e8916ed",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        }
+      ]
+    },
+    {
+      "source": "* Great synergy for Repeating Strike as the skill will not consume energy and can be easily spammed.\n* This skill does not affect non-attack skills which count as off-hand attacks.",
+      "text": "* 可搭配連環狙殺。連環狙殺無需消耗能量，可以頻繁使用。\n* 此技能不影響視作副手攻擊的非攻擊技能。",
+      "reason": "Way of the Empty Palm 4419/r2736113。保持回能用途及副手類別例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4419/variants/skill-version:gww:4419/notes/0",
+          "englishHash": "22da2d9a3689574fbbeff7a45b1064ac0e4050a1e562925c33e41e9e6a313679",
+          "evidenceHash": "bfe5d2c9106ac5e9432cb1bd51f0f09a1e400befb2a9463768fec3e1090caa20"
+        }
+      ]
+    },
+    {
+      "source": "* This skill works well with skills that reap benefits from critical hits, such as Critical Chop, Vicious Attack, \"Find Their Weakness!\" (PvP), Keen Arrow and Disrupting Accuracy.",
+      "text": "* 可搭配暴擊時有額外收益的技能，例如 Critical Chop、惡毒攻擊、「找出弱點！」（PvP）、鋒銳之箭和精準中斷。",
+      "reason": "Way of the Master 51836/r2732869。保留所有五個搭配和 PvP 分流。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51836/variants/skill-version:gww:51836/notes/0",
+          "englishHash": "3bd008219dfa813467ed9664d929e46b419cbc990052ea13233011c5f1f70808",
+          "evidenceHash": "be7e229da584c48696c2b43918839087dabf408a166107d3227c0bb3f4163ef9"
+        }
+      ]
+    }
+  ]
+}

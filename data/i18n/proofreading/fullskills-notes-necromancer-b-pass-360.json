@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "anomaly: Cannot be used on non-fleshy targets.",
+      "text": "異常：無法對沒有血肉的目標使用。",
+      "reason": "Malign Intervention 16183/r2731287。保持目標生物限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16183/variants/skill-version:gww:16183/notes/1",
+          "englishHash": "3ea6c2aa08fb326dc80c7fb2a7faeaa16c8dc738a18ff8ac3b2f43901eb6482c",
+          "evidenceHash": "a106b633d0abe1eff144c372c6e80975987dc52828330e55efb3930f865cf996"
+        }
+      ]
+    },
+    {
+      "source": "* Damage triggers when the target receives a physical damage packet, even a packet of 0 damage.\n* The target foe with this hex will not take the damage, only foes adjacent to him.\n* This skill causes the area damage over time scatter effect.\n* Combines well with a high number of minions.\n* Synergy with Hundred Blades or Vow of Strength as the damage they deal is physical.",
+      "text": "* 目標受到一次物理傷害事件時會觸發，即使傷害值為 0。\n* 受降咒的目標本身不會受到這筆傷害。只有與其相鄰的敵人會受傷。\n* 此技能會讓敵群像受到持續範圍傷害一樣散開。\n* 可搭配大量僕從。\n* 快速劍或力量誓約造成物理傷害，可搭配此技能。",
+      "reason": "Mark of Pain 4192/r2721267。保留零值事件、排除主要目標、敵群散開及三種搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4192/variants/skill-version:gww:4192/notes/0",
+          "englishHash": "11f976f90908559fde95c8595b27d7e420a66aa8355da90282eb75c9f123ee9f",
+          "evidenceHash": "de987ec60b6f1c58050c3da575b12c14ba546bb4645a44f454828744ce50e370"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is triggered by any ally-targeted spell, even if the caster targets itself. It is not triggered by untargeted spells that affect the caster or the caster's allies.",
+      "text": "* 任何以盟友為目標的魔法都會觸發此技能，即使施法者指定自己。無指定目標的魔法即使作用於施法者或其盟友，也不會觸發。",
+      "reason": "Mark of Subversion 1757/r2723583。區分自選目標與無指定目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1757/variants/skill-version:gww:1757/notes/0",
+          "englishHash": "8cc97f14165ecdd5b93ff0d4850199de4a6f4f802e377af5856aa161d33ae0f2",
+          "evidenceHash": "fd82a0e51700a362377c7153930b34b3420f2d262e41a6f632cfdf535f9945ac"
+        }
+      ]
+    },
+    {
+      "source": "* Synergizes with Tainted Flesh to negate the drawback of inflicting disease on yourself.\n* This skill is mechanically the same as a shadow step.\n* This skill is the only shadow step skill without a recharge time.",
+      "text": "* 可搭配腐敗肉體，避免受到自身感染疾病的副作用。\n* 此技能的機制與暗影步相同。\n* 這是唯一沒有冷卻時間的暗影步技能。",
+      "reason": "Necrotic Traversal 16184/r2741260。保持免疫搭配、位移機制及無冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16184/variants/skill-version:gww:16184/notes/0",
+          "englishHash": "9f9cb60a12235e1ac7520f8def16c040aae785096162319cafefc1a0a6e05059",
+          "evidenceHash": "f036afb0ab0e90f4ef5de3bf25cca0404ce1112ae93d22797480186ab2052fbd"
+        }
+      ]
+    },
+    {
+      "source": "* Weakness covers poison.\n* Using this skill after using Signet of Suffering or Glyph of Immolation triggers the poison and weakness.\n* Heroes use this skill on foes without conditions.\nThe concise description describes the damage as typeless instead of shadow damage. This is mostly irrelevant in game as both are functionally identical armor-ignoring damage.",
+      "text": "* 虛弱覆蓋中毒。\n* 在苦難紋章或 Glyph of Immolation 後使用此技能，可觸發中毒與虛弱。\n* 英雄會對沒有病症的敵人使用此技能。\n簡述寫的是無類型傷害，而完整說明寫的是暗影傷害。兩者在遊戲中都是無視護甲的傷害，實際影響通常很小。",
+      "reason": "Oppressive Gaze 1760/r2683691。保持病症覆蓋、兩種前置來源、AI 行為及類型文字差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1760/variants/skill-version:gww:1760/notes/0",
+          "englishHash": "799feeec1070ca572ed22e4138ebba6802e246882e2a815044c5c42fe195378e",
+          "evidenceHash": "79de8f7fb74552362b11751359cdc16ee56098cf6f39bbcbfdd50435dc9cf396"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The concise description describes the damage as typeless instead of shadow damage. This is mostly irrelevant in game as both are functionally identical armor-ignoring damage.",
+      "text": "異常：簡述寫的是無類型傷害，而完整說明寫的是暗影傷害。兩者在遊戲中都是無視護甲的傷害，實際影響通常很小。",
+      "reason": "Oppressive Gaze 1760/r2683691。保留原備註對兩種傷害實際行為的判斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1760/variants/skill-version:gww:1760/notes/1",
+          "englishHash": "75b01b6b742ca0e0238d3d9ca786c2cc00581d40d728b689f25fc80e1a2a1727",
+          "evidenceHash": "79de8f7fb74552362b11751359cdc16ee56098cf6f39bbcbfdd50435dc9cf396"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with skills that draw conditions to you, such as Foul Feast.\n* This spell won't fail if your target dies while you are casting it, resulting in removal of conditions and health still being sacrificed.",
+      "text": "* 可搭配 Foul Feast 等將病症拉到你身上的技能。\n* 即使目標在你施法途中死亡，此魔法也不會失敗。你仍會移除病症並犧牲體力。",
+      "reason": "Plague Sending 15403/r2695851。保留搭配及目標死亡仍結算的兩項效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15403/variants/skill-version:gww:15403/notes/0",
+          "englishHash": "c306c014af2e58704aab06879361b5802aa3f054f58c8a510a1ae4b30d1304f2",
+          "evidenceHash": "ccbbeeb80b970bae32da27a5f6ef784c8e4d39c736e5eae78664afe07465b7bf"
+        }
+      ]
+    },
+    {
+      "source": "* Use Epidemic to spread the conditions from the target to adjacent targets.\n* Synergy with skills which inflict conditions on oneself, especially those that draw conditions from allies to you, such as Foul Feast, Draw Conditions and Verata's Sacrifice.\n* Primary PvP-only Necromancers will be able to use this skill, even if it is not unlocked on your account.\n* The AI will not prioritize fleshy targets when using this skill to transfer bleeding (for instance using it on minions even if their master is in range).",
+      "text": "* 可用病症擴散把目標的病症擴散到相鄰目標。\n* 可搭配會讓自己受到病症的技能，尤其是會把盟友病症移到你身上的技能，例如 Foul Feast、狀態吸收及芙瑞達的犧牲。\n* PvP 專用角色只要以死靈法師為主職業，即使帳號尚未解鎖，也可以使用此技能。\n* AI 轉移流血時不會優先選擇有血肉的目標。例如即使主人位於範圍內，也可能對僕從使用此技能。",
+      "reason": "Plague Signet 4055/r2732797。保留相鄰擴散、三種來源、PvP 條件及 AI 血肉例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4055/variants/skill-version:gww:4055/notes/0",
+          "englishHash": "641ca94e35f92c0af7350a062498ef013e4d3b6cad255ed690cab709e3217bfb",
+          "evidenceHash": "f6919e6a20b4bc56e96545ac7b82468ab4c7c73d11e9b180857a61fc7e6eee22"
+        }
+      ]
+    },
+    {
+      "source": "* Great synergy with Death Nova.",
+      "text": "* 適合搭配死亡新星。",
+      "reason": "Putrid Flesh 16011/r2689963。保留搭配技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16011/variants/skill-version:gww:16011/notes/0",
+          "englishHash": "fa4a1b6f4f82a40a39ec0009eae35e18e82838c7291806d77d8e03aca57e81e0",
+          "evidenceHash": "9f702f674e62b2ca943f77e7bf41bc33c357869f99ed19787d13cb73fcc10e05"
+        }
+      ]
+    },
+    {
+      "source": "* Expect the affected foes to deal 33% less damage on average.\n* Like blocking, chances to miss stack multiplicatively, not additively. A foe hexed with both Reckless Haste and Price of Failure has a 62.5% chance to miss with attacks, not 75%.\n* Good synergy with skills like Spiteful Spirit and Empathy in normal mode; the increased attack speed will trigger these more often.\n* Enemies in hard mode already attack 25% faster, so this skill's additional increase will be less effective. Expect this skill to decrease the damage of hard mode foes by 42%.",
+      "text": "* 預計受影響敵人造成的傷害平均減少 33%。\n* 與格擋一樣，未命中機率以乘法疊加。同時受到 Reckless Haste 和失敗的代價降咒的敵人，攻擊未命中機率為 62.5%，並非 75%。\n* 在一般模式可搭配惡靈附身與自虐等技能。攻速加快會讓它們更頻繁觸發。\n* 困難模式敵人的攻速本來就快 25%，因此此技能額外提供的攻速增幅影響較小。預計可使困難模式敵人的傷害減少 42%。",
+      "reason": "Reckless Haste 14864/r2741844。保留乘法、各模式假設及所有百分比。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14864/variants/skill-version:gww:14864/notes/0",
+          "englishHash": "f3cc1f96f85dc06d1c341ed1c4007933296a2fd5eacf61ca51c190fbd4199011",
+          "evidenceHash": "9369a09a540de178a43725c32e7785df4e515da18418c7c3d9cde19b8ad15a77"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is particularly useful at removing a large amount of enchantments and is very effective against Monks, Elementalists, and Necromancers that use a lot of enchantments in PvP.",
+      "text": "* 此技能可一次移除多項加持，在 PvP 對大量使用加持的僧侶、元素使與死靈法師相當有效。",
+      "reason": "Rend Enchantments 15404/r2731707。保持模式及三種職業。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15404/variants/skill-version:gww:15404/notes/0",
+          "englishHash": "5b05b46908ed115e89cd3f96fc353cab6b8d76d4e2245d731b4d6ede44d5b556",
+          "evidenceHash": "7d8ba842cc29219949805b9c5b78012704f7c0c73125783c03164e3c42dfed0b"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes will attempt to use this skill on non-fleshy foes, so remember to enable/disable it according to the type of foe.",
+      "text": "* 英雄也會嘗試對沒有血肉的敵人使用此技能。可按敵人類型啟用或停用。",
+      "reason": "Rotting Flesh 13113/r2683754。保留 AI 弱點和敵人類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13113/variants/skill-version:gww:13113/notes/0",
+          "englishHash": "8613033106527d5dfcfeaa02cf8abf21f13e6725b8ff969a37f7df7cb3827afb",
+          "evidenceHash": "82945cd2120c56f7acd2a7126b55c27f9050da2c3dc484c57b14a03d5d07474b"
+        }
+      ]
+    },
+    {
+      "source": "*When used with Contagion and Dark Aura, Dark Aura's damage will be triggered twice.\n*Can be followed with Unholy Feast to quickly recover the lost health and for additional AoE damage.\n*Consider bringing Plague Touch or Plague Sending to transfer the bleeding.\n*This skill is commonly used by Saccers to force-trigger Death Nova.\n*The AI will only use this skill if at least two foes are within range.",
+      "text": "* 搭配病症蔓延和暗黑靈氣時，暗黑靈氣的傷害會觸發兩次。\n* 之後可接邪惡饗宴，快速補回失去的體力，並再造成範圍傷害。\n* 可用疫病之觸或散播疫病轉移流血。\n* 犧牲體力流派常用此技能強制觸發死亡新星。\n* 至少有兩名敵人在範圍內時，AI 才會使用此技能。",
+      "reason": "Signet of Agony 1773/r2718963。保留雙觸發、傷害與補體、流血轉移、死亡新星及 AI 門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1773/variants/skill-version:gww:1773/notes/0",
+          "englishHash": "447632febfb2db78441bd3d5f4eb88af3163e21cfb9eac9e7872263d8b79854f",
+          "evidenceHash": "727cb37c5ca681249bf8dc3c7e4d52bd79d4345c628c4d77d5414cfa19f23a51"
+        }
+      ]
+    },
+    {
+      "source": "* When used with Contagion and Dark Aura, Dark Aura's damage will be triggered twice.\n* Can be followed with Unholy Feast to quickly recover the lost health and for additional AoE damage.\n* Consider bringing Plague Touch or Plague Sending to transfer the bleeding.",
+      "text": "* 搭配病症蔓延和暗黑靈氣時，暗黑靈氣的傷害會觸發兩次。\n* 之後可接邪惡饗宴，快速補回失去的體力，並再造成範圍傷害。\n* 可用疫病之觸或散播疫病轉移流血。",
+      "reason": "Signet of Agony (PvP) 221973/r2630006。按 PvP 來源保留三項。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1773/variants/skill-version:gww:221973/notes/0",
+          "englishHash": "3cd12b581a3b033f9a8ee870c192cb4b1642ffecb5640ed3a76a315b5071fb0f",
+          "evidenceHash": "7ca77604a721799df880314ca565e35a272ad856a22035df6bffe4ef58b70fe1"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The health sacrifice does not appear on the damage monitor.",
+      "text": "異常：犧牲體力不會出現在傷害監視器上。",
+      "reason": "Soul Taker 313294/r2733320。保持介面顯示與體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313294/variants/skill-version:gww:313294/notes/1",
+          "englishHash": "419f1f1e5f385309963b2bd0c2865a6ff13ee14b3a9acbd48913e258fe4b64f5",
+          "evidenceHash": "0ef7af4acce4c5da9b3ee8145eddfd4ba424a223c352dac1840d141dfb23453d"
+        }
+      ]
+    },
+    {
+      "source": "* Works well with Snow Storm and Winter.\n* This hex will end on the target if the caster dies.",
+      "text": "* 可搭配 Snow Storm 與寒冬。\n* 若施法者死亡，此降咒會從目標身上消失。",
+      "reason": "Spinal Shivers 15412/r2720133。保留兩個搭配及施法者死亡。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15412/variants/skill-version:gww:15412/notes/0",
+          "englishHash": "b2be7ee803d7cfd72054be757efe710da4d891c0633bc50c105a4def8adc6066",
+          "evidenceHash": "2b795114536ca6d0be8b9caab414d393b8383f4976285a298c7c492a7b9923bb"
+        }
+      ]
+    },
+    {
+      "source": "* This skill will trigger when a healer casts a healing spell on an ally with less health; however, self-targeting a healing spell will not cause health loss. Resurrecting an ally with a spell will also trigger Spoil Victor.",
+      "text": "* 治療者對體力比自己低的盟友施放治療魔法時，會觸發此技能。對自己施放治療不會使自己失去體力。用魔法復活盟友也會觸發 Spoil Victor。",
+      "reason": "Spoil Victor (PvP) 268912/r2630088。保留體力相對值、自選例外及復活觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1775/variants/skill-version:gww:268912/notes/0",
+          "englishHash": "a9b046c53f6a59b64b7d455dd062cfafad95ff7027cdd7573b459f696ba0cf92",
+          "evidenceHash": "107914b3232355d41e8cc1b445fcba4cbc0575c86c029a208913d2fff63fcc28"
+        }
+      ]
+    },
+    {
+      "source": "bug: Although this is a PBAoE skill with an effect centered around the caster, it still needs an allied target and you will run towards that target if not in cast range. Similar to Hex Eater Signet, the target won't be affected if it is not in range.",
+      "text": "錯誤：此技能的範圍以施法者為中心，但仍須指定盟友。若該盟友超出施放距離，你會朝其跑去。如同噬咒紋章，該盟友若超出效果範圍，便不會受影響。",
+      "reason": "Tainted Flesh 4058/r2727552。區分指定盟友、施放距離及實際效果範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4058/variants/skill-version:gww:4058/notes/1",
+          "englishHash": "f862ed4ee9f77339be0b9ac9dcc3b884c93d5cd7a2db9a2f43b31834099e10af",
+          "evidenceHash": "bb082b8e715a37743de1d11fd24b1e69cff4e0c326c1c445f9a19e825aa6492b"
+        }
+      ]
+    },
+    {
+      "source": "bug: Because it is a targeted enchantment spell, it will always trigger Shame and Mark of Subversion. If standing in a Well of the Profane, you will be able to cast this enchantment if you pick any ally in cast range that is not inside the well.",
+      "text": "錯誤：由於它是需要指定目標的加持魔法，一定會觸發羞愧和破壞印記。站在褻瀆之池內時，只要選擇施放範圍內且不在池中的盟友，也能施放此加持。",
+      "reason": "Tainted Flesh 4058/r2727552。保留兩種觸發及池內外、距離條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4058/variants/skill-version:gww:4058/notes/2",
+          "englishHash": "014b573eccdc8d9d7a8208dc8f72ce68d3b290642ec915d2387a1a9eaf2c5e67",
+          "evidenceHash": "bb082b8e715a37743de1d11fd24b1e69cff4e0c326c1c445f9a19e825aa6492b"
+        }
+      ]
+    },
+    {
+      "source": "Contrary to the concise description, this skill causes health gain and not healing.",
+      "text": "簡述寫的是治療，但此技能實際會直接增加體力。",
+      "reason": "Taste of Pain 16017/r2683695。区分兩種體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16017/variants/skill-version:gww:16017/notes/0",
+          "englishHash": "df2cdce5a98b8dac0044cb6973f44fb16ded3d24a4f111d6f3c8e54c6b08ee48",
+          "evidenceHash": "25b2259729b621b1278691818bcb04fd6d8a836155f89501f4bb9cdf15b0f44f"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the concise description, this skill causes health gain and not healing.",
+      "text": "錯誤：簡述寫的是治療，但此技能實際會直接增加體力。",
+      "reason": "Taste of Pain 16017/r2683695。保持異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16017/variants/skill-version:gww:16017/notes/1",
+          "englishHash": "03de5ba5bd8e7c234cc832f80a46f02dcd7bcb0f2316dd6936e5b5a7a726d8d7",
+          "evidenceHash": "25b2259729b621b1278691818bcb04fd6d8a836155f89501f4bb9cdf15b0f44f"
+        }
+      ]
+    },
+    {
+      "source": "* Cast this skill after using Signet of Suffering to cause immediate bleeding on the target and thereby triggering the -4 degeneration.\n* Works well with Barbed Signet.",
+      "text": "* 在使用苦難紋章後施放此技能，可讓目標立即流血，進而觸發 -4 格體力衰減。\n* 可搭配荊棘紋章。",
+      "reason": "Ulcerous Lungs 15414/r2739055。保留施放順序、流血和固定衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15414/variants/skill-version:gww:15414/notes/0",
+          "englishHash": "02bf798266d97e07dba6a380add6f34a0d24329d7a109ad5a5a4b4cd5c5311db",
+          "evidenceHash": "81c7bd042ead2ef8a011b05c83a3b925d0e72e07f8378a310263a7826b22b88d"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes will move into adjacent to target range prior to casting this spell.",
+      "text": "* 英雄會先移到與目標相鄰的範圍，再施放此魔法。",
+      "reason": "Unholy Feast 1778/r2695757。保持 AI 先移動至相鄰。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1778/variants/skill-version:gww:1778/notes/0",
+          "englishHash": "2cb6a9dd6153146e8e182e4e3e139bae4bcd8ba49c20156657369547b7746676",
+          "evidenceHash": "e61a4748949c937bc217d97507c3a28dead9e0149e1b5c6188fdb00be654f424"
+        }
+      ]
+    },
+    {
+      "source": "* The foe AI (e.g. Wallows) will only use Vampiric Bite on a target with less than 50% health or when they themselves are below 50% health; however, heroes will use it regardless of the target's or their own current health.",
+      "text": "* Wallow 等敵方 AI 只會在目標體力低於 50%，或自己體力低於 50% 時使用 Vampiric Bite。英雄使用時不會檢查自己或目標的當前體力。",
+      "reason": "Vampiric Bite 1779/r2683696。保留兩個敵方判斷和英雄差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1779/variants/skill-version:gww:1779/notes/0",
+          "englishHash": "853ea0bce01016e518ccfb2251525495c9266822ba234b63cf57b8e7f808f45a",
+          "evidenceHash": "a35ba4e09ac4745b1106a218cbe212749323851bd2c530ccd64359bdc222f691"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes use this spell against foes with less than 50% health, or when below 50% health.",
+      "text": "* 敵人的體力低於 50%，或英雄自己的體力低於 50% 時，英雄會使用此魔法。",
+      "reason": "Vampiric Gaze 1780/r2684270。保持兩個以或相連的門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1780/variants/skill-version:gww:1780/notes/0",
+          "englishHash": "33d74a247845bfb495020887eff3300398efec75b75d85468fd8cdfa3e6dd986",
+          "evidenceHash": "9aa29643e68424357bff987460392a760fe11171d666b50afbd30e70943a390d"
+        }
+      ]
+    },
+    {
+      "source": "Similar to other enchantments that target a foe, foes affected by Well of the Profane or spirits cannot be targeted by this enchantment.",
+      "text": "與其他指定敵人為目標的加持相同，此加持無法指定受到褻瀆之池影響的敵人或靈。",
+      "reason": "Vampiric Spirit 1781/r2733157。保留禁止的兩類目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1781/variants/skill-version:gww:1781/notes/0",
+          "englishHash": "6e3cbd0b78fd83afadffef0d89674a7efdf18a6d27828fb7099991e372eef9f7",
+          "evidenceHash": "4ab593f8c5d62fd68e785b1220552b418ba05e69dd5d6ed3fd206d16ef675992"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Similar to other enchantments that target a foe, foes affected by Well of the Profane or spirits cannot be targeted by this enchantment.",
+      "text": "異常：與其他指定敵人為目標的加持相同，此加持無法指定受到褻瀆之池影響的敵人或靈。",
+      "reason": "Vampiric Spirit 1781/r2733157。保留異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1781/variants/skill-version:gww:1781/notes/1",
+          "englishHash": "763dee8959a65782dab9d7003940fd06838e37dc853a50a7d47b77dbe8fc6b6e",
+          "evidenceHash": "4ab593f8c5d62fd68e785b1220552b418ba05e69dd5d6ed3fd206d16ef675992"
+        }
+      ]
+    },
+    {
+      "source": "* The second and third life steal effects occur 1 and 2 seconds (respectively) after spell activation.\n* Casting requires a target which must be in spell range. The second affected foe must be in the area of the target. The third affected foe must be in the area of the second affected foe. \nThe hits of this spell don't have an animation, unlike Deathly Swarm.",
+      "text": "* 第二次與第三次偷取體力分別在啟動魔法後 1 秒及 2 秒結算。\n* 施放時須指定魔法範圍內的目標。第二名敵人須在第一名目標周圍的區域內，第三名則須在第二名敵人周圍的區域內。\n此魔法的命中沒有動畫，與致命蟲群不同。",
+      "reason": "Vampiric Swarm 1782/r2683697。保持獨立時點、逐跳範圍和動畫比較。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1782/variants/skill-version:gww:1782/notes/0",
+          "englishHash": "92a5a0c1fa08214310a2dafdd420b2faf6d1e42cc4dc877ef65c16336cd45a4d",
+          "evidenceHash": "2c154225d6f6aff2d4d2eb563a7e864abfed5a3a2acd1c29791a15d26fa1e4ac"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The hits of this spell don't have an animation, unlike Deathly Swarm.",
+      "text": "異常：此魔法的命中沒有動畫，與致命蟲群不同。",
+      "reason": "Vampiric Swarm 1782/r2683697。保留視覺差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1782/variants/skill-version:gww:1782/notes/1",
+          "englishHash": "0281d9aa9639852ab9ddab9ed675d7f58a21b669c407e8dabac5f4bcb56d0bbc",
+          "evidenceHash": "2c154225d6f6aff2d4d2eb563a7e864abfed5a3a2acd1c29791a15d26fa1e4ac"
+        }
+      ]
+    },
+    {
+      "source": "* The foe AI (e.g. Moss Scarabs) will only use Vampiric Touch on a target with less than 50% health or when they themselves are below 50% health; however, heroes will use it regardless of the target's or their own current health.",
+      "text": "* Moss Scarab 等敵方 AI 只會在目標體力低於 50%，或自己體力低於 50% 時使用 Vampiric Touch。英雄使用時不會檢查自己或目標的當前體力。",
+      "reason": "Vampiric Touch 1783/r2695766。保留兩個敵方判斷和英雄差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1783/variants/skill-version:gww:1783/notes/0",
+          "englishHash": "955e3c6e03478c14c4ce81e9fa6b66be55bb7aa1ee5eed5d0cbb2f501ca89cbf",
+          "evidenceHash": "770cbb65575778747282839c512e4f92ed172a839dc06ea67ac0532e3da6c390"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Recasting Verata's Aura starts a new timer; it does not reset the original one (as would be the case with other enchantments). The minions covered by the original Aura will become masterless as scheduled; any created between the two castings will be covered by the second enchantment. Consider bringing self enchantment removal skills such as Contemplation of Purity, and only renew the enchantment near its end.",
+      "text": "異常：重新施放 Verata's Aura 會開始新的計時，原計時繼續運作，與其他加持的更新方式不同。第一次靈氣所屬的僕從會按原定時刻失去主人。兩次施放之間創造的僕從則由第二次加持接管。可使用純淨的冥想等移除自己加持的技能，並等接近結束時再更新加持。",
+      "reason": "Verata's Aura 16189/r2683678。保持分離計時、各召喚時窗及自移除和更新時機。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16189/variants/skill-version:gww:16189/notes/1",
+          "englishHash": "a3a30643347ced1ff537a5e5a6bb3ff336d86445d7e155985e21bca6a5099cb4",
+          "evidenceHash": "0036d2dcc1fabd477ca32806ad0241188e529fbe28fe8f71aa5ffa09db1da4fc"
+        }
+      ]
+    },
+    {
+      "source": "* This skill can be used without any minions. \n* Aside from Illusion of Weakness when at low health, and the elite Blood Is Power, this is the second fastest skill to kill oneself. Order of Pain is slightly faster.\nThe concise description fails to mention that only the caster's undead servants are affected.",
+      "text": "* 沒有僕從也可使用此技能。\n* 先排除低體力時使用的虛弱幻象，以及精英技能 Blood Is Power。在使角色因自身技能死亡的速度上，此技能排第二，痛苦命令略快。\n簡述省略了此技能只作用於施法者所控制的不死僕從。",
+      "reason": "Verata's Sacrifice 16191/r2718864。保留無僕從、排名例外及所有者限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16191/variants/skill-version:gww:16191/notes/0",
+          "englishHash": "1f0969de8f22fc13172f23db583dde8ea843b5aa5f8059aece58bd0b7d2ad45d",
+          "evidenceHash": "6061dea45c87d75e929a0358ce9fe847a2afaafc1a9f681d822b1d54200912c0"
+        }
+      ]
+    },
+    {
+      "source": "bug: Heroes take minions of other party members into consideration.",
+      "text": "錯誤：英雄也會把其他隊伍成員的僕從納入考慮。",
+      "reason": "Verata's Sacrifice 16191/r2718864。區分施放判斷與實際作用範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16191/variants/skill-version:gww:16191/notes/1",
+          "englishHash": "7610ef5a507c7331d8a8cbc8a35f51a1b79114a6c2545a89230c1bedd3e338f8",
+          "evidenceHash": "6061dea45c87d75e929a0358ce9fe847a2afaafc1a9f681d822b1d54200912c0"
+        }
+      ]
+    },
+    {
+      "source": "bug: The concise description fails to mention that only the caster's undead servants are affected.",
+      "text": "錯誤：簡述省略了此技能只作用於施法者所控制的不死僕從。",
+      "reason": "Verata's Sacrifice 16191/r2718864。保留施術者所有權。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16191/variants/skill-version:gww:16191/notes/2",
+          "englishHash": "ce32b46f09c0ec674ae53649737d02368efcdd6eb55cedb88ae5f9de6c3bc8ed",
+          "evidenceHash": "6061dea45c87d75e929a0358ce9fe847a2afaafc1a9f681d822b1d54200912c0"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike regular degeneration hexes, Vile Miasma causes a health bar to turn green such as poison or disease, or pink if used from bleeding.",
+      "text": "異常：Vile Miasma 與一般造成體力衰減的降咒不同，會像中毒或疾病一樣讓體力條變綠。若以流血觸發，體力條會變成粉紅色。",
+      "reason": "Vile Miasma 16016/r2683698。維持兩種顏色、病症對照和觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16016/variants/skill-version:gww:16016/notes/1",
+          "englishHash": "9756c8e4e030a6445584308aed3f218a6e4e340a394e8f48319c884d1d6abd64",
+          "evidenceHash": "08a682a97445e89d182b5a68e8a657fe86c5696c59f4fd28ffa58c1ce2760bbe"
+        }
+      ]
+    },
+    {
+      "source": "* Poison covers weakness, which covers disease.\n* Combine with Epidemic or with teammates using Fevered Dreams and/or Extend Conditions to rapidly spread the effects of Virulence.\n* Glyph of Immolation's burning is sufficient to trigger Virulence's effects.\n* Can be used with Fragility for a spike at zero Death Magic.\n* This is one of only two player skills that can generate three new conditions without spreading them from other foes or from self (the other being Shockwave).",
+      "text": "* 中毒覆蓋虛弱，虛弱覆蓋疾病。\n* 可搭配病症擴散，或由隊友使用惡夢傳染及病症延長，快速擴散 Virulence 的效果。\n* Glyph of Immolation 造成的著火已足以觸發 Virulence。\n* 死亡魔法為零時，可搭配脆弱造成集中爆發傷害。\n* 只有兩個玩家技能可直接產生三種新病症，無需從其他敵人或自己身上擴散。另一個是衝擊波。",
+      "reason": "Virulence 4131/r2658751。保留三種病症覆蓋、擴散、預先著火、零屬性和唯一性。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4131/variants/skill-version:gww:4131/notes/0",
+          "englishHash": "69e592a261b66e649990d815b2df4a4a9693bb16ff7021e51e55835613089066",
+          "evidenceHash": "11fb0fb3191761328ea8a94814b6fd25a36e50fe48f8da7d986ed35cc08efa8f"
+        }
+      ]
+    },
+    {
+      "source": "* Very effective against Paragons, who usually rely on shouts and/or chants.\n* Can be effective against beast masters, as most staple skills are shouts such as Strike as One and Otyugh's Cry.",
+      "text": "* 對聖言者很有效，因為他們經常依賴呼喊或聖歌。\n* 對以野獸支配為主的角色也有效，因為 Strike as One 和食腐獸的吶喊等主要技能多為呼喊。",
+      "reason": "Vocal Minority 15416/r2697476。保留兩種敵人和依賴的技能分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15416/variants/skill-version:gww:15416/notes/0",
+          "englishHash": "b3df4054bcaea92ba68c8d1fe4d93326f01d16d65efc40eee002a3e7eb05b238",
+          "evidenceHash": "376636a96342b648897fb10b0e105c911ef17168ca67f3de7442ce76e30c3d77"
+        }
+      ]
+    },
+    {
+      "source": "Although essentially identical to Touch of Agony, Wallow's Bite isn't stated to deal shadow damage.",
+      "text": "Wallow's Bite 與劇痛之觸的效果基本相同，但其說明未指出會造成暗影傷害。",
+      "reason": "Wallow's Bite 1784/r2683699。保留來源未標暗影類型的差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1784/variants/skill-version:gww:1784/notes/0",
+          "englishHash": "e729fb1513722011ee53ef170a14c06159e36d2535b0085b3ca60b059c182386",
+          "evidenceHash": "8c366b5b975012734ecf9033ab627a9ff2c207db080c36f9f11ecdb01d3ca2ea"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although essentially identical to Touch of Agony, Wallow's Bite isn't stated to deal shadow damage.",
+      "text": "異常：Wallow's Bite 與劇痛之觸的效果基本相同，但其說明未指出會造成暗影傷害。",
+      "reason": "Wallow's Bite 1784/r2683699。保留異常標籤及來源差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1784/variants/skill-version:gww:1784/notes/1",
+          "englishHash": "bd5ac57aa265fa181b3cbfb2ac5c42da2fb88c941dd98f6d16c65090ee2ae08f",
+          "evidenceHash": "8c366b5b975012734ecf9033ab627a9ff2c207db080c36f9f11ecdb01d3ca2ea"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only elite well spell.",
+      "text": "* 此技能是唯一的精英池類魔法。",
+      "reason": "Well of Power 1786/r2739038。保持唯一性及技能類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1786/variants/skill-version:gww:1786/notes/0",
+          "englishHash": "e2afaa816edf1c415f3e9a75907dec3d836e9dc8eafbe1dd1193c28afa96e4be",
+          "evidenceHash": "6b5d6e00cb64790e032654c02769236738f41fe290777490f909fa41d6859b40"
+        }
+      ]
+    },
+    {
+      "source": "Only non-spirit foes experience the health degeneration.",
+      "text": "只有非靈的敵人才會受到體力衰減。",
+      "reason": "Well of Suffering 16029/r2726497。保留非靈和敵人雙重限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16029/variants/skill-version:gww:16029/notes/0",
+          "englishHash": "fd52b3cd9898debd5b603e33ed4bb01de31b6ae5dd210ff890e2e311d9801221",
+          "evidenceHash": "9729b52843e969900719001637d3b000f1efdbd343265f1d49c3b0426942dbd1"
+        }
+      ]
+    },
+    {
+      "source": "bug: Only non-spirit foes experience the health degeneration.",
+      "text": "錯誤：只有非靈的敵人才會受到體力衰減。",
+      "reason": "Well of Suffering 16029/r2726497。保留異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16029/variants/skill-version:gww:16029/notes/1",
+          "englishHash": "a36e4e56465ac281c1cb75144293041a4b75558510fd65009515b6d6d22d2ed1",
+          "evidenceHash": "9729b52843e969900719001637d3b000f1efdbd343265f1d49c3b0426942dbd1"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Foes in this well lose all enchantments and cannot be the target of further enchantments; however, untargeted enchantments still work, which includes all flash enchantment spells, and spells like Shadow Refuge. These enchantments don’t get stripped simply by being inside the well, but only each time the well is entered. If one manages to gain an enchantment while inside (i.e. Aegis, Orders, etc.), it is not removed. Source.",
+      "text": "異常：池中的敵人會失去所有加持，也不能成為其他加持的目標。無指定目標的加持仍有效，包含所有閃現加持魔法和暗影庇護等魔法。只有每次進入池中時會移除這些加持，單純留在池中不會移除。在池中獲得神賜之盾或命令系加持等效果時，它們會繼續生效。見原來源。",
+      "reason": "Well of the Profane 16193/r2726500。分開進入、留在池內、可指定與無指定目標以及池內獲得加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/variants/skill-version:gww:16193/notes/1",
+          "englishHash": "046ad3e114ea14ee59213bd24b44b15bc28de87fcddaa0597dc5e49eefecdc2b",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        }
+      ]
+    }
+  ]
+}

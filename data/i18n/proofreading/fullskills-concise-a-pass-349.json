@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Shout. (5…13…15 seconds.) Prevents the next knock-down and deals 15…63…75 damage to all foes near target ally. Cannot self-target.",
+      "text": "戰嚎。接下來 5…13…15 秒內，阻止目標盟友下一次被擊倒，並對其附近所有敵人造成 15…63…75 點傷害。無法以自己為目標。",
+      "reason": "\"Brace Yourself!\" 6414/r2731456。傷害在阻止擊倒時觸發，作用於附近所有敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6414/variants/skill-version:gww:6414/conciseDescription",
+          "englishHash": "71733f850cab12e23cd9b556cd4512057b236aa4d7c804467b2243341b727384",
+          "evidenceHash": "fc3e638ff9571f00aeedce36cebbf2a01b64f5892ff9506095fd3919b2646d81"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (5…13…15 seconds.) Prevents the next knock-down and deals 15…75…90 damage to one foe near target ally. Cannot self-target.",
+      "text": "戰嚎。接下來 5…13…15 秒內，阻止目標盟友下一次被擊倒，並對其附近一名敵人造成 15…75…90 點傷害。無法以自己為目標。",
+      "reason": "\"Brace Yourself!\" (PvP) 207578/r2726481。PvP 版傷害只作用於一名敵人，數列獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6414/variants/skill-version:gww:207578/conciseDescription",
+          "englishHash": "f945760a39f841253bc625bbe69cd91475d0b6b45c7c3e34571da5d80a5d7f33",
+          "evidenceHash": "4993390e97026522f0685af941bec3d856d80441ae666812beff93f48b850633"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (20 seconds.) The next 1…4…5 touch-range skills used against allies within earshot fails.",
+      "text": "戰嚎。接下來 20 秒內，以音量所及範圍內盟友為目標的前 1…4…5 次觸碰距離技能會失敗。",
+      "reason": "\"Can't Touch This!\" 6688/r2740501。保留觸碰距離、次數和受保護盟友範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6688/variants/skill-version:gww:6688/conciseDescription",
+          "englishHash": "fc19084eb4d235f5a86cb719690c6284d3fb0b5991f49c4484aef0460c5ebdc2",
+          "evidenceHash": "551858c7990383c4e2d1e6331715ac11bde7441e68c31695740f2d023fd183a8"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (20 seconds.) The next 1…4…5 touch-range skills used against you fails.",
+      "text": "戰嚎。接下來 20 秒內，以你為目標的前 1…4…5 次觸碰距離技能會失敗。",
+      "reason": "\"Can't Touch This!\" (PvP) 207660/r2738625。PvP 版保護施放者本人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6688/variants/skill-version:gww:207660/conciseDescription",
+          "englishHash": "e4b63e785f5014fc1f56dbe02ab23a7a4f3452b4692bb38fcbdd9fdd4374ad50",
+          "evidenceHash": "08ed957a8ce0ce12904d83a50189f348fc4b1d2df441a93da63cee5e3aa0bc42"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (3…5 seconds.) Prevents knock-down; affects party members within earshot.",
+      "text": "戰嚎。持續 3…5 秒，音量所及範圍內的隊伍成員免於被擊倒。",
+      "reason": "\"Don't Trip!\" 63466/r2666149。保留隊伍限制與效果時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63466/variants/skill-version:gww:63466/conciseDescription",
+          "englishHash": "cb99071f08d869ce65211f665cffd07f4e12c8b278030b3e369fe2181f2fb0e1",
+          "evidenceHash": "52344e91c0f75b18a96a3c674671c26fc3402d635cf901830e8ba16882fa1767"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (4…9…10 seconds.) Allies in earshot gain 5…13…15 Health per second while moving and move 33% faster. Ends for an ally if that ally hits with an attack.",
+      "text": "戰嚎。持續 4…9…10 秒，音量所及範圍內的盟友在移動時每秒獲得 5…13…15 點體力，移動速度提高 33%。盟友的攻擊命中時，該盟友身上的效果結束。",
+      "reason": "\"Fall Back!\" 14943/r2716036。逐員判定命中終止，體力取得限定移動中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:14943/conciseDescription",
+          "englishHash": "b6e2c8544ef0fde44786a5a795a6223b0985ce0d91b2fc7230c3e64f562ebeaa",
+          "evidenceHash": "7708f9b77051417e1222331ffb981032306a73b634bc64391cd29b7488b5952d"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (4…9…10 seconds.) Allies in earshot gain 5…13…15 Health per second while moving and move 33% faster. Ends for an ally if that ally hits with an attack.",
+      "text": "戰嚎。持續 4…9…10 秒，音量所及範圍內的盟友在移動時每秒獲得 5…13…15 點體力，移動速度提高 33%。盟友的攻擊命中時，該盟友身上的效果結束。",
+      "reason": "\"Fall Back!\" (PvP) 207662/r2709753。PvP 固定簡述亦按盟友各自判定結束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:207662/conciseDescription",
+          "englishHash": "b6e2c8544ef0fde44786a5a795a6223b0985ce0d91b2fc7230c3e64f562ebeaa",
+          "evidenceHash": "f06c51b8037b304f31d3062efac87469ccfcdfba322714759871417cde73b1dc"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (1…12…15 seconds.) You have +5…25…30% chance of a critical hit with melee attacks against stationary foes. Initial effect: nearby foes lose 2…5…6 Energy.",
+      "text": "戰嚎。持續 1…12…15 秒，你近身攻擊靜止的敵人時，致命一擊機率提高 +5…25…30%。初始效果使附近敵人失去 2…5…6 點能量。",
+      "reason": "\"Fear Me!\" 2033/r2732825。近身攻擊與靜止是致命一擊條件，能量損失發生於初始。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2033/variants/skill-version:gww:2033/conciseDescription",
+          "englishHash": "9d2057216368ea92fd1e98a30017ff7d2177b936488ff577674a4c0730ad72e6",
+          "evidenceHash": "63cf604d97d50ae04ebf7f7625b17cbec426c633c2235f0161521219b9643d10"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (20 seconds.) You gain 100% more adrenaline.",
+      "text": "戰嚎。持續 20 秒，你獲得的怒氣增加 100%。",
+      "reason": "\"For Great Justice!\" 14644/r2739322。主要版保留怒氣比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14644/variants/skill-version:gww:14644/conciseDescription",
+          "englishHash": "53b954022f08628011795e5eb104bea933bbbbe0cde543b589eac56cd7c1afbf",
+          "evidenceHash": "33ffacebf3a611aeaf7d8a1b9c8e8349f0d8113ae38b6ad1592c7e4d935f5caa"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (8 seconds.) You gain 1 extra strike of adrenaline whenever you hit with an attack.",
+      "text": "戰嚎。持續 8 秒，你每次攻擊命中都額外獲得 1 格怒氣。",
+      "reason": "\"For Great Justice!\" (PvP) 142221/r2628437。PvP 版保留命中觸發及固定格數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14644/variants/skill-version:gww:142221/conciseDescription",
+          "englishHash": "b8e5d89ccef30f6d2e464de7f2289b4cb53e5d7abe25e0f61325970db8e1988d",
+          "evidenceHash": "df5f62e3fb35f73e24eb44744eb63f6951ccc859752bfd8daa46143997f0c8fd"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10 seconds.) Allies in earshot have +30…86…100% to land a critical hit with their next attack.",
+      "text": "戰嚎。接下來 10 秒內，音量所及範圍內的盟友下一次攻擊的致命一擊機率提高 +30…86…100%。",
+      "reason": "\"Go for the Eyes!\" 14934/r2732889。保留音量範圍和下一次攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14934/variants/skill-version:gww:14934/conciseDescription",
+          "englishHash": "d72471463e256a4c0e784359f842fec86da894e499d0e09f9eae0d5e36459f44",
+          "evidenceHash": "8379caa9054cfb83b495b04345d5e6d9a85570d8a04a33092b778cd928f5a125"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10 seconds.) Allies in earshot have +30…66…75% to land a critical hit with their next attack.",
+      "text": "戰嚎。接下來 10 秒內，音量所及範圍內的盟友下一次攻擊的致命一擊機率提高 +30…66…75%。",
+      "reason": "\"Go for the Eyes!\" (PvP) 207663/r2732858。PvP 版的致命一擊機率數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14934/variants/skill-version:gww:207663/conciseDescription",
+          "englishHash": "8aed2be8caf4021e9a071083f13cea81c8cf17402b1282d0d93953eee89ec404",
+          "evidenceHash": "53e7631cd969627b39bc9b323180dbf80e9e923aed6ddbdec59cd967b1ff2228"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (1…8…10 seconds.) Target non-spirit ally gains 15…75…90 health, allied spells targeting them cast 50% faster.",
+      "text": "戰嚎。持續 1…8…10 秒。使一名非精魂盟友獲得 15…75…90 點體力，並讓其他盟友對該目標施放魔法的速度提高 50%。",
+      "reason": "\"Help!\" 14931/r2735749。同頁完整說明確認初始體力和持續施法加速。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14931/variants/skill-version:gww:14931/conciseDescription",
+          "englishHash": "30d99396f4a46335b5c10898a344f567b09b90e14016d75782df0707baba37fc",
+          "evidenceHash": "e5bd146bf0237697bf8150e45b948a544f17fa53335c38b2d1266856e6633c7c"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (1…8…10 seconds.) Target non-spirit ally gains 5…41…50 health, allied spells targeting them cast 50% faster.",
+      "text": "戰嚎。持續 1…8…10 秒。使一名非精魂盟友獲得 5…41…50 點體力，並讓其他盟友對該目標施放魔法的速度提高 50%。",
+      "reason": "\"Help!\" (PvP) 207521/r2726866。PvP 版體力數列與持續施法加速分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14931/variants/skill-version:gww:207521/conciseDescription",
+          "englishHash": "01370fee8cc86fe49b036cde786929a18d71c6e920261258cac6107a366132a8",
+          "evidenceHash": "cbbf5babdb123d11fc80b88eb83153172901c829b19aa0b2fecd2c7c430871b8"
+        }
+      ]
+    },
+    {
+      "source": "Shout. You gain 1…5…6 strikes of adrenaline if you are knocked-down.",
+      "text": "戰嚎。你被擊倒時，獲得 1…5…6 格怒氣。",
+      "reason": "\"I Meant to Do That!\" 51905/r2720219。觸發檢查施放者被擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51905/variants/skill-version:gww:51905/conciseDescription",
+          "englishHash": "bf20267c7a672a8db587d05893e9704953e44c364ae85f6fd1c3dd1889206d16",
+          "evidenceHash": "4e94709e62b0612f826f82af0a9b28a7b6769a8e9d910ff54af7bee14f280a1e"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (5…10…11 seconds.) You have +3 Health regeneration for each condition on you.",
+      "text": "戰嚎。持續 5…10…11 秒，你身上每項病症使你獲得 +3 體力再生。",
+      "reason": "\"I Will Survive!\" 1228/r2695722。體力再生按自身病症數計算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1228/variants/skill-version:gww:1228/conciseDescription",
+          "englishHash": "4c71cc1b97d7a0ec010c869ee2e5944261b1b49b332243962bd01efb39e07365",
+          "evidenceHash": "35bbec4ba5548318839a9f40adecdd12b32d767fca50ef4652d2fe4604c05da5"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Target ally moves 25% faster for 1…4…5 seconds (maximum of 30 seconds) for each ally in earshot.",
+      "text": "戰嚎。目標盟友的移動速度提高 25%。音量所及範圍內每有一名盟友，就持續 1…4…5 秒，最多 30 秒。",
+      "reason": "\"Lead the Way!\" 14916/r2726476。移速固定，時長依音量範圍內的盟友人數累計。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14916/variants/skill-version:gww:14916/conciseDescription",
+          "englishHash": "60965b93b7ff32d87aa51b7a982ebeddc82a439fec89089837e73f4ede61d999",
+          "evidenceHash": "08dba0363d5f03c8c766188f5e10ded1e30be8dea826e1c571396fefd7cd07eb"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (5…17…20 seconds.) Target ally moves 33% faster. Ends if target ally hits with an attack. Cannot self-target.",
+      "text": "戰嚎。持續 5…17…20 秒，目標盟友的移動速度提高 33%。該盟友的攻擊命中時，效果結束。無法以自己為目標。",
+      "reason": "\"Make Haste!\" 14929/r2684116。對目標盟友加速，終止也依其攻擊判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14929/variants/skill-version:gww:14929/conciseDescription",
+          "englishHash": "f04aeea69df2d369fca89681f751a8f821fda3f2f7454cda1940870f93c60755",
+          "evidenceHash": "0e1da5df2488874b1827fb693221b426fe53386fcc6ffc17a07d8e250aa04556"
+        }
+      ]
+    },
+    {
+      "source": "Shout. You gain two adrenaline (maximum 1…7…8) for each party member in earshot.",
+      "text": "戰嚎。音量所及範圍內每有一名隊伍成員，你便獲得兩格怒氣，最多 1…7…8 格。",
+      "reason": "\"Make Your Time!\" 14905/r2726472。上限作用於取得的怒氣總量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/conciseDescription",
+          "englishHash": "f8e5931c0002049e4ed6d5be1b4dec6f9f47d820b2dc4e5018f76d3348ed2ef7",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Allies in earshot gain 1…8…10 Energy. Only affects allies below 75% Health.",
+      "text": "戰嚎。音量所及範圍內的盟友獲得 1…8…10 點能量。只影響體力低於 75% 的盟友。",
+      "reason": "\"Never Give Up!\" 14926/r2730077。各盟友按自己的當前體力判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:14926/conciseDescription",
+          "englishHash": "69eff312f49d600c3fa3ae7cd2ad996c7d47a2ef715bc01d75ee56f4817d953e",
+          "evidenceHash": "0f40747fd1d9b957f6cffa1716bd437f17b3a76d0284188385e8c1e675b3ebb8"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Allies in earshot gain 1…8…10 Energy. Only affects allies below 75% Health.",
+      "text": "戰嚎。音量所及範圍內的盟友獲得 1…8…10 點能量。只影響體力低於 75% 的盟友。",
+      "reason": "\"Never Give Up!\" (PvP) 207664/r2645363。PvP 固定簡述同樣以盟友的體力閾值為前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:207664/conciseDescription",
+          "englishHash": "69eff312f49d600c3fa3ae7cd2ad996c7d47a2ef715bc01d75ee56f4817d953e",
+          "evidenceHash": "e352514ecf03792c3848d7c75be16ad4ddbea20cdd1c23e5f253daf28f1440bf"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Knocks down all nearby moving foes. Recharges 1…7…8 seconds faster for each affected foe (maximum 25 seconds).",
+      "text": "戰嚎。擊倒附近所有正在移動的敵人。每擊倒一名敵人，冷卻時間縮短 1…7…8 秒，最多縮短 25 秒。",
+      "reason": "\"None Shall Pass!\" 14748/r2683400。按實際擊倒數量縮短冷卻，有總上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14748/variants/skill-version:gww:14748/conciseDescription",
+          "englishHash": "fdcb622f84b8c4df96ef6b47db2d2def6ef5726d8018ff6d040c27dc05fefe27",
+          "evidenceHash": "bc65d371b0c7d150c9d93fdf8c23cb33968838c7eafc7b4f2071a4f002b2c96c"
+        }
+      ]
+    },
+    {
+      "source": "Shout. Recharges all your stances if you are adjacent to a knocked-down foe. You lose all adrenaline.",
+      "text": "戰嚎。若與被擊倒的敵人相鄰，你的所有態勢立即完成冷卻。你會失去所有怒氣。",
+      "reason": "\"On Your Knees!\" 14643/r2684551。只在相鄰敵人倒地時完成冷卻，怒氣消耗與此條件獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14643/variants/skill-version:gww:14643/conciseDescription",
+          "englishHash": "769e2d560781b88522b22d481430131f0a20ad8b7ed8f986ff913fcb5807c552",
+          "evidenceHash": "bc62b5ee51ca37faa1ff27514413c2781ab6e4285079e5de22d469dbe1951e3a"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (5…10…11 seconds.) Party members in earshot move 33% faster. No effect unless there are dead allies within earshot.",
+      "text": "戰嚎。持續 5…10…11 秒，音量所及範圍內的隊伍成員移動速度提高 33%。音量所及範圍內須有死亡的盟友才生效。",
+      "reason": "\"Retreat!\" 14883/r2725318。區分受益的隊伍成員和死亡盟友前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14883/variants/skill-version:gww:14883/conciseDescription",
+          "englishHash": "8528be627a527d429915951cd87bd9a808f2b93990b7148b4cc1f8feaadc4e98",
+          "evidenceHash": "080c3e105f2c2f0cfdf989488f803bf63bbd7cf09e1438eeb2262eaa45f12f24"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (5…10…11 seconds.) Party members in earshot have +60 armor against projectile attacks.",
+      "text": "戰嚎。持續 5…10…11 秒，音量所及範圍內的隊伍成員對投射物攻擊的護甲提高 +60。",
+      "reason": "\"Shields Up!\" 13467/r2695921。限定投射物攻擊的護甲加值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13467/variants/skill-version:gww:13467/conciseDescription",
+          "englishHash": "81a3e99f66b415b36989135ea20bdc0173ce2c6eb3a9ba958bf9f412dce907df",
+          "evidenceHash": "587e1a9c6078756b337d4eab8051e32db7cf71ac5d56e680c3cf10d7904065da"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (5…17…20 seconds.) Party members in earshot gain +24 armor when not moving.",
+      "text": "戰嚎。持續 5…17…20 秒，音量所及範圍內的隊伍成員未移動時，護甲提高 +24。",
+      "reason": "\"Stand Your Ground!\" 2630/r2684119。未移動是護甲加值的條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2630/variants/skill-version:gww:2630/conciseDescription",
+          "englishHash": "2a667ab8305032634cb99b0f5ea1cd0c4075c134c7444c92b1df3f51ec31e064",
+          "evidenceHash": "24493a75f1b1dc10d1fce862478b4287f1c625c70ce8e258d9fba202d5340980"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (5…17…20 seconds.) Party members in earshot gain +24 armor when not moving. Ends for an ally if that ally attacks.",
+      "text": "戰嚎。持續 5…17…20 秒，音量所及範圍內的隊伍成員未移動時，護甲提高 +24。盟友發動攻擊時，該盟友身上的效果結束。",
+      "reason": "\"Stand Your Ground!\" (PvP) 207665/r2645364。PvP 版依各盟友攻擊終止。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2630/variants/skill-version:gww:207665/conciseDescription",
+          "englishHash": "27a2a10f4e3e184d7617a18c3d42ef2bd400149db898a1949cee79ecb1c32674",
+          "evidenceHash": "30fa83d2c7439a25cf34066e242d581270e1fd1104a6508135e6e1a93ec66d47"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10 seconds.) Party members in earshot take 5…29…35% less damage from Burning foes.",
+      "text": "戰嚎。持續 10 秒，音量所及範圍內的隊伍成員受到燃燒敵人造成的傷害減少 5…29…35%。",
+      "reason": "\"They're on Fire!\" 14867/r2741800。燃燒狀態檢查傷害來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14867/variants/skill-version:gww:14867/conciseDescription",
+          "englishHash": "254519371c569c6a4af137afe61db0f6e557a090b77440cae0379e05c370b60c",
+          "evidenceHash": "35b11b6d38bcc095a072c9d073d7fb5aaed6f8a841a49250d3c0918c7c1d8e67"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10…18…20 seconds.) You have +10…50…60 maximum Health. Initial effect: you gain one strike of adrenaline for each foe within earshot (maximum 1…5…6).",
+      "text": "戰嚎。持續 10…18…20 秒，你的體力上限提高 +10…50…60。初始效果為音量所及範圍內每有一名敵人，你便獲得一格怒氣，最多 1…5…6 格。",
+      "reason": "\"To the Limit!\" 14888/r2735175。保留體力上限和初始怒氣兩個獨立效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14888/variants/skill-version:gww:14888/conciseDescription",
+          "englishHash": "d4e0b01b4526cf19abc6ada4722c0dde4ad3bec01479e5354a9a7bb8444ca606",
+          "evidenceHash": "d7069bfab7ea21fbab32d1f8f2405b8a343deb73ada64c31d4d3ccf82ae4dc86"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10 seconds.) Party members in earshot have +5…21…25 armor. Ends after 10 incoming attacks.",
+      "text": "戰嚎。持續 10 秒，音量所及範圍內的隊伍成員護甲提高 +5…21…25。承受 10 次來襲攻擊後，效果結束。",
+      "reason": "\"Watch Yourself!\" 13477/r2733107。兩個 10 各指秒數與來襲攻擊次數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:13477/conciseDescription",
+          "englishHash": "6ee1b061eedf177ed51f1f9407b8ed41d657120bc140f0c6e7061f36521a227f",
+          "evidenceHash": "76553c02f40f138032a5c3a695ab8e8e8b5fceb5b8c7d55622af655ec174c64d"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10 seconds.) Party members in earshot have +5…21…25 armor. Ends after 1…3…3 incoming attacks.",
+      "text": "戰嚎。持續 10 秒，音量所及範圍內的隊伍成員護甲提高 +5…21…25。承受 1…3…3 次來襲攻擊後，效果結束。",
+      "reason": "\"Watch Yourself!\" (PvP) 136097/r2638912。PvP 版保留來襲攻擊次數數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:136097/conciseDescription",
+          "englishHash": "f5e5a50a9969867ef6a001c6377844f2e427739cf93978a7bd5f9de44528ae95",
+          "evidenceHash": "47945de961f9ca659f7528c65b29d175a71d5acf8042cd50a1eabaf1e7bd4685"
+        }
+      ]
+    },
+    {
+      "source": "Shout. All party members in earshot are resurrected (25…45…50% Health and 5…17…20% Energy).",
+      "text": "戰嚎。復活音量所及範圍內的所有陣亡隊伍成員，復活時具有 25…45…50% 體力與 5…17…20% 能量。",
+      "reason": "\"We Shall Return!\" 14921/r2735442。體力和能量皆為復活時的資源比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14921/variants/skill-version:gww:14921/conciseDescription",
+          "englishHash": "fcc47d6a0907b132cbe213f926f3e8d50f96f71dc7fb3d2bcd1c4d13423a60ba",
+          "evidenceHash": "d37700a52bab14536b3bdbd9c51c6352acfb219979cfa1739369e288dd7cead4"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10 seconds.) Whenever party members in earshot use a resurrection skill, their fallen allies return with 10…62…75% more Health and 5…41…50% more Energy.",
+      "text": "戰嚎。持續 10 秒，音量所及範圍內的隊伍成員使用復活技能時，被復活的盟友多獲得 10…62…75% 體力與 5…41…50% 能量。",
+      "reason": "\"We Shall Return!\" (PvP) 207585/r2732856。PvP 效果由隊友使用復活技能觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14921/variants/skill-version:gww:207585/conciseDescription",
+          "englishHash": "53cbe0e4f67d6a28654ef95ba95f0b745f788368a042240dacc5e25995f75f5f",
+          "evidenceHash": "99860600de8fdb80b977936965ad7f8c68e55b6186b0829e18df003ab0cb488a"
+        }
+      ]
+    },
+    {
+      "source": "Shout. You gain 1…3…3 strikes of adrenaline. No effect unless target foe is under 90% Health.",
+      "text": "戰嚎。你獲得 1…3…3 格怒氣，條件是目標敵人的體力低於 90%。",
+      "reason": "\"You Will Die!\" 14885/r2720224。檢查目標敵人的體力門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14885/variants/skill-version:gww:14885/conciseDescription",
+          "englishHash": "34ac6a9b745b30e297f7dc85acea455bb0db4544dc6cd9b1844b219ea65304d2",
+          "evidenceHash": "98f1aeeab6c866b8571653e8b17689688d12773909ed567150548048ab69ca44"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 15…63…75 damage. Inflicts Deep Wound condition (5…17…20 seconds) if target foe has 2 or more hexes.",
+      "text": "咒文魔法。造成 15…63…75 點傷害。使目標受到重傷 5…17…20 秒，條件是目標敵人身上至少有 2 項降咒。",
+      "reason": "Accumulated Pain 1540/r2733387。降咒數量只約束重傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1540/variants/skill-version:gww:1540/conciseDescription",
+          "englishHash": "4e5d3c360afa9285936924a87a1253c7ef631c6a2d013b68c95cfac0a540ffcf",
+          "evidenceHash": "f80e216d141a6d89628905bd958800f190faa5dec3150a7c106389a532fd29cf"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…30…35 damage. Inflicts Deep Wound condition (5…17…20 seconds) if target foe has 2 or more hexes.",
+      "text": "咒文魔法。造成 10…30…35 點傷害。使目標受到重傷 5…17…20 秒，條件是目標敵人身上至少有 2 項降咒。",
+      "reason": "Accumulated Pain (PvP) 253905/r2628473。PvP 版保留各自的傷害數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1540/variants/skill-version:gww:253905/conciseDescription",
+          "englishHash": "31f545c36317c1c25355cb06984a1aaf1c1505dc2f3977e909a023d48d65df60",
+          "evidenceHash": "2e0376040f00bda6c8597d21119b078ccc202c43af87eb33ede0231585833ab6"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. Enchants all party members within earshot (6…13…15 seconds). 50% chance to block.",
+      "text": "加持魔法。加持音量所及範圍內的所有隊伍成員，持續 6…13…15 秒。受加持的成員有 50% 機率格擋。",
+      "reason": "Aegis 1215/r2738548。加持對象限隊伍成員，保留格擋機率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1215/variants/skill-version:gww:1215/conciseDescription",
+          "englishHash": "3ef50b5c22171cc06ef0603e2a3030f44d071c9cebcf9880b5e33775c3c24142",
+          "evidenceHash": "9389cb18ac27902733f698516e5474ca3d4a13d003af9dc31e764551e20349b4"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (1…3…3 seconds). Target party member cannot be targeted by hostile spells. Attacks against this party member fail. Cannot self-target.",
+      "text": "加持魔法。持續 1…3…3 秒，目標隊伍成員無法被敵方魔法指定為目標。對該成員發動的攻擊會失敗。無法以自己為目標。",
+      "reason": "Aegis (PvP) 136093/r2628476。PvP 版分別保留敵方魔法與攻擊的限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1215/variants/skill-version:gww:136093/conciseDescription",
+          "englishHash": "ff84bbd657ede0479eba54a7cc8fa731ef6e08107d5c05b80ec39ab005ab129c",
+          "evidenceHash": "b837beeaf49d710b6a3690102eb98a4c7a89a28ba8cba6d52c2d39649fe71986"
+        }
+      ]
+    },
+    {
+      "source": "Echo. (5…21…25 seconds.) You attack 25% faster. Renewal: whenever a chant or shout ends on you. You have -20 armor.",
+      "text": "回響。持續 5…21…25 秒，你的攻擊速度提高 25%。身上的聖歌或戰嚎結束時，效果更新。你的護甲承受 -20 修正。",
+      "reason": "Aggressive Refrain 15222/r2731337。保留攻速、更新事件及護甲代價。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15222/variants/skill-version:gww:15222/conciseDescription",
+          "englishHash": "f113d2d8d62f176843c21b4f6e2fc7ff961e9f51110ba037ff601b8b70a10452",
+          "evidenceHash": "582560e8b40947e9629db555897ac0e80e1a4876537c676739b3672f7e9bf817"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. Deals +5…17…20 damage. Interrupts an action if target foe has a Deep Wound.",
+      "text": "斧術技能。額外造成 +5…17…20 點傷害。若目標敵人受到重傷，則中斷其動作。",
+      "reason": "Agonizing Chop 7823/r2733213。目標有重傷才中斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7823/variants/skill-version:gww:7823/conciseDescription",
+          "englishHash": "31e6033db56f5fbaceb43443880fce4f3c16b4e817c9d829bc643c88e947236c",
+          "evidenceHash": "1c418db55705dafc81e02913868e7a6049e6ffb95079d1d836dc08e718f79ef7"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (4…9…10 seconds.) All adjacent foes lose all adrenaline and 3 Energy whenever a melee attack hits target ally.",
+      "text": "加持魔法。持續 4…9…10 秒，每當目標盟友受到近身攻擊命中，所有相鄰敵人就失去全部怒氣及 3 點能量。",
+      "reason": "Ancestor's Visage 1541/r2697532。觸發在受加持盟友被近身命中時。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1541/variants/skill-version:gww:1541/conciseDescription",
+          "englishHash": "90203b5008ff719091c5ecbabd2009e2e3addabf81d5aadbaf5618aab7c3c87d",
+          "evidenceHash": "7306c09b7d680e15e4adc0f1864d3bc127a2653bfa520c10098faed270685b39"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (1 second.) End Effect: deals 5…89…110 lightning damage to foes adjacent to target ally.",
+      "text": "技能。持續 1 秒。效果結束時，對與目標盟友相鄰的敵人造成 5…89…110 點閃電傷害。",
+      "reason": "Ancestors' Rage 2810/r2686490。保留結束觸發及以盟友為中心的相鄰範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2810/variants/skill-version:gww:2810/conciseDescription",
+          "englishHash": "aa206b0b337b4798a399054cbca7cb0c45e9087051ad20486bb7724115479b8b",
+          "evidenceHash": "feccbc360a027c47b5f65db867d0fd083fc21fa149ba98c81f0c6a4c1ea7e433"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (3 seconds.) Deals 4…41…50 lightning damage to foes adjacent to target ally each second.",
+      "text": "技能。持續 3 秒，每秒對與目標盟友相鄰的敵人造成 4…41…50 點閃電傷害。",
+      "reason": "Ancestors' Rage (PvP) 136082/r2738853。PvP 版按每秒造成傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2810/variants/skill-version:gww:136082/conciseDescription",
+          "englishHash": "91d3fa8e6ca909ac2adfd381172ebf3c44f74b8a2e7787c40a4896639ef87489",
+          "evidenceHash": "9a07bea76f0e4823dddb46cb29249a2400e3e7fa79102525442546b71762c55b"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (10 seconds.) Each second that target ally takes damage over 250…114…80, that ally is healed for any damage over that amount. Cannot self target.",
+      "text": "技能。持續 10 秒。若目標盟友一秒內受到的傷害超過 250…114…80 點，便為其恢復等同超出部分的體力。無法以自己為目標。",
+      "reason": "Angelic Protection 15225/r2721035。依每秒總量檢查傷害，治療只取超出部分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15225/variants/skill-version:gww:15225/conciseDescription",
+          "englishHash": "003eb75c777b0d55ebf73b1ab27155b6b49e963b5c2169f229b5727b419eccc5",
+          "evidenceHash": "f0e55304272592e3712fef1b8605f33019a33967cde1f3beb6e3e97d6e699862"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Steals 10…42…50 Health. You gain 3…10…12 Energy if you have a condition.",
+      "text": "咒文魔法。竊取 10…42…50 點體力。若你受到病症影響，獲得 3…10…12 點能量。",
+      "reason": "Angorodon's Gaze 51863/r2594022。病症前提限定施放者，並只約束能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51863/variants/skill-version:gww:51863/conciseDescription",
+          "englishHash": "487a33efa585b751faf379fff5095b435098a84a2e88bfe76fbe1f3d291894b8",
+          "evidenceHash": "0a8d4ba98b7a9b958c5d737c095407341be2c6599f8e0d9860b3d55a32722337"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Creates a level 1…6…7 spirit (15…39…45 second lifespan). Its attacks deal 5…17…20 damage. Double damage to hexed foes.",
+      "text": "縛靈儀式。創造一個 1…6…7 級精魂，存活 15…39…45 秒。其攻擊造成 5…17…20 點傷害，對受到降咒的敵人造成雙倍傷害。",
+      "reason": "Anguish (PvP) 207630/r2731218。保留等級、生命週期與降咒對象倍率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6410/variants/skill-version:gww:207630/conciseDescription",
+          "englishHash": "f15fa3d8b44660a2af52baa897b975daf935118bdd4ca493f1259bc4d6983829",
+          "evidenceHash": "1349764fc35c494d7b02ce3ac7de6119346b13467d1664be9b4d3a683465998c"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. (10…50…60 seconds.) Your Ritualist hexes cost 1…4…5 less energy and last 50% longer. Drop effect: all your Ritualist hexes are recharged.",
+      "text": "物品魔法。持續 10…50…60 秒，你的祭祀者降咒少花費 1…4…5 點能量，效果時間延長 50%。放下灰燼時，你的所有祭祀者降咒立即完成冷卻。",
+      "reason": "Anguished Was Lingwah 6365/r2734459。職業限制適用於費用、時長與放下效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6365/variants/skill-version:gww:6365/conciseDescription",
+          "englishHash": "354630c233d3a2a8eab955bea26cf0b8aa95b07a5ee35333bc8c9e287e0c7dac",
+          "evidenceHash": "9a092fb81618f3e8035c6b36c3e3f24eba348c81ee02dcf324850d2bd146ac83"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Creates a level 1…14…17 bone fiend that can attack at range. Exploits a fresh corpse.",
+      "text": "咒文魔法。召喚一隻能從遠處攻擊的 1…14…17 級骨魔。消耗一具新鮮屍體。",
+      "reason": "Animate Bone Fiend 7343/r2731095。保留遠程攻擊與召喚材料。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7343/variants/skill-version:gww:7343/conciseDescription",
+          "englishHash": "eadfb56ecd146a60e2e3edb476396ca0d22385d35862e55e7e5a7d3d880a8d2f",
+          "evidenceHash": "0ca65f5673c2d45bc67f5f3bac983d12e033bda8c44ec2422edb5ee4b7a04fd1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Creates a level 1…14…17 bone horror. Exploits a fresh corpse.",
+      "text": "咒文魔法。召喚一隻 1…14…17 級骸骨恐魔。消耗一具新鮮屍體。",
+      "reason": "Animate Bone Horror 14340/r2731096。保留召喚物等級與素材。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14340/variants/skill-version:gww:14340/conciseDescription",
+          "englishHash": "9a5788c5954190b33c6e387ef95c588ee44a281cdca561cc3318981105bae0b2",
+          "evidenceHash": "f2eff5ad8e20fa32c77a610b9285f0b4dc6fbc1ba678afe399888d2823cc64ca"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Creates two level 0…10…12 bone minions. Exploits a fresh corpse.",
+      "text": "咒文魔法。召喚兩隻 0…10…12 級骸骨僕從。消耗一具新鮮屍體。",
+      "reason": "Animate Bone Minions 14059/r2731035。召喚數與屍體數分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14059/variants/skill-version:gww:14059/conciseDescription",
+          "englishHash": "07df7ae1186d1da2eee0e0e6903cd703c296f4176a0ee0685e672446eb1912b6",
+          "evidenceHash": "d248e2c96df8040520e0216b88e2db291b0d09ba032cbb390f337ab1744c4273"
+        }
+      ]
+    }
+  ]
+}

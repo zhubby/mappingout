@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Enchantment Spell. For 8 seconds, whenever target ally takes more than 50 damage from the next 10 attacks or spells, that ally is healed for 30…78…90 Health.",
+      "text": "加持魔法。在 8 秒內，目標盟友接下來受到的 10 次攻擊或法術中，每次所受傷害超過 50 點時，便治療該盟友 30…78…90 點體力。",
+      "reason": "接下來10次修飾攻擊或法術，超過50是嚴格門檻；30、78、90是三個成長值的治療量，不是治療期間或數值區間。保留說明原義；實際觸發十次才提前結束的來源錯誤另列備註。自然語序將10置於50前，數量順序診斷須逐欄記錄，不掩去既有診斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/description",
+          "englishHash": "b0bd0b49a881c40d5277496b80c9b345deb0440dc4b05984cea8670897f3b43e",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/description",
+          "englishHash": "b0bd0b49a881c40d5277496b80c9b345deb0440dc4b05984cea8670897f3b43e",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (8 seconds.) Heals for 30…78…90 whenever target ally takes more than 50 damage. Ends after this ally takes damage from 10 attacks or spells.",
+      "text": "加持魔法。（8 秒。）每當目標盟友所受傷害超過 50 點時，治療該盟友 30…78…90 點體力。該盟友受到 10 次攻擊或法術的傷害後，本技能結束。",
+      "reason": "簡述獨立保留每次超過50的治療條件及10次受傷後結束，不改成十次實際治療。治療對象是該盟友，三個成長值逐一保留；自然語序使50先於治療量，診斷只反映數量順序，不代表數值缺失。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/conciseDescription",
+          "englishHash": "2644f042383812e92871115f17f08535c5ea92b9e676b3abedfddaf4fbb0c854",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/conciseDescription",
+          "englishHash": "2644f042383812e92871115f17f08535c5ea92b9e676b3abedfddaf4fbb0c854",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 8 seconds, whenever target ally takes more than 50 damage from the next 10 attacks or spells, that ally is healed for [[MO:growth:0:var1]] Health.",
+      "text": "加持魔法。在 8 秒內，目標盟友接下來受到的 10 次攻擊或法術中，每次所受傷害超過 50 點時，便治療該盟友 [[MO:growth:0:var1]] 點體力。",
+      "reason": "模板逐句與完整說明對照，原樣保留一次growth:0:var1占位符及固定8、50、10。治療量由原生renderer按屬性替換；不將靜態成長值寫入模板。10置於50前的自然語序須保留精確診斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/descriptionTemplate",
+          "englishHash": "3d30e3aa39259df33833c0b172389c08f3d913ac0cc53c08f087634398af04e5",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/descriptionTemplate",
+          "englishHash": "3d30e3aa39259df33833c0b172389c08f3d913ac0cc53c08f087634398af04e5",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        }
+      ]
+    },
+    {
+      "source": "For 8 seconds, whenever target ally takes more than 50 damage from the next 10 attacks or spells, that ally is healed for 30…78…90 Health",
+      "text": "在 8 秒內，目標盟友接下來受到的 10 次攻擊或法術中，每次所受傷害超過 50 點時，便治療該盟友 30…78…90 點體力。",
+      "reason": "獨立效果條件保留持續時間、接下來10次、嚴格超過50及治療目標。原文尾部沒有句點不改變語義；三個成長值完整，10與50的中文語序需列為已解釋診斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/effects/growth:0:var1/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/effects/growth:0:var1/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, Spirit Bond will only end prematurely if it triggers ten times.",
+      "text": "錯誤：與說明不同，精神連結只有實際觸發十次，才會提前結束。",
+      "reason": "來源bug明示與說明相反，十次是實際觸發次數，不是受到十次攻擊或法術。精神連結只採直接完整名稱對照；獨立錯誤字段不改寫正文，也不授予遊戲內驗證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/notes/1",
+          "englishHash": "97342cea1b288c118ca2662832e57cad25b3fc4778b61b26bcebf2d9b9e154e2",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Despite causing healing, triggering the healing from the skill does not cause Scourge Healing or Soul Bind to inflict damage.",
+      "text": "異常：雖然本技能會造成治療，觸發其治療效果卻不會使災禍治癒或靈魂束縛造成傷害。",
+      "reason": "保留雖然造成治療但不觸發兩技能傷害的異常，不能推論此效果不屬於治療。災禍治癒與靈魂束縛均採固定中文快照的完整直接身份；不以歷史中文正文替換現行機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/notes/2",
+          "englishHash": "a53dc6cba76f7bf77b9bbbc5ba46bf8e4f6166db96212274de68ec0efab1252d",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 5…13…15 seconds, all hostile spells that target you fail and all attacks against you miss. When Shadow Form ends, lose all but 5…41…50 Health.",
+      "text": "精英加持魔法。在 5…13…15 秒內，所有以你為目標的敵對法術都會失敗，所有針對你的攻擊均未命中。暗影形態結束時，你會失去除 5…41…50 點以外的所有體力。",
+      "reason": "PvP敵對法術失敗與攻擊未命中是不同結果，不都譯失敗。lose all but指保留5、41、50所示體力而失去其餘，不是損失該數值或所有內容。完整同文另綁目錄PvP正文；不替未渲染字段借用模板DOM閱讀。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:273/skill/pvp/description",
+          "englishHash": "cdaf7af495d06b8f878ea70f2a3cc80499fed03e7fa259d5f9af5b3870264ac4",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:136070/description",
+          "englishHash": "cdaf7af495d06b8f878ea70f2a3cc80499fed03e7fa259d5f9af5b3870264ac4",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (5…18…21 seconds.) Enemy spells cannot target you. Gain 5 damage reduction for each Assassin enchantment on you. You cannot deal more than 5…21…25 damage with a single skill or attack.",
+      "text": "精英加持魔法。（5…18…21 秒。）敵方法術無法以你為目標。你身上每有一個暗殺者加持，你受到的傷害便減少 5 點。你以單一技能或攻擊造成的傷害不能超過 5…21…25 點。",
+      "reason": "PvE是敵方法術不能指定你；獲得減傷的是你，不是你身上的加持。每個暗殺者加持減少你所受傷害5點，單一技能或攻擊上限則限制你造成的傷害，兩個方向分開。保留5、18、21和5、21、25各三成長值；既有完整說明與模板不重審。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:273/skill/conciseDescription",
+          "englishHash": "ea77e0021294f85b5107f78ce9c525ed2eab75a0094b9cc44d99ddad3b5125d2",
+          "evidenceHash": "5d41e9f7f42d630437e8c4c9bf2884e0b3eecb96dea448583f4405968529e4c4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:4422/conciseDescription",
+          "englishHash": "ea77e0021294f85b5107f78ce9c525ed2eab75a0094b9cc44d99ddad3b5125d2",
+          "evidenceHash": "5d41e9f7f42d630437e8c4c9bf2884e0b3eecb96dea448583f4405968529e4c4"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (5…13…15 seconds.) Hostile spells targeting you fail, and attacks against you miss. End effect: lose all but 5…41…50 Health.",
+      "text": "精英加持魔法。（5…13…15 秒。）以你為目標的敵對法術會失敗，針對你的攻擊均未命中。結束效果：失去除 5…41…50 點以外的所有體力。",
+      "reason": "簡述保留法術失敗及攻擊未命中，結束時留下指定體力並失去其餘。不能移入PvE每加持減傷或輸出上限。目錄與技能簡述各自綁固定修訂；隱藏字段只計原生投影。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:273/skill/pvp/conciseDescription",
+          "englishHash": "349cef0296aab8f898444b52f255a856faa4b989a05468afafbd768797823bc7",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:136070/conciseDescription",
+          "englishHash": "349cef0296aab8f898444b52f255a856faa4b989a05468afafbd768797823bc7",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For [[MO:growth:0:var1]] seconds, all hostile spells that target you fail and all attacks against you miss. When Shadow Form ends, lose all but [[MO:growth:0:var2]] Health.",
+      "text": "精英加持魔法。在 [[MO:growth:0:var1]] 秒內，所有以你為目標的敵對法術都會失敗，所有針對你的攻擊均未命中。暗影形態結束時，你會失去除 [[MO:growth:0:var2]] 點以外的所有體力。",
+      "reason": "模板保留var1持續時間、var2結束時保留體力的身份及原順序，各一次。法術失敗與攻擊未命中不混用；all but不譯成損失占位符指定的體力。模板原字串與各屬性實際替換後DOM分開驗證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:136070/descriptionTemplate",
+          "englishHash": "279ad948ad0c4a820386c9417e2bbc656d21080d0123a4af2286bd52fa73f6d3",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        }
+      ]
+    },
+    {
+      "source": "Health at end",
+      "text": "結束時體力",
+      "reason": "固定Wiki欄名Health at end指技能結束時保留的體力，不是末端位置、體力損失量或治療量。只改label，不改成長值與效果分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:136070/effects/growth:0:var2/label",
+          "englishHash": "5a02058620b7f83a1dc5b1721bde51f9c56f9ae10bffce061b3e03213a779781",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        }
+      ]
+    },
+    {
+      "source": "For 5…18…21 seconds, you cannot be the target of enemy spells, and you gain 5 damage reduction for each Assassin enchantment on you",
+      "text": "在 5…18…21 秒內，敵方法術無法以你為目標，且你身上每有一個暗殺者加持，你受到的傷害便減少 5 點。",
+      "reason": "持續時間控制不能被敵方法術指定及每個暗殺者加持所給的減傷。明示受到傷害的主體是你，5點不是加持本身得到的傷害減免；不加入另行排除的錯誤最大傷害生成提示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:4422/effects/growth:0:var1/condition",
+          "englishHash": "e5ac48908406135285321b792e6c5df71df12a753534565014b20aeb7d474629",
+          "evidenceHash": "5d41e9f7f42d630437e8c4c9bf2884e0b3eecb96dea448583f4405968529e4c4"
+        }
+      ]
+    },
+    {
+      "source": "For 5…18…21 seconds, you cannot be the target of enemy spells, and you gain 5 damage reduction for each Assassin enchantment on you",
+      "text": "在 5…18…21 秒內，敵方法術無法以你為目標，且你身上每有一個暗殺者加持，你受到的傷害便減少 5 點。",
+      "reason": "固定條件的◆是編譯器保留的動態數值標記，原樣保留，不能自行替換成靜態持續時間或MO占位符。減傷方向仍是你受到的傷害，每個暗殺者加持減少5點。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:4422/effects/fixed:2/condition",
+          "englishHash": "e5ac48908406135285321b792e6c5df71df12a753534565014b20aeb7d474629",
+          "evidenceHash": "5d41e9f7f42d630437e8c4c9bf2884e0b3eecb96dea448583f4405968529e4c4"
+        }
+      ]
+    },
+    {
+      "source": "For 5…13…15 seconds, all hostile spells that target you fail and all attacks against you miss",
+      "text": "在 5…13…15 秒內，所有以你為目標的敵對法術都會失敗，所有針對你的攻擊均未命中。",
+      "reason": "PvP持續時間與兩類結果逐句對照：法術失敗，攻擊未命中。不能改為PvE不能被指定；三成長值不改寫成單一區間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:136070/effects/growth:0:var1/condition",
+          "englishHash": "208a8fe1cdbb121230e0361a98efa85366c9b2e08adf32e7514be682c47080fb",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        }
+      ]
+    },
+    {
+      "source": "When Shadow Form ends, lose all but 5…41…50 Health",
+      "text": "暗影形態結束時，你會失去除 5…41…50 點以外的所有體力。",
+      "reason": "獨立條件與Health at end欄對照，指定值是保留體力。保留暗影形態名稱、技能結束時序及5、41、50；不譯成失去該值、不添加回復體力條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:136070/effects/growth:0:var2/condition",
+          "englishHash": "1d9327253f2512f9932ada73de63f55f6cca052ab27d304548cd8370434bc601",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        }
+      ]
+    },
+    {
+      "source": "* Each damage packet's reduction is calculated individually, even from a single skill or attack.\n* Health degeneration, life stealing, and health loss are not damage and therefore not affected by the damage reduction or cap.\n* Can be used with Protective Spirit for 55 builds, as long as Protective Spirit is (re-)applied before Shadow Form every time.\n* Creatures summoned by the caster, such as minions and spirits, deal full damage.\nThe -5 damage reduction is active for the expected duration of each enchantment, not its actual duration. Refreshing an Assassin enchantment before it ends reduces the received damage by an additional -5.",
+      "text": "* 每筆傷害的減免各自計算，即使這些傷害來自同一技能或攻擊。\n* 體力衰減、竊取體力與體力損失不屬於傷害，因此不受傷害減免或傷害上限影響。\n* 可在 55 配置中搭配精神守護，但每次都必須先施加或重新施加精神守護，再施加暗影形態。\n* 施法者召喚的生物，例如不死僕從與靈，仍會造成全額傷害。\n每個加持所提供的「-5 傷害」減免，會按其預期持續時間生效，而非實際持續時間。在暗殺者加持結束前重新施加，還會額外套用「-5 傷害」減免。",
+      "reason": "整段逐句保留每筆傷害分算、三類非傷害體力變化、55配置每次重施的先後及召喚物全額傷害。減免只按加持預期時間而非實際時間；提前重新施加再多一項減免，兩個-5符號保留且避免負負得增的誤讀。精神守護與暗影形態只用直接名稱證據，不死僕從與靈沿用既有概念。扁平備註本身無bug前綴，不自行添加。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:4422/notes/0",
+          "englishHash": "8c45a7936268ff737f6b10f104516648680b847642893c234f7c03de9f0079e4",
+          "evidenceHash": "5d41e9f7f42d630437e8c4c9bf2884e0b3eecb96dea448583f4405968529e4c4"
+        }
+      ]
+    },
+    {
+      "source": "bug: The -5 damage reduction is active for the expected duration of each enchantment, not its actual duration. Refreshing an Assassin enchantment before it ends reduces the received damage by an additional -5.",
+      "text": "錯誤：每個加持所提供的「-5 傷害」減免，會按其預期持續時間生效，而非實際持續時間。在暗殺者加持結束前重新施加，還會額外套用「-5 傷害」減免。",
+      "reason": "獨立bug字段保留錯誤類型。兩句區分預期與實際持續時間，及結束前重施會多給減免；兩個-5原符號各保留，不用額外減少-5造成方向歧義。來源錯誤不授予遊戲內測試結論。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:4422/notes/1",
+          "englishHash": "0ed146864ddcadd56bed12fd65b6aa6e879cf6fd8c7d07a4464efb64a65cc282",
+          "evidenceHash": "5d41e9f7f42d630437e8c4c9bf2884e0b3eecb96dea448583f4405968529e4c4"
+        }
+      ]
+    },
+    {
+      "source": "*As the recharge time of spells can never be reduced by more than 50%, there is no way to permanently maintain this skill without outside assistance due to its short duration. While Deadly Paradox, Arcane Echo and Arcane Mimicry can be used to prolong the duration, they are insufficient to maintain Shadow Form.",
+      "text": "* 由於法術的冷卻時間最多只能縮短 50%，而本技能的持續時間很短，因此沒有外部協助就無法永久維持。雖然暗殺者之舞、魔法回音和魔力模仿可用來延長持續時間，仍不足以維持暗影形態。",
+      "reason": "保留法術冷卻縮短最多50%、本技能持續短與無外援不能永久維持的因果。後句照來源保留三技能可延長持續時間但仍不足的限制，不擅改成另一種冷卻或接續機制。三專名均有完整直接對照；魔法回音採固定來源回音字形，不從舊包迴音推名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:136070/notes/0",
+          "englishHash": "96c26e27c7d8c7cba1281bbd41ec1da9188cd9ff8115a61550a43464ab4ec133",
+          "evidenceHash": "c5a849d18f95bbdb0ead5f0dae561cada34d2a317b2c274e8528a80b21e20205"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 5…13…15 seconds, whenever target foe attacks, that foe takes 10…46…55 damage and deals 1…12…15 less damage.",
+      "text": "降咒魔法。在 5…13…15 秒內，每當目標敵人發動攻擊時，該敵人便受到 10…46…55 點傷害，且其造成的傷害減少 1…12…15 點。",
+      "reason": "兩個作用都以目標敵人為主體：發動攻擊便承受傷害，且造成的傷害減少。後半不是受到的傷害減少；完整說明未限定減少只在攻擊，保留其措辭，不直接搬入簡述限定。成長值與各效果順序不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:1475/description",
+          "englishHash": "e35a4c580ee58ad498435d949a3088f898bee73e183f75b04940a3ea3db1ffce",
+          "evidenceHash": "a52828923beaa140d958fb781170731fe0fd608120da6fcb6c3c63bee0316255"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 5…13…15 seconds, whenever target foe attacks, that foe takes 15…39…45 damage.",
+      "text": "降咒魔法。在 5…13…15 秒內，每當目標敵人發動攻擊時，該敵人便受到 15…39…45 點傷害。",
+      "reason": "PvP反傷由發動攻擊的目標敵人承受，保留15、39、45及持續5、13、15；不加入PvE降低傷害輸出的分項，不新增命中或成功使用攻擊技能條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:253804/description",
+          "englishHash": "951bd021b70ece0669ab2fb41729374bd5bfef8dfe671a612e430f803307245c",
+          "evidenceHash": "d8f702e5a81c2fb61560469560acdea44362438a13c3840d5c9ea607428c255d"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (5…13…15 seconds.) Target foe's attacks deal 1…12…15 less damage, and that foe takes 10…46…55 damage with each attack.",
+      "text": "降咒魔法。（5…13…15 秒。）目標敵人的攻擊造成的傷害減少 1…12…15 點，且該敵人每次發動攻擊時，便受到 10…46…55 點傷害。",
+      "reason": "簡述明寫攻擊造成的傷害減少，保留該範圍；反傷仍由每次發動攻擊的敵人承受。1、12、15與10、46、55按原文順序分別保存，不擴寫成我方減傷或命中才觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:1475/conciseDescription",
+          "englishHash": "0adf8324e26eae97e237ebda785b08fb83ed7873e796cc2f9c4b2d967d2dc08a",
+          "evidenceHash": "a52828923beaa140d958fb781170731fe0fd608120da6fcb6c3c63bee0316255"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (5…13…15 seconds.) Target foe takes 15…39…45 damage whenever it attacks.",
+      "text": "降咒魔法。（5…13…15 秒。）目標敵人每次發動攻擊時，便受到 15…39…45 點傷害。",
+      "reason": "PvP簡述只有攻擊時由敵人承受傷害，無PvE減少輸出的分項。保留每次發動而不要求命中，數值和持續時間逐一保存。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:253804/conciseDescription",
+          "englishHash": "55df6e18846ef072a50dbb02dc83dea4797c9a03316c0d4bcf0f5d01bcf81047",
+          "evidenceHash": "d8f702e5a81c2fb61560469560acdea44362438a13c3840d5c9ea607428c255d"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For [[MO:growth:0:var1]] seconds, whenever target foe attacks, that foe takes [[MO:growth:0:var2]] damage and deals [[MO:growth:0:var3]] less damage.",
+      "text": "降咒魔法。在 [[MO:growth:0:var1]] 秒內，每當目標敵人發動攻擊時，該敵人便受到 [[MO:growth:0:var2]] 點傷害，且其造成的傷害減少 [[MO:growth:0:var3]] 點。",
+      "reason": "模板var1是持續時間、var2是敵人承受傷害、var3是敵人造成傷害的減少量，各保留一次且順序不變。明示傷害方向，不把var3當成降低反傷或我方所受傷害；與靜態完整說明分開驗證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:1475/descriptionTemplate",
+          "englishHash": "8849453644bd2a546056bb6537eb725cd6e6b18b615dd1d17772d1a6194634fa",
+          "evidenceHash": "a52828923beaa140d958fb781170731fe0fd608120da6fcb6c3c63bee0316255"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For [[MO:growth:0:var1]] seconds, whenever target foe attacks, that foe takes [[MO:growth:0:var2]] damage.",
+      "text": "降咒魔法。在 [[MO:growth:0:var1]] 秒內，每當目標敵人發動攻擊時，該敵人便受到 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "PvP模板只有var1持續時間與var2反傷量，逐一保留原token身份及順序。反傷對象是發動攻擊的目標敵人，不增添var3或命中條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:253804/descriptionTemplate",
+          "englishHash": "5c3f64a17cc41999c17cac3f831f5a7a7b4527b2c7e7560f4c993ed7126e11b2",
+          "evidenceHash": "d8f702e5a81c2fb61560469560acdea44362438a13c3840d5c9ea607428c255d"
+        }
+      ]
+    },
+    {
+      "source": "For 5…13…15 seconds, whenever target foe attacks, that foe takes 10…46…55 damage and deals 1…12…15 less damage",
+      "text": "在 5…13…15 秒內，每當目標敵人發動攻擊時，該敵人便受到 10…46…55 點傷害，且其造成的傷害減少 1…12…15 點。",
+      "reason": "三個成長效果共用完整條件，各自綁定英文與固定修訂。持續時間、敵人承受的反傷、敵人造成傷害的減少量各保留三值，不將同文視為只有一個有效字段或不同條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:1475/effects/growth:0:var1/condition",
+          "englishHash": "b8ac880fb56b37e2050560f677141c6478f148633f78af4e4f54af4f7fc1ff60",
+          "evidenceHash": "a52828923beaa140d958fb781170731fe0fd608120da6fcb6c3c63bee0316255"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:1475/effects/growth:0:var2/condition",
+          "englishHash": "b8ac880fb56b37e2050560f677141c6478f148633f78af4e4f54af4f7fc1ff60",
+          "evidenceHash": "a52828923beaa140d958fb781170731fe0fd608120da6fcb6c3c63bee0316255"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:1475/effects/growth:0:var3/condition",
+          "englishHash": "b8ac880fb56b37e2050560f677141c6478f148633f78af4e4f54af4f7fc1ff60",
+          "evidenceHash": "a52828923beaa140d958fb781170731fe0fd608120da6fcb6c3c63bee0316255"
+        }
+      ]
+    },
+    {
+      "source": "For 5…13…15 seconds, whenever target foe attacks, that foe takes 15…39…45 damage",
+      "text": "在 5…13…15 秒內，每當目標敵人發動攻擊時，該敵人便受到 15…39…45 點傷害。",
+      "reason": "PvP兩個成長效果的完整條件均無降低輸出分項，各自以固定修訂綁定。目標敵人發動攻擊便承受指定反傷，不要求命中，保留六個數值及作用主體。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:253804/effects/growth:0:var1/condition",
+          "englishHash": "f130b9f4b76ab5cb1a49d77ea5fc6683843629b9d8c9f6e5d5f8bf3687a9bb96",
+          "evidenceHash": "d8f702e5a81c2fb61560469560acdea44362438a13c3840d5c9ea607428c255d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:253804/effects/growth:0:var2/condition",
+          "englishHash": "f130b9f4b76ab5cb1a49d77ea5fc6683843629b9d8c9f6e5d5f8bf3687a9bb96",
+          "evidenceHash": "d8f702e5a81c2fb61560469560acdea44362438a13c3840d5c9ea607428c255d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Empathy triggers on failed attack skills, whereas Vigorous Spirit does not.",
+      "text": "異常：攻擊技能失敗時，自虐仍會觸發，精力充沛則不會。",
+      "reason": "失敗的是攻擊技能，自虐仍觸發，精力充沛不觸發；不能改成攻擊未命中或兩個技能都不觸發。保留異常前綴；兩專名均有完整直接名稱對照。Empathy與Vigorous Spirit的獨立同文字段各綁自己的修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:1475/notes/1",
+          "englishHash": "2e36ddd90dc9b399d59861687d998f207c688b605fab18a91694f9c08d4f88d2",
+          "evidenceHash": "a52828923beaa140d958fb781170731fe0fd608120da6fcb6c3c63bee0316255"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2958/variants/skill-version:gww:2958/notes/1",
+          "englishHash": "2e36ddd90dc9b399d59861687d998f207c688b605fab18a91694f9c08d4f88d2",
+          "evidenceHash": "c0dcd8e56b22769bf8602c412b8dfe1b9e7390592a78f41c7fd8384b7580a4ed"
+        }
+      ]
+    },
+    {
+      "source": "* Attacks only have to be made, not hit.\nUnlike Vigorous Spirit, Empathy triggers on failed attack skills.",
+      "text": "* 只需發動攻擊，不必命中。\n攻擊技能失敗時，自虐仍會觸發，精力充沛則不會。",
+      "reason": "第一句區分發動與命中，不要求成功命中才反傷；第二句對比失敗攻擊技能會觸發自虐而不觸發精力充沛。扁平notes/0沒有anomaly前綴，不自行添加；兩專名均有完整直接名稱對照，不採歷史中文頁的舊數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:253804/notes/0",
+          "englishHash": "4702d362024c28088dc57282abde1165f307c9b7229a70c042e7a6854e6760fe",
+          "evidenceHash": "d8f702e5a81c2fb61560469560acdea44362438a13c3840d5c9ea607428c255d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike Vigorous Spirit, Empathy triggers on failed attack skills.",
+      "text": "異常：攻擊技能失敗時，自虐仍會觸發，精力充沛則不會。",
+      "reason": "獨立PvP anomaly保留異常類型，與扁平notes/0分開綁定。原文Unlike所比的是失敗攻擊技能的觸發差異，不是施放時間或命中差異；自虐與精力充沛的完整名稱各有固定直接對照。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1475/variants/skill-version:gww:253804/notes/1",
+          "englishHash": "50c7d85a31cb272acad3ab0432167255322c751b0787cae5bd884dc425b34468",
+          "evidenceHash": "d8f702e5a81c2fb61560469560acdea44362438a13c3840d5c9ea607428c255d"
+        }
+      ]
+    }
+  ]
+}

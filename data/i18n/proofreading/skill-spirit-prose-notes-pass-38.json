@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Elite Signet. Create 3 level 1…10…12 spirits. These spirits deal 5…17…20 damage with attacks and die after 60 seconds.",
+      "text": "精英紋章。創造 3 個等級為 1…10…12 的靈。這些靈以攻擊造成 5…17…20 點傷害，並在 60 秒後死亡。",
+      "reason": "3是靈的數量，1…10…12是各靈的等級；不把spirit譯成烈酒。攻擊傷害與60秒後死亡保持固定英文。與已審動態模板用詞對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/description",
+          "englishHash": "be06e8a42bdbc66975679a9a85b61801cf03da0c93a3ea4aae69baabc9a538ba",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:278/description",
+          "englishHash": "be06e8a42bdbc66975679a9a85b61801cf03da0c93a3ea4aae69baabc9a538ba",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:278/skill/description",
+          "englishHash": "be06e8a42bdbc66975679a9a85b61801cf03da0c93a3ea4aae69baabc9a538ba",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        }
+      ]
+    },
+    {
+      "source": "Elite Signet. Creates 3 level 1…10…12 spirits (60 second lifespan). These spirits deal 5…17…20 damage with attacks.",
+      "text": "精英紋章。創造 3 個等級為 1…10…12 的靈（存活 60 秒）。這些靈以攻擊造成 5…17…20 點傷害。",
+      "reason": "區分數量、等級與壽命；second譯為秒，不是第二。簡述僅陳述存活時間，不額外補入靈的名字或攻擊對象。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/conciseDescription",
+          "englishHash": "1257cc79df57fe56285e5ac711843d577d4e58a493473fcbcec9d88a7804d6a5",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:278/skill/conciseDescription",
+          "englishHash": "1257cc79df57fe56285e5ac711843d577d4e58a493473fcbcec9d88a7804d6a5",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        }
+      ]
+    },
+    {
+      "source": "Create 3 level 1…10…12 spirits",
+      "text": "創造 3 個等級為 1…10…12 的靈",
+      "reason": "保留固定數量3與原有◆符號，修正數量和等級的修飾關係。文字校對不改效果值、單位或解析器。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/effects/fixed:2/label",
+          "englishHash": "c1802ba48133205f3fef1015361fdb1627687ff31c5f6093a5d7b634c7129af6",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/effects/fixed:2/condition",
+          "englishHash": "c1802ba48133205f3fef1015361fdb1627687ff31c5f6093a5d7b634c7129af6",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        }
+      ]
+    },
+    {
+      "source": "These spirits deal 5…17…20 damage with attacks and die after 60 seconds",
+      "text": "這些靈以攻擊造成 5…17…20 點傷害，並在 60 秒後死亡",
+      "reason": "攻擊主體是所創造的靈；完整保留傷害數值及60秒後死亡條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/effects/growth:0:var2/condition",
+          "englishHash": "6fb7c30f229b4601b8ca9328d64c86be7b805e09c956831bd2ef80745b22d392",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        }
+      ]
+    },
+    {
+      "source": "These spirits deal 5…17…20 damage with attacks and die after 60 seconds",
+      "text": "這些靈以攻擊造成 5…17…20 點傷害，並在 60 秒後死亡",
+      "reason": "保留◆占位符及60秒，僅統一靈的指稱、傷害單位及句法。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/effects/fixed:3/condition",
+          "englishHash": "6fb7c30f229b4601b8ca9328d64c86be7b805e09c956831bd2ef80745b22d392",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for 5…41…50 lightning damage. If any spirits are within earshot, Spirit Burn causes Burning for 1…4…5 seconds.",
+      "text": "咒文魔法。目標敵人受到 5…41…50 點閃電傷害。若有任何靈在音量所及範圍內，生靈燃燒會造成著火，持續 1…4…5 秒。",
+      "reason": "spirit是靈，不是烈酒。any不限制為自有靈或友方靈；保留音量所及範圍條件、閃電傷害與著火持續時間。技能名依13291/r19061的直接模板映射。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3157/variants/skill-version:gww:3157/description",
+          "englishHash": "ae3973ed5084e09e84b56b5ccbc75b38a9a5af8c39e9298f1aaa4d2ad1920089",
+          "evidenceHash": "c2f8f0f6b7f9a8a86d0add2554a3962d1ea9538feca732e7cb268e8660e43231"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 5…41…50 lightning damage. Inflicts Burning condition (1…4…5 seconds) if you are within earshot of a spirit.",
+      "text": "咒文魔法。造成 5…41…50 點閃電傷害。若你在一個靈的音量所及範圍內，造成著火病症（持續 1…4…5 秒）。",
+      "reason": "條件主體是施法者你，不是目標敵人；靈的歸屬未限定。簡述只依自身完整英文，不為與正文同句而改動條件句角色。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3157/variants/skill-version:gww:3157/conciseDescription",
+          "englishHash": "ce50104b692c43ba993604fa21eca77a7c22183f3d97ff24e95d7ed16c8e2f4b",
+          "evidenceHash": "c2f8f0f6b7f9a8a86d0add2554a3962d1ea9538feca732e7cb268e8660e43231"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] lightning damage. If any spirits are within earshot, Spirit Burn causes Burning for [[MO:growth:0:var2]] seconds.",
+      "text": "咒文魔法。目標敵人受到 [[MO:growth:0:var1]] 點閃電傷害。若有任何靈在音量所及範圍內，生靈燃燒會造成著火，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "兩個成長占位符逐項原樣保留。var1仍是閃電傷害，var2仍是著火秒數；不增加靈的所有權條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3157/variants/skill-version:gww:3157/descriptionTemplate",
+          "englishHash": "0178f12f6d16c732e8805dc614c484bb441c6bac6398ebe14d360db7a5955bc2",
+          "evidenceHash": "c2f8f0f6b7f9a8a86d0add2554a3962d1ea9538feca732e7cb268e8660e43231"
+        }
+      ]
+    },
+    {
+      "source": "If any spirits are within earshot, Spirit Burn causes Burning for 1…4…5 seconds",
+      "text": "若有任何靈在音量所及範圍內，生靈燃燒會造成著火，持續 1…4…5 秒",
+      "reason": "保留任何靈、音量所及範圍及著火秒數；對齊完整英文條件，不把spirit當作酒或把著火當作傷害類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3157/variants/skill-version:gww:3157/effects/growth:0:var2/condition",
+          "englishHash": "0c2a3fcf978e2aff334b3f07662763c9b35b0b514bc0d5f7647fc69f0726c0a9",
+          "evidenceHash": "c2f8f0f6b7f9a8a86d0add2554a3962d1ea9538feca732e7cb268e8660e43231"
+        }
+      ]
+    },
+    {
+      "source": "* If used as soon and as efficiently (i.e., not going over maximum energy) as possible, this skill nets the equivalent of +2 pips of energy regeneration at 11-12 Channeling Magic and 2.4 pips at 15 Channeling Magic.\n* Spirit Siphon will usually be superior to Offering of Spirit when spirits are available. It is non-elite, only returns 2 less energy than Offering of Spirit at rank 12 or higher, but can be used potentially more often resulting in more energy overall.",
+      "text": "* 若盡可能及早且有效率地使用此技能（即不超過能量上限），導引魔法等級為 11-12 時，淨能量收益相當於 +2 格能量再生；等級為 15 時，則相當於 2.4 格。\n* 有靈可供利用時，靈能吸收通常優於生靈奉獻。靈能吸收不是精英技能，在屬性等級為 12 或以上時，獲得的能量僅比生靈奉獻少 2 點，但使用頻率可能更高，因而總計獲得更多能量。",
+      "reason": "靈是可供技能利用的實體，不是烈酒。首句淨收益的+2與2.4是能量再生格數，不是直接能量點數；保留11-12與15兩段屬性等級及不超過能量上限限制。第二句比較主體是非精英的Spirit Siphon，在屬性等級12或以上時僅少回復2能量，但潛在較高使用頻率可提高總收益；不能把rank譯成角色等級或刪除可能性。生靈奉獻與靈能吸收分別有17610/r28480及13293/r19063直接身份佐證，導引魔法依12638/r18091。4179固定英文頁另確認Spirit Siphon使用Channeling Magic；不以中文舊頁數值重算英文比較。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4346/variants/skill-version:gww:4346/notes/0",
+          "englishHash": "82036aa8211923d5c5bf04f4fed976f0f103246d1947576a7248a1f9c885f0ee",
+          "evidenceHash": "02eb46ef13c4673def555013cabe152e94ee9cd6e7d9d31456cbdba25b9c9d31"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Recovery.\n* Recovery will reduce the duration of burning on spirits, including itself.\nThe French translation of Spirit of Recovery is the same as Spirit of Recuperation but with a lower case \"r\", which can be misleading.\nRather than conditions expiring at a faster rate, their duration is reduced by the stated percentage.",
+      "text": "* 此技能創造一個 Spirit of Recovery。\n* 痊癒會縮短靈（包括其自身）的著火持續時間。\nSpirit of Recovery 的法文譯名與 Spirit of Recuperation 相同，但「r」使用小寫，容易造成混淆。\n病症並非以更快的速度結束；其持續時間會依所述百分比縮短。",
+      "reason": "Recovery技能名稱由13801/r19922直接對照痊癒；Spirit of Recovery與Spirit of Recuperation是兩個完整實體名稱，未查得直接中文配對，故完整英文回退，不創造痊癒之靈或復原之靈。第二句保留靈及其自身皆可縮短著火時間。第三句對照法文譯名及小寫r，不能把兩個英文實體名稱混合翻譯。末句是固定英文anomaly：按百分比縮短病症持續時間，而非加速病症到期；保留其與技能主說明不同的陳述，不在本輪重寫機制。著火與病症用詞由14542/r21328佐證，不採該頁數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4096/variants/skill-version:gww:4096/notes/0",
+          "englishHash": "174b412b7f29a809f415795a4e278414440773ef8130c09d6dd0389858e95857",
+          "evidenceHash": "4d949de161f978def01f6bfe2890d2ed6839a0d89901b7de5a2fbb4d8a615b1e"
+        }
+      ]
+    },
+    {
+      "source": "* The main difference of this skill compared to its related elite counterparts is the fact that it is a signet. Offering of Spirit is a spell which has a faster activation time, grants more energy, and has a shorter recharge (especially if using weapons providing HCT and HSR), on top of that it also ensures energy gain even when not within earshot of a spirit. Spirit Channeling can return much more energy but is an enchantment and requires investment in Spawning Power.\n* Spirit Siphon in particular, but also Signet of Creation and Boon of Creation (both in Spawning Power) are good, non-elite alternatives if your build uses several spirits.",
+      "text": "* 此技能與同類精英技能的主要差別，在於它是紋章。生靈奉獻是咒文魔法，施展時間較短、提供更多能量，且冷卻時間較短（使用提供 HCT 與 HSR 的武器時尤其如此）；此外，即使你不在靈的音量所及範圍內，也能確保獲得能量。導引之靈能提供更多能量，但它是加持魔法，且需要投入「召喚」屬性。\n* 若你的技能配置使用多個靈，尤其是靈能吸收，以及創造紋章和創物者恩賜（後兩者皆屬「召喚」屬性），都是合適的非精英替代技能。",
+      "reason": "本段屬Signet of Spirits的獨立PvP頁176113/r2729057，不得移用PvE召喚三靈的說明或數值。比較起點是紋章；Offering of Spirit是咒文魔法，Spirit Channeling是加持魔法。activation、recharge分別譯為施展與冷卻時間，不譯為啟用或充電。保留HCT及HSR原縮寫，以及不在靈的音量所及範圍內仍能獲得能量的比較。Spawning Power由12641/r18094直接對照召喚，investment指屬性投入。靈能吸收、導引之靈、創造紋章、創物者恩賜均有固定直接英中身份，後兩者的屬性限制單獨保留。末句several spirits是多個靈，不是多種烈酒；不擴大為任意召喚生物。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:176113/notes/0",
+          "englishHash": "3a6bdada08a88ce313158fe92a67f0c793d29e019825b38c79a5659e6429b857",
+          "evidenceHash": "1a8ba1e1504ee3fe429691ae0437a66b52a0984ca1d50d9ab52ed73dbd801c09"
+        }
+      ]
+    },
+    {
+      "source": "bug: The French translation of Spirit of Recovery is the same as Spirit of Recuperation but with a lower case \"r\", which can be misleading.",
+      "text": "錯誤：Spirit of Recovery 的法文譯名與 Spirit of Recuperation 相同，但「r」使用小寫，容易造成混淆。",
+      "reason": "Recovery的notes/1是固定4096/r2732878中Bug模板的独立呈现，不能只修notes/0内同源句而留下Spirit of 痊癒与Spirit of 復原。保留bug的错误注记角色，采用既有proof的錯誤前缀。两项实体名称缺直接中文证据，完整保留Spirit of Recovery与Spirit of Recuperation；同一正文句与supplemental-draft的notes/0逐字一致。法文译名相同但r小写的来源陈述保留，不替来源推断是哪一个译名写错。notes/2已有有效owner，保持文件、绑定与译文不变。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4096/variants/skill-version:gww:4096/notes/1",
+          "englishHash": "8a3e0a8377927c2a2b6c22ebb28260910e2b2f0785e8fef5fbf283660e528004",
+          "evidenceHash": "4d949de161f978def01f6bfe2890d2ed6839a0d89901b7de5a2fbb4d8a615b1e"
+        }
+      ]
+    }
+  ]
+}

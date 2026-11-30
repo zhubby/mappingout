@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Hammer Attack. Inflicts Blindness condition to adjacent foes (3…6…7 seconds) if target foe is knocked down.",
+      "text": "鎚術技能。使相鄰敵人盲目 3…6…7 秒，條件是命中已被擊倒的目標敵人。",
+      "reason": "Belly Smash 8042/r2731726。完整說明確認須命中，盲目作用於相鄰敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8042/variants/skill-version:gww:8042/conciseDescription",
+          "englishHash": "8b0419b8ab28582f42e1f7ce28d10621d6c1228035a633d584b64e45e83eb872",
+          "evidenceHash": "b38847656c3a227015dc9446c477559881dfe0a6957c98d2c92d3ea59249cd52"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (8…13…14 seconds.) You attack 33% faster and gain 100% more adrenaline. Ends if you use a skill.",
+      "text": "態勢。持續 8…13…14 秒，攻擊速度提高 33%，獲得的怒氣增加 100%。使用技能時，此態勢結束。",
+      "reason": "Berserker Stance 15210/r2731418。保留攻速、怒氣量與終止條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15210/variants/skill-version:gww:15210/conciseDescription",
+          "englishHash": "6830e55e4349322f1ff214fec296ba77123131c7b64c88d5b8ff49504f14d2d8",
+          "evidenceHash": "bc6752afb3a6c711d412a90023c2484dff2f7215d0f8418b6cb8486ce858a3f0"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5…10…11 seconds.) You attack 25% faster. Your non-attack skills are disabled (5 seconds).",
+      "text": "態勢。持續 5…10…11 秒，攻擊速度提高 25%。你的非攻擊技能會停用 5 秒。",
+      "reason": "Bestial Fury 1251/r2683471。區分態勢時長與非攻擊技能停用時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1251/variants/skill-version:gww:1251/conciseDescription",
+          "englishHash": "550b8deba49d61d5e3012788dc14d9ae2d807bd7dfe66b76e1fa3243395c6e26",
+          "evidenceHash": "51bbda503482305466211db90de9a85872c1cd1104be6c5e2ab18615223114ac"
+        }
+      ]
+    },
+    {
+      "source": "Pet Attack. Deals +5…17…20 damage. Inflicts Dazed condition (4…9…10 seconds) if target foe is knocked-down.",
+      "text": "寵物攻擊。額外造成 +5…17…20 點傷害。若目標敵人已被擊倒，使其暈眩 4…9…10 秒。",
+      "reason": "Bestial Mauling 2021/r2732687。倒地前提只決定暈眩效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2021/variants/skill-version:gww:2021/conciseDescription",
+          "englishHash": "e5e45a4f97d2e0c3de6426d1119c74c5af832275d6957a105c8256c5cf0311e4",
+          "evidenceHash": "aec6a45daa01a901cd105e2d3019490caa65b708f71cd979e6edaa2e5651ca2a"
+        }
+      ]
+    },
+    {
+      "source": "Pet Attack. Deals +5…17…20 damage. Causes knock-down if target foe is casting a spell.",
+      "text": "寵物攻擊。額外造成 +5…17…20 點傷害。若目標敵人正在施放魔法，將其擊倒。",
+      "reason": "Bestial Pounce 2022/r2732689。施法前提只決定擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2022/variants/skill-version:gww:2022/conciseDescription",
+          "englishHash": "5a217434042df62c6ff427461daa4675b1995b88ff46d5f868db23baabb62c9e",
+          "evidenceHash": "45d4b764b1df28faa063b6425ede271e6c557e4858e29fe2e2e46479a3ac2cff"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 15…51…60 cold damage. Recharges instantly if target foe had more Health than you.",
+      "text": "咒文魔法。造成 15…51…60 點冰冷傷害。若目標敵人的體力原先高於你，此魔法立即完成冷卻。",
+      "reason": "Bitter Chill 14342/r2667487。體力比較取傷害前的狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14342/variants/skill-version:gww:14342/conciseDescription",
+          "englishHash": "14f7fc73785642834bd5ce525453323059754286ea4655d6c93e2cdebc91c5fb",
+          "evidenceHash": "393a612b27ba05f626ef51447830b18a72773bbefbe10e8800fa77322f09b66f"
+        }
+      ]
+    },
+    {
+      "source": "Lead Attack. Deals +10…27…31 damage. You gain 5…11…13 Energy if target foe is hexed.",
+      "text": "引導攻擊。額外造成 +10…27…31 點傷害。若目標敵人已受到降咒，你獲得 5…11…13 點能量。",
+      "reason": "Black Lotus Strike 14573/r2738316。既有降咒只決定能量取得。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14573/variants/skill-version:gww:14573/conciseDescription",
+          "englishHash": "ada79e2dfee4cb1a28e0e3df359998cdad1e99b01a13bdd156ead55aec2989a5",
+          "evidenceHash": "f680ea87fe5fa2a894cd512f71a28a542dae0329410df167ee5c32a68eeec292"
+        }
+      ]
+    },
+    {
+      "source": "Lead Attack. Deals +8…18…20 damage. Inflicts Crippled condition (3…13…15 seconds) if target foe is hexed.",
+      "text": "引導攻擊。額外造成 +8…18…20 點傷害。若目標敵人已受到降咒，使其殘廢 3…13…15 秒。",
+      "reason": "Black Mantis Thrust 14492/r2733188。既有降咒只決定殘廢。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14492/variants/skill-version:gww:14492/conciseDescription",
+          "englishHash": "374ea1d4c32065dea77ec7b47c1d8a40e095527dc83050a6e9702bed0e70dadc",
+          "evidenceHash": "cf2bc7fefaa2a994e8cfc3a1c93c8e8090935981057118b4a3c5f57408e26fe9"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. (2…7…8 seconds.) Disables skills. Your skills are disabled (5 seconds).",
+      "text": "觸碰技能。使目標敵人的技能停用 2…7…8 秒。你自己的技能會停用 5 秒。",
+      "reason": "Blackout 1469/r2741694。分開目標敵人與自身的停用時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1469/variants/skill-version:gww:1469/conciseDescription",
+          "englishHash": "12013893720202b8a420742f11efa8b1712f5da9be6fd5983be448078c55eac7",
+          "evidenceHash": "f3834675e603b40f35b45f95322d516b651ae28fa1abac2f52814e991105624c"
+        }
+      ]
+    },
+    {
+      "source": "Dual Attack. Deals +5…14…16 damage (maximum 60) for each recharging dagger attack. Must follow an off-hand attack.",
+      "text": "雙重攻擊。每項冷卻中的匕首攻擊都使此攻擊額外造成 +5…14…16 點傷害，最多 60 點。須接在副手攻擊之後。",
+      "reason": "Blades of Steel 6779/r2733184。加值按正在冷卻的匕首攻擊數量計算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6779/variants/skill-version:gww:6779/conciseDescription",
+          "englishHash": "85342655dee341c9e42a773c0950986c1fb629a41f6fe42fbf8e99e645fd19d6",
+          "evidenceHash": "1631eab75ce1ff9a2ccfa30095f9f27da53b95faf19278e9cd0fc08fcbc67806"
+        }
+      ]
+    },
+    {
+      "source": "Echo. (20 seconds.) Target ally has 5…17…20% chance to block. Renewal: Whenever a chant or shout ends on that ally. Cannot target spirits.",
+      "text": "回響。持續 20 秒，目標盟友有 5…17…20% 機率格擋。每當該盟友身上的聖歌或戰嚎結束時，效果更新。無法以精魂為目標。",
+      "reason": "Bladeturn Refrain 13473/r2732888。主版本提供格擋機率，保留更新條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13473/variants/skill-version:gww:13473/conciseDescription",
+          "englishHash": "0e6ae1091ecb337cecaf1c228feedc43a69ac21eeb3d1c0ead436fbeb00425ad",
+          "evidenceHash": "a32516b3e76e156849dc641c114a5eade8fe8837d24ead3b78e22c6141b26cb7"
+        }
+      ]
+    },
+    {
+      "source": "Echo. (20 seconds.) Target ally has +10…34…40 armor against slashing damage. Renewal: Whenever a chant or shout ends on that ally. Cannot target spirits.",
+      "text": "回響。持續 20 秒，目標盟友對砍擊傷害的護甲提高 +10…34…40。每當該盟友身上的聖歌或戰嚎結束時，效果更新。無法以精魂為目標。",
+      "reason": "Bladeturn Refrain (PvP) 207658/r2733307。PvP 版本對砍擊傷害提供護甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13473/variants/skill-version:gww:207658/conciseDescription",
+          "englishHash": "a7a9ea00fbe933832a94b7503e5cb40d830fbb41612c5e95c1fb31e727332d0c",
+          "evidenceHash": "2b0196d0b773a2fb0ccfec4a21c13c2cfbeb17968bc8b182583185df3c92a5e5"
+        }
+      ]
+    },
+    {
+      "source": "Echo. (10…30…35 seconds.) Inflicts Burning condition (1…6…7 seconds) to adjacent foes whenever a chant or shout ends on target ally. Cannot target spirits.",
+      "text": "回響。持續 10…30…35 秒，每當目標盟友身上的聖歌或戰嚎結束，使其相鄰敵人燃燒 1…6…7 秒。無法以精魂為目標。",
+      "reason": "Blazing Finale 15228/r2704991。作用中心是聖歌或戰嚎結束的盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15228/variants/skill-version:gww:15228/conciseDescription",
+          "englishHash": "12398d6703b1d766feb14eb868ba8893165c442073cf0a386c40f87134247e1b",
+          "evidenceHash": "a94f40a83a86c10876e9b03dca61629a7cc556c0df600fd8510e46b39df4841b"
+        }
+      ]
+    },
+    {
+      "source": "Echo. (10…30…35 seconds.) Inflicts Burning condition (1…4…5 seconds) to adjacent foes whenever a chant or shout ends on target ally. Cannot target spirits.",
+      "text": "回響。持續 10…30…35 秒，每當目標盟友身上的聖歌或戰嚎結束，使其相鄰敵人燃燒 1…4…5 秒。無法以精魂為目標。",
+      "reason": "Blazing Finale (PvP) 207560/r2738946。PvP 版燃燒時長使用獨立數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15228/variants/skill-version:gww:207560/conciseDescription",
+          "englishHash": "2bd86ef6647933bfb28430e7379cbc123c2215a2b99f8aa67cccfd00dde11b81",
+          "evidenceHash": "8c85542b509d0f4bb894e743df1fb9674cc37219c55bce5c97faff04ecad5bee"
+        }
+      ]
+    },
+    {
+      "source": "Spear Attack. Deals +5…21…25 damage. Inflicts Burning condition (1…3…3 seconds).",
+      "text": "矛術技能。額外造成 +5…21…25 點傷害，並使目標燃燒 1…3…3 秒。",
+      "reason": "Blazing Spear 15250/r2733241。保留額外傷害與燃燒時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15250/variants/skill-version:gww:15250/conciseDescription",
+          "englishHash": "f3ff99a08387b6bf66af2dc937e89f453bcc212a7c458e71de3314f0a8aeefce",
+          "evidenceHash": "543b3de71ba424969be875435fb7ed9be58b678077aa475cfade96747dc56c86"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. Monk enchantments you cast last 10…30…35% longer.",
+      "text": "加持魔法。你施放的僧侶加持持續時間延長 10…30…35%。",
+      "reason": "Blessed Aura 2897/r2742449。延長限於自己施放的僧侶加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2897/variants/skill-version:gww:2897/conciseDescription",
+          "englishHash": "67034083088bd4cae5faf8e8f60c4e06ac5a837f78b45e1da24feccc842a8205",
+          "evidenceHash": "7c67b88a5a88d6a97aa451993e248555df6a6f972b50760473f017ff3819ea42"
+        }
+      ]
+    },
+    {
+      "source": "Signet. You gain 3 Energy for each enchantment you are maintaining. You cannot gain more than 3…20…24 Energy in this way.",
+      "text": "紋章。每維持一項加持，你便獲得 3 點能量。以此方式最多獲得 3…20…24 點能量。",
+      "reason": "Blessed Signet 1119/r2683515。固定單項收益與總上限分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1119/variants/skill-version:gww:1119/conciseDescription",
+          "englishHash": "649494253210ec9887820aa8b2b146f4f1974a77968661adf87406515c08169f",
+          "evidenceHash": "cc058aa7c9b25bd2936f36289f0beda39873677692823b5843ec37dfdff91074"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. (15…51…60 seconds.) Drop effect: inflicts Blindness condition (3…7…8 seconds) on all nearby foes.",
+      "text": "物品魔法。持續 15…51…60 秒。放下灰燼時，使附近所有敵人盲目 3…7…8 秒。",
+      "reason": "Blind Was Mingson 5893/r2684038。放下物品才觸發附近敵人病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5893/variants/skill-version:gww:5893/conciseDescription",
+          "englishHash": "1bb708d74dcf20441c59a2ec249c67e30f83036e3ade778c8a6675f07c79998c",
+          "evidenceHash": "5b343b0a011920643075ddb6141137dce2d978a598e2d4ddb7d8883557cdf3f8"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Inflicts Blindness condition (3…7…8 seconds).",
+      "text": "咒文魔法。使目標盲目 3…7…8 秒。",
+      "reason": "Blinding Flash 1788/r2723177。數列指盲目持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1788/variants/skill-version:gww:1788/conciseDescription",
+          "englishHash": "62fce932e36fc7bcab3c95bdd07777671aca7b5ce40986b7c308786e4ff0a074",
+          "evidenceHash": "a47323a3d9172d96a4f1cd56dc24b87882edb6c5eda2206ff38f641c7c867518"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Inflicts Blindness condition (3…13…15 seconds) on target and adjacent foes. Must follow an off-hand attack.",
+      "text": "咒文魔法。使目標及其相鄰敵人盲目 3…13…15 秒。須接在副手攻擊之後。",
+      "reason": "Blinding Powder 14736/r2683959。保留作用範圍及連段前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14736/variants/skill-version:gww:14736/conciseDescription",
+          "englishHash": "26f7fd58e172c77a0ed9bc8ce4edeae7facad2c606c3e3ca90ecc3b908edce4f",
+          "evidenceHash": "ef18f8dae33c134a53bf5265396b525b02006c13ae544d16db6e0e7edcea3581"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Also hexes foes adjacent to your target (3…10…12 seconds). Allies hitting these foes gain 5…17…20 health. If any of these foes dies while hexed, adjacent allies are healed for 20…84…100.",
+      "text": "降咒魔法。也對目標的相鄰敵人施加降咒，持續 3…10…12 秒。盟友命中這些敵人時，獲得 5…17…20 點體力。若任何一名敵人在降咒期間死亡，與其相鄰的盟友恢復 20…84…100 點體力。",
+      "reason": "Blood Bond 1734/r2683683。分開命中取得體力與死亡觸發治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1734/variants/skill-version:gww:1734/conciseDescription",
+          "englishHash": "1c20e7a9055c80c9e5afa95375aeb2c747196cc7a21f94904fe10f05f131589d",
+          "evidenceHash": "ff92708979681313618398cbc011eb065a0bea1f5bf391cc5994840be59b9c26"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Steals 20…56…65 Health. You begin Bleeding (6 seconds) if your Health is above 90%.",
+      "text": "咒文魔法。竊取 20…56…65 點體力。你會流血 6 秒，條件是你的體力高於 90%。",
+      "reason": "Blood Drinker 1735/r2726496。出血前提檢查施放者的體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1735/variants/skill-version:gww:1735/conciseDescription",
+          "englishHash": "5b3994cd608ee15d83a7e4d180334ac53a310a4b3fb52ddfa81b3c8baa401f26",
+          "evidenceHash": "e1ca351120e59e7667999dd7f956db14b37992939bb705707ae83fb0f4f8422c"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Steal 5…37…45 Health. Inflicts Weakness (3…10…12 seconds) if target foe was attacking.",
+      "text": "咒文魔法。竊取 5…37…45 點體力。若目標敵人當時正在攻擊，使其虛弱 3…10…12 秒。",
+      "reason": "Blood of the Aggressor 1741/r2683702。攻擊前提只約束虛弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1741/variants/skill-version:gww:1741/conciseDescription",
+          "englishHash": "7a4afc8dd01bfd752a403ea36d1081e708fa3f4a8a89a2ba0640f301d67c857e",
+          "evidenceHash": "c92e1ada59cc7ab36c88ab8667a18c5db979f820c6f0cb795d8c9f2511c6153f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Heals your undead servants for 30…99…116. Healing cost: +2% Health sacrifice per servant healed.",
+      "text": "咒文魔法。為你的不死僕從恢復 30…99…116 點體力。每治療一名僕從，體力犧牲增加 +2%。",
+      "reason": "Blood of the Master 7946/r2718865。治療逐名結算，額外犧牲隨治療數量累計。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7946/variants/skill-version:gww:7946/conciseDescription",
+          "englishHash": "44a6282a9575e3f7782321dcc5f62aede98e09861a9011da15c8495c978b4a56",
+          "evidenceHash": "b26808f0a21007c918f6a6d8328d7071cebf840343920b020cc5a33257aad97f"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (7 seconds.) You have +3…5…6 Health regeneration. End effect: heals you for 40…160…190.",
+      "text": "加持魔法。持續 7 秒，你獲得 +3…5…6 體力再生。結束時，恢復 40…160…190 點體力。",
+      "reason": "Blood Renewal 1736/r2733072。持續再生與結束治療分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1736/variants/skill-version:gww:1736/conciseDescription",
+          "englishHash": "7f09ba924010592325011378c75b3b01e291bece2011fc5489467ec6b23ef9f0",
+          "evidenceHash": "2f3927982a82199f3860aae286b87683d5164ee283b701cdb8a980a4a016c31f"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Creates a level 1…10…12 spirit (30…126…150 second lifespan). Its attacks steal 5…21…25 Health.",
+      "text": "縛靈儀式。創造一個 1…10…12 級精魂，存活 30…126…150 秒。牠的攻擊竊取 5…21…25 點體力。",
+      "reason": "Bloodsong 1035/r2686504。保留主要版本的精魂等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1035/variants/skill-version:gww:1035/conciseDescription",
+          "englishHash": "0bc23c467c92bbaf94f18be5638ad6cd68021f357c43a3d7204b5f96e9dc4b36",
+          "evidenceHash": "57dc6462f56caaf084ece31e5944cb59a21d71a7130304561bdad1a0d2ea43c1"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Creates a level 1…7…8 spirit (30…126…150 second lifespan). Its attacks steal 5…21…25 Health.",
+      "text": "縛靈儀式。創造一個 1…7…8 級精魂，存活 30…126…150 秒。牠的攻擊竊取 5…21…25 點體力。",
+      "reason": "Bloodsong (PvP) 207854/r2731219。保留 PvP 版本的精魂等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1035/variants/skill-version:gww:207854/conciseDescription",
+          "englishHash": "bcf2b1698b86883dc4d462222610f13a57bff9e169673d327b990844af04abb7",
+          "evidenceHash": "afd073a2be57ef9acd5b8b5303c8d992452f58bcdf602b566d37bab63509f281"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Also hexes foes adjacent to target (4…9…10 seconds). They have 50% chance to miss.",
+      "text": "降咒魔法。也對目標的相鄰敵人施加降咒，持續 4…9…10 秒。這些敵人的攻擊有 50% 機率未命中。",
+      "reason": "Blurred Vision 16254/r2723170。完整說明確認未命中對攻擊生效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16254/variants/skill-version:gww:16254/conciseDescription",
+          "englishHash": "513d558270d2df6476289952269fdd891885a6d8380440a32737bdd02a4146ea",
+          "evidenceHash": "a174ece610fcf9d1e0e2f6fd8a5aa1fcacc2f11b58511bc87627c577fc1fb7a4"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5…10…11 seconds.) You have 75% chance to block. Gain 5 Energy for each melee attack blocked. Ends if you use a skill.",
+      "text": "態勢。持續 5…10…11 秒，你有 75% 機率格擋。每次格擋近身攻擊時，獲得 5 點能量。使用技能時，此態勢結束。",
+      "reason": "Bonetti's Defense 15204/r2683360。格擋不限近身，取得能量才限定近身攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15204/variants/skill-version:gww:15204/conciseDescription",
+          "englishHash": "175c01aea9071365e0f3f26cba6c6156c3a18542fbe56c69f0ae2b7642a59d55",
+          "evidenceHash": "555aa656358784b21396c919f45539ec656a2dc79601b5f73b679d3655416aea"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (15…51…60 seconds.) You gain 5…41…50 Health and 1…5…6 Energy whenever you create a creature.",
+      "text": "加持魔法。持續 15…51…60 秒，每次你創造生物時，獲得 5…41…50 點體力與 1…5…6 點能量。",
+      "reason": "Boon of Creation 4197/r2713110。兩項資源均由創造生物觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4197/variants/skill-version:gww:4197/conciseDescription",
+          "englishHash": "2828544f0cd990f32e5a19f755bd920bfaa9c1b34163d63d76ed6244b5eb68f5",
+          "evidenceHash": "a529b69a17a386691cb4ec63542cce5b6e3b3abcd14ac995289a47618781ea74"
+        }
+      ]
+    },
+    {
+      "source": "Nature Ritual. Creates a level 1…8…10 spirit (30…198…240 second lifespan). Knocked-down creatures take 5 damage and begin Bleeding (5…17…20 seconds). Does not affect spirits.",
+      "text": "自然儀式。創造一個 1…8…10 級精魂，存活 30…198…240 秒。範圍內的生物被擊倒時，受到 5 點傷害，並開始流血 5…17…20 秒。對精魂無效。",
+      "reason": "Brambles 6531/r2731254。擊倒同時觸發傷害與流血，排除精魂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6531/variants/skill-version:gww:6531/conciseDescription",
+          "englishHash": "e13c5c931ca47b3395066b48854ab88836c763cd40ea479458f7acef2de2a549",
+          "evidenceHash": "57e2da31e538976a180f5903b30936c8633ad75b77f9fc5b21f7481ebb3c0e63"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…34…40 fire damage each second (5 seconds). Hits foes adjacent to target's initial location.",
+      "text": "咒文魔法。每秒造成 10…34…40 點火焰傷害，持續 5 秒。命中與目標初始位置相鄰的敵人。",
+      "reason": "Breath of Fire 2434/r2683926。範圍固定於目標的初始位置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2434/variants/skill-version:gww:2434/conciseDescription",
+          "englishHash": "c8f8f2bde9493d5dcd3057103c9cb0bacb21d130924073f2d4919fdce1ae2246",
+          "evidenceHash": "b2a5ef89bb06a6c0921cba87fd10b54cf543b257757c9207c25b8830f18eb3ae"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. (10…34…40 seconds.) Attacks deal +5…13…15 damage. No effect while target ally is enchanted.",
+      "text": "武裝魔法。持續 10…34…40 秒，攻擊額外造成 +5…13…15 點傷害。目標盟友受到加持時，效果無效。",
+      "reason": "Brutal Weapon 6360/r2733204。額外傷害受目標盟友的加持狀態限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6360/variants/skill-version:gww:6360/conciseDescription",
+          "englishHash": "e0ade22b50d76679e7538187666f0f8ceaed7d0457041169bf254c815d69fe7b",
+          "evidenceHash": "568a0f38cffe4aec81a469629ef8b69c8bed0f86ea362dd4024f4b4cd182d2c5"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +5…25…30 damage and causes knock-down if target foe is moving.",
+      "text": "近身攻擊技能。若目標敵人正在移動，額外造成 +5…25…30 點傷害，並將其擊倒。",
+      "reason": "Bull's Strike 6728/r2733097。兩個附加效果都受移動條件限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6728/variants/skill-version:gww:6728/conciseDescription",
+          "englishHash": "13c0434d77c715bc323aa59551ca66ebc033e3d2d198f1c5b34e017c6a5463d6",
+          "evidenceHash": "a0a18b23d9b7c07973e3e74e7a74c09df37097a3f01b893af60ba07869dc23b0"
+        }
+      ]
+    },
+    {
+      "source": "Echo. (20 seconds.) Inflicts Burning condition (1…3…3 seconds) if target ally hits a foe with more Health. Renewal: Whenever a chant or shout ends on that ally. Cannot target spirits.",
+      "text": "回響。持續 20 秒。若目標盟友命中的敵人體力高於該盟友，使該敵人燃燒 1…3…3 秒。每當該盟友身上的聖歌或戰嚎結束時，效果更新。無法以精魂為目標。",
+      "reason": "Burning Refrain 15229/r2691180。完整說明確認以盟友體力和遭命中敵人的體力比較。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15229/variants/skill-version:gww:15229/conciseDescription",
+          "englishHash": "d9a645fb8e09853314ec753752621e97d528bb9b1391bd35b0b8ef6438d7409d",
+          "evidenceHash": "e9f73775d3b65026c717bb1a84e0cb7a518cf480c634bce27a2a4f99b0d273c9"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (3…8…9 seconds.) Blocks the next attack skill against you. Inflicts Burning condition (1…5…6 seconds) if it was a melee attack. No effect unless you are wielding a shield.",
+      "text": "技能。接下來 3…8…9 秒內，格擋下一個對你發動的攻擊技能。若為近身攻擊，使攻擊者燃燒 1…5…6 秒。必須持盾才有效。",
+      "reason": "Burning Shield 51835/r2645437。持盾約束格擋，近身攻擊才觸發燃燒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51835/variants/skill-version:gww:51835/conciseDescription",
+          "englishHash": "1e4380bef7193a27bc73312e0e556efdfecda246f680a3ed10a18ba6ba151917",
+          "evidenceHash": "94b06e0e91edd26e2c14b7dbc54be8f0c8b34e000b99c910fc3c26e2170c5748"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (7 seconds.) You move 30…42…45% faster. You suffer from Burning (7 seconds). End effect: inflicts Burning condition (3…8…9 seconds) on adjacent foes.",
+      "text": "加持魔法。持續 7 秒，移動速度提高 30…42…45%。你會燃燒 7 秒。結束時，使相鄰敵人燃燒 3…8…9 秒。",
+      "reason": "Burning Speed 12218/r2732836。分開移速時長、自身燃燒及結束時的敵方燃燒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12218/variants/skill-version:gww:12218/conciseDescription",
+          "englishHash": "2eb2a3217beb2ed227c6c8a2bead8f7dd5b242bf286a16a48ef74e78dc03f1f3",
+          "evidenceHash": "4afb37529ff84e71cd594c9ff85e58e7a5b78bd2d53f0d1df013bc41d31cacca"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (2…8…10 seconds.) You attack 33% faster. End effect: lose all adrenaline.",
+      "text": "態勢。持續 2…8…10 秒，攻擊速度提高 33%。結束時，失去所有怒氣。",
+      "reason": "Burst of Aggression 16021/r2733026。怒氣損失發生於態勢結束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16021/variants/skill-version:gww:16021/conciseDescription",
+          "englishHash": "3fa240c9db3b589a64a381bf3d40f411d34020ce38c15e81d17656b1cc8e1d49",
+          "evidenceHash": "b18ce07ee9294695c8894658ae8332b60f0ff71f97d516efd37aae773c0fd55c"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (15 seconds.) Deals 30…90…105 damage whenever target foe uses a shout or chant.",
+      "text": "降咒魔法。持續 15 秒，目標敵人每次發出戰嚎或聖歌時，受到 30…90…105 點傷害。",
+      "reason": "Cacophony 51858/r2735078。區分兩種觸發技能類別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51858/variants/skill-version:gww:51858/conciseDescription",
+          "englishHash": "a962a2dc7c9ef2dae2380192b752d18556c33228588cb5a62ba51147a1be79f6",
+          "evidenceHash": "8e3566fc5e0cebe87c4f94dcbd76f635ed73f2b065f3df8cd4f675a4027125bf"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Target foe does +10 damage with attacks (3…20…24 seconds). There is a 50% chance that the damage from each attack (maximum 15…83…100) will be done to that foe instead.",
+      "text": "降咒魔法。目標敵人的攻擊額外造成 +10 點傷害，持續 3…20…24 秒。其每次攻擊有 50% 機率反而傷到自己，該次傷害上限為 15…83…100 點。",
+      "reason": "Calculated Risk 51838/r2738158。逐次判斷轉移傷害，保留主版本時間和傷害上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51838/variants/skill-version:gww:51838/conciseDescription",
+          "englishHash": "2496547b61c341eaef96d0957cd6c21827eb62bc73c38fa5ca3b7ad0262c9b14",
+          "evidenceHash": "cc0972ca9c15e913794a31c5f983e4d62f2eba41a9df32f456c8fc0052f5a847"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Target foe does +10 damage with attacks (3…10…12 seconds). There is a 50% chance that the damage from each attack (maximum 15…51…60) will be done to that foe instead.",
+      "text": "降咒魔法。目標敵人的攻擊額外造成 +10 點傷害，持續 3…10…12 秒。其每次攻擊有 50% 機率反而傷到自己，該次傷害上限為 15…51…60 點。",
+      "reason": "Calculated Risk (PvP) 253918/r2735080。保留 PvP 版本的時間與每次反傷上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51838/variants/skill-version:gww:253918/conciseDescription",
+          "englishHash": "1f7fd780bd8d76ba6dddbd235a801edff3804b0e7e3743dd47d016f8630bafff",
+          "evidenceHash": "745a02ba79dd7e6e1ee408f8a8a578733d335c526cf9f1cf204ad1d0116e46ea"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (30 seconds.) Your pet moves and attacks 33% faster.",
+      "text": "戰嚎。持續 30 秒，寵物的移動與攻擊速度提高 33%。",
+      "reason": "Call of Haste 2504/r2683433。同一主版本比例施於兩種速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2504/variants/skill-version:gww:2504/conciseDescription",
+          "englishHash": "4b796e0c07de1f6783b950f5589a4d22936dd633794b437402cf55ee14c74f73",
+          "evidenceHash": "02f28de4b38f88c16d9a97df0661e72eaa545ae0a7cbf923ce533fda3ee40057"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (30 seconds.) Your pet moves and attacks 25% faster.",
+      "text": "戰嚎。持續 30 秒，寵物的移動與攻擊速度提高 25%。",
+      "reason": "Call of Haste (PvP) 215066/r2658378。同一 PvP 比例施於兩種速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2504/variants/skill-version:gww:215066/conciseDescription",
+          "englishHash": "dc489705eddd9243d821936516383f5800e0b85cae34e1cd44141159f8f258f5",
+          "evidenceHash": "771c8c9e3091beed9d7bc543fd95ad4a8fbcc9c58008dc8e6b74253e0970d68a"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (120 seconds.) Your pet has 5…17…20 damage reduction.",
+      "text": "戰嚎。持續 120 秒，你的寵物受到的傷害減少 5…17…20 點。",
+      "reason": "Call of Protection 2506/r2718886。減傷適用於寵物，單位為點數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2506/variants/skill-version:gww:2506/conciseDescription",
+          "englishHash": "96781ec4351e59d737ada5648a9527d3ff4aec3d70d2b1c0a760d659681a5443",
+          "evidenceHash": "5ec2ae5370fa4ae8e7cd724ac6a26f934936af79fe76bce4c3169a1846568cc6"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. You shoot an arrow that moves 3 times faster. Unblockable.",
+      "text": "弓術技能。射出一支飛行速度為平常 3 倍的箭。無法被格擋。",
+      "reason": "Called Shot 3640/r2740765。倍率指箭矢的飛行速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3640/variants/skill-version:gww:3640/conciseDescription",
+          "englishHash": "a4752a42ee42dbb2f069f9c987be54073d959c38032211aad4c99968b260d21d",
+          "evidenceHash": "231489b6ca1f833c4ec580d3df6ee3da1802aa42df7f242491b23db17720aa14"
+        }
+      ]
+    },
+    {
+      "source": "Half Range Spell. Inflicts Crippled and Bleeding condition (5…13…15 seconds) on target and adjacent foes.",
+      "text": "半射程咒文魔法。使目標及其相鄰敵人殘廢並流血 5…13…15 秒。",
+      "reason": "Caltrops 14741/r2743503。兩項病症共用時間與作用範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14741/variants/skill-version:gww:14741/conciseDescription",
+          "englishHash": "210f419ac56d9c6a1bb4921bd3d32fdb8c34f1787b7505fc96d595cd2f8e143b",
+          "evidenceHash": "60f581006ac3c0bdc5e0c162b4bdae696c5f040270987a0a4158da9a0db7d90c"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Deals 26…50…56 holy damage. You gain 4…12…14 Energy if target foe is attacking.",
+      "text": "紋章。造成 26…50…56 點神聖傷害。若目標敵人正在攻擊，獲得 4…12…14 點能量。",
+      "reason": "Castigation Signet 51893/r2738555。攻擊前提只約束能量回收。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51893/variants/skill-version:gww:51893/conciseDescription",
+          "englishHash": "1e413449ec233bc6170b90b4f5193d45cf5cbeff72c7c96a60cfa3e55ef4e046",
+          "evidenceHash": "f080f26251f50069581ca73df68376d49e20ef98849ca0a3145350e024ec4822"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…70…85 lightning damage. Also hits two foes near your target. 25% armor penetration.",
+      "text": "咒文魔法。造成 10…70…85 點閃電傷害。也命中目標附近最多兩名敵人。具有 25% 護甲穿透。",
+      "reason": "Chain Lightning 1795/r2695678。完整說明確認額外目標最多兩名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1795/variants/skill-version:gww:1795/conciseDescription",
+          "englishHash": "12d39a0c0dd25c75361fd98feb14edf0078c2a6a073c93ee7d4211c29af91e93",
+          "evidenceHash": "79a6dcae4d2d540ff7611c0b181e1486bc4adf94b50763b879c2a0c17cad5143"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 5…77…95 lightning damage. Deals 5…29…35 additional lightning damage if you are holding an item.",
+      "text": "咒文魔法。造成 5…77…95 點閃電傷害。若你持有物品，額外造成 5…29…35 點閃電傷害。",
+      "reason": "Channeled Strike 2811/r2717260。持有物品才有額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2811/variants/skill-version:gww:2811/conciseDescription",
+          "englishHash": "19d631d4432d036500688e415eb832fbac74e1b1379ad10f3f217599e54352ff",
+          "evidenceHash": "f454982f5c455a89ef22bd918dd03056eb8ee654e00818256e4973313322286f"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (8…46…56 seconds.) You gain 1 Energy for each foe in the area whenever you cast a spell.",
+      "text": "加持魔法。持續 8…46…56 秒，每次施放魔法時，區域內每有一名敵人，你便獲得 1 點能量。",
+      "reason": "Channeling 1636/r2738366。依施法時區域內的敵人數計算能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1636/variants/skill-version:gww:1636/conciseDescription",
+          "englishHash": "657f02aaae49cb8e437e4016f5c3b914fb7fb0af5176d9dd47b96ad313e54b33",
+          "evidenceHash": "bcf8c99a146386a2461c8729efbe42aab978bf3c222481c21a761293af3a3c8a"
+        }
+      ]
+    }
+  ]
+}

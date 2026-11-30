@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Works with self inflicted knock down (i.e. Grapple, Desperation Blow, and Drunken Blow).\n* If a single effect knocks down the affected ally multiple times (e.g. hitting multiple enemies with the skills above using a scythe), the shout will inflict its damage, but will not prevent the ally from being knocked down.\n* Damage is inflicted even if the knock down would be prevented by other effects, such as \"I Am Unstoppable!\" or Balanced Stance.",
+      "text": "* 自己造成的擊倒也適用，例如 Grapple、搏命一擊與酣醉打擊。\n* 若一次效果多次擊倒同一盟友，例如用鐮刀配合上述技能命中多名敵人，本呼喊仍會造成傷害，但無法防止該盟友被擊倒。\n* 即使「I Am Unstoppable!」或平衡態勢等其他效果防止擊倒，本呼喊仍會造成傷害。",
+      "reason": "\"Brace Yourself!\" 6414/r2731456。保持自我擊倒、重複擊倒及其他防擊倒效果下的傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6414/variants/skill-version:gww:6414/notes/0",
+          "englishHash": "eb17f9b820a7d11aec6b3c393cb64802b9b805d2f7c2234c9ffc835f456ce5eb",
+          "evidenceHash": "fc3e638ff9571f00aeedce36cebbf2a01b64f5892ff9506095fd3919b2646d81"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most shouts, \"Can't Touch This!\" ends if it's reapplied before it expires, triggering the effects of echoes.",
+      "text": "異常：「Can't Touch This!」若在到期前重新施放，原效果會先結束並觸發迴響。多數呼喊的更新不會觸發這個結束效果。",
+      "reason": "\"Can't Touch This!\" 6688/r2740501。重施、結束與迴響三步保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6688/variants/skill-version:gww:6688/notes/1",
+          "englishHash": "23ead0bc8e1e222d306f155c837c55e9dfc5a22fb9ce8b8f6b5dc42bebe91cf5",
+          "evidenceHash": "551858c7990383c4e2d1e6331715ac11bde7441e68c31695740f2d023fd183a8"
+        }
+      ]
+    },
+    {
+      "source": "bug: \"Can't Touch This!\" is applied to party members only.",
+      "text": "錯誤：「Can't Touch This!」只作用於隊伍成員。",
+      "reason": "\"Can't Touch This!\" 6688/r2740501。限定隊伍成員。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6688/variants/skill-version:gww:6688/notes/2",
+          "englishHash": "eb5bc14dd2cf6bde57aa3c67390b0c387f9409d6b9fd94265392f58183350218",
+          "evidenceHash": "551858c7990383c4e2d1e6331715ac11bde7441e68c31695740f2d023fd183a8"
+        }
+      ]
+    },
+    {
+      "source": "bug: The exact description should be \"the next time target ally successfully hits with an attack\", as this skill will not be removed and its effects won't be applied if the next attack misses (due to blind), is blocked or if there is no line of sight.",
+      "text": "錯誤：精確的觸發條件應為「下次目標盟友的攻擊成功命中時」。若下一次攻擊因失明未命中、被格擋，或缺乏視線，本技能的效果不會消耗，也不會生效。",
+      "reason": "\"Find Their Weakness!\" 14942/r2743639。維持三個不觸發分支和增益消耗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14942/variants/skill-version:gww:14942/notes/1",
+          "englishHash": "28467a60aaca9253427417c10dbe0f6f868bc7cb186b15dbc8c1c04f1aedb018",
+          "evidenceHash": "cc250d65c2e4f27cbf8ced8cb385281875b0a8d3394d0bedcbddeae1bdb547f6"
+        }
+      ]
+    },
+    {
+      "source": "* Some synergy with \"Go for the Eyes!\"\n* Works well with Assassins with high ranks in Critical Strikes to inflict Deep Wound with ease.\n* In the case of attacks which strike more than one foe, only the target will have the deep wound applied.",
+      "text": "* 可搭配「攻擊要害！」。\n* 適合致命攻擊等級高的刺客，可更容易造成重傷。\n* 攻擊打擊多名敵人時，只有主要目標會受到重傷。",
+      "reason": "\"Find Their Weakness!\" (PvP) 207593/r2645359。保留模式技能、刺客屬性與單目標重傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14942/variants/skill-version:gww:207593/notes/0",
+          "englishHash": "10e05917ae5e3388bb52a8dd5d55ee6b95ab4c2335f2c63fcc77895e8ebed855",
+          "evidenceHash": "d9ec19fc1d7a15c4a4711aa05510627bc9b32687baf88034c14d6438109b25fe"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Contrary to what the description suggests, this skill triggers on hit rather than on attack. For instance, if Cyclone Axe hits several foes, only one of them has increased chance to be critically hit.",
+      "text": "異常：技能說明按攻擊觸發，但實際按命中觸發。例如旋風斧命中多名敵人時，只有一名敵人被暴擊的機率會提高。",
+      "reason": "\"Go for the Eyes!\" 14934/r2732889。區分攻擊、命中與多目標中一個受益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14934/variants/skill-version:gww:14934/notes/1",
+          "englishHash": "a4b2ef2913d89b4e05c608b225de5adc356bb9b80d32a93f1bc412c3eb04a464",
+          "evidenceHash": "8379caa9054cfb83b495b04345d5e6d9a85570d8a04a33092b778cd928f5a125"
+        }
+      ]
+    },
+    {
+      "source": "* This skill combines well with Keen Arrow (PvP), Vicious Attack and \"Find Their Weakness!\" (PvP).\n* Works well in parties with minions as all the minions are affected.",
+      "text": "* 可搭配 Keen Arrow（PvP）、惡毒攻擊與「找出弱點！」（PvP）。\n* 隊伍使用僕從時很有效，因為所有僕從都會受到此效果。",
+      "reason": "\"Go for the Eyes!\" (PvP) 207663/r2732858。保留 PvP 技能身份和僕從適用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14934/variants/skill-version:gww:207663/notes/0",
+          "englishHash": "a731d96889fc6952c64e202690c2123c1154d47fc4886f7ea904c8263a1689b7",
+          "evidenceHash": "53e7631cd969627b39bc9b323180dbf80e9e923aed6ddbdec59cd967b1ff2228"
+        }
+      ]
+    },
+    {
+      "source": "The effects of this skill apply to non-spell skills as well.\n*\"Other allies\" refers to allies (including the shout's user) that are not the recipient of this shout. Self-targeted skills, untargeted skills, party-wide AoE skills, etc. do not interact with this shout, even if the recipient is being targeted when they are cast and those skills affect the recipient.\n*The health gain occurs after damage on skill activation from skills like Spiteful Spirit or Environment Effects like Dreadful Pain.",
+      "text": "此技能也會影響非魔法技能。\n* 「其他盟友」指獲得此呼喊效果的人以外的盟友，包含呼喊的使用者。以自己為目標、無指定目標或作用於全隊的範圍技能等，均無法觸發此呼喊。即使施放這些技能時選中了這名受益者，而且技能也作用於他，情況仍相同。\n* 惡靈附身等技能或 Dreadful Pain 等環境效果若在啟動技能時造成傷害，先結算傷害，再結算此次體力增加。",
+      "reason": "\"Help!\" 14931/r2735749。保留其他盟友的定義、三種無效技能類型及傷害時序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14931/variants/skill-version:gww:14931/notes/0",
+          "englishHash": "6d5a778782cbd2697e7a42bb75aaa7c05c88bb69f38e48729ed4a55cef39ef3e",
+          "evidenceHash": "e5bd146bf0237697bf8150e45b948a544f17fa53335c38b2d1266856e6633c7c"
+        }
+      ]
+    },
+    {
+      "source": "bug: The effects of this skill apply to non-spell skills as well.",
+      "text": "錯誤：此技能也會影響非魔法技能。",
+      "reason": "\"Help!\" 14931/r2735749。技能範圍包含非魔法技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14931/variants/skill-version:gww:14931/notes/1",
+          "englishHash": "069871b1f976f5939ba8adbcd3ec85ea43a7371a6a1f8c4002180614f9be2fe4",
+          "evidenceHash": "e5bd146bf0237697bf8150e45b948a544f17fa53335c38b2d1266856e6633c7c"
+        }
+      ]
+    },
+    {
+      "source": "If a condition is removed, Leadership will restore energy as if it affected two targets, requiring minimum 8 Leadership to receive the doubled benefit. This causes it to have a net cost of 1 energy.",
+      "text": "若移除病症，領導會按作用於兩個目標來返還能量。領導至少達 8 級，才能獲得雙倍返還，使此技能的淨消耗為 1 點能量。",
+      "reason": "\"It's Just a Flesh Wound.\" 4512/r2733924。保留病症、雙倍、屬性門檻與淨消耗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/variants/skill-version:gww:4512/notes/0",
+          "englishHash": "b7bd106bb96086e4295ddfce89ad1838d1e14d402c19e87a024ef9101084faf5",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: If a condition is removed, Leadership will restore energy as if it affected two targets, requiring minimum 8 Leadership to receive the doubled benefit. This causes it to have a net cost of 1 energy.",
+      "text": "異常：若移除病症，領導會按作用於兩個目標來返還能量。領導至少達 8 級，才能獲得雙倍返還，使此技能的淨消耗為 1 點能量。",
+      "reason": "\"It's Just a Flesh Wound.\" 4512/r2733924。保留異常標記及原計算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/variants/skill-version:gww:4512/notes/1",
+          "englishHash": "e282e745a90f33d1f6be4d84707cdc1ff5235386bb6d80862cfa16a7cbad1612",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes use this skill on moving party members in combat.",
+      "text": "* 英雄會在戰鬥中對正在移動的隊伍成員使用此技能。",
+      "reason": "\"Lead the Way!\" 14916/r2726476。使用時機與目標同時限定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14916/variants/skill-version:gww:14916/notes/0",
+          "englishHash": "4f121d2bbbaed97a2991cb116831ce0fd1e7274c34cbb1854e69709668cbe965",
+          "evidenceHash": "08dba0363d5f03c8c766188f5e10ded1e30be8dea826e1c571396fefd7cd07eb"
+        }
+      ]
+    },
+    {
+      "source": "*Commonly used in Heroes' Ascent as an unstrippable speed boost for running relics.\n*Popular in the Jade Quarry as a way to speed up the Carrier Juggernaut or Hauler Turtle.",
+      "text": "* 英雄之路中常用作無法被移除的移速加成，以運送聖物。\n* 在翡翠礦場常用來加快 Carrier Juggernaut 或 Hauler Turtle 的移動。",
+      "reason": "\"Make Haste!\" 14929/r2684116。保留兩個模式、旗物運送和兩個搬運者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14929/variants/skill-version:gww:14929/notes/0",
+          "englishHash": "6ff00b243a5cd5c79d95cba7441e9e323ccbae2ff9a01b558d402623f7daea58",
+          "evidenceHash": "0e1da5df2488874b1827fb693221b426fe53386fcc6ffc17a07d8e250aa04556"
+        }
+      ]
+    },
+    {
+      "source": "* Sometimes used with Focused Anger or \"For Great Justice!\" in order to quickly fuel \"Save Yourselves!\" right before engaging a fight. \nThis skill does not trigger any energy gain from Leadership, even for affecting the skill user.\n\"Make Your Time!\" counts all allies, not just party members.",
+      "text": "* 有時會搭配集聚怒氣或「For Great Justice!」，在開戰前快速準備好「Save Yourselves!」所需的怒氣。\n即使對使用者本人生效，此技能也不會觸發領導的能量返還。\n「Make Your Time!」會計入所有盟友。",
+      "reason": "\"Make Your Time!\" 14905/r2726472。保留戰前加怒氣、領導特例及受計數盟友範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/notes/0",
+          "englishHash": "a2b2d307e57bbd5689c86bea73cf57d7cead27d85e439aa30f3bb67783de0ea1",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill does not trigger any energy gain from Leadership, even for affecting the skill user.",
+      "text": "異常：即使對使用者本人生效，此技能也不會觸發領導的能量返還。",
+      "reason": "\"Make Your Time!\" 14905/r2726472。包含本人也不回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/notes/1",
+          "englishHash": "08e21e16a4852a54454e347b5c0e6fa2934946fe8f8c1634cc269824b7a6ecc3",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        }
+      ]
+    },
+    {
+      "source": "bug: \"Make Your Time!\" counts all allies, not just party members.",
+      "text": "錯誤：「Make Your Time!」會計入所有盟友，範圍超過隊伍成員。",
+      "reason": "\"Make Your Time!\" 14905/r2726472。盟友與隊伍成員是不同範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/notes/2",
+          "englishHash": "d53fcde7928eb97c5eee10bfe2cf10a9d3aa4ae37c82e00277502f7d4370bae9",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes use this skill in combat when a party member is below 75% health and roughly below 75% energy.\nHeroes consider party members outside of the actual range.",
+      "text": "* 戰鬥時，隊伍成員若體力低於 75%，且能量大約低於 75%，英雄便會使用此技能。\n英雄連實際範圍外的隊伍成員也會納入判斷。",
+      "reason": "\"Never Give Up!\" 14926/r2730077。體力精確門檻、能量約數及英雄範圍異常。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:14926/notes/0",
+          "englishHash": "507d91750ca229cf5d42445c87cfe6eefc03cfd47f444b778e47632b9d9de2a6",
+          "evidenceHash": "0f40747fd1d9b957f6cffa1716bd437f17b3a76d0284188385e8c1e675b3ebb8"
+        }
+      ]
+    },
+    {
+      "source": "bug: Heroes consider party members outside of the actual range.",
+      "text": "錯誤：英雄連實際範圍外的隊伍成員也會納入判斷。",
+      "reason": "\"Never Give Up!\" 14926/r2730077。判斷範圍大於實際作用範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:14926/notes/1",
+          "englishHash": "3d9bd0aec03025c10eb6823f1c931cdbc7e3cbbedab8a29ed0f19208fefdaf93",
+          "evidenceHash": "0f40747fd1d9b957f6cffa1716bd437f17b3a76d0284188385e8c1e675b3ebb8"
+        }
+      ]
+    },
+    {
+      "source": "See: Battery\n* 2 energy regeneration for 4 seconds essentially gives each affected ally 2.67 energy.\n* Due to its very short duration and spammability, this skill is exceptionally good for triggering echoes.",
+      "text": "參閱 Battery。\n* 2 點能量再生維持 4 秒，大致相當於為每名受影響的盟友提供 2.67 點能量。\n* 此技能持續時間極短，且可頻繁使用，非常適合觸發迴響。",
+      "reason": "\"The Power Is Yours!\" 4520/r2732018。保留原導覽詞、再生量、時長、平均回能及迴響用途。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4520/variants/skill-version:gww:4520/notes/0",
+          "englishHash": "437e143d98d94baa70255c80bf21ef2a726a170fda7e3940e1d34d5ec970fdc6",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        }
+      ]
+    },
+    {
+      "source": "* This skill, Eternal Aura, \"By Ural's Hammer!\", and Unyielding Aura are the fastest resurrection skills.\n* \"Never Surrender!\" and \"Never Give Up!\" are useful follow-up skills, since they share the same attribute and have a low energy cost.\n\"We Shall Return!\" does not return energy from Leadership.",
+      "text": "* 此技能與 Eternal Aura、「By Ural's Hammer!」及堅毅靈氣皆屬最快的復活技能。\n* 「絕不投降！」和「不要放棄！」適合接著使用，兩者與此技能共用同一屬性，能量消耗也較低。\n「We Shall Return!」不會透過領導返還能量。",
+      "reason": "\"We Shall Return!\" 14921/r2735442。保留最快技能組、低消耗接續技能與領導回能例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14921/variants/skill-version:gww:14921/notes/0",
+          "englishHash": "b00e15a79bf3234992aeddfa61dbe317a996b1ad2a9f9279c96e859b3a320723",
+          "evidenceHash": "d37700a52bab14536b3bdbd9c51c6352acfb219979cfa1739369e288dd7cead4"
+        }
+      ]
+    },
+    {
+      "source": "bug: \"We Shall Return!\" does not return energy from Leadership.",
+      "text": "錯誤：「We Shall Return!」不會透過領導返還能量。",
+      "reason": "\"We Shall Return!\" 14921/r2735442。排除領導回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14921/variants/skill-version:gww:14921/notes/1",
+          "englishHash": "60adbb674d9cf18531c2c8a9d5013f3c6c66af940299d2412d342feaa8dc1832",
+          "evidenceHash": "d37700a52bab14536b3bdbd9c51c6352acfb219979cfa1739369e288dd7cead4"
+        }
+      ]
+    },
+    {
+      "source": "*The bonus percentage is added to resurrection skills' levels of health and energy, rather than modifying these levels by a factor.\n**For example, a rank 15 \"We Shall Return!\" (PvP) used with Resurrection Signet will give the target 75% energy, not 37.5%.\n*To use this skill with Lively Was Naomei, it needs to be active when you drop the ashes.\n*This skill does not affect Restoration (PvP).",
+      "text": "* 此百分比會直接加到復活技能所給的體力與能量百分比上，計算方式是加法。\n** 例如，將等級 15 的「We Shall Return!」（PvP）和復活紋章搭配，目標會獲得 75% 能量，與乘法得到的 37.5% 不同。\n* 若要搭配復活者娜歐梅，效果必須在你放下灰燼時仍有效。\n* 此技能不會影響 Restoration（PvP）。",
+      "reason": "\"We Shall Return!\" (PvP) 207585/r2732856。保留百分點加法、兩值比較、灰燼時點和 PvP 例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14921/variants/skill-version:gww:207585/notes/0",
+          "englishHash": "c927cfaa905039271a37015e7194db88d23890cf0fc6048d833e8ea47e371c5d",
+          "evidenceHash": "99860600de8fdb80b977936965ad7f8c68e55b6186b0829e18df003ab0cb488a"
+        }
+      ]
+    },
+    {
+      "source": "bug: If you use a skill or combination of skills and effects that grant +46 or more armor rating, Aggressive Refrain's armor penalty does not function. See also armor calculation.",
+      "text": "錯誤：如果單一技能，或多個技能及效果合計提供 +46 以上的護甲，Aggressive Refrain 的護甲懲罰便不會生效。另見護甲計算。",
+      "reason": "Aggressive Refrain 15222/r2731337。保留合計方式和含門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15222/variants/skill-version:gww:15222/notes/2",
+          "englishHash": "88d489792ab7f496a037f9828c4471e25c703ec6f6151423ab2e10f12faec44a",
+          "evidenceHash": "582560e8b40947e9629db555897ac0e80e1a4876537c676739b3672f7e9bf817"
+        }
+      ]
+    },
+    {
+      "source": "The skill states it will end on all other allies, however, it will only end on party members of the ally that it triggers on, not all allies.\nDespite the skill descriptions, this skill triggers with health degeneration, health loss, life stealing, and health sacrifice, not just damage.",
+      "text": "技能說明寫的是其他所有盟友都會失去效果。實際上，只有觸發此技能的那名盟友所屬的隊伍成員會失去效果。\n除了傷害，體力衰減、失去體力、體力被偷取和犧牲體力也會觸發。",
+      "reason": "Angelic Bond 5111/r2739144。限制同隊範圍，保留四種非傷害觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5111/variants/skill-version:gww:5111/notes/0",
+          "englishHash": "c9004b047efae664b35a91026144303b5c4b0eb66d35d2daed2bcb5c54d383c1",
+          "evidenceHash": "5a9b6a977655cda7fcf74e01b034a7bc83650ae5991e23749755bd4720054a81"
+        }
+      ]
+    },
+    {
+      "source": "bug: The skill states it will end on all other allies, however, it will only end on party members of the ally that it triggers on, not all allies.",
+      "text": "錯誤：技能說明寫的是其他所有盟友都會失去效果。實際上，只有觸發此技能的那名盟友所屬的隊伍成員會失去效果。",
+      "reason": "Angelic Bond 5111/r2739144。依觸發者所在隊伍界定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5111/variants/skill-version:gww:5111/notes/1",
+          "englishHash": "159fc4e7e643384e8cb4aedec841ac257f0f6d02e1b7166a07ee47f41f9f5983",
+          "evidenceHash": "5a9b6a977655cda7fcf74e01b034a7bc83650ae5991e23749755bd4720054a81"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Despite the skill descriptions, this skill triggers with health degeneration, health loss, life stealing, and health sacrifice, not just damage.",
+      "text": "異常：除了傷害，體力衰減、失去體力、體力被偷取和犧牲體力也會觸發。",
+      "reason": "Angelic Bond 5111/r2739144。分開四種變動及通常傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5111/variants/skill-version:gww:5111/notes/2",
+          "englishHash": "8f0e6b7dae483ec6152ff8520cf4ab30b4ba2acde6c52324c864ff8323069641",
+          "evidenceHash": "5a9b6a977655cda7fcf74e01b034a7bc83650ae5991e23749755bd4720054a81"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most typeless skills with no activation time, this skill cannot be activated in the middle of another action and has a slight aftercast delay.",
+      "text": "異常：多數沒有啟動時間的無類型技能可在其他動作中啟動。此技能無法如此使用，而且施放後有短暫延遲。",
+      "reason": "Angelic Protection 15225/r2721035。保留技能分類、不能插入及施放後延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15225/variants/skill-version:gww:15225/notes/1",
+          "englishHash": "1c6cc1ffc04800c844b7b69fcae9b92fca0084da03db5400a2da874a3147213b",
+          "evidenceHash": "f0e55304272592e3712fef1b8605f33019a33967cde1f3beb6e3e97d6e699862"
+        }
+      ]
+    },
+    {
+      "source": "*This chant is triggered for the first target of the next attack skill, regardless if it hits, misses, is blocked, or obstructed.",
+      "text": "* 這首聖歌對下一個攻擊技能的首個目標觸發，不論命中、未命中、被格擋或遭遮擋。",
+      "reason": "Anthem of Disruption 51847/r2645419。按首個目標和四種結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51847/variants/skill-version:gww:51847/notes/0",
+          "englishHash": "ec25db2990cfffecb589e15e8e5975b562112e6ae1f9124a3eb97fc3daaff96c",
+          "evidenceHash": "a784a43fc5201047d3cf31deb6c1594d59ab457f4cbb32e52b748d151e54abbc"
+        }
+      ]
+    },
+    {
+      "source": "*This chant is triggered for the first target of the next attack skill, regardless if it hits, misses, is blocked, or obstructed.",
+      "text": "* 這首聖歌對下一個攻擊技能的首個目標觸發，不論命中、未命中、被格擋或遭遮擋。",
+      "reason": "Anthem of Disruption (PvP) 207666/r2645366。PvP 原文相同，分別綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51847/variants/skill-version:gww:207666/notes/0",
+          "englishHash": "ec25db2990cfffecb589e15e8e5975b562112e6ae1f9124a3eb97fc3daaff96c",
+          "evidenceHash": "668ccafa47780b9ca102ac919cd91264e9398aeb901c4dac9b27822fb6c09779"
+        }
+      ]
+    },
+    {
+      "source": "* This can be very useful if you have a spirit spammer in your party.\n* This chant triggers and ends the next time an attack skill successfully hits a foe with more than 50% health. If the same attack skill hits multiple foes, only one foe takes the bonus damage.",
+      "text": "* 若隊伍有頻繁召喚靈的成員，此技能很有用。\n* 攻擊技能下次成功命中體力高於 50% 的敵人時，此聖歌會觸發並結束。若同一攻擊技能命中多名敵人，只有一名敵人受到額外傷害。",
+      "reason": "Anthem of Envy 14869/r2737311。保留靈、嚴格高於及多重命中的傷害目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14869/variants/skill-version:gww:14869/notes/0",
+          "englishHash": "df0e446f3ed32d21bed96e664513f029fc3aade0de01ce5871f9cdc41b288ddd",
+          "evidenceHash": "7d00609cfeeb373770aee11b08cafb7257d46775614d6cac6ae2d82ed4c36da9"
+        }
+      ]
+    },
+    {
+      "source": "* This chant is very useful to trigger Echo finales and renew refrains, because it is one of the non-adrenaline chants that have the shortest activation and recharge times.\nIn the case of an attack skill that hits several foes, such as Whirlwind Attack, only one will be inflicted with burning, and not necessarily the one targeted by the attack.",
+      "text": "* 此聖歌在不消耗怒氣的聖歌中，啟動和冷卻時間都屬最短，適合觸發終曲型迴響並更新副歌。\nWhirlwind Attack 等攻擊技能即使命中多名敵人，也只會讓其中一名著火，該敵人不一定是攻擊目標。",
+      "reason": "Anthem of Flame 14871/r2741801。保留非怒氣、兩種迴響及僅一人著火。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14871/variants/skill-version:gww:14871/notes/0",
+          "englishHash": "49b07a5a8cfae7503e589b2a8ef032dd466e1a4bd7e227f4345ca6f53850afe7",
+          "evidenceHash": "b7d8dc5f95f16244a6e8c60281e411078ad89664cdf3377f9ff283f735d9ebf1"
+        }
+      ]
+    },
+    {
+      "source": "bug: In the case of an attack skill that hits several foes, such as Whirlwind Attack, only one will be inflicted with burning, and not necessarily the one targeted by the attack.",
+      "text": "錯誤：Whirlwind Attack 等攻擊技能即使命中多名敵人，也只會讓其中一名著火，該敵人不一定是攻擊目標。",
+      "reason": "Anthem of Flame 14871/r2741801。保持一人上限與可能非目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14871/variants/skill-version:gww:14871/notes/1",
+          "englishHash": "ed269e587eca2f87fcdfbaa177fda1415c4e980591bd2af4acbe39e3d712b2c5",
+          "evidenceHash": "b7d8dc5f95f16244a6e8c60281e411078ad89664cdf3377f9ff283f735d9ebf1"
+        }
+      ]
+    },
+    {
+      "source": "See: Battery\n* This chant is triggered the next time an attack skill is successfully activated.\n* Primary PvP-only Paragons will be able to use this skill, even if it is not unlocked on their account.",
+      "text": "參閱 Battery。\n* 下次成功啟動攻擊技能時，這首聖歌會觸發。\n* PvP 專用角色只要以聖言者為主職業，即使帳號尚未解鎖，也可以使用此技能。",
+      "reason": "Anthem of Fury 4508/r2738945。保留成功啟動及 PvP 主職業條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4508/variants/skill-version:gww:4508/notes/0",
+          "englishHash": "5d0421c9a4c726545e96dcc157a64622c159656475982eae7266f7b1bc704fd6",
+          "evidenceHash": "67c724efed065b0862f95c93b9497e0479802eb93b96075caa9ab8cb8c416911"
+        }
+      ]
+    },
+    {
+      "source": "*This skill does not scale with points in the Command attribute.\n*This chant ends the next time an attack skill hits or misses.",
+      "text": "* 此技能的效果不隨命令屬性投入點數而變。\n* 下一個攻擊技能命中或未命中時，此聖歌都會結束。",
+      "reason": "Anthem of Guidance 4460/r2720692。保留屬性無成長及兩種攻擊結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4460/variants/skill-version:gww:4460/notes/0",
+          "englishHash": "3705493298e887fa88485afc12f7603fe3f4ee125a76a3a706b5ed802d81a167",
+          "evidenceHash": "aeb5a8491d7e879f50fc43ac06b75178ec0229b6307bb7eba3bd04a4f8bab636"
+        }
+      ]
+    },
+    {
+      "source": "* This chant is triggered the next time an attack skill is successfully activated.\n* The condition is applied before the attack hits.\n* If used with area of effect attack skills, such as Whirlwind Attack, the condition will only apply to your target, not every foe you hit with it.",
+      "text": "* 下次成功啟動攻擊技能時，此聖歌會觸發。\n* 病症會在攻擊命中前施加。\n* 搭配 Whirlwind Attack 等範圍攻擊技能時，病症只作用於你的目標。",
+      "reason": "Anthem of Weariness 51852/r2741802。保留啟動、施加先於命中與主目標範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51852/variants/skill-version:gww:51852/notes/0",
+          "englishHash": "7f4d019123a1fc3e2c544f1fccd026bd625ed6214dee9bb2d6e29e4d721ab655",
+          "evidenceHash": "0b1cf7bec750041789b7b6fdb1c60a11a59475cb1129abee2a9613f41861f549"
+        }
+      ]
+    },
+    {
+      "source": "*Good synergy with Disrupting Throw, Stunning Strike, and Maiming Spear.",
+      "text": "* 可搭配阻斷投擲、震暈攻擊與 Maiming Spear。",
+      "reason": "Barbed Spear 15249/r2684131。保留三個搭配對象。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15249/variants/skill-version:gww:15249/notes/0",
+          "englishHash": "9dbec4d1f172ea61228af74e590aa69965bfa17a363602f35ffde0a9a5fc0ea2",
+          "evidenceHash": "e4b23fe80d6292839e958bc4dc3cc8fd6a50dd411486037267435140d6717c22"
+        }
+      ]
+    },
+    {
+      "source": "*Skills such as \"Dodge This!\", \"Go for the Eyes!\" and \"The Power Is Yours!\" can allow to maintain burning on adjacent foes.\n\n*Has synergy with \"They're on Fire!\".",
+      "text": "* 「Dodge This!」、「攻擊要害！」和「The Power Is Yours!」等技能可讓相鄰敵人持續著火。\n\n* 可搭配「他們著火了！」。",
+      "reason": "Blazing Finale 15228/r2704991。保留維持著火技能和利用著火技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15228/variants/skill-version:gww:15228/notes/0",
+          "englishHash": "257bca42c78c2ee39dd89e69f01cd99584afa6c917ee8ec0dd2384ea22ec08d1",
+          "evidenceHash": "a94f40a83a86c10876e9b03dca61629a7cc556c0df600fd8510e46b39df4841b"
+        }
+      ]
+    },
+    {
+      "source": "*Good synergy with \"Go for the Eyes!\" and \"The Power Is Yours!\" when cast on melee allies.",
+      "text": "* 對近戰盟友施放時，可搭配「攻擊要害！」與「The Power Is Yours!」。",
+      "reason": "Blazing Finale (PvP) 207560/r2738946。保留 PvP 近戰盟友條件及兩處搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15228/variants/skill-version:gww:207560/notes/0",
+          "englishHash": "39c374ebdc3dc64981caa6ea67ffc1c54bec37d54325023013fb8ea2fa93c7eb",
+          "evidenceHash": "8c85542b509d0f4bb894e743df1fb9674cc37219c55bce5c97faff04ecad5bee"
+        }
+      ]
+    },
+    {
+      "source": "*Synergy with Sundering Weapon.",
+      "text": "* 可搭配 Sundering Weapon。",
+      "reason": "Chest Thumper 51849/r2645470。保留武裝魔法身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51849/variants/skill-version:gww:51849/notes/0",
+          "englishHash": "3513185fe3924a60ebc8d275f84d09824d2dc4c1198faeedc118535ea58e4f0a",
+          "evidenceHash": "30ab9bdc87b5e1a22f425a3822cb0f090f7cbc5e6850b0dea78695a6889e7229"
+        }
+      ]
+    }
+  ]
+}

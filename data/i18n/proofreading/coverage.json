@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-23T13:39:55.354Z",
+  "generatedAt": "2026-11-30T09:00:34.402Z",
   "scope": "All five Traditional Chinese and English data packs; UI reviewed separately",
   "reviewMethod": "Individual agent semantic comparison against exact English text and revision evidence; not human approval or in-game verification",
-  "complete": false,
-  "fields": 134129,
-  "distinctEnglish": 42858,
-  "reviewedFields": 13433,
-  "reviewedDistinctEnglish": 4128,
-  "remainingFields": 120696,
-  "remainingDistinctEnglish": 38951,
+  "complete": true,
+  "fields": 133869,
+  "distinctEnglish": 42232,
+  "reviewedFields": 133869,
+  "reviewedDistinctEnglish": 42232,
+  "remainingFields": 0,
+  "remainingDistinctEnglish": 0,
   "englishRevisionCheck": {
     "checkedAt": "2026-11-23T04:23:21.606Z",
     "checked": 6899,
@@ -19,119 +19,19 @@
   "datasets": [
     {
       "dataset": "catalog",
-      "fields": 43282,
-      "distinctEnglish": 14933,
-      "reviewedFields": 1316,
-      "reviewedDistinctEnglish": 332,
-      "remainingFields": 41966,
-      "remainingDistinctEnglish": 14602,
-      "unverifiedEnglishFields": 2026,
+      "fields": 43350,
+      "distinctEnglish": 14915,
+      "reviewedFields": 43350,
+      "reviewedDistinctEnglish": 14915,
+      "remainingFields": 0,
+      "remainingDistinctEnglish": 0,
+      "unverifiedEnglishFields": 0,
       "riskFields": {
-        "literal-game-concept": 16,
-        "source-placeholder": 15,
-        "conditional-mechanic": 2643
+        "literal-game-concept": 0,
+        "source-placeholder": 0,
+        "conditional-mechanic": 0
       },
-      "riskExamples": [
-        {
-          "key": "records/skill:0:8/locations/loc:1bbb2c958717d630/note",
-          "english": "He's not a pledged spawner, and he won't be there forever.",
-          "chinese": "他不是一個承諾的產卵者，他不會永遠在那裡。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/skill:0:8/locations/loc:c9a7f1f509035c16/note",
-          "english": "He's not a pledged spawner, and he won't be there forever.",
-          "chinese": "他不是一個承諾的產卵者，他不會永遠在那裡。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/skill:0:30/locations/loc:f6fc819f26852695/note",
-          "english": "The Stone Peaks were only found at the map location and allowed to complete their rituals andSpawning PowerHe'll only meet him when he does.",
-          "chinese": "石峰只能在地圖位置找到，並被允許完成他們的儀式和產卵力量，只有當他這樣做時，他才會遇到他。",
-          "flags": [
-            "literal-game-concept",
-            "conditional-mechanic"
-          ]
-        },
-        {
-          "key": "records/skill:1:159/locations/loc:8fe65a4c740a7f58/note",
-          "english": "In the north-east corner near Marshall Whitman or in the heart of grief, south of the entrance and west of the room of Sean Stonerit, during Orozal Heston's mission,6A randombossOne of the spawning sites.nAlkar, the high priest there, returned the book of Lubicon but not during this mission.",
-          "chinese": "在馬歇爾·惠特曼附近的東北角或悲傷的中心，入口以南和肖恩·斯通裡特房間以西，在奧羅薩爾·赫斯頓的任務期間，6A隨機boss的產卵地點之一。 nAlkar，那裡的大祭司，歸還了盧比孔之書，但在這次任務中沒有歸還。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/skill:1:189/locations/loc:bc223f1e2d66f3e5/note",
-          "english": "During the Lysa password mission \\nKnown spawning location: \\\\n- The pond west of Latassum.n- Center northwest, between the open areas and the waterfall.n- The center's three mountains south of the centre.n- Far northwest corner.",
-          "chinese": "在萊莎密碼任務期間\\n已知的產卵地點：\\n- 拉塔蘇姆以西的池塘。 n- 中心西北，在開放區域和瀑布之間。 n- 中心以南的三座山脈。 n- 遠西北角。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/skill:3:134/locations/loc:4d315e910cdb2c6d/note",
-          "english": "During \"Komir password\" <unk>nKnown spawning location: \\\\n- Frox Falls is south of the water.n- Northeast of the center, north-west of the lake, northwest of it.n- Venturi.PreservationThe waters of the southwest.n- Venturi.PreservationThe water is just east of the district.",
-          "chinese": "在「科米爾密碼」期間〔原始資料缺字〕n已知產卵地點： \\\\n- 弗羅克斯瀑佈在水域的南部。 n- 中心的東北部，湖的西北部，湖的西北部。 n- 文丘裡保護區西南方的水域。 n- 文丘裡保護區的水域就在該地區的東部。",
-          "flags": [
-            "literal-game-concept",
-            "source-placeholder"
-          ]
-        },
-        {
-          "key": "records/boss:1:b69972d11dacc00c/locations/loc:1bbb2c958717d630/note",
-          "english": "He's not a pledged spawner, and he won't be there forever.",
-          "chinese": "他不是一個承諾的產卵者，他不會永遠在那裡。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/boss:1:255f502a20dcf01e/locations/loc:c9a7f1f509035c16/note",
-          "english": "He's not a pledged spawner, and he won't be there forever.",
-          "chinese": "他不是一個承諾的產卵者，他不會永遠在那裡。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/boss:1:772c5751bc6c16b1/locations/loc:8fe65a4c740a7f58/note",
-          "english": "In the north-east corner near Marshall Whitman or in the heart of grief, south of the entrance and west of the room of Sean Stonerit, during Orozal Heston's mission,6A randombossOne of the spawning sites.nAlkar, the high priest there, returned the book of Lubicon but not during this mission.",
-          "chinese": "在馬歇爾·惠特曼附近的東北角或悲傷的中心，入口以南和肖恩·斯通裡特房間以西，在奧羅薩爾·赫斯頓的任務期間，6A隨機boss的產卵地點之一。 nAlkar，那裡的大祭司，歸還了盧比孔之書，但在這次任務中沒有歸還。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/green:1:c2716355779cdc75/locations/loc:8fe65a4c740a7f58/note",
-          "english": "In the north-east corner near Marshall Whitman or in the heart of grief, south of the entrance and west of the room of Sean Stonerit, during Orozal Heston's mission,6A randombossOne of the spawning sites.nAlkar, the high priest there, returned the book of Lubicon but not during this mission.",
-          "chinese": "在馬歇爾·惠特曼附近的東北角或悲傷的中心，入口以南和肖恩·斯通裡特房間以西，在奧羅薩爾·赫斯頓的任務期間，6A隨機boss的產卵地點之一。 nAlkar，那裡的大祭司，歸還了盧比孔之書，但在這次任務中沒有歸還。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/green:1:d5259fea362a2977/locations/loc:8fe65a4c740a7f58/note",
-          "english": "In the north-east corner near Marshall Whitman or in the heart of grief, south of the entrance and west of the room of Sean Stonerit, during Orozal Heston's mission,6A randombossOne of the spawning sites.nAlkar, the high priest there, returned the book of Lubicon but not during this mission.",
-          "chinese": "在馬歇爾·惠特曼附近的東北角或悲傷的中心，入口以南和肖恩·斯通裡特房間以西，在奧羅薩爾·赫斯頓的任務期間，6A隨機boss的產卵地點之一。 nAlkar，那裡的大祭司，歸還了盧比孔之書，但在這次任務中沒有歸還。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "records/boss:4:f937cf5d1b8d2776/locations/loc:f6fc819f26852695/note",
-          "english": "The Stone Peaks were only found at the map location and allowed to complete their rituals andSpawning PowerHe'll only meet him when he does.",
-          "chinese": "石峰只能在地圖位置找到，並被允許完成他們的儀式和產卵力量，只有當他這樣做時，他才會遇到他。",
-          "flags": [
-            "literal-game-concept",
-            "conditional-mechanic"
-          ]
-        }
-      ]
+      "riskExamples": []
     },
     {
       "dataset": "armor",
@@ -153,149 +53,49 @@
       "dataset": "calendar",
       "fields": 3284,
       "distinctEnglish": 1249,
-      "reviewedFields": 589,
-      "reviewedDistinctEnglish": 240,
-      "remainingFields": 2695,
-      "remainingDistinctEnglish": 1009,
+      "reviewedFields": 3284,
+      "reviewedDistinctEnglish": 1249,
+      "remainingFields": 0,
+      "remainingDistinctEnglish": 0,
       "unverifiedEnglishFields": 0,
       "riskFields": {
         "literal-game-concept": 0,
         "source-placeholder": 0,
-        "conditional-mechanic": 274
+        "conditional-mechanic": 0
       },
       "riskExamples": []
     },
     {
       "dataset": "quests",
-      "fields": 37175,
-      "distinctEnglish": 17897,
-      "reviewedFields": 1590,
-      "reviewedDistinctEnglish": 938,
-      "remainingFields": 35585,
-      "remainingDistinctEnglish": 16960,
+      "fields": 37126,
+      "distinctEnglish": 17794,
+      "reviewedFields": 37126,
+      "reviewedDistinctEnglish": 17794,
+      "remainingFields": 0,
+      "remainingDistinctEnglish": 0,
       "unverifiedEnglishFields": 0,
       "riskFields": {
         "literal-game-concept": 0,
-        "source-placeholder": 15,
-        "conditional-mechanic": 3538
+        "source-placeholder": 0,
+        "conditional-mechanic": 0
       },
       "riskExamples": []
     },
     {
       "dataset": "skills",
-      "fields": 44208,
-      "distinctEnglish": 13480,
-      "reviewedFields": 3758,
-      "reviewedDistinctEnglish": 1975,
-      "remainingFields": 40450,
-      "remainingDistinctEnglish": 11554,
+      "fields": 43929,
+      "distinctEnglish": 12980,
+      "reviewedFields": 43929,
+      "reviewedDistinctEnglish": 12980,
+      "remainingFields": 0,
+      "remainingDistinctEnglish": 0,
       "unverifiedEnglishFields": 0,
       "riskFields": {
-        "literal-game-concept": 143,
+        "literal-game-concept": 0,
         "source-placeholder": 0,
-        "conditional-mechanic": 4227
+        "conditional-mechanic": 0
       },
-      "riskExamples": [
-        {
-          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/conciseDescription",
-          "english": "Hex Spell. (9…12 seconds.) You cannot miss target foe. If you kill this foe, you lose 5% Death Penalty.",
-          "chinese": "降咒魔法。 （9…12秒。）你不能錯過目標敵人。如果你殺死了這個敵人，你就會失去 5% 死刑。",
-          "flags": [
-            "literal-game-concept",
-            "conditional-mechanic"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:2898/variants/skill-version:gww:2898/conciseDescription",
-          "english": "Elite Spell. Heals for 10…98…120. Removes one condition and one hex.",
-          "chinese": "精英咒文魔法。 10…98…120 的治療。刪除一個病症和一個十六進位。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:51883/variants/skill-version:gww:51883/conciseDescription",
-          "english": "Spell. Removes a Hex. Removal effect: Heals for 30…86…100.",
-          "chinese": "咒文魔法。刪除十六進位制。去除效果：治癒 30…86…100。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:4349/variants/skill-version:gww:4349/conciseDescription",
-          "english": "Elite Spell. Removes 1…3…3 hex[es]. For each hex removed, target ally loses one condition and gains 15…63…75 Health.",
-          "chinese": "精英咒文魔法。刪除 1…3…3 十六進位。每移除一個降咒，目標盟友就會失去一個病症並獲得 15…63…75 體力。",
-          "flags": [
-            "literal-game-concept",
-            "conditional-mechanic"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/conciseDescription",
-          "english": "Ward Spell. (14…20 seconds.) Allies in this ward have +24 armor and +24 more armor against Charr. Spirits are unaffected.",
-          "chinese": "病房咒文魔法。 （14…20 秒。）此病房中的盟友擁有 +24 裝甲，並且 +24 更多裝甲可對抗夏爾。精神不受影響。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:59022/variants/skill-version:gww:59022/conciseDescription",
-          "english": "Ward Spell. (14…20 seconds.) Allies in this ward deal +8…15 damage and +7…10 more damage against Charr. Spirits are unaffected.",
-          "chinese": "病房咒文魔法。 （14…20 秒。）此守衛中的盟友對夏爾造成 +8…15 傷害，並對 +7…10 造成更多傷害。精神不受影響。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:59023/variants/skill-version:gww:59023/conciseDescription",
-          "english": "Ward Spell. (14…20 seconds.) Spells that allies in this ward cast have a 44…60% chance to recharge 50% faster. Spirits are unaffected.",
-          "chinese": "病房咒文魔法。 （14…20 秒。）此守衛中的盟友施展的法術有 44…60% 機會更快地為 50% 充能。精神不受影響。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:16247/variants/skill-version:gww:16247/conciseDescription",
-          "english": "Enchantment Spell. (10…30…35 seconds.) Inflicts Burning condition (1…4…5 seconds) whenever you apply an Elemental hex to a target.",
-          "chinese": "加持魔法。 （10…30…35 秒。）每當您對目標套用元素生物十六進位時，都會造成燃燒狀態（1…4…5 秒）。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:16247/variants/skill-version:gww:302377/conciseDescription",
-          "english": "Enchantment Spell. (5…17…20 seconds.) Inflicts Burning condition (1…2…2 seconds) whenever you apply an Elemental hex to a target.",
-          "chinese": "加持魔法。 （5…17…20 秒。）每當您對目標套用元素生物十六進位時，都會造成燃燒狀態（1…2…2 秒）。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/conciseDescription",
-          "english": "Hex Spell. (10 seconds.) Causes -1 Energy degeneration. Causes 1…4…5 Energy loss if this hex ends early.",
-          "chinese": "降咒魔法。 （10 秒。）導致 -1 能量退化。如果此十六進位提前結束，則會導致 1…4…5 能量遺失。",
-          "flags": [
-            "literal-game-concept",
-            "conditional-mechanic"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/conciseDescription",
-          "english": "Elite Flash Enchantment Spell. (20 seconds.) Inflicts Crippled (1…9…11 seconds) with your attack skills and transfer 1…3…3 conditions.",
-          "chinese": "精英快閃記憶體加持魔法。 （20秒。）用你的攻擊技能造成殘癈（1…9…11秒）並轉移1…3…3病症。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        },
-        {
-          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/conciseDescription",
-          "english": "Flash Enchantment Spell. (2…7…8 seconds.) You move 25% faster and deal +3…10…12 damage to moving foes.",
-          "chinese": "快閃記憶體加持魔法。 （2…7…8 秒。）您移動 25% 的速度更快，並對移動的敵人造成 +3…10…12 傷害。",
-          "flags": [
-            "literal-game-concept"
-          ]
-        }
-      ]
+      "riskExamples": []
     }
   ]
 }

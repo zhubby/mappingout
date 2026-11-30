@@ -1,0 +1,695 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Heal for an additional 30…98…115 Health if that ally is below 50% Health",
+      "text": "若該盟友的體力低於 50%，額外治療 30…98…115 點體力。",
+      "reason": "低於百分之五十才追加治療；固定來源未述判定與首次治療的先後，不補造時序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1213/variants/skill-version:gww:1213/effects/fixed:3/label",
+          "englishHash": "8493f225499a0071bd69a862efe74bd97fe1a5a55ffe51ecf69b6410ed282ec9",
+          "evidenceHash": "476b2574a4228150b57064c30ea0d8e8c278273d3b8811adb152e624ec42812c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1213/variants/skill-version:gww:1213/effects/growth:0:var2/condition",
+          "englishHash": "8493f225499a0071bd69a862efe74bd97fe1a5a55ffe51ecf69b6410ed282ec9",
+          "evidenceHash": "476b2574a4228150b57064c30ea0d8e8c278273d3b8811adb152e624ec42812c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1213/variants/skill-version:gww:1213/effects/fixed:3/condition",
+          "englishHash": "8493f225499a0071bd69a862efe74bd97fe1a5a55ffe51ecf69b6410ed282ec9",
+          "evidenceHash": "476b2574a4228150b57064c30ea0d8e8c278273d3b8811adb152e624ec42812c"
+        }
+      ]
+    },
+    {
+      "source": "Heal yourself and all adjacent creatures for 30…150…180 points",
+      "text": "治療你自己與所有相鄰生物 30…150…180 點體力。",
+      "reason": "生物包含敵我；Notes靈免疫治療及神恩僅使施法者受益保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2932/variants/skill-version:gww:2932/effects/growth:0:var1/condition",
+          "englishHash": "9cbcef6c4388e7c61af186e478434bea68de9f4b8fe9ff1a769870bb6cca1d76",
+          "evidenceHash": "f6152bae7e73bc12bae69433d2d5530fbf81f45f6f03fc69503c42127d58b422"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2944/variants/skill-version:gww:2944/effects/growth:0:var1/condition",
+          "englishHash": "9cbcef6c4388e7c61af186e478434bea68de9f4b8fe9ff1a769870bb6cca1d76",
+          "evidenceHash": "138c6e5dba1f08050266b220560e729673fec6b6cefa59dd53965f19cc7e387d"
+        }
+      ]
+    },
+    {
+      "source": "Heals you and party members within earshot for 15…51…60 points",
+      "text": "治療你與音量所及範圍內的隊伍成員 15…51…60 點體力。",
+      "reason": "隊伍成員不擴為所有盟友；施法者與範圍隊員分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2902/variants/skill-version:gww:2902/effects/growth:0:var1/condition",
+          "englishHash": "90cbc31d15f8178b5063b62cb9215db44641fb59209997ab07a313e26afdcd74",
+          "evidenceHash": "1e832c79ac9adcf51155eef27e3dca9eede493f5460a535a29924959c9d4d67c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2904/variants/skill-version:gww:2904/effects/growth:0:var1/condition",
+          "englishHash": "90cbc31d15f8178b5063b62cb9215db44641fb59209997ab07a313e26afdcd74",
+          "evidenceHash": "1a167c96ebfd9b6a3cf498fde17fcc0558f5e84621a2137283ca046bbdb30a54"
+        }
+      ]
+    },
+    {
+      "source": "Hold Tsungrai's ashes for up to 15…51…60 seconds and gain +50…122…140 maximum Health",
+      "text": "持有桑雷的骨灰，最多 15…51…60 秒，並使最大體力增加 +50…122…140 點。",
+      "reason": "桑雷沿既有技能名；持有時的最大體力與丟下骨灰後獲得體力分開，犧牲時序Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5890/variants/skill-version:gww:5890/effects/growth:0:var1/condition",
+          "englishHash": "b13c4d51aa95e62fc031ae81f9e26146b06827e948ac9322669afde07b48234e",
+          "evidenceHash": "fef6d3c39edfc4231afd374fcde73474597b8019e51b5f80e267b769971637fd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5890/variants/skill-version:gww:5890/effects/growth:0:var2/condition",
+          "englishHash": "b13c4d51aa95e62fc031ae81f9e26146b06827e948ac9322669afde07b48234e",
+          "evidenceHash": "fef6d3c39edfc4231afd374fcde73474597b8019e51b5f80e267b769971637fd"
+        }
+      ]
+    },
+    {
+      "source": "If Auspicious Blow hits, you strike for +5…17…20 damage and gain 2…4…4 Energy",
+      "text": "若幸運打擊命中，你造成 +5…17…20 點傷害，並獲得 2…4…4 點能量。",
+      "reason": "PvP能量獨立；造成傷害不是施法者受傷，虛弱不可格擋屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8041/variants/skill-version:gww:321766/effects/growth:0:var1/condition",
+          "englishHash": "b681c9e2e2051f8b9bcd2ed74b35a538f0c7498ad081948f3e6e4e73be6cacdd",
+          "evidenceHash": "643ca448d46ae0b89664ccfbf0529fb31fc4850afebe0487cc5a7b1b7cebdcc9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8041/variants/skill-version:gww:321766/effects/growth:0:var2/condition",
+          "englishHash": "b681c9e2e2051f8b9bcd2ed74b35a538f0c7498ad081948f3e6e4e73be6cacdd",
+          "evidenceHash": "643ca448d46ae0b89664ccfbf0529fb31fc4850afebe0487cc5a7b1b7cebdcc9"
+        }
+      ]
+    },
+    {
+      "source": "If Auspicious Blow hits, you strike for +5…17…20 damage and gain 3…7…8 Energy",
+      "text": "若幸運打擊命中，你造成 +5…17…20 點傷害，並獲得 3…7…8 點能量。",
+      "reason": "PvE能量獨立；收益屬攻擊者，虛弱不可格擋屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8041/variants/skill-version:gww:8041/effects/growth:0:var1/condition",
+          "englishHash": "e5e71635774332b2382bb3ea61faba03523ed013e5861bbb0e25b8e435bc477b",
+          "evidenceHash": "b262fcd2057dfc0af16484142aed96575ed2deaeed7e807c66111f966dd5b6da"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8041/variants/skill-version:gww:8041/effects/growth:0:var2/condition",
+          "englishHash": "e5e71635774332b2382bb3ea61faba03523ed013e5861bbb0e25b8e435bc477b",
+          "evidenceHash": "b262fcd2057dfc0af16484142aed96575ed2deaeed7e807c66111f966dd5b6da"
+        }
+      ]
+    },
+    {
+      "source": "If Backbreaker hits, you strike for +1…16…20 damage and your target is knocked down",
+      "text": "若背擊命中，你造成 +1…16…20 點傷害，並擊倒目標。",
+      "reason": "命中同時限定額外傷害與擊倒；力量門檻延長擊倒留在後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3960/variants/skill-version:gww:3960/effects/growth:0:var1/condition",
+          "englishHash": "d270d831d8585650c8a497b8dd703398a87aa87c610d32a9ab46b14bc1374fd4",
+          "evidenceHash": "26d98c8b45ec2789c31e5471b3def99d1322aee53cba8e7813d08215515b24fe"
+        }
+      ]
+    },
+    {
+      "source": "If Concussion Shot hits while target foe is casting a spell, the spell is interrupted and your target is Dazed for 5…17…20 seconds",
+      "text": "若迷惑之箭在目標敵人施放魔法時命中，中斷該魔法，並使目標暈眩，持續 5…17…20 秒。",
+      "reason": "須命中施法中的敵人；Notes指出暈眩施加才觸發中斷的bug，正文與Notes差異保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1944/variants/skill-version:gww:1944/effects/growth:0:var1/condition",
+          "englishHash": "a380138aacec71ae5abbf97f3761f8a8ee677bd04f93088c55b3f8650eed64e1",
+          "evidenceHash": "c7a6b73ce2981f600479cc9b4116baf6dc7f5efb47c10b673485309a20b4fad8"
+        }
+      ]
+    },
+    {
+      "source": "If Crippling Shot hits, your target becomes Crippled for 4…12…14 seconds",
+      "text": "若致殘之箭命中，使目標殘廢，持續 4…12…14 秒。",
+      "reason": "兩版本同文閉包；殘廢術語與命中條件保持，不可格擋屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1952/variants/skill-version:gww:1952/effects/growth:0:var1/condition",
+          "englishHash": "9291429f323f03e1d45a8c8a81ec5a780a601b5ecd97b3e1d28ba58a28db174c",
+          "evidenceHash": "4fb42aa85709fe451ff86249ef8f82e049ba7f6672439c8592a332efa6f48def"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1952/variants/skill-version:gww:321762/effects/growth:0:var1/condition",
+          "englishHash": "9291429f323f03e1d45a8c8a81ec5a780a601b5ecd97b3e1d28ba58a28db174c",
+          "evidenceHash": "b70c901946cf231e5ce79035d8741b82bf5b505eecf4acf77e75c0dc9541987e"
+        }
+      ]
+    },
+    {
+      "source": "If Devastating Hammer hits, your target is knocked down and suffers from Weakness for 5…17…20 seconds",
+      "text": "若毀滅性的鎚命中，擊倒目標，並使其虛弱，持續 5…17…20 秒。",
+      "reason": "時間只修飾虛弱；不把擊倒延長為同一成長期限，名稱沿既有欄位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3949/variants/skill-version:gww:3949/effects/growth:0:var1/condition",
+          "englishHash": "c1fb3752c70e14b628b0a4d1901e70ab0230b9b81dcbab8586883af249ee05bd",
+          "evidenceHash": "2064f798291078d6780f64a971c53e1e572826c9e50686462ea5b19a5b248166"
+        }
+      ]
+    },
+    {
+      "source": "If Distracting Shot hits, it interrupts target foe's action but deals only 1…13…16 damage",
+      "text": "若震暈之箭命中，中斷目標敵人的行動，但僅造成 1…13…16 點傷害。",
+      "reason": "行動不限定魔法；技能額外停用與易中斷優先觸發Notes留在相鄰句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6516/variants/skill-version:gww:6516/effects/growth:0:var1/condition",
+          "englishHash": "2574fd8eeb254ad8758bb28ae01b09b13f5f86fcf4227b4894978808680726db",
+          "evidenceHash": "8210b522da279327f88a79aec928ac3afb3e535a77d0aec2682476af596b2d5f"
+        }
+      ]
+    },
+    {
+      "source": "If Dragon Slash hits, you strike for +10…34…40 damage and gain 1…4…5 strikes of adrenaline",
+      "text": "若龍斬命中，你造成 +10…34…40 點傷害，並獲得 1…4…5 格怒氣。",
+      "reason": "怒氣格數不是額外攻擊次數；造成傷害與攻擊者獲怒氣分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4247/variants/skill-version:gww:4247/effects/growth:0:var1/condition",
+          "englishHash": "577150f4e54fbb33346fdf66fc190eaec269a7fc5b9155f8925a58c309e23e95",
+          "evidenceHash": "df8993ab2abb471f19e329ebb10ee0d1cab778c9037781539beccc09f5d54aa4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4247/variants/skill-version:gww:4247/effects/growth:0:var2/condition",
+          "englishHash": "577150f4e54fbb33346fdf66fc190eaec269a7fc5b9155f8925a58c309e23e95",
+          "evidenceHash": "df8993ab2abb471f19e329ebb10ee0d1cab778c9037781539beccc09f5d54aa4"
+        }
+      ]
+    },
+    {
+      "source": "If Forceful Blow hits, you strike for +10…26…30 damage and any stance being used by target foe ends",
+      "text": "若威力打擊命中，你造成 +10…26…30 點傷害，並結束目標敵人正在使用的態勢。",
+      "reason": "目標態勢結束不是施法者態勢；虛弱與不可格擋屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4242/variants/skill-version:gww:4242/effects/growth:0:var1/condition",
+          "englishHash": "0aa66bfd62eb1f171715c4479608b95fdef66f4610f8d1b31401c5937e2cdb41",
+          "evidenceHash": "a038a7e0d699b49c13d61cf0a6a744642d2b0ea6fae815546d61582a19af0b82"
+        }
+      ]
+    },
+    {
+      "source": "If Jagged Strike hits, your target suffers from Bleeding for 5…17…20 seconds",
+      "text": "若鋸齒狙殺命中，使目標流血，持續 5…17…20 秒。",
+      "reason": "命中後施加流血；起手攻擊與啟動時間Notes不加入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14043/variants/skill-version:gww:14043/effects/growth:0:var1/condition",
+          "englishHash": "ace2793343da7d977512c721ce31af631da02f347b8bd3d9ee45b05c0168483e",
+          "evidenceHash": "e40b0395e6b381a0ead3a01967bfb4d2ae67b5123a9135e762a34f5addf3f451"
+        }
+      ]
+    },
+    {
+      "source": "If Marauder's Shot hits, you strike for +25…49…55 damage and all your non-attack skills are disabled for 5 seconds",
+      "text": "若掠奪者射擊命中，你造成 +25…49…55 點傷害，且你的所有非攻擊技能停用 5 秒。",
+      "reason": "傷害由攻擊者造成；停用自己的非攻擊技能，不是敵人技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2227/variants/skill-version:gww:2227/effects/growth:0:var1/condition",
+          "englishHash": "10335a10052342312f4501780876db938fbba430ef81179e3b846a48d198bbcc",
+          "evidenceHash": "f505c31553eea3a2b19bdf4fc5ebd78d9f17226cf6966e4ed51f3d59cd67aa2e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2227/variants/skill-version:gww:2227/effects/fixed:1/condition",
+          "englishHash": "10335a10052342312f4501780876db938fbba430ef81179e3b846a48d198bbcc",
+          "evidenceHash": "f505c31553eea3a2b19bdf4fc5ebd78d9f17226cf6966e4ed51f3d59cd67aa2e"
+        }
+      ]
+    },
+    {
+      "source": "If Melandru's Shot hits, your target begins Bleeding for 5…21…25 seconds",
+      "text": "若梅蘭朵射擊命中，使目標流血，持續 5…21…25 秒。",
+      "reason": "兩版本同文閉包；移動或擊倒時的額外傷害及殘廢屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2214/variants/skill-version:gww:2214/effects/growth:0:var1/condition",
+          "englishHash": "76dc4c38a8499068d728428ec0675300ec0082105188da9e1a773e29181d6e6f",
+          "evidenceHash": "6596963b750d94ab8aa502ebb850152b0949416f2d3cc77402aa73f28d77c0cb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2214/variants/skill-version:gww:321737/effects/growth:0:var1/condition",
+          "englishHash": "76dc4c38a8499068d728428ec0675300ec0082105188da9e1a773e29181d6e6f",
+          "evidenceHash": "7362165d0b3c0978614af1bde955a4dc4995645f1541081e25292fad8d5e1cd8"
+        }
+      ]
+    },
+    {
+      "source": "If Penetrating Attack hits, you strike for +5…13…15 damage and this attack has 10% armor penetration",
+      "text": "若穿刺攻擊命中，你造成 +5…13…15 點傷害，且此攻擊具有 10% 護甲穿透。",
+      "reason": "PvP使用獨立傷害；護甲穿透只修飾此攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:136090/effects/fixed:1/label",
+          "englishHash": "1d14869132618a9ef9bcba03dcca9532af33e01b21046492edf84ea69f7a1148",
+          "evidenceHash": "8f8869487014b5ebbefb626b1a6608f440fed8d2dbe9ac8f29ec465de5f02429"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:136090/effects/growth:0:var1/condition",
+          "englishHash": "1d14869132618a9ef9bcba03dcca9532af33e01b21046492edf84ea69f7a1148",
+          "evidenceHash": "8f8869487014b5ebbefb626b1a6608f440fed8d2dbe9ac8f29ec465de5f02429"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:136090/effects/fixed:1/condition",
+          "englishHash": "1d14869132618a9ef9bcba03dcca9532af33e01b21046492edf84ea69f7a1148",
+          "evidenceHash": "8f8869487014b5ebbefb626b1a6608f440fed8d2dbe9ac8f29ec465de5f02429"
+        }
+      ]
+    },
+    {
+      "source": "If Penetrating Attack hits, you strike for +5…21…25 damage and this attack has 10% armor penetration",
+      "text": "若穿刺攻擊命中，你造成 +5…21…25 點傷害，且此攻擊具有 10% 護甲穿透。",
+      "reason": "PvE使用獨立傷害；不改百分比護甲穿透為固定扣甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:2229/effects/fixed:1/label",
+          "englishHash": "2900aedca4688a833adbaba879e92a675ee0c11db73306c202f79f6a9116c529",
+          "evidenceHash": "76547afdb26ac3af5cac5dfab33c3a95c5b338f659198501411b81a9b980e850"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:2229/effects/growth:0:var1/condition",
+          "englishHash": "2900aedca4688a833adbaba879e92a675ee0c11db73306c202f79f6a9116c529",
+          "evidenceHash": "76547afdb26ac3af5cac5dfab33c3a95c5b338f659198501411b81a9b980e850"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:2229/effects/fixed:1/condition",
+          "englishHash": "2900aedca4688a833adbaba879e92a675ee0c11db73306c202f79f6a9116c529",
+          "evidenceHash": "76547afdb26ac3af5cac5dfab33c3a95c5b338f659198501411b81a9b980e850"
+        }
+      ]
+    },
+    {
+      "source": "If Pin Down hits, your target is Crippled for 3…13…15 seconds",
+      "text": "若射足命中，使目標殘廢，持續 3…13…15 秒。",
+      "reason": "命中才施加殘廢；不增加來源未述傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2238/variants/skill-version:gww:2238/effects/growth:0:var1/condition",
+          "englishHash": "3e88bf693f43b75e791296f4a57e14e017c1098edf1e63b72e8e5223a4fe937a",
+          "evidenceHash": "f7847a78ab302826f66393d183f01a7ecd58f4da9f894024859096769f68a403"
+        }
+      ]
+    },
+    {
+      "source": "If Poison Arrow hits, your target becomes Poisoned for 5…17…20 seconds",
+      "text": "若毒箭命中，使目標中毒，持續 5…17…20 秒。",
+      "reason": "中毒與命中條件保持；準備技能建議留在Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4103/variants/skill-version:gww:4103/effects/growth:0:var1/condition",
+          "englishHash": "a259a161e2b96a4231ce3bac9ef5736ff352fa7322a428b3c628c9d62eae5e79",
+          "evidenceHash": "6a62ef9a089860fc6a85a7568308d1ab18a39092a88c9dcb5ef15a5609fb9846"
+        }
+      ]
+    },
+    {
+      "source": "If Punishing Shot hits, you strike for +10…18…20 damage and your target is interrupted",
+      "text": "若懲罰之箭命中，你造成 +10…18…20 點傷害，並中斷目標的行動。",
+      "reason": "簡述明確為行動；不限制為施法中斷，AI用於傷害的Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2412/variants/skill-version:gww:2412/effects/growth:0:var1/condition",
+          "englishHash": "41fdf4ca976077a6aacd295d4ec287870db51ffeef4072a4960c4b5ca7d5808b",
+          "evidenceHash": "2d8e0e6bd661cf0493b75bf186e3930fd4ced89fdc1d6a52948fe2226bc726b1"
+        }
+      ]
+    },
+    {
+      "source": "If Splinter Shot is blocked, all foes in the area to your target take 5…53…65 damage",
+      "text": "若碎刺射擊被格擋，目標周圍區域內的所有敵人受到 5…53…65 點傷害。",
+      "reason": "範圍以目標為中心；Notes指出目標本身不受此條件傷害，差異保持，不擅改正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2427/variants/skill-version:gww:2427/effects/growth:0:var2/condition",
+          "englishHash": "ff7775498398f5d960e804246aa9ccd6bdee321270abd1d94903be0d257c5f00",
+          "evidenceHash": "47e7a02195f952ae5f2c4a2073691a3b617ac1ed21da28eea300ca6ae96629c8"
+        }
+      ]
+    },
+    {
+      "source": "If Sundering Attack hits, you strike for +5…13…15 damage and this attack has 10% armor penetration",
+      "text": "若割裂攻擊命中，你造成 +5…13…15 點傷害，且此攻擊具有 10% 護甲穿透。",
+      "reason": "PvP傷害與箭矢離弦時間獨立；不將穿透效果擴大為其他攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:136092/effects/fixed:1/label",
+          "englishHash": "2bc33ab966f2da362da64d18453857e9eb4baee8848c3afdccdf629004456e6c",
+          "evidenceHash": "0a83eac85764d4617e57e700331925eb2952395bbef6bfb529d0caf54464f0ab"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:136092/effects/growth:0:var1/condition",
+          "englishHash": "2bc33ab966f2da362da64d18453857e9eb4baee8848c3afdccdf629004456e6c",
+          "evidenceHash": "0a83eac85764d4617e57e700331925eb2952395bbef6bfb529d0caf54464f0ab"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:136092/effects/fixed:1/condition",
+          "englishHash": "2bc33ab966f2da362da64d18453857e9eb4baee8848c3afdccdf629004456e6c",
+          "evidenceHash": "0a83eac85764d4617e57e700331925eb2952395bbef6bfb529d0caf54464f0ab"
+        }
+      ]
+    },
+    {
+      "source": "If Sundering Attack hits, you strike for +5…21…25 damage and this attack has 10% armor penetration",
+      "text": "若割裂攻擊命中，你造成 +5…21…25 點傷害，且此攻擊具有 10% 護甲穿透。",
+      "reason": "PvE傷害與箭矢離弦時間獨立；保留護甲穿透百分比。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:2230/effects/fixed:1/label",
+          "englishHash": "34502d6238d4ed6f220554b8e1d32536af12b790d5a08b0264b9813cfe5ee5a9",
+          "evidenceHash": "557cc5e7219e5085808d2e3fd2e08a5754339affe2550074491cf01a1357bed6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:2230/effects/growth:0:var1/condition",
+          "englishHash": "34502d6238d4ed6f220554b8e1d32536af12b790d5a08b0264b9813cfe5ee5a9",
+          "evidenceHash": "557cc5e7219e5085808d2e3fd2e08a5754339affe2550074491cf01a1357bed6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:2230/effects/fixed:1/condition",
+          "englishHash": "34502d6238d4ed6f220554b8e1d32536af12b790d5a08b0264b9813cfe5ee5a9",
+          "evidenceHash": "557cc5e7219e5085808d2e3fd2e08a5754339affe2550074491cf01a1357bed6"
+        }
+      ]
+    },
+    {
+      "source": "If Whirling Axe hits, you strike for +5…17…20 damage and any stance being used by your target ends",
+      "text": "若狂風斧命中，你造成 +5…17…20 點傷害，並結束目標正在使用的態勢。",
+      "reason": "命中同時限定傷害與態勢結束；不可格擋留在後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4240/variants/skill-version:gww:4240/effects/growth:0:var1/condition",
+          "englishHash": "deaf44b471dba0735f984d480721759184f7f431065cdefa64458ccf3545f806",
+          "evidenceHash": "d3c6be8ea5f58383ee3e4422875a575af0b460c2dba217606e4b2fe23777ab9d"
+        }
+      ]
+    },
+    {
+      "source": "If a Dervish enchantment was removed in this way, all nearby foes lose 1 enchantment and take 20…68…80 cold damage",
+      "text": "若以此方式移除了神喚使加持，附近所有敵人失去 1 項加持，並受到 20…68…80 點冰冷傷害。",
+      "reason": "前句失去自己的神喚使加持；敵人剝除不限制神喚使，Notes先剝除後傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14400/variants/skill-version:gww:14400/effects/fixed:2/label",
+          "englishHash": "5f2bd2980cd1bb383d104ee8df4f9c38a8f9276fd7d301da5af6a1165eaf8202",
+          "evidenceHash": "9e905ae5e90fc0a9d339d0bc50d7767e2583d83230a53691f25694c832a01b39"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14400/variants/skill-version:gww:14400/effects/growth:0:var1/condition",
+          "englishHash": "5f2bd2980cd1bb383d104ee8df4f9c38a8f9276fd7d301da5af6a1165eaf8202",
+          "evidenceHash": "9e905ae5e90fc0a9d339d0bc50d7767e2583d83230a53691f25694c832a01b39"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14400/variants/skill-version:gww:14400/effects/fixed:2/condition",
+          "englishHash": "5f2bd2980cd1bb383d104ee8df4f9c38a8f9276fd7d301da5af6a1165eaf8202",
+          "evidenceHash": "9e905ae5e90fc0a9d339d0bc50d7767e2583d83230a53691f25694c832a01b39"
+        }
+      ]
+    },
+    {
+      "source": "If a condition is removed, that ally is healed for 5…57…70 Health",
+      "text": "若成功移除病症，該盟友恢復 5…57…70 點體力。",
+      "reason": "condition指病症；須實際移除，不能以自己為目標的限制在前句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13877/variants/skill-version:gww:13877/effects/growth:0:var1/condition",
+          "englishHash": "9bcee169a7de027f4fc075e72eb2075d89ad1db0d4795f808c95eddf9a291e7e",
+          "evidenceHash": "3134783d5832e5b8cea458310f251fbe7cc48827e5a35657dfb4f0f413e0fc21"
+        }
+      ]
+    },
+    {
+      "source": "If a condition was removed in this way, that ally moves 25% faster for 1…8…10 seconds",
+      "text": "若以此方式移除了病症，該盟友的移動速度提高 25%，持續 1…8…10 秒。",
+      "reason": "病症移除才加速；不是攻擊速度，領導回能異常留在Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/variants/skill-version:gww:4512/effects/fixed:1/label",
+          "englishHash": "827f5249a2782d35858d1df42b768a1b9f744290cb0951a0ae0acec5f1c08e4e",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/variants/skill-version:gww:4512/effects/growth:0:var1/condition",
+          "englishHash": "827f5249a2782d35858d1df42b768a1b9f744290cb0951a0ae0acec5f1c08e4e",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/variants/skill-version:gww:4512/effects/fixed:1/condition",
+          "englishHash": "827f5249a2782d35858d1df42b768a1b9f744290cb0951a0ae0acec5f1c08e4e",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        }
+      ]
+    },
+    {
+      "source": "If a condition was removed, foes in the area take 10…50…60 holy damage",
+      "text": "若成功移除病症，目標盟友周圍區域內的敵人受到 10…50…60 點神聖傷害。",
+      "reason": "簡述明確範圍以目標盟友為中心；不是施法者附近。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51884/variants/skill-version:gww:51884/effects/growth:0:var1/condition",
+          "englishHash": "5e98de4b4346c6fb7981cfdcf01c71440ef9842afc50c7d13df09b3153e3aaf7",
+          "evidenceHash": "c2175b28db20683a4151cdc595159d8903aece7ee4c5ee94dc628efa2b2c1efd"
+        }
+      ]
+    },
+    {
+      "source": "If a hex is removed, foes in the area suffer 10…70…85 holy damage",
+      "text": "若成功移除降咒，目標盟友周圍區域內的敵人受到 10…70…85 點神聖傷害。",
+      "reason": "簡述明確範圍以目標盟友為中心；保留神聖傷害，AI策略不加入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13889/variants/skill-version:gww:13889/effects/growth:0:var1/condition",
+          "englishHash": "85898eaa3da092f950ab3bc5a2597fd77ad0d1ac1e32f0543f38e1bb5a7828ac",
+          "evidenceHash": "2204e8587336fdbe6354cc8b8ade85d7edbf99b61eeae3228fbf86d1137b7676"
+        }
+      ]
+    },
+    {
+      "source": "If a hex is removed, foes near that ally take 30…102…120 damage",
+      "text": "若成功移除降咒，該盟友附近的敵人受到 30…102…120 點傷害。",
+      "reason": "附近與區域範圍分開；AI只對隊員使用不改正文盟友範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1502/variants/skill-version:gww:1502/effects/growth:0:var1/condition",
+          "englishHash": "4d2e5742fd9bc904953b5f7f9b02ec9d22d714cf3df2715a9b03508e91d2f53d",
+          "evidenceHash": "550080a5024b0fbd7d86cc3620fdd113242f6359dbd1b6100f58e95629f9d7ca"
+        }
+      ]
+    },
+    {
+      "source": "If a hex was removed in this way, for 5…9…10 seconds, the next time target ally would take damage, that damage is reduced by 5…41…50",
+      "text": "若以此方式移除了降咒，接下來 5…9…10 秒內，目標盟友下一次即將受到的傷害減少 5…41…50 點。",
+      "reason": "期限內只減少下一次傷害；不是逐次或按秒減傷，實際移除為前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13129/variants/skill-version:gww:13129/effects/growth:0:var1/condition",
+          "englishHash": "72d4e8facf097d8aef3528c14468f97f85a1e5035c74439361a59a46ec4b7af8",
+          "evidenceHash": "0c1549faf8386c5835a161742c1c411ab026d5693c56c6d8313cf8730084adcc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13129/variants/skill-version:gww:13129/effects/growth:0:var2/condition",
+          "englishHash": "72d4e8facf097d8aef3528c14468f97f85a1e5035c74439361a59a46ec4b7af8",
+          "evidenceHash": "0c1549faf8386c5835a161742c1c411ab026d5693c56c6d8313cf8730084adcc"
+        }
+      ]
+    },
+    {
+      "source": "If a non-spirit creature within range dies, Edge of Extinction deals 14…43…50 damage to all creatures of the same type that are below 90% Health and within range of the spirit",
+      "text": "若範圍內有非靈生物死亡，滅絕之地對體力低於 90%、與死者同類且位於該靈範圍內的所有生物造成 14…43…50 點傷害。",
+      "reason": "死亡觸發者排除靈；受傷者須同類、低於門檻且在靈範圍，敵我皆受影響；Notes無類別及雙靈限制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2511/variants/skill-version:gww:2511/effects/fixed:3/label",
+          "englishHash": "1d93dc06fc1017ccc9cd74f274c8ac4eb68d685bfd1ca78639f8a38c36362fe4",
+          "evidenceHash": "6f4e570ceb8699bc0bf7f1bde6ebe3dd720d0a0ad2920a79919db3c980c84418"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2511/variants/skill-version:gww:2511/effects/growth:0:var2/condition",
+          "englishHash": "1d93dc06fc1017ccc9cd74f274c8ac4eb68d685bfd1ca78639f8a38c36362fe4",
+          "evidenceHash": "6f4e570ceb8699bc0bf7f1bde6ebe3dd720d0a0ad2920a79919db3c980c84418"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2511/variants/skill-version:gww:2511/effects/fixed:3/condition",
+          "englishHash": "1d93dc06fc1017ccc9cd74f274c8ac4eb68d685bfd1ca78639f8a38c36362fe4",
+          "evidenceHash": "6f4e570ceb8699bc0bf7f1bde6ebe3dd720d0a0ad2920a79919db3c980c84418"
+        }
+      ]
+    },
+    {
+      "source": "If an ally dies while under the effects of Dwayna's Sorrow, your party is healed for 5…41…50",
+      "text": "若盟友在薇娜的憂傷影響下死亡，治療你的隊伍 5…41…50 點體力。",
+      "reason": "治療施法者的隊伍，不是死者的隊伍；被加持盟友可含僕從。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2923/variants/skill-version:gww:2923/effects/growth:0:var1/condition",
+          "englishHash": "a15352216bd4c005f0596babc07321abd3df533ab14ccc1157ed3a373b5390a4",
+          "evidenceHash": "cdf24ecccaa711f6e3ffa6f6426cd05882d5c2caed70e2c94ea7f3a9dab31b90"
+        }
+      ]
+    },
+    {
+      "source": "If an attack is blocked, all adjacent attacking foes are knocked down and suffer from Weakness for 5…17…20 seconds",
+      "text": "若格擋了攻擊，所有相鄰且正在攻擊的敵人被擊倒，並陷入虛弱，持續 5…17…20 秒。",
+      "reason": "相鄰且正在攻擊兩條件都保留；期限只修飾虛弱，下一次一次格擋在前句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51894/variants/skill-version:gww:51894/effects/growth:0:var2/condition",
+          "englishHash": "c3c5f100b3cc8837a7689bf994a86c2f34bd8588c1ba1c75a6ff0c91772694a5",
+          "evidenceHash": "335b6de1d1947b1e11682dd594c08c0d54b9318f13e7245a065dfa6733361766"
+        }
+      ]
+    },
+    {
+      "source": "If an attack is blocked, all allies in earshot are healed for 10…30…35 and Shield Guardian ends",
+      "text": "若格擋了攻擊，音量所及範圍內的所有盟友恢復 10…30…35 點體力，守護者之盾隨即結束。",
+      "reason": "PvP治療量獨立；Notes以格擋者為治療中心，只結束該隊員加持，其他隊員仍能觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13706/variants/skill-version:gww:321798/effects/growth:0:var2/condition",
+          "englishHash": "a744df899afd380528eafde1894de600287a82bda09486ef3e7eccbdf8c0beb0",
+          "evidenceHash": "7fce38133cc9f854a1cbebcb4204467ccdfe3fc077cedcfe4db86ccf435479ad"
+        }
+      ]
+    },
+    {
+      "source": "If an attack is blocked, all allies in earshot are healed for 10…34…40 and Shield Guardian ends",
+      "text": "若格擋了攻擊，音量所及範圍內的所有盟友恢復 10…34…40 點體力，守護者之盾隨即結束。",
+      "reason": "PvE治療量獨立；格擋對象為隊員、治療對象為盟友，Notes局部結束與中心保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13706/variants/skill-version:gww:13706/effects/growth:0:var2/condition",
+          "englishHash": "4658af09e795deb48c91cc6b844fe8ede50473973f2eb1c8d9c08bba14f34507",
+          "evidenceHash": "0e4779209fb371f7c3f157250d969d3d1c64859b3f599b54060f7d8c4045d3ad"
+        }
+      ]
+    },
+    {
+      "source": "If an enchantment is lost in this way, you cannot be blocked, you strike twice, and you gain an additional 10…58…70 Health",
+      "text": "若以此方式失去了加持，此攻擊無法被格擋，會打擊兩次，且你額外獲得 10…58…70 點體力。",
+      "reason": "Notes區分一次攻擊打擊兩次與簡述攻擊兩次異常；獲得體力不是治療，不可格擋不保證命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:14072/effects/growth:0:var2/condition",
+          "englishHash": "43d1f8b5878ff4bfa97e75bf697a7c05edf57a588f6db38e989c5b1649053967",
+          "evidenceHash": "5de678f85b8f87023eaedb9ec9b923df961efb3533cd19d8026b1021933c5880"
+        }
+      ]
+    },
+    {
+      "source": "If an enchantment is lost in this way, you cannot be blocked, you strike twice, with each strike doing 25% less damage than normal, and you gain an additional 10…26…30 Health",
+      "text": "若以此方式失去了加持，此攻擊無法被格擋，會打擊兩次，每次傷害比平常少 25%，且你額外獲得 10…26…30 點體力。",
+      "reason": "PvP每次傷害減少與額外體力獨立；兩次打擊不是兩次技能使用，獲得體力不是治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:274801/effects/fixed:3/label",
+          "englishHash": "dc49d8299c9e0719cd0a2dd7836adee199afaf47afc553f655b86742a4851890",
+          "evidenceHash": "96915fd886f641ba1d438e58914649e4a707840cc38cfc3a2556b7522e30b22f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:274801/effects/growth:0:var2/condition",
+          "englishHash": "dc49d8299c9e0719cd0a2dd7836adee199afaf47afc553f655b86742a4851890",
+          "evidenceHash": "96915fd886f641ba1d438e58914649e4a707840cc38cfc3a2556b7522e30b22f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:274801/effects/fixed:3/condition",
+          "englishHash": "dc49d8299c9e0719cd0a2dd7836adee199afaf47afc553f655b86742a4851890",
+          "evidenceHash": "96915fd886f641ba1d438e58914649e4a707840cc38cfc3a2556b7522e30b22f"
+        }
+      ]
+    },
+    {
+      "source": "If an enchantment is removed in this way, that foe also loses 4…9…10 Energy",
+      "text": "若以此方式移除了加持，該敵人也失去 4…9…10 點能量。",
+      "reason": "前句先移除指定敵人加持；能量損失不是施法者收益或每秒衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1649/variants/skill-version:gww:1649/effects/growth:0:var1/condition",
+          "englishHash": "27c0223ce43733947dfabf5bc376cefa2a0ebeeaaae497e702cbf74bd484375f",
+          "evidenceHash": "7cb54d008480ae43f18ef3599d60c1c96122748cb65d28c6254bbd0d5d4711c0"
+        }
+      ]
+    }
+  ]
+}

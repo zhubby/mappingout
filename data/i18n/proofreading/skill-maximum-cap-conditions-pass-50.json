@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "For 3…20…24 seconds, target foe's attacks do +10 damage, but there is a 50% chance that the damage from each attack will be done to that foe instead. (Maximum 15…83…100 damage.)",
+      "text": "在 3…20…24 秒內，目標敵人的攻擊傷害 +10 點，但每次攻擊有 50% 機率改由該敵人承受該次傷害。（傷害上限為 15…83…100 點。）",
+      "reason": "每次攻擊分別判定50%機率；上限限制該次回擊傷害，不是全時段總量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51838/variants/skill-version:gww:51838/effects/growth:0:var2/condition",
+          "englishHash": "87bfa33b4bc16ac19228f29bfd7fafdb54cc1ea17baab297190c30b9ca09676b",
+          "evidenceHash": "cc0972ca9c15e913794a31c5f983e4d62f2eba41a9df32f456c8fc0052f5a847"
+        }
+      ]
+    },
+    {
+      "source": "For 3…10…12 seconds, target foe's attacks do +10 damage, but there is a 50% chance that the damage from each attack will be done to that foe instead. (Maximum 15…51…60 damage.)",
+      "text": "在 3…10…12 秒內，目標敵人的攻擊傷害 +10 點，但每次攻擊有 50% 機率改由該敵人承受該次傷害。（傷害上限為 15…51…60 點。）",
+      "reason": "PvP獨立綁定持續時間與每次回擊上限；不沿用PvE數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51838/variants/skill-version:gww:253918/effects/growth:0:var2/condition",
+          "englishHash": "ac6ded1cacd3bc8c2703393e65cf25817252a377f21b3e5d5d6de4d89745a517",
+          "evidenceHash": "745a02ba79dd7e6e1ee408f8a8a578733d335c526cf9f1cf204ad1d0116e46ea"
+        }
+      ]
+    },
+    {
+      "source": "For 10…26…30 seconds, the next 1…8…10 times target other ally takes attack damage, this spell deals 66% of the damage back to the source (maximum of 5…41…50 damage)",
+      "text": "在 10…26…30 秒內，目標其他盟友接下來 1…8…10 次受到攻擊傷害時，本法術會對傷害來源造成相當於該次傷害 66% 的傷害（上限為 5…41…50 點）。",
+      "reason": "次數與時間是觸發窗口；66%及上限套用於每次攻擊傷害，不是累計總量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13729/variants/skill-version:gww:13729/effects/growth:0:var3/condition",
+          "englishHash": "fbe41efa7ca819d3226382e27f868668a7d0ae421d01d19a2fff7055d35ec954",
+          "evidenceHash": "695c47cf08f9661d0ccd22df8e78ac9b89ece4eec12096dee381b168d9dbcf1d"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, whenever target ally takes attack damage, this spell deals 33% of the damage back to the source (maximum 5…17…20 damage)",
+      "text": "維持此加持期間，每當目標盟友受到攻擊傷害時，本法術會對傷害來源造成相當於該次傷害 33% 的傷害（上限為 5…17…20 點）。",
+      "reason": "維持加持是有效條件；33%及上限逐次套用，保留原有per-hit頻率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1589/variants/skill-version:gww:1589/effects/growth:0:var1/condition",
+          "englishHash": "451f2771427d6bb0bf507c4d2b08ce96be7ddace9e370d5cbe1573941a1ef686",
+          "evidenceHash": "070a910324f1e5c861c151ae12ce0d7d3113634864aaa2e97cf422488a4533f6"
+        }
+      ]
+    },
+    {
+      "source": "You cannot deal more than 5…21…25 damage with a single skill or attack",
+      "text": "你以單一技能或攻擊造成的傷害不能超過 5…21…25 點。",
+      "reason": "上限限制角色以單一技能或攻擊造成的傷害；不是受到的傷害或持續總量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4422/variants/skill-version:gww:4422/effects/growth:0:var2/condition",
+          "englishHash": "38777f1da827c0af64c285adf9292a53027066cf452aec024ca4e8ff5a6453dd",
+          "evidenceHash": "5d41e9f7f42d630437e8c4c9bf2884e0b3eecb96dea448583f4405968529e4c4"
+        }
+      ]
+    }
+  ]
+}

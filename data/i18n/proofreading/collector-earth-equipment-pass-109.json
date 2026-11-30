@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Earth Wand · Earth damage: 11-22 · 9 Earth Magic · Halves skill recharge of Earth Magic spells (Chance: 20%)",
+      "text": "地魔杖 · 土系傷害：11-22 · 需9點地系魔法 · 地系魔法法術的回充時間減半（機率：20%）",
+      "reason": "兩個Collector子頁的相同Earth Wand列均要求9地系魔法；20%機率只使地系魔法法術回充時間減半。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:2/details/3",
+          "englishHash": "c30143314a9657d89f57eec67c0533fe63820a289dd7d0c5a96959d7be828efb",
+          "evidenceHash": "1a919217be3057f83be4fc452d30d77f51ad0e8d1c931f4da7995d441a7997aa"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:14/details/3",
+          "englishHash": "c30143314a9657d89f57eec67c0533fe63820a289dd7d0c5a96959d7be828efb",
+          "evidenceHash": "e430dc556be6f8599dfa12f6bcc7575e71cb0d5c9b24382ab162eaa7bd8b6f2f"
+        }
+      ]
+    },
+    {
+      "source": "Earth Staff (crystallized) · Energy +10\nEarth damage: 11-22 · 9 Earth Magic · Halves skill recharge of spells (Chance: 20%) \n Halves casting time of Earth Magic spells (Chance: 20%)",
+      "text": "地之法杖（結晶） · 能量 +10\n土系傷害：11-22 · 需9點地系魔法 · 法術的回充時間減半（機率：20%）\n地系魔法法術的施法時間減半（機率：20%）",
+      "reason": "先列能量、傷害與屬性需求，再分開全部法術回充與地系魔法法術施法時間；兩者機率各20%。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:24/details/2",
+          "englishHash": "5143df8a0fe813a71d2858d22444a48fb3e36215ce49bb1a854ff266bcb97caa",
+          "evidenceHash": "9fb7714222e76d776a968200526d046e9bd97e8b189cb22bd9067a096bfd4076"
+        }
+      ]
+    },
+    {
+      "source": "Earth Wand · Earth damage: 3-5",
+      "text": "地魔杖 · 土系傷害: 3-5",
+      "reason": "Rownan表格僅列土系傷害3-5，沒有Requirement欄；原譯正確，保持原字節並新增owner。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:248/details/5",
+          "englishHash": "3010be383e37eea2e93c5f7750b75377c1e0a5898acf4218f34648c277a7fd9d",
+          "evidenceHash": "e0807f82e289ab8fac99b2db21b572183224245adc2d3063917a11e29591a70e"
+        }
+      ]
+    },
+    {
+      "source": "Earth Wand · Earth damage 4-7 · 5 Earth Magic",
+      "text": "地魔杖 · 土系傷害：4-7 · 需5點地系魔法",
+      "reason": "Requirement欄的5地系魔法是裝備需求，不能表達為屬性加成；傷害4-7保持。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:270/details/6",
+          "englishHash": "7dc4540b4a355c2f08de8cf1fa0907aaf8555faf8252976ce4df49cdcea10d89",
+          "evidenceHash": "349a08b0909129bc265dacd235cc5b0d2007976e61b09ddfc41b277d5d9e7cce"
+        }
+      ]
+    },
+    {
+      "source": "Air Staff · Energy +4 \n Lightning Dmg: 4-7 · 3 Air Magic · Armor +7 (vs. Earth Damage) \n Halves casting time of spells (Chance: 10%)",
+      "text": "風之法杖 · 能量 +4\n閃電傷害：4-7 · 需3點風系魔法 · 護甲 +7（對土系傷害）\n法術的施法時間減半（機率：10%）",
+      "reason": "Lightning Dmg完整譯為閃電傷害；Earth Damage是土系傷害；Armor是護甲；施法時間減半適用全部法術。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:273/details/6",
+          "englishHash": "a67196ea80e7fd06c0377e2e3a9f587d3675cc8f8b2427b50b9e0ccb63df2fe7",
+          "evidenceHash": "1f30786a760712e3a3ef973d27217d073aece5616b6f174fd66715a69673bc30"
+        }
+      ]
+    },
+    {
+      "source": "Earth Staff · Energy +6 \nEarth damage: 7-13 · 6 Earth Magic · Halves casting time of Earth Magic spells (Chance: 20%)\nHalves skill recharge of spells (Chance: 20%)",
+      "text": "地之法杖 · 能量 +6\n土系傷害：7-13 · 需6點地系魔法 · 地系魔法法術的施法時間減半（機率：20%）\n法術的回充時間減半（機率：20%）",
+      "reason": "6地系魔法是需求；20%地系魔法施法時間與20%全部法術回充時間分開，不交換範圍。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:312/details/3",
+          "englishHash": "9517c9f7f27e6f82ece28f789369d20926d0ce4bd3688deba8c3f2721e05cdbe",
+          "evidenceHash": "29e5321139275631987ec763aea960a56f3b0dcfa3522bb215a2b851e3459370"
+        }
+      ]
+    },
+    {
+      "source": "Earth Wand · Earth damage: 7-13 · 6 Earth Magic · Energy +15 \n Energy regeneration -1",
+      "text": "地魔杖 · 土系傷害：7-13 · 需6點地系魔法 · 能量 +15\n能量再生 -1",
+      "reason": "6地系魔法是需求；能量+15與能量再生-1是兩個裝備效果，不增加每秒扣能敘述。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:317/details/3",
+          "englishHash": "ea37bf8e8be7f4e2ab43fd295a1540190478a27ae08a683a2fa68a3a1143c16c",
+          "evidenceHash": "e41d5ce1066eef1cd4904f9118369b83d6c1b692384d2b56aac5a4bd7716c026"
+        }
+      ]
+    },
+    {
+      "source": "Earth Staff · Energy +8 \n Earth damage: 9-16 · 8 Earth Magic · Halves casting time of Earth Magic spells (Chance: 20%) \n Halves skill recharge of spells (Chance: 20%)",
+      "text": "地之法杖 · 能量 +8\n土系傷害：9-16 · 需8點地系魔法 · 地系魔法法術的施法時間減半（機率：20%）\n法術的回充時間減半（機率：20%）",
+      "reason": "8地系魔法是需求；9-16傷害及兩項20%保持，回充時間適用全部法術。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:324/details/3",
+          "englishHash": "db71642a2c0fada24f43b4fff65f4c6c0103da5cc9a7e99018270adecc7a15af",
+          "evidenceHash": "8c504130fab153da546aa126574be0563e962ba4676502cbc0ccf13d1a1dc172"
+        }
+      ]
+    },
+    {
+      "source": "Earth Wand · Earth damage: 9-16 · 8 Earth Magic · Energy +15 \n Energy regeneration -1",
+      "text": "地魔杖 · 土系傷害：9-16 · 需8點地系魔法 · 能量 +15\n能量再生 -1",
+      "reason": "8地系魔法是需求；9-16傷害、能量+15與能量再生-1保持。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/collector:1:330/details/3",
+          "englishHash": "b43423df80cbb5a2db79882cc03eb633809bfff65991e7a6a62a978976cbc3d1",
+          "evidenceHash": "49938f0ab596b0d8dd129f3fc2b03fcb7cf169d8c6973ef777261ca70c8d000d"
+        }
+      ]
+    }
+  ]
+}

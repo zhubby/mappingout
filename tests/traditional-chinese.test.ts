@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖真实语言入口、设备偏好与游戏术语字典。
- * [OUTPUT]: 验证旧语言迁移、繁体标签和不可写设备存储。
+ * [OUTPUT]: 验证旧语言迁移、称号阶级新旧查询和不可写设备存储。
  * [POS]: 繁体迁移回归；不改变个人备份与游戏实体身份。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -46,7 +46,7 @@ it('accepts every displayed attribute and title name as a query alias',()=>{
   const packs={'zh-TW':read('public/data/i18n/zh-TW/skills.json'),en:read('public/data/i18n/en/skills.json')};
   for(const [key,text]of Object.entries(packs.en.fields))if(key.endsWith('/attribute')||key.startsWith('tracks/')&&key.endsWith('/name'))expect(attributeId(packs['zh-TW'].fields[key]),key).toBe(attributeId(text as string));
   const data=projectContent({original,packs},'zh-TW'),options={levels:{attribute:12,titles:{}}};
-  for(const english of ['Deldrimor rank','Norn rank','Asura rank']){
+  for(const english of ['Allegiance rank','Sunspear rank','Lightbringer rank','Deldrimor rank','Norn rank','Asura rank','Ebon Vanguard rank']){
     const key=Object.keys(packs.en.fields).find(k=>k.endsWith('/attribute')&&packs.en.fields[k]===english)!;
     const name=packs['zh-TW'].fields[key];
     const expected=searchSkills(data,`屬性:"${english}"`,options);
@@ -59,6 +59,18 @@ it('accepts every displayed attribute and title name as a query alias',()=>{
     expect(searchSkills(data,`${name}>=1`,options).map(m=>m.skill.id)).toEqual(expected);
     expect(searchSkills(data,`效果:${name}`,options).map(m=>m.skill.id)).toEqual(searchSkills(data,`effect:${metric}`,options).map(m=>m.skill.id));
   }
+});
+it.each([
+  ['Allegiance rank','二張陣營軍階','陣營稱號階級'],
+  ['Sunspear rank','日戟','日戟稱號階級'],
+  ['Lightbringer rank','光明','光明使者稱號階級'],
+  ['Asura rank','阿蘇拉排名','阿蘇拉稱號階級'],
+  ['Deldrimor rank','戴爾狄摩排名','戴爾狄摩稱號階級'],
+  ['Ebon Vanguard rank','黑檀先鋒隊名聲點數','黑檀先鋒隊稱號階級'],
+  ['Norn rank','諾恩排名','諾恩稱號階級'],
+])('keeps previous %s queries compatible with the corrected title tier',(english,previous,current)=>{
+  expect(attributeId(previous)).toBe(attributeId(english));
+  expect(attributeId(current)).toBe(attributeId(english));
 });
 it('transfers honest source status and old aliases across the worker clone boundary',()=>{
   const original={skills:[{id:'s',name:'旧译名',englishName:'Example',variants:[]}]};

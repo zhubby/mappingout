@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "A good opening piece when you still need to use common pieces is the Skale because it does 150 damage with its spammable attack to enemies > 50% health and has two damage skills, both of which do a great deal of damage but take time to activate and thus benefit from facing a healthy opponent.",
+      "text": "若仍需使用普通棋子，鱗怪很適合作為開局棋子：它可反覆使用的攻擊會對體力高於 50% 的敵人造成 150 點傷害。它有兩種高傷害技能，但都需要施放時間，因此適合在對手體力仍高時使用。",
+      "reason": "逐項對照Polymock49990/r2673060攻略及八個引用任務；spammable表示可反覆使用，不是垃圾郵件。保留150傷害、敵人體力嚴格高於50%及施放時間的因果；鱗怪依中文6657/r10524。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67930/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "13ffa0f8e70e5ecfe0c80cca31b319735db82b6314a54f6fab7218bb78b1c36e"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:68714/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "60280fc41e3dcfe6288638386dd15e2a223e7294a6ee125ea6df1bd4e10f6582"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:68713/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "14324823f4567954ab248f153f33123714c01d1a1526d9debb6254d4b2b24618"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:68715/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "38a22a5a355287d6ff70e083741e55ed6a6cb68178f1fc3745e7cedc0c1ef861"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:68717/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "e106e93738bface12b669c420e4eb1f2b313ba149c25f5bbbd2a23d7c59e788a"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:68716/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "31abe11b3adcad133ef735d39fdc9ee71fc5dfeb286b85fd5cec0cf7fd9aa4ce"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66399/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "0c67e98a27fcffce65ad28f99e80e881c15ef1c91a50f92aadc8b9417f7787fe"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66354/sections/support-49990-walkthrough-2/blocks/support-49990-walkthrough-2-1/text",
+          "englishHash": "0eb517ce497d33a128bf6ab98f066194ba79e8f29004a3e2ec56fc9bdbd2fe19",
+          "evidenceHash": "6bba76683f5de310ec982c1858caabce0dbe1c06f5102481f354638f79c46d66"
+        }
+      ]
+    },
+    {
+      "source": "For 8 seconds, whenever target ally takes more than 50 damage from the next 10 attacks or spells, that ally is healed for 30…78…90 Health",
+      "text": "在 8 秒內，目標盟友接下來受到的 10 次攻擊或法術中，每次傷害超過 50 點時，便治療該盟友 30…78…90 點體力",
+      "reason": "逐項對照Spirit Bond13696/r2719986與PvP154807/r2719987的完整及簡短說明。保留8秒、接下來10次攻擊或法術、嚴格超過50點傷害與治療對象；◆數量不變。來源另有實際僅觸發10次才提前結束的bug備註，本條忠實翻譯描述，不替代該機制備註。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/effects/fixed:3/label",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/effects/fixed:3/label",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/effects/fixed:1/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/effects/fixed:2/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:13696/effects/fixed:3/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9466edd5a4d36b2ddd2e8b6751123831d362497c502f2f217bccc21ba5f99c29"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/effects/fixed:1/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/effects/fixed:2/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13696/variants/skill-version:gww:154807/effects/fixed:3/condition",
+          "englishHash": "95965033d160ae2318f6c5a8e1fed33569c4dd45d4e76e2445fc444fa8da7aed",
+          "evidenceHash": "9e5238d6a0e4abbf859efbf8e435c68cbec39d1813028f19847129894605efda"
+        }
+      ]
+    },
+    {
+      "source": "For 25 seconds, your elemental attributes are boosted by 2 for your next 10 spells",
+      "text": "在 25 秒內，你的元素屬性提高 2 級，適用於接下來施放的 10 個法術。",
+      "reason": "逐項對照Glyph of Elemental Power14041/r2711536；25秒是期限，10是後續法術次數，2是元素屬性提高的級數，不把次數當單次攻擊或施法時間。 第375輪：明確指出提高的是角色的元素屬性。保留 25 秒、2 級及接下來 10 次施法。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14041/variants/skill-version:gww:14041/effects/fixed:1/label",
+          "englishHash": "8613bd9afeb473fa86d3b8fd620239d1749cf79caef74185e1ed0a85d0a1b577",
+          "evidenceHash": "a698924993d7d22af4019bec7f7bc6e3cc42b7ad5eadbdd81718c7ef16edfeed"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14041/variants/skill-version:gww:14041/effects/fixed:2/label",
+          "englishHash": "8613bd9afeb473fa86d3b8fd620239d1749cf79caef74185e1ed0a85d0a1b577",
+          "evidenceHash": "a698924993d7d22af4019bec7f7bc6e3cc42b7ad5eadbdd81718c7ef16edfeed"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14041/variants/skill-version:gww:14041/effects/fixed:0/condition",
+          "englishHash": "8613bd9afeb473fa86d3b8fd620239d1749cf79caef74185e1ed0a85d0a1b577",
+          "evidenceHash": "a698924993d7d22af4019bec7f7bc6e3cc42b7ad5eadbdd81718c7ef16edfeed"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14041/variants/skill-version:gww:14041/effects/fixed:1/condition",
+          "englishHash": "8613bd9afeb473fa86d3b8fd620239d1749cf79caef74185e1ed0a85d0a1b577",
+          "evidenceHash": "a698924993d7d22af4019bec7f7bc6e3cc42b7ad5eadbdd81718c7ef16edfeed"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14041/variants/skill-version:gww:14041/effects/fixed:2/condition",
+          "englishHash": "8613bd9afeb473fa86d3b8fd620239d1749cf79caef74185e1ed0a85d0a1b577",
+          "evidenceHash": "a698924993d7d22af4019bec7f7bc6e3cc42b7ad5eadbdd81718c7ef16edfeed"
+        }
+      ]
+    },
+    {
+      "source": "(50% failure chance with Divine Favor 4 or less.)",
+      "text": "（神恩等級為 4 或以下時，有 50% 機率失敗。）",
+      "reason": "對照Unyielding Aura(PvP)154794/r2630185；50%為失敗機率，神恩4或以下為條件，不互換機率和屬性門檻。此條只適用PvP版本；與其他已審同源句的中文保持一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2913/variants/skill-version:gww:154794/effects/fixed:0/label",
+          "englishHash": "288e198ec0147185fe3300adf96541829f7919f8e59ea9bedf75ca163342c94a",
+          "evidenceHash": "183d6be8a7138da0e0bdabb42aac3cea3be4dc657b82b2d3ed975a7f74428887"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2913/variants/skill-version:gww:154794/effects/fixed:1/label",
+          "englishHash": "288e198ec0147185fe3300adf96541829f7919f8e59ea9bedf75ca163342c94a",
+          "evidenceHash": "183d6be8a7138da0e0bdabb42aac3cea3be4dc657b82b2d3ed975a7f74428887"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2913/variants/skill-version:gww:154794/effects/fixed:0/condition",
+          "englishHash": "288e198ec0147185fe3300adf96541829f7919f8e59ea9bedf75ca163342c94a",
+          "evidenceHash": "183d6be8a7138da0e0bdabb42aac3cea3be4dc657b82b2d3ed975a7f74428887"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2913/variants/skill-version:gww:154794/effects/fixed:1/condition",
+          "englishHash": "288e198ec0147185fe3300adf96541829f7919f8e59ea9bedf75ca163342c94a",
+          "evidenceHash": "183d6be8a7138da0e0bdabb42aac3cea3be4dc657b82b2d3ed975a7f74428887"
+        }
+      ]
+    },
+    {
+      "source": "* This boss shares only four spawn points with four other bosses: Sakalo Yawpyawl, Salani Pippip, Karobo Dimdim, and Alana Kepkep. This means that a random one of these five will not spawn per map instance.",
+      "text": "* 此頭目與另外 4 名頭目共用僅有的 4 個出現位置：薩卡老堯普堯爾、薩拉尼皮皮、卡羅柏迪姆迪姆及 Alana Kepkep。每次建立地圖實例時，這 5 名頭目中會隨機有 1 名不出現。",
+      "reason": "逐項對照Ipillo Wupwup17806/r2687483備註；本頭目加另外4名共5名，僅4個共用出現位置，每個地圖實例隨機缺1名。保留列表身份及原次序；四個有中文證據的姓名依模板13002/r18503、5553/r8062、13723/r19814、13724/r19815，Alana Kepkep保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:2052ffb1469be649/npc/notes",
+          "englishHash": "516b9993a3dcf3af8578655fe96f3316ee9563c846fd84c77f2a78426622d17d",
+          "evidenceHash": "e81768e4797b497e27f535fcf56b468b4db6e6f045c929b04c1eb2e93f125bcf"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:455d60db8140a289/npc/notes",
+          "englishHash": "516b9993a3dcf3af8578655fe96f3316ee9563c846fd84c77f2a78426622d17d",
+          "evidenceHash": "e81768e4797b497e27f535fcf56b468b4db6e6f045c929b04c1eb2e93f125bcf"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:cb8d8eb88824a5fc/npc/notes",
+          "englishHash": "516b9993a3dcf3af8578655fe96f3316ee9563c846fd84c77f2a78426622d17d",
+          "evidenceHash": "e81768e4797b497e27f535fcf56b468b4db6e6f045c929b04c1eb2e93f125bcf"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:107f6c7b929138c5/npc/notes",
+          "englishHash": "516b9993a3dcf3af8578655fe96f3316ee9563c846fd84c77f2a78426622d17d",
+          "evidenceHash": "e81768e4797b497e27f535fcf56b468b4db6e6f045c929b04c1eb2e93f125bcf"
+        }
+      ]
+    },
+    {
+      "source": "*This boss shares four spawn points with four other bosses: Sakalo Yawpyawl, Salani Pippip, Ipillo Wupwup, and Karobo Dimdim. This means that a random one of these five will not spawn per map instance.",
+      "text": "* 此頭目與另外 4 名頭目共用 4 個出現位置：薩卡老堯普堯爾、薩拉尼皮皮、益皮洛烏坡烏坡及卡羅柏迪姆迪姆。每次建立地圖實例時，這 5 名頭目中會隨機有 1 名不出現。",
+      "reason": "逐項對照Alana Kepkep12020/r2383506備註；本頭目加另外4名共5名，僅4個共用出現位置，每個地圖實例隨機缺1名。保留列表身份及原次序；四個有中文證據的姓名依模板13002/r18503、5553/r8062、13723/r19814、13724/r19815，Alana Kepkep保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:9f559859f708e28d/npc/notes",
+          "englishHash": "1040ebfb5d2fb77f3de1ee2c4860545657c1fa3c1ccd87b253facdfe1e54d24d",
+          "evidenceHash": "521115ba39023095863dbc326f671ab75347173712529d16daae4ec681900d5e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:d252f11651290e21/npc/notes",
+          "englishHash": "1040ebfb5d2fb77f3de1ee2c4860545657c1fa3c1ccd87b253facdfe1e54d24d",
+          "evidenceHash": "521115ba39023095863dbc326f671ab75347173712529d16daae4ec681900d5e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:3b2b6725e49bcbae/npc/notes",
+          "englishHash": "1040ebfb5d2fb77f3de1ee2c4860545657c1fa3c1ccd87b253facdfe1e54d24d",
+          "evidenceHash": "521115ba39023095863dbc326f671ab75347173712529d16daae4ec681900d5e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:6b13d3d4e3d8d3a1/npc/notes",
+          "englishHash": "1040ebfb5d2fb77f3de1ee2c4860545657c1fa3c1ccd87b253facdfe1e54d24d",
+          "evidenceHash": "521115ba39023095863dbc326f671ab75347173712529d16daae4ec681900d5e"
+        }
+      ]
+    },
+    {
+      "source": "*This boss shares only four spawn points with four other bosses: Sakalo Yawpyawl, Ipillo Wupwup, Karobo Dimdim, and Alana Kepkep. This means that a random one of these five will not spawn per map instance.",
+      "text": "* 此頭目與另外 4 名頭目共用僅有的 4 個出現位置：薩卡老堯普堯爾、益皮洛烏坡烏坡、卡羅柏迪姆迪姆及 Alana Kepkep。每次建立地圖實例時，這 5 名頭目中會隨機有 1 名不出現。",
+      "reason": "逐項對照Salani Pippip15898/r2377851備註；本頭目加另外4名共5名，僅4個共用出現位置，每個地圖實例隨機缺1名。保留列表身份及原次序；四個有中文證據的姓名依模板13002/r18503、5553/r8062、13723/r19814、13724/r19815，Alana Kepkep保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:2092262c80b80568/npc/notes",
+          "englishHash": "a4adc53f47bbef72fd3b0a57b5b44adefab66d7f596ba618d5262425b26d9749",
+          "evidenceHash": "439e75a35a0bfac27ee951a586648c9c100e89e1a7f5d6ce3cc0b7926dca4328"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:3c3eb1f4963f0240/npc/notes",
+          "englishHash": "a4adc53f47bbef72fd3b0a57b5b44adefab66d7f596ba618d5262425b26d9749",
+          "evidenceHash": "439e75a35a0bfac27ee951a586648c9c100e89e1a7f5d6ce3cc0b7926dca4328"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:d7bf3e5d3a503eab/npc/notes",
+          "englishHash": "a4adc53f47bbef72fd3b0a57b5b44adefab66d7f596ba618d5262425b26d9749",
+          "evidenceHash": "439e75a35a0bfac27ee951a586648c9c100e89e1a7f5d6ce3cc0b7926dca4328"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:4fda110c9c657961/npc/notes",
+          "englishHash": "a4adc53f47bbef72fd3b0a57b5b44adefab66d7f596ba618d5262425b26d9749",
+          "evidenceHash": "439e75a35a0bfac27ee951a586648c9c100e89e1a7f5d6ce3cc0b7926dca4328"
+        }
+      ]
+    },
+    {
+      "source": "*This boss shares only four spawn points with four other bosses: Sakalo Yawpyawl, Salani Pippip, Ipillo Wupwup, and Alana Kepkep. This means that a random one of these five will not spawn per map instance.",
+      "text": "* 此頭目與另外 4 名頭目共用僅有的 4 個出現位置：薩卡老堯普堯爾、薩拉尼皮皮、益皮洛烏坡烏坡及 Alana Kepkep。每次建立地圖實例時，這 5 名頭目中會隨機有 1 名不出現。",
+      "reason": "逐項對照Karobo Dimdim17800/r2377857備註；本頭目加另外4名共5名，僅4個共用出現位置，每個地圖實例隨機缺1名。保留列表身份及原次序；四個有中文證據的姓名依模板13002/r18503、5553/r8062、13723/r19814、13724/r19815，Alana Kepkep保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:2e20c4551b48fac6/npc/notes",
+          "englishHash": "762d44077ea09ac4598c7892d6d5af0f6d463ff89477e982f73d0d7c00997fa9",
+          "evidenceHash": "7691485cd09771a839cc6832808bf73bea502de140788a7a4f6877b049d27125"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:2db3956e02d9bf78/npc/notes",
+          "englishHash": "762d44077ea09ac4598c7892d6d5af0f6d463ff89477e982f73d0d7c00997fa9",
+          "evidenceHash": "7691485cd09771a839cc6832808bf73bea502de140788a7a4f6877b049d27125"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:4be7f6c89fd55482/npc/notes",
+          "englishHash": "762d44077ea09ac4598c7892d6d5af0f6d463ff89477e982f73d0d7c00997fa9",
+          "evidenceHash": "7691485cd09771a839cc6832808bf73bea502de140788a7a4f6877b049d27125"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:eb1c34fcd6e375d2/npc/notes",
+          "englishHash": "762d44077ea09ac4598c7892d6d5af0f6d463ff89477e982f73d0d7c00997fa9",
+          "evidenceHash": "7691485cd09771a839cc6832808bf73bea502de140788a7a4f6877b049d27125"
+        }
+      ]
+    },
+    {
+      "source": "*This boss shares only four spawn points with four other bosses: Salani Pippip, Ipillo Wupwup, Karobo Dimdim, and Alana Kepkep. This means that a random one of these five will not spawn per map instance.",
+      "text": "* 此頭目與另外 4 名頭目共用僅有的 4 個出現位置：薩拉尼皮皮、益皮洛烏坡烏坡、卡羅柏迪姆迪姆及 Alana Kepkep。每次建立地圖實例時，這 5 名頭目中會隨機有 1 名不出現。",
+      "reason": "逐項對照Sakalo Yawpyawl15887/r2377852備註；本頭目加另外4名共5名，僅4個共用出現位置，每個地圖實例隨機缺1名。保留列表身份及原次序；四個有中文證據的姓名依模板13002/r18503、5553/r8062、13723/r19814、13724/r19815，Alana Kepkep保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:e45bce89763fb2d1/npc/notes",
+          "englishHash": "b502483d3bb82760d2465eaf2090a1034fa9fae512a024b650e3fca60fce10e0",
+          "evidenceHash": "bbe379f563a9a5302a4026024b17395441097c961692a3fb92afd4866388dd4f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:7dc79a0af51a4f9c/npc/notes",
+          "englishHash": "b502483d3bb82760d2465eaf2090a1034fa9fae512a024b650e3fca60fce10e0",
+          "evidenceHash": "bbe379f563a9a5302a4026024b17395441097c961692a3fb92afd4866388dd4f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:7f9f3f64c9c020e1/npc/notes",
+          "englishHash": "b502483d3bb82760d2465eaf2090a1034fa9fae512a024b650e3fca60fce10e0",
+          "evidenceHash": "bbe379f563a9a5302a4026024b17395441097c961692a3fb92afd4866388dd4f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:0fe06a005e4374c0/npc/notes",
+          "englishHash": "b502483d3bb82760d2465eaf2090a1034fa9fae512a024b650e3fca60fce10e0",
+          "evidenceHash": "bbe379f563a9a5302a4026024b17395441097c961692a3fb92afd4866388dd4f"
+        }
+      ]
+    },
+    {
+      "source": "For 4 seconds and 1 second for every 2 ranks in Leadership, all party members within earshot take 20…35% less damage",
+      "text": "持續 4 秒，且領導每 2 級再延長 1 秒；音量所及範圍內的所有隊伍成員受到的傷害減少 20…35%",
+      "reason": "對照41125/r2657131完整及簡短說明；持續時間為4秒另加領導每2級延長1秒。隊伍成員受到的傷害減少◆%，不是承受◆%傷害；不得把隊伍成員譯為黨員。日戟稱號控制減傷數值，領導控制時間，兩軸不混用。 第十七輪重讀同技能正文、第八及第十三輪範圍用詞後，將聽力範圍統一為既定「音量所及範圍」，不改作用距離或數值。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41125/variants/skill-version:gww:41125/effects/fixed:5/label",
+          "englishHash": "d5fc79bd129649f758279909224588bbc6be8c0170456d17344ac584a63709b2",
+          "evidenceHash": "333a1809261ddf897747806725e42a584939a4d870e81a3bc805f6463c94c596"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41125/variants/skill-version:gww:41125/effects/fixed:3/condition",
+          "englishHash": "d5fc79bd129649f758279909224588bbc6be8c0170456d17344ac584a63709b2",
+          "evidenceHash": "333a1809261ddf897747806725e42a584939a4d870e81a3bc805f6463c94c596"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41125/variants/skill-version:gww:41125/effects/fixed:4/condition",
+          "englishHash": "d5fc79bd129649f758279909224588bbc6be8c0170456d17344ac584a63709b2",
+          "evidenceHash": "333a1809261ddf897747806725e42a584939a4d870e81a3bc805f6463c94c596"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41125/variants/skill-version:gww:41125/effects/fixed:5/condition",
+          "englishHash": "d5fc79bd129649f758279909224588bbc6be8c0170456d17344ac584a63709b2",
+          "evidenceHash": "333a1809261ddf897747806725e42a584939a4d870e81a3bc805f6463c94c596"
+        }
+      ]
+    },
+    {
+      "source": "Steal up to 10…54…65 Health from up to 1…3…4 foes in the area",
+      "text": "從區域內最多 1…3…4 名敵人身上，各竊取最多 10…54…65 點體力",
+      "reason": "對照Unholy Feast1778/r2695757與PvP221970/r2695758及兩條成長軸；1…3…4為敵人上限，10…54…65為每名敵人的竊取體力上限。保留各自數值、最多及區域範圍，不改成總共竊取量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1778/variants/skill-version:gww:1778/effects/growth:0:var1/condition",
+          "englishHash": "22aa843f9f4fbc3940fc8ebe165478c830d7435cfb9c79e4e45ac09b75808fe2",
+          "evidenceHash": "e61a4748949c937bc217d97507c3a28dead9e0149e1b5c6188fdb00be654f424"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1778/variants/skill-version:gww:1778/effects/growth:0:var2/condition",
+          "englishHash": "22aa843f9f4fbc3940fc8ebe165478c830d7435cfb9c79e4e45ac09b75808fe2",
+          "evidenceHash": "e61a4748949c937bc217d97507c3a28dead9e0149e1b5c6188fdb00be654f424"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1778/variants/skill-version:gww:221970/effects/growth:0:var1/condition",
+          "englishHash": "22aa843f9f4fbc3940fc8ebe165478c830d7435cfb9c79e4e45ac09b75808fe2",
+          "evidenceHash": "7ea131fc110e17866acd6e42352c795b8b69d41f65545738594b3881f3a5affd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1778/variants/skill-version:gww:221970/effects/growth:0:var2/condition",
+          "englishHash": "22aa843f9f4fbc3940fc8ebe165478c830d7435cfb9c79e4e45ac09b75808fe2",
+          "evidenceHash": "7ea131fc110e17866acd6e42352c795b8b69d41f65545738594b3881f3a5affd"
+        }
+      ]
+    },
+    {
+      "source": "Each time you cast a spell, you gain 1 Energy for every 10 ranks of Energy Storage and are healed for 100…300% of the spell's Energy cost",
+      "text": "每次施放法術時，能量儲存每 10 級使你獲得 1 點能量，並治療你相當於該法術能量消耗 100…300% 的體力",
+      "reason": "對照Elemental Lord41150/r2691933；每施放一次法術，能量儲存每10級給1點能量，治療基準為該法術的能量消耗乘◆%。保留事件觸發、兩個作用結果及◆符號，不以能量上限取代消耗。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41150/variants/skill-version:gww:41150/effects/fixed:4/label",
+          "englishHash": "a03ca6ce0cf8645a3c6c5441184fa947b88cd4245a0e570ae43f0efe521f87ab",
+          "evidenceHash": "a400654038008cd8d44296b1488a3b9269eaea5633ef71ea78933514c3ae851a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41150/variants/skill-version:gww:41150/effects/fixed:3/condition",
+          "englishHash": "a03ca6ce0cf8645a3c6c5441184fa947b88cd4245a0e570ae43f0efe521f87ab",
+          "evidenceHash": "a400654038008cd8d44296b1488a3b9269eaea5633ef71ea78933514c3ae851a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41150/variants/skill-version:gww:41150/effects/fixed:4/condition",
+          "englishHash": "a03ca6ce0cf8645a3c6c5441184fa947b88cd4245a0e570ae43f0efe521f87ab",
+          "evidenceHash": "a400654038008cd8d44296b1488a3b9269eaea5633ef71ea78933514c3ae851a"
+        }
+      ]
+    }
+  ]
+}

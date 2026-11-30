@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "The Hunting of the Charr (Sacnoth Valley)",
+      "text": "獵殺夏爾（聖諾谷）",
+      "reason": "取得來源以任務名稱加所在地構成。17181/r37721把完整英文任務名直接配為「獵殺夏爾」，同段獎勵為 Signet of Infection，接取者為 Sergeant Weststar，與67244固定英文任務身份一致。18160/r37960以 Sacnoth Valley 直接配為「聖諾谷」。整句保留任務和地點，不把地點改為接取條件，並統一全形括號。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:329/skill/acquisition/0/text",
+          "englishHash": "07abebba594ebaed814286e19374a06bfddeb7ce9b371e0586d27f761e1e863f",
+          "evidenceHash": "bf8caa1d7a1ff0368b0b2f67bdcb2b2a0a747f1246a1bcdd95901669cda8f66c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65950/variants/skill-version:gww:65950/acquisition/0/text",
+          "englishHash": "07abebba594ebaed814286e19374a06bfddeb7ce9b371e0586d27f761e1e863f",
+          "evidenceHash": "bf8caa1d7a1ff0368b0b2f67bdcb2b2a0a747f1246a1bcdd95901669cda8f66c"
+        }
+      ]
+    },
+    {
+      "source": "Mano a Norn-o (Eye of the North)",
+      "text": "人類的尊嚴（極地之眼）",
+      "reason": "17181/r37721把 Mano a Norn-o 直接配為「人類的尊嚴」，同段 Deft Strike 獎勵與 Artificer Mullenix 接取者對應63339固定任務身份。此取得行的 areas 是 Eye of the North (outpost)，不是資料片名稱；18160/r37960把同名據點直接配為「極地之眼」。修正逐字音譯，保留任務加據點的角色。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:319/skill/acquisition/0/text",
+          "englishHash": "de11b2c7c44102b670022a58569b77da96946f00a5b574e4646cb0e651e98692",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63082/variants/skill-version:gww:63082/acquisition/0/text",
+          "englishHash": "de11b2c7c44102b670022a58569b77da96946f00a5b574e4646cb0e651e98692",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        }
+      ]
+    },
+    {
+      "source": "The Enforcer (Rragar's Menagerie, during The Hunting of the Charr)",
+      "text": "The Enforcer（拉喀的牢籠，在「獵殺夏爾」任務期間）",
+      "reason": "固定英文 during 只陳述任務期間，不含 only，譯文不得新增「僅」或排他條件。17181/r37721直接確認任務名「獵殺夏爾」；16127/r26239直接把 Rragar's Menagerie 配為「拉喀的牢籠」。該表 The Enforcer 的連結只顯示箭頭，沒有中文名稱配對，故保留完整英文專名，不沿用缺直接證據的「執行者」。明示「任務期間」，不推定接取、完成、難度或其他生成狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6728/variants/skill-version:gww:6728/acquisition/20/text",
+          "englishHash": "33d8d47822f1101042ba17fa726fe7f869707a5ff7097b799684100721784c7c",
+          "evidenceHash": "a0a18b23d9b7c07973e3e74e7a74c09df37097a3f01b893af60ba07869dc23b0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5281/variants/skill-version:gww:5281/acquisition/15/text",
+          "englishHash": "33d8d47822f1101042ba17fa726fe7f869707a5ff7097b799684100721784c7c",
+          "evidenceHash": "fc840900b25123bdb195b38a1dfeaa9e393e8cd6634f54f8a7c9a51f72f358e9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5281/variants/skill-version:gww:321789/acquisition/15/text",
+          "englishHash": "33d8d47822f1101042ba17fa726fe7f869707a5ff7097b799684100721784c7c",
+          "evidenceHash": "fc840900b25123bdb195b38a1dfeaa9e393e8cd6634f54f8a7c9a51f72f358e9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15783/variants/skill-version:gww:15783/acquisition/20/text",
+          "englishHash": "33d8d47822f1101042ba17fa726fe7f869707a5ff7097b799684100721784c7c",
+          "evidenceHash": "8d8cde3420992c480515c91f115e8ff5f39b41a1d83861bf8d58c674b17f5b2a"
+        }
+      ]
+    },
+    {
+      "source": "The Enforcer (Rragar's Menagerie, only during The Hunting of the Charr)",
+      "text": "The Enforcer（拉喀的牢籠，僅在「獵殺夏爾」任務期間）",
+      "reason": "固定英文 only during 有排他限制，必須保留「僅在」，不能與 during 整句共用同一譯文。任務名依17181/r37721的直接英文配對採「獵殺夏爾」，地城名依16127/r26239採「拉喀的牢籠」。The Enforcer 的中文缺直接配對證據，保留英文。條件只限定此取得行，不推定頭目在所有其他情境均不存在。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:141/skill/acquisition/10/text",
+          "englishHash": "f1deb353e53cfb9d295be027685ad4a4778f0bc2f7cc25fab5c7212d91857ac5",
+          "evidenceHash": "57415a2decfe4abb7b9eb7520820528749b08b4d7ef3e7364c7ec49a17e3bb07"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10804/variants/skill-version:gww:10804/acquisition/8/text",
+          "englishHash": "f1deb353e53cfb9d295be027685ad4a4778f0bc2f7cc25fab5c7212d91857ac5",
+          "evidenceHash": "a7e33eed50ab3beac8b4c5636c695b37edea56e1eaee8220697e61939799e8f5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4067/variants/skill-version:gww:4067/acquisition/10/text",
+          "englishHash": "f1deb353e53cfb9d295be027685ad4a4778f0bc2f7cc25fab5c7212d91857ac5",
+          "evidenceHash": "57415a2decfe4abb7b9eb7520820528749b08b4d7ef3e7364c7ec49a17e3bb07"
+        }
+      ]
+    },
+    {
+      "source": "Rake Blazeclaw (Rragar's Menagerie, only during The Hunting of the Charr)",
+      "text": "Rake Blazeclaw（拉喀的牢籠，僅在「獵殺夏爾」任務期間）",
+      "reason": "此取得來源保留 only during 的排他語義。16127/r26239把 Rragar's Menagerie 配為「拉喀的牢籠」，但 Rake Blazeclaw 連結只顯示箭頭，不能據此虛構中文頭目名。任務名採17181/r37721直接英文配對的「獵殺夏爾」，不採舊表未直接顯示英文身份的「追殺夏爾」。明示「任務期間」，不擴充其他生成條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:95/skill/acquisition/2/text",
+          "englishHash": "09f6c9933334d8981e423b155c21e1e59823451489b554a2d038121d2c0933f2",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14581/variants/skill-version:gww:14581/acquisition/3/text",
+          "englishHash": "09f6c9933334d8981e423b155c21e1e59823451489b554a2d038121d2c0933f2",
+          "evidenceHash": "ae2fd1403c70b33b2d7d5d7a15f9c2bb66a171a0f314c0615f1e3b779bc17f41"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14507/variants/skill-version:gww:14507/acquisition/2/text",
+          "englishHash": "09f6c9933334d8981e423b155c21e1e59823451489b554a2d038121d2c0933f2",
+          "evidenceHash": "25bb30fd1c099c5ea27dad056e99452e92c6566da2d751a27c07e4e83bc4cdbb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4433/variants/skill-version:gww:4433/acquisition/2/text",
+          "englishHash": "09f6c9933334d8981e423b155c21e1e59823451489b554a2d038121d2c0933f2",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16283/variants/skill-version:gww:16283/acquisition/2/text",
+          "englishHash": "09f6c9933334d8981e423b155c21e1e59823451489b554a2d038121d2c0933f2",
+          "evidenceHash": "b54dd416c877d6bbbbc7d78c53a792a0e39417b4c1f2e787d0ae6b442cdc0bc6"
+        }
+      ]
+    },
+    {
+      "source": "After accepting this quest, head through the Grothmar Wardowns and take the portal in the southeast corner into Sacnoth Valley. Vael is just inside, across from the shrine (shrine blessings are not necessary; no kills are required for this quest). After speaking to Vael he will run to the stronghold and ask if you're ready, agree that you are. Vael will disappear and a three minute timer will appear. During this time all of the Charr inside of the stronghold are incapacitated. There are no enemies to fight during the three minutes.",
+      "text": "接受此任務後，穿過 Grothmar Wardowns，從東南角的傳送門進入聖諾谷。衛兒就在入口內、神殿對面（無須取得神殿的祝福；本任務不要求擊殺敵人）。與衛兒交談後，他會跑向要塞，詢問你是否準備妥當；回答已準備好。衛兒會消失，畫面上會出現三分鐘倒數計時。在這段時間內，要塞中的所有夏爾都失去行動能力。這三分鐘內沒有需要交戰的敵人。",
+      "reason": "保留接取後穿越區域、東南傳送門、入口內與神殿對面的位置。祝福並非必要，原文亦說本任務不要求擊殺；不得改成禁止擊殺。準備問答在衛兒跑向要塞之後，衛兒消失後出現三分鐘計時。incapacitated指失去行動能力，不是設施無法運作。無須交戰不等於要塞內不存在夏爾。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66727/sections/walkthrough-1/blocks/walkthrough-1-1/text",
+          "englishHash": "f31e381a9fbaaca4f9c8d2710e8b9f953de9c8dbe90719d7322a004eb9b75e89",
+          "evidenceHash": "8f3cc5803ff0a6de387a7aa7cbcf07213bc61479b939303444c437a3508f8e14"
+        }
+      ]
+    },
+    {
+      "source": "You have three minutes to poison all five stacks of food supplies. Just follow the green quest marker to the two locations where food supplies are kept (marked 1 and 2 on the map, above). Make sure to click on each food supply. Failing to click on all five will result in the mission being compromised - requiring you to kill Gharaz the Glutton.",
+      "text": "你有三分鐘為全部五堆食物補給下毒。跟隨綠色任務標記，前往存放食物補給的兩個地點（上方地圖中標為 1 和 2）。務必逐一點選每堆食物補給。若未將五堆全部點選，任務行動就會暴露，屆時必須殺死 Gharaz the Glutton。",
+      "reason": "five stacks是五堆食物補給，不是五種食物或增益層數。兩個地點與地圖1、2分別保留。必須點選全部五堆；漏點導致行動暴露，並要求擊殺同一首領。Gharaz the Glutton沒有已核實的完整繁體名，保留英文身份。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66727/sections/walkthrough-1/blocks/walkthrough-1-2/text",
+          "englishHash": "631c0af3d6945586bc051f4158cf393130d68baa7e08e6ba23e176e6592e64c3",
+          "evidenceHash": "8f3cc5803ff0a6de387a7aa7cbcf07213bc61479b939303444c437a3508f8e14"
+        }
+      ]
+    },
+    {
+      "source": "After you've poisoned all five food supplies, run outside of the stronghold, back to Vael. If done correctly, Vael should have the exclamation mark over his head. If Vael does not, you've missed something and the mission will be compromised.",
+      "text": "為全部五堆食物補給下毒後，跑出要塞，回到衛兒身邊。若操作正確，衛兒頭上應會出現驚嘆號。若沒有驚嘆號，就表示有所遺漏，任務行動將會暴露。",
+      "reason": "保留全部五堆下毒後才離開要塞並返回衛兒的流程。should保留為應會；Vael does not省略的是頭頂驚嘆號，不是衛兒沒有做某個動作。missed something不臆測具體遺漏項目。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66727/sections/walkthrough-1/blocks/walkthrough-1-3/text",
+          "englishHash": "e645229f0ade707ab6f8996931c6997478e1cf0829b58f619d868883d1739ea5",
+          "evidenceHash": "8f3cc5803ff0a6de387a7aa7cbcf07213bc61479b939303444c437a3508f8e14"
+        }
+      ]
+    },
+    {
+      "source": "Because the gas bombs technically kill and then resurrect the Charr (including Gharaz the Glutton) in the fort, they will not yield any experience, reputation points or drops after the bombs have been set off. Gharaz the Glutton will be resurrected with the other Charr in the fort even if you poisoned the food, which means that he will still be alive during the following quest if you remain in the zone.",
+      "text": "瓦斯彈在遊戲機制上會先殺死要塞內的夏爾（包括 Gharaz the Glutton），再將他們復活，因此瓦斯彈引爆後，這些夏爾不會提供任何經驗值、聲望點數或掉落物。即使你已在食物中下毒，Gharaz the Glutton 仍會與要塞內其餘夏爾一起復活；因此，若你仍留在該區域，他在接續任務期間仍會活著。",
+      "reason": "原段由anomaly與bug兩段構成。明確保留瓦斯彈先殺死、再復活的順序，以及引爆後經驗值、聲望點數、掉落物三項皆無。other Charr為其餘夏爾的複數，不譯成另一個夏爾。即使下毒仍復活，且接續任務仍存活受仍留在該區域限制；不得把區域條件擴大或刪除。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66727/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "2f39f0a77e66000fbb3c3a2459851b33ac51a7cb82d68a221c09c589cfff8444",
+          "evidenceHash": "8f3cc5803ff0a6de387a7aa7cbcf07213bc61479b939303444c437a3508f8e14"
+        }
+      ]
+    },
+    {
+      "source": "Heroes can be flagged outside of the stronghold, near Vael's starting location, for smoother running animations since they are not needed.",
+      "text": "因為任務不需要英雄，可用旗子將他們留在要塞外、靠近衛兒最初所在的位置，讓奔跑動畫更流暢。",
+      "reason": "flagged指以隊伍旗子指定英雄停留位置，不是給英雄作標記。完整保留要塞外及衛兒初始位置附近兩個限制。running animations譯為奔跑動畫，不譯為執行動畫，也不宣稱提高實際跑速。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66727/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "4253dbc1fc5ecb4cee78cc514e6a99d6f2ba88a5ad014463a368c560bf59dfb1",
+          "evidenceHash": "8f3cc5803ff0a6de387a7aa7cbcf07213bc61479b939303444c437a3508f8e14"
+        }
+      ]
+    },
+    {
+      "source": "If you have not yet captured Eviscerate, it can be easily captured from Gharaz the Glutton even without fighting him, since the \"dozing\" Charr are technically dead. There is plenty of time to poison all of the supplies and still capture the skill.",
+      "text": "若你尚未捕捉「剖臟」，即使不與 Gharaz the Glutton 交戰，也能輕易從他身上捕捉，因為「打瞌睡」的夏爾在遊戲機制上其實已經死亡。時間足夠讓你為所有物資下毒，並且仍能捕捉這項技能。",
+      "reason": "依4887/r28165的英名欄使用Eviscerate／剖臟。保留尚未捕捉、即使不交戰也能捕捉，以及打瞌睡夏爾在機制上已死的理由。末句只說下毒及捕捉皆有足夠時間，不新增先捕捉、必須下毒後捕捉、離區前或另一次倒數等條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66727/sections/notes-1/blocks/notes-1-4/text",
+          "englishHash": "abeef6c7b08dfc2fabbb36d25cb512fa37f37b76e40510ec8ee6ecef1afee4d9",
+          "evidenceHash": "8f3cc5803ff0a6de387a7aa7cbcf07213bc61479b939303444c437a3508f8e14"
+        }
+      ]
+    },
+    {
+      "source": "Follow Vael to the hierophant's stronghold.",
+      "text": "跟隨衛兒前往祭司長的要塞。",
+      "reason": "hierophant是普通職銜，stronghold是要塞。66444/r2698270與66717/r2701824同以小寫hierophant描述要塞；62513/r2663173說明對應夏爾薩滿階級及人物背景。用普通敘述祭司長的要塞，不創造名為聖職者據點的地點，也不擅譯Hierophant Burntsoul完整專名。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66727/sections/objectives-1/blocks/objectives-1-2/text",
+          "englishHash": "7bd7f6a0f9230700eeb89b6e780885a961f40dd42425d65ff5e1fd69cca52d5f",
+          "evidenceHash": "8f3cc5803ff0a6de387a7aa7cbcf07213bc61479b939303444c437a3508f8e14"
+        }
+      ]
+    },
+    {
+      "source": "Enter through the nearby portal into Rragar's Menagerie located in Sacnoth Valley South-West corner. You do not need the quest Veiled Threat that is otherwise needed for the dungeon, as the foes are found in the first room. Pick up the blessing from the Beacon of Droknar and go straight ahead to the mob that you can clearly see with the two melee bosses in. It is a good idea to take out the Flameshielders first as they deal the most damage here. After you have killed the small mob, map travel to Longeye's Ledge and exit into Grothmar Wardowns and speak to Captain Langmar for your reward.",
+      "text": "穿過附近的傳送門，進入位於聖諾谷西南角的拉喀的牢籠。這些敵人在第一個房間，因此不需要一般進行此地監時所需的 Veiled Threat 任務。取得 Beacon of Droknar 的祝福後，直走前往那群清楚可見、包含兩名近戰首領的敵人。建議先消滅夏爾避燃者，因為他們在這裡造成的傷害最多。消滅這小群敵人後，使用地圖旅行前往長眼岩脈，再離開據點進入 Grothmar Wardowns，向隊長連瑪領取獎勵。",
+      "reason": "入口位於聖諾谷西南角，敵人在第一房，所以本任務不需要Veiled Threat；不宣稱整個地監永遠無須前置任務。保留先取祝福、直走至含兩名近戰首領的敵群、建議優先擊殺傷害最多者。英文連結目標Charr Flameshielder在18160/r37960直接配對夏爾避燃者。完成後是地圖旅行到長眼岩脈，再由據點出外進入Grothmar Wardowns，不是退出該探索區。後者有字形衝突，Veiled Threat和Beacon of Droknar缺固定直接英中對照，均保留英文。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67244/sections/walkthrough-1/blocks/walkthrough-1-1/text",
+          "englishHash": "0ff02f296392713026d9f58b14c21a0f137ee8eefbc13c6815a2ac8d43642141",
+          "evidenceHash": "6bd1e70fe586db26ddc81f8e90db31eb74ae06abdde842fc0dcff3043e6bce0b"
+        }
+      ]
+    },
+    {
+      "source": "Mano a Norn-o/Guide for a detailed walkthrough",
+      "text": "詳細攻略請參閱「Mano a Norn-o/Guide」。",
+      "reason": "固定頁僅以see模板指向Mano a Norn-o/Guide並說for a detailed walkthrough。這是參閱指南的句子，保留完整文件標題，不把Mano當成人名或將Guide正文當成已校對內容。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63339/sections/walkthrough-1/blocks/walkthrough-1-1/text",
+          "englishHash": "2a51ddf25ab6318bb51d50ec8c59f24128a8babf0606da568c0ad5eca7386d36",
+          "evidenceHash": "9ed544b65a2e24b878045f056641f051f3547c7eafe51aa5b50db91d323c851d"
+        }
+      ]
+    },
+    {
+      "source": "See Captain Langmar for your reward.",
+      "text": "向隊長連瑪領取獎勵。",
+      "reason": "See在任務目標中要求找人領賞，不是參閱資料。17181/r37721直接把Captain Langmar配對隊長連瑪。七個綁定逐頁核對為同一任務目標角色，各自保留完整基線；66803另帶220943/r2723807模板引用，不因本句未見模板文字便移除。35輪同英文的67244目標已擁有獨立owner，保持原檔及原綁定。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63664/sections/objectives-1/blocks/objectives-1-6/text",
+          "englishHash": "5c3d2fea1dade9ebec189c9545346e5f5d6976645697099ea3574bfbe972f8d2",
+          "evidenceHash": "50eba83525c257b8f2dccaf38650c734a2df4ae36d09c81eee2509c6b3f9dd27"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66436/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "5c3d2fea1dade9ebec189c9545346e5f5d6976645697099ea3574bfbe972f8d2",
+          "evidenceHash": "e2c4f2330bb5f308d40cbdcc88313085f85dbb8f40ce66cac8601ca7d618cc49"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66803/sections/objectives-1/blocks/objectives-1-6/text",
+          "englishHash": "5c3d2fea1dade9ebec189c9545346e5f5d6976645697099ea3574bfbe972f8d2",
+          "evidenceHash": "709112dd2d30ae8f0a0a0e6bdf83994e91b137c82eaead48638a59e1f941c17f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66717/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "5c3d2fea1dade9ebec189c9545346e5f5d6976645697099ea3574bfbe972f8d2",
+          "evidenceHash": "70ddc972afabee1655a0e43d205bf8afc95bc48f14b7cba60cb81af14739e096"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66742/sections/objectives-1/blocks/objectives-1-4/text",
+          "englishHash": "5c3d2fea1dade9ebec189c9545346e5f5d6976645697099ea3574bfbe972f8d2",
+          "evidenceHash": "6adc828e3ee37b6cb026726c462ac36430d98fa9ea647043d5becec8747f88c4"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66777/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "5c3d2fea1dade9ebec189c9545346e5f5d6976645697099ea3574bfbe972f8d2",
+          "evidenceHash": "00968fe90e404621716c2d1994dcaf0366b4c672c48dbd9c0f2229a26a68ea28"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66435/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "5c3d2fea1dade9ebec189c9545346e5f5d6976645697099ea3574bfbe972f8d2",
+          "evidenceHash": "340375dca353639cc50a46166f7f9289e8f0de5dd56193e151e487e3a2317e63"
+        }
+      ]
+    },
+    {
+      "source": "See Artificer Mullenix for your reward.",
+      "text": "向工匠穆尼克斯領取獎勵。",
+      "reason": "See在此同樣是找NPC領賞。17181/r37721在Mano、Charr Invaders及Service: Practice, Dummy相鄰獎勵列直接配對Artificer Mullenix／工匠穆尼克斯。三個新綁定分別保留63292、63659和63660修訂及evidenceHash。35輪63339同英文owner保留不動。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63292/sections/objectives-1/blocks/objectives-1-2/text",
+          "englishHash": "d163dcaa853a6ea014f56dd4253a42c8daf0f783e904fd3213f10a7546434bb7",
+          "evidenceHash": "c1646a5e3f9e38c2d70c5da270ac3aff48f223f2b9ec36ed972ba6c9148fa048"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63659/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "d163dcaa853a6ea014f56dd4253a42c8daf0f783e904fd3213f10a7546434bb7",
+          "evidenceHash": "241f83dceaa339fe54cf849d42bb382b09033aaa8fd78369a73f4da4a7204455"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63660/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "d163dcaa853a6ea014f56dd4253a42c8daf0f783e904fd3213f10a7546434bb7",
+          "evidenceHash": "497ca0db27da1afd47bf4b93b8fd13dd964ec8bd96f9daa101e1aaf98235f032"
+        }
+      ]
+    }
+  ]
+}

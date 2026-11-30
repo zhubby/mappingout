@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 独立定义地图资料与 Wiki 来源结构。
- * [OUTPUT]: 提供地图资料、筛选与个人记录的共享契约。
+ * [OUTPUT]: 提供地圖資料、NPC 同盟地點與掉落條件、篩選與個人記錄契約。
  * [POS]: 地图与各资料集共同依赖的纯类型边界。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -20,7 +20,7 @@ export interface StoryArc { title: string; text: string; missions: string[]; not
 export interface StoryGuide { campaign: number; title: string; introduction: string; arcs: StoryArc[]; references: WikiReference[] }
 export interface LegacyEntry { name: string; description: string; details: string[]; profession?: number; attribute?: string; vanquishable?: boolean }
 export interface AreaFacts { title: string; type: string; campaign: string; region: string; vanquishable: boolean; exits: string[]; levels: string; reference: WikiReference; atlasRegion?: string; legacyMarker?: boolean }
-export interface NpcFacts { title: string; boss: boolean; role?: 'boss' | 'boss-like' | 'enemy' | 'service'; profession: number; secondaryProfession?: number; thirdProfession?: number; level: string; areas: string[]; skills: string[]; skillsText?: string; drops: string[]; notes?: string; service: string }
+export interface NpcFacts { title: string; boss: boolean; role?: 'boss' | 'boss-like' | 'enemy' | 'service'; profession: number; secondaryProfession?: number; thirdProfession?: number; level: string; areas: string[]; allianceLocationsText?: string; skills: string[]; skillsText?: string; drops: string[]; dropConditionsText?: string; notes?: string; service: string }
 export interface Entry { id: string; kind: Kind; name: string; code?: string; campaign: number; origin?: 'wiki'; profession?: number; attribute?: string; description: string; details: string[]; image?: string; locations: Place[]; related?: string[]; vanquishable?: boolean; source: Source; englishName?: string; searchAliases?: string[]; descriptionLanguage?: 'zh' | 'en'; skill?: SkillFacts; npc?: NpcFacts; area?: AreaFacts; wiki?: WikiReview; legacy?: LegacyEntry }
 export interface Region { id: string; code: number; campaign: number; name: string; verified: boolean; image?: string; width: number; height: number }
 export interface Catalog { version: number; referenceVersion?: string; stories?: StoryGuide[]; campaigns: { id: number; name: string; shortName: string }[]; regions: Region[]; professions: { id: number; name: string; originalName: string }[]; records: Entry[] }

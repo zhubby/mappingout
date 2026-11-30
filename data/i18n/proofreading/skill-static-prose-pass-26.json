@@ -1,0 +1,501 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Chant. For 10 seconds, the next Shout or Chant used by each ally within earshot costs 3…6…7 less Energy.",
+      "text": "聖歌。在 10 秒內，音量所及範圍內的每個盟友，下次使用戰嚎或聖歌時，能量消耗減少 3…6…7 點。",
+      "reason": "每盟友仅下一次战嚎或圣歌减费；不是两类技能各一次，也不是获得能量。施放中穿插战嚎的来源异常另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15237/variants/skill-version:gww:15237/description",
+          "englishHash": "6ad6d4c67e232581a5b7508f17363fe0766b64f32adefb5a862733f27ab6229f",
+          "evidenceHash": "9ff3c6c9576f04ae1f13a70ccf6daadfae9cd3a962abb43eddae9145b12fc1f0"
+        }
+      ]
+    },
+    {
+      "source": "Chant. (10 seconds.) The next shout or chant costs 3…6…7 less Energy for allies within earshot.",
+      "text": "聖歌。（10 秒。）音量所及範圍內的盟友，下次使用的戰嚎或聖歌，能量消耗減少 3…6…7 點。",
+      "reason": "每盟友仅下一次战嚎或圣歌减费；不是两类技能各一次，也不是获得能量。施放中穿插战嚎的来源异常另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15237/variants/skill-version:gww:15237/conciseDescription",
+          "englishHash": "a0ceafe3c6f76cc04145cfcbaa358fea0e2b288c8e7eabed3926a9b4d1ff4ce7",
+          "evidenceHash": "9ff3c6c9576f04ae1f13a70ccf6daadfae9cd3a962abb43eddae9145b12fc1f0"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 36…55…60 seconds, Energy Boon raises the maximum Health of you and target ally by 1…3…3 for each point of your respective maximum Energy. When this enchantment is first applied, you and your target gain 1…10…12 Energy. You gain an additional 1 Energy for every 2 points you have in Energy Storage.",
+      "text": "精英加持魔法。持續 36…55…60 秒，能量恩賜會按你與目標盟友各自的最大能量，每點使各自的最大體力增加 1…3…3 點。此加持首次施加時，你與目標各獲得 1…10…12 點能量。你額外獲得 1 點能量，每 2 點能量儲存計算一次。",
+      "reason": "按本人和目标各自最大能量提高各自最大体力；初始能量给双方，额外能量只给本人。简述由同页全文消解歧义；保持1在2之前。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4328/variants/skill-version:gww:4328/description",
+          "englishHash": "2add103f90dff8a95f1bbcf5cb14df73a254875ebeab92d0ae3effc53c2b327a",
+          "evidenceHash": "b41f7b04b8dd998786f2e85de55fcb176d75f1fc1fa42d33faa4a4c5fe0203d4"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (36…55…60 seconds.) Maximum Health for you and target ally is increased by 1…3…3 for each point of maximum Energy. Initial effect: Both gain 1…10…12 Energy. You gain +1 Energy for every 2 points of Energy Storage.",
+      "text": "精英加持魔法。（36…55…60 秒。）你與目標盟友按各自最大能量的每一點，使各自的最大體力增加 1…3…3 點。初始效果：雙方各獲得 1…10…12 點能量。你額外獲得 +1 點能量，每 2 點能量儲存計算一次。",
+      "reason": "按本人和目标各自最大能量提高各自最大体力；初始能量给双方，额外能量只给本人。简述由同页全文消解歧义；保持1在2之前。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4328/variants/skill-version:gww:4328/conciseDescription",
+          "englishHash": "f83e52cddf1e791b72b6ab2d8b99cd5f96b776111050b4d35ebacebcf4026951",
+          "evidenceHash": "b41f7b04b8dd998786f2e85de55fcb176d75f1fc1fa42d33faa4a4c5fe0203d4"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Destroy target spirit and create a level 1…11…14 Spirit of Fury. This spirit's attacks deal 5…17…20 damage. This spirit dies after 30…54…60 seconds.",
+      "text": "縛靈儀式。摧毀目標靈，並創造一個等級為 1…11…14 的 Spirit of Fury。此靈的攻擊造成 5…17…20 點傷害。此靈在 30…54…60 秒後死亡。",
+      "reason": "灵和縛靈儀式采用固定术语；PvE不加盟方限制。等级、伤害和秒数分别保留；Spirit of Fury未证中文名保持英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:6456/description",
+          "englishHash": "b8fd76a83ff6dd4197139bd62853146cc352dd48478db4cb61306601987ef6d2",
+          "evidenceHash": "64b5d6cf606cfe2f841024af603abf15301015f61992f507cf923e6262eaddc1"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Destroys a spirit. Creates a level 1…11…14 spirit (30…54…60 second lifespan). Its attacks deal 5…17…20 damage.",
+      "text": "縛靈儀式。摧毀一個靈。創造一個等級為 1…11…14 的靈（存活 30…54…60 秒）。此靈的攻擊造成 5…17…20 點傷害。",
+      "reason": "灵和縛靈儀式采用固定术语；PvE不加盟方限制。等级、伤害和秒数分别保留；Spirit of Fury未证中文名保持英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:6456/conciseDescription",
+          "englishHash": "5f4f32dd7022fa8b44b7c4f64b1fed34012157d2d88c3fa6b51234657472f92b",
+          "evidenceHash": "64b5d6cf606cfe2f841024af603abf15301015f61992f507cf923e6262eaddc1"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Destroy target allied spirit and create a level 1…8…10 Spirit of Fury. This spirit's attacks deal 5…17…20 damage. This spirit dies after 30…54…60 seconds.",
+      "text": "縛靈儀式。摧毀目標盟方的靈，並創造一個等級為 1…8…10 的 Spirit of Fury。此靈的攻擊造成 5…17…20 點傷害。此靈在 30…54…60 秒後死亡。",
+      "reason": "PvP限定盟方灵并保留较低等级；简述不补未出现的专名。任意目标的来源异常不改写正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:207949/description",
+          "englishHash": "d80baf8569f99dc6c29764f0dc1a97b8350d78703dd94ec73c35095ca389b818",
+          "evidenceHash": "0f956b48a27d0a60261977a4547fed42912a91ca35daf1119a1b9d097db28b14"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Destroys an allied spirit. Creates a level 1…8…10 spirit (30…54…60 second lifespan). Its attacks deal 5…17…20 damage.",
+      "text": "縛靈儀式。摧毀一個盟方的靈。創造一個等級為 1…8…10 的靈（存活 30…54…60 秒）。此靈的攻擊造成 5…17…20 點傷害。",
+      "reason": "PvP限定盟方灵并保留较低等级；简述不补未出现的专名。任意目标的来源异常不改写正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:207949/conciseDescription",
+          "englishHash": "69254cb8442b1095af754abd163d6f3edf0bb9d1dedffc78b1ef42299d270231",
+          "evidenceHash": "0f956b48a27d0a60261977a4547fed42912a91ca35daf1119a1b9d097db28b14"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 10 seconds, whenever target ally takes damage, that ally is healed for 5…29…35 Health.",
+      "text": "精英加持魔法。在 10 秒內，每當目標盟友受到傷害時，該盟友會恢復 5…29…35 點體力。",
+      "reason": "每次受伤时恢复指定体力；十秒是加持窗口。固定正文写healing，Notes记health gain；本轮不抹去冲突。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2939/variants/skill-version:gww:2939/description",
+          "englishHash": "9517694c985411be4eb2b9831e5d0a965a2a0667b6a926d29395fdc686397745",
+          "evidenceHash": "ec79dc5167c3e4ea5ff46a9a6be742c778fa0dd412dd9fdb885066a4184f3576"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (10 seconds.) Heals for 5…29…35 whenever target takes damage.",
+      "text": "精英加持魔法。（10 秒。）目標每次受到傷害時，恢復 5…29…35 點體力。",
+      "reason": "每次受伤时恢复指定体力；十秒是加持窗口。固定正文写healing，Notes记health gain；本轮不抹去冲突。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2939/variants/skill-version:gww:2939/conciseDescription",
+          "englishHash": "c650e431ba2d6ff7b00af900129790537dbc9e07910d04155f1bf4544c02636f",
+          "evidenceHash": "ec79dc5167c3e4ea5ff46a9a6be742c778fa0dd412dd9fdb885066a4184f3576"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 30 seconds, your melee attacks neither hit nor fail to hit. Instead, Illusionary Weaponry deals 20…52…60 damage to your targets for each melee attack. You have +5 armor for each equipped Illusion Magic skill.",
+      "text": "精英加持魔法。持續 30 秒，你的近身攻擊既不會命中，也不會判定為未命中。改為由幻象武器在每次近身攻擊時，對你的目標造成 20…52…60 點傷害。每裝備一個幻術魔法技能，你獲得 +5 護甲。",
+      "reason": "近身攻击既不命中也不判为未命中；伤害来自加持。简述保留替代原伤害或效果；护甲按施放者装备的幻术魔法技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1583/variants/skill-version:gww:1583/description",
+          "englishHash": "54ddaad2a47a3b0ff983e6258e9ab7a877bf874473dac84f4c2908a7fed2e54d",
+          "evidenceHash": "1dc922c6f136287c6ff163345401126838be308ee51d8e81fe9db3ebcd417b43"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (30 seconds.) Deals 20…52…60 damage to foes in place of other damage or effects from melee attacks. You have +5 armor for each equipped Illusion Magic skill. Your melee attacks neither hit nor fail to hit.",
+      "text": "精英加持魔法。（30 秒。）此加持在你近身攻擊時，對敵人造成 20…52…60 點傷害，取代該攻擊的其他傷害或效果。每裝備一個幻術魔法技能，你獲得 +5 護甲。你的近身攻擊既不會命中，也不會判定為未命中。",
+      "reason": "近身攻击既不命中也不判为未命中；伤害来自加持。简述保留替代原伤害或效果；护甲按施放者装备的幻术魔法技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1583/variants/skill-version:gww:1583/conciseDescription",
+          "englishHash": "6c1558f5ea646e729928449c2ac25410bfe502d758bc702b5bd0817df669609e",
+          "evidenceHash": "1dc922c6f136287c6ff163345401126838be308ee51d8e81fe9db3ebcd417b43"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 30 seconds, your melee attacks neither hit nor fail to hit. Instead, Illusionary Weaponry deals 20…52…60 damage to your targets for each melee attack.",
+      "text": "精英加持魔法。持續 30 秒，你的近身攻擊既不會命中，也不會判定為未命中。改為由幻象武器在每次近身攻擊時，對你的目標造成 20…52…60 點傷害。",
+      "reason": "PvP同样保留加持伤害与两种命中判定，但不添加PvE护甲句。攻击技能仍存在其他失败条件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1583/variants/skill-version:gww:253807/description",
+          "englishHash": "cb36b625695923c671c80d4458f641a1602dd6ddc6209c2db62adf497c5553f9",
+          "evidenceHash": "08403a734d3a2da1106e9552943505d9bcba3277ce9c03f5fd9aec8b257d4e40"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (30 seconds.) Deals 20…52…60 damage to foes in place of other damage or effects from melee attacks. Your melee attacks neither hit nor fail to hit.",
+      "text": "精英加持魔法。（30 秒。）此加持在你近身攻擊時，對敵人造成 20…52…60 點傷害，取代該攻擊的其他傷害或效果。你的近身攻擊既不會命中，也不會判定為未命中。",
+      "reason": "PvP同样保留加持伤害与两种命中判定，但不添加PvE护甲句。攻击技能仍存在其他失败条件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1583/variants/skill-version:gww:253807/conciseDescription",
+          "englishHash": "4fe271c1b1840ed9af898aad56a54e58bdb9df94f304a1cf51394b850020b78b",
+          "evidenceHash": "08403a734d3a2da1106e9552943505d9bcba3277ce9c03f5fd9aec8b257d4e40"
+        }
+      ]
+    },
+    {
+      "source": "Chant. For 5…17…20 seconds, the next time each ally within earshot uses a Signet, that ally loses 1 Condition.",
+      "text": "聖歌。在 5…17…20 秒內，音量所及範圍內的每個盟友，下次使用紋章時移除自身 1 項病症。",
+      "reason": "每个盟友下次纹章移除自身一项病症；不译成一般条件或持续每次触发。来源注明先移除再执行纹章效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15241/variants/skill-version:gww:15241/description",
+          "englishHash": "39f8d1aef20bb9b326e94ea2f21a01e275d95d2049df10ff7c2b505aaad62cb5",
+          "evidenceHash": "3bd2b2cc17ff8dc1babc10ae5a2342d26d91eb1cb3ca309775a1519ab791e31e"
+        }
+      ]
+    },
+    {
+      "source": "Chant. (5…17…20 seconds.) Allies in earshot lose one condition with their next signet.",
+      "text": "聖歌。（5…17…20 秒。）音量所及範圍內的盟友，下次使用紋章時移除自身一項病症。",
+      "reason": "每个盟友下次纹章移除自身一项病症；不译成一般条件或持续每次触发。来源注明先移除再执行纹章效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15241/variants/skill-version:gww:15241/conciseDescription",
+          "englishHash": "fc86f0a17e1a17f3911c998e16c2d411757c60b8bc7bc1b60286cc799b20ba5f",
+          "evidenceHash": "3bd2b2cc17ff8dc1babc10ae5a2342d26d91eb1cb3ca309775a1519ab791e31e"
+        }
+      ]
+    },
+    {
+      "source": "Chant. For 10 seconds, the next time each ally within earshot uses a signet, that ally gains 1…7…8 Energy.",
+      "text": "聖歌。在 10 秒內，音量所及範圍內的每個盟友，下次使用紋章時會獲得 1…7…8 點能量。",
+      "reason": "每盟友下次纹章获得能量；不是每次纹章触发。规范紋章和点数，不混用图章；结束顺序Notes保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15242/variants/skill-version:gww:15242/description",
+          "englishHash": "ba93e0f0c0a059177edf91d1d2b237b3a7fe35cfce2a311b1df142b44e55d15a",
+          "evidenceHash": "4878e9cf84bed3325251d9248456a38b91583d5686ba97721edf9eef2427c901"
+        }
+      ]
+    },
+    {
+      "source": "Chant. (10 seconds.) Allies in earshot gain 1…7…8 Energy with their next signet.",
+      "text": "聖歌。（10 秒。）音量所及範圍內的盟友，下次使用紋章時獲得 1…7…8 點能量。",
+      "reason": "每盟友下次纹章获得能量；不是每次纹章触发。规范紋章和点数，不混用图章；结束顺序Notes保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15242/variants/skill-version:gww:15242/conciseDescription",
+          "englishHash": "ffb508b578191b75618abfb7d726a41462ce1680307b77623ce70e56659fdb25",
+          "evidenceHash": "4878e9cf84bed3325251d9248456a38b91583d5686ba97721edf9eef2427c901"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 10 seconds, you have +0…4…5 Energy regeneration. This enchantment reapplies itself every time you cast a spell on a foe.",
+      "text": "精英加持魔法。持續 10 秒，你獲得 +0…4…5 格能量再生。每當你對敵人施放魔法時，此加持會重新施加。",
+      "reason": "持续十秒的能量再生以格表示；对敌施放魔法时重新施加。简述Renewal与既有标签效果續期一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1651/variants/skill-version:gww:1651/description",
+          "englishHash": "c636a8ed4e592c2a1ae1c7bffff1dcb6ed9a0ed967d7227b77bca52b06d82b92",
+          "evidenceHash": "bea05c98442dab41b0e82d6bd170dff754e3ed7225215d170ab71376c5604a10"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (10 seconds.) You have +0…4…5 Energy regeneration. Renewal: every time you cast a spell on an enemy.",
+      "text": "精英加持魔法。（10 秒。）你獲得 +0…4…5 格能量再生。效果續期：每當你對敵人施放魔法時，重新施加此加持。",
+      "reason": "持续十秒的能量再生以格表示；对敌施放魔法时重新施加。简述Renewal与既有标签效果續期一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1651/variants/skill-version:gww:1651/conciseDescription",
+          "englishHash": "3d8b33264e2aeaa60312c0df4c7da0538449f5786138aa58aeea7b145dee731b",
+          "evidenceHash": "bea05c98442dab41b0e82d6bd170dff754e3ed7225215d170ab71376c5604a10"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Needling Shot strikes for only 10…26…30 damage and moves faster than normal. If Needling Shot strikes a foe below 50% Health, Needling Shot recharges instantly. Your other attack skills are disabled for 2 seconds.",
+      "text": "弓術技能。刺針射擊只造成 10…26…30 點傷害，且箭矢飛行速度比平常快。如果刺針射擊命中體力低於 50% 的敵人，刺針射擊會立即完成冷卻。你的其他攻擊技能停用 2 秒。",
+      "reason": "快的是箭矢，低于50%为严格阈值，recharge指完成冷却。全文保留命中要求，简述不增补该条件；原始异常与bug另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2228/variants/skill-version:gww:2228/description",
+          "englishHash": "5d5d12d9c2e9b0c256c03519da0e65c9b2b965df0fe40084ae1921420d0bd9ce",
+          "evidenceHash": "a4f16a03b69ea97b074bdc9497a3cdd2daece12696c4a8260f025eced9a9a9cd"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Fast-moving arrow. Deals 10…26…30 damage. Recharges instantly if target foe is below 50% Health. Your other attack skills are disabled (2 seconds).",
+      "text": "弓術技能。箭矢飛行迅速。造成 10…26…30 點傷害。若目標敵人的體力低於 50%，立即完成冷卻。你的其他攻擊技能停用（2 秒）。",
+      "reason": "快的是箭矢，低于50%为严格阈值，recharge指完成冷却。全文保留命中要求，简述不增补该条件；原始异常与bug另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2228/variants/skill-version:gww:2228/conciseDescription",
+          "englishHash": "a43c4525ea9140fb627ebab46471beeac40d258df4ecdaead159c837308cca87",
+          "evidenceHash": "a4f16a03b69ea97b074bdc9497a3cdd2daece12696c4a8260f025eced9a9a9cd"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. If this attack hits, target foe takes +10…22…25 damage. If that foe is not using a skill, Sloth Hunter's Shot does an additional +10…30…35 damage.",
+      "text": "弓術技能。如果此攻擊命中，目標敵人受到 +10…22…25 點傷害。如果該敵人未在使用技能，Sloth Hunter's Shot 會額外造成 +10…30…35 點傷害。",
+      "reason": "分别保留基本与判定时未使用技能的额外伤害和PvE数值；Sloth专名保留英文，不加入原本未施技条件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51915/variants/skill-version:gww:51915/description",
+          "englishHash": "beb011af5cf38593a98a85375893e44828652e94b9ea708c738ebde0da27955a",
+          "evidenceHash": "b4dd8398f9f2b77b712fc9db52fa9b2a001582533f9d91dbd18f5a85f228cf18"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Deals +10…22…25 damage. Deals +10…30…35 more damage if target foe is not using a skill.",
+      "text": "弓術技能。造成 +10…22…25 點傷害。若目標敵人未在使用技能，額外造成 +10…30…35 點傷害。",
+      "reason": "分别保留基本与判定时未使用技能的额外伤害和PvE数值；Sloth专名保留英文，不加入原本未施技条件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51915/variants/skill-version:gww:51915/conciseDescription",
+          "englishHash": "6fce1c48069baf3571d22af9c7836f1f8252aca3ae7780f13e7d21f1a89167d0",
+          "evidenceHash": "b4dd8398f9f2b77b712fc9db52fa9b2a001582533f9d91dbd18f5a85f228cf18"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. If this attack hits, target foe takes +5…13…15 damage. If that foe is not using a skill, Sloth Hunter's Shot does an additional +5…17…20 damage.",
+      "text": "弓術技能。如果此攻擊命中，目標敵人受到 +5…13…15 點傷害。如果該敵人未在使用技能，Sloth Hunter's Shot 會額外造成 +5…17…20 點傷害。",
+      "reason": "PvP独立保留两组较低伤害；不借用PvE数值或声称PvP页独立具有PvE Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51915/variants/skill-version:gww:161370/description",
+          "englishHash": "b3e4ef22ec1f70c32a784702363e8fd1186ecbda56db26cf845ba1a4e70f1ed4",
+          "evidenceHash": "5f18b27c5b9993674787e212926cb33eaf47b3c7d8f04cb5a635bdcb2524b1e7"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Deals +5…13…15 damage. Deals +5…17…20 more damage if target foe is not using a skill.",
+      "text": "弓術技能。造成 +5…13…15 點傷害。若目標敵人未在使用技能，額外造成 +5…17…20 點傷害。",
+      "reason": "PvP独立保留两组较低伤害；不借用PvE数值或声称PvP页独立具有PvE Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51915/variants/skill-version:gww:161370/conciseDescription",
+          "englishHash": "63f72c60838bc991e24468defde9f942fb6e5b496811f4aaf6604bba28435aff",
+          "evidenceHash": "5f18b27c5b9993674787e212926cb33eaf47b3c7d8f04cb5a635bdcb2524b1e7"
+        }
+      ]
+    },
+    {
+      "source": "Chant. For 5…17…20 seconds, each ally within earshot gains 4 Energy regeneration until that ally uses a Skill.",
+      "text": "聖歌。持續 5…17…20 秒，音量所及範圍內的每個盟友獲得 4 格能量再生，直到該盟友使用技能為止。",
+      "reason": "各盟友的再生按其本人使用技能而结束；持续窗口与四格再生分开，不改为全队同时结束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15247/variants/skill-version:gww:15247/description",
+          "englishHash": "5daadfb6f6fa0fa20b772cc0b0318d8e44e00e4d82ef3559b17d19d851a9651d",
+          "evidenceHash": "f9c4c3aec56327303214be049bfbfb625452c0a26c8788dcbff97895a28c93a2"
+        }
+      ]
+    },
+    {
+      "source": "Chant. (5…17…20 seconds.) Allies in earshot gain +4 Energy regeneration. Ends when using a skill.",
+      "text": "聖歌。（5…17…20 秒。）音量所及範圍內的盟友獲得 +4 格能量再生。該盟友使用技能時效果結束。",
+      "reason": "各盟友的再生按其本人使用技能而结束；持续窗口与四格再生分开，不改为全队同时结束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15247/variants/skill-version:gww:15247/conciseDescription",
+          "englishHash": "3e4e7877313263f45ba4ac7adef24dea4d1589331d604f0e8657991c93bfc1a7",
+          "evidenceHash": "f9c4c3aec56327303214be049bfbfb625452c0a26c8788dcbff97895a28c93a2"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. For 20 seconds, the next 1…5…6 skills used by each ally within earshot remove 1 condition from that ally.",
+      "text": "精英聖歌。在 20 秒內，音量所及範圍內的每個盟友，接下來 1…5…6 次使用技能時，各移除自身 1 項病症。",
+      "reason": "各盟友后续若干次使用技能，各移除自身一项病症；不是下一项技能或状态，重施次数bug仍保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4525/variants/skill-version:gww:4525/description",
+          "englishHash": "3fd094fb664c29944fc434d58f5f72e8ab90f7017beb6d44a9bccc8de15db505",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. (20 seconds.) Allies in earshot lose one condition with their next 1…5…6 skills.",
+      "text": "精英聖歌。（20 秒。）音量所及範圍內的盟友，接下來 1…5…6 次使用技能時，各移除自身一項病症。",
+      "reason": "各盟友后续若干次使用技能，各移除自身一项病症；不是下一项技能或状态，重施次数bug仍保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4525/variants/skill-version:gww:4525/conciseDescription",
+          "englishHash": "250d0f0a3a4e76502ac236f0ede6a3295718627a7b0e161989ca616e49915b4f",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 12 seconds, you have +1…5…6 Energy regeneration. When you cast this spell, you gain 3…10…12 Energy if you are within earshot of a spirit.",
+      "text": "精英加持魔法。持續 12 秒，你獲得 +1…5…6 格能量再生。施放此魔法時，若你位於任一靈的音量所及範圍內，便獲得 3…10…12 點能量。",
+      "reason": "十二秒再生与施放时的初始能量分开；只有初始收益受靈的音量所及范围限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4230/variants/skill-version:gww:4230/description",
+          "englishHash": "23b9f69005a98471807b6461a0295e9d8252f8c0d11d3ae16c17c4dd4a8f1f43",
+          "evidenceHash": "b664c37ba5547ba0b7ca3e66784098ba1ac60fcb1c8850e6c543374769dfc81b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (12 seconds.) You have +1…5…6 Energy regeneration. Initial effect: you gain 3…10…12 Energy if you are within earshot of a spirit.",
+      "text": "精英加持魔法。（12 秒。）你獲得 +1…5…6 格能量再生。初始效果：若你位於任一靈的音量所及範圍內，便獲得 3…10…12 點能量。",
+      "reason": "十二秒再生与施放时的初始能量分开；只有初始收益受靈的音量所及范围限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4230/variants/skill-version:gww:4230/conciseDescription",
+          "englishHash": "ff7df02dd290d359323e1d7f6669c3964d989d36eb450d370d0edd89a64d68a3",
+          "evidenceHash": "b664c37ba5547ba0b7ca3e66784098ba1ac60fcb1c8850e6c543374769dfc81b"
+        }
+      ]
+    },
+    {
+      "source": "Dual Attack. Must follow an off-hand attack. If it hits, Twisting Fangs strikes for +10…18…20 damage and struck foe suffers from Bleeding and Deep Wound for 5…17…20 seconds.",
+      "text": "雙重攻擊。必須接續在即刻攻擊之後。命中時，旋殺尖牙造成 +10…18…20 點傷害，且被命中的敵人陷入流血與重傷，持續 5…17…20 秒。",
+      "reason": "即刻攻击是连段前置；流血和重伤为两项病症，非额外两次伤害。命中伤害与病症持续秒数独立保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14603/variants/skill-version:gww:14603/description",
+          "englishHash": "1d500b63f78369d73082e53a5ff36e7395224b675e8068e886f19cd9eeb05892",
+          "evidenceHash": "c57e698a0a03c09f3c0da2ab8f7a7fd5628076a5d0df4c3fc528563061512462"
+        }
+      ]
+    },
+    {
+      "source": "Dual Attack. Deals +10…18…20 damage. Inflicts Bleeding and Deep Wound conditions (5…17…20 seconds). Must follow an off-hand attack.",
+      "text": "雙重攻擊。造成 +10…18…20 點傷害。使敵人陷入流血與重傷病症（5…17…20 秒）。必須接續在即刻攻擊之後。",
+      "reason": "即刻攻击是连段前置；流血和重伤为两项病症，非额外两次伤害。命中伤害与病症持续秒数独立保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14603/variants/skill-version:gww:14603/conciseDescription",
+          "englishHash": "0cade7c4f88707a5b2f81ce53776743e377eb42b6e2ae4df17d2253b9bdbb24e",
+          "evidenceHash": "c57e698a0a03c09f3c0da2ab8f7a7fd5628076a5d0df4c3fc528563061512462"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. All your Preparations are removed. Shoot arrows at target foe and up to 3 foes adjacent to your target. These arrows strike for +1…8…10 damage if they hit.",
+      "text": "弓術技能。移除你身上的所有準備技能效果。向目標敵人及與該目標相鄰的最多 3 名敵人射箭。這些箭矢命中時，造成 +1…8…10 點傷害。",
+      "reason": "移除准备技能效果，不删除技能；全文保留主目标和最多三名相邻敌人，简述只翻译其相邻敌人句。Glyphs异常另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51925/variants/skill-version:gww:51925/description",
+          "englishHash": "7aaa407df5b776fa84cc7d5661ea540962c0b6dd3395074bdf5d276b44d91e66",
+          "evidenceHash": "61e03ce31afd35d42e8792f8b7e5ac73ef0d33635444f776303d0f10cb7bd862"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Deals +1…8…10 damage. Hits up to 3 foes adjacent to your target. All your preparations are removed.",
+      "text": "弓術技能。造成 +1…8…10 點傷害。命中與目標相鄰的最多 3 名敵人。移除你身上的所有準備技能效果。",
+      "reason": "移除准备技能效果，不删除技能；全文保留主目标和最多三名相邻敌人，简述只翻译其相邻敌人句。Glyphs异常另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51925/variants/skill-version:gww:51925/conciseDescription",
+          "englishHash": "aade87d530e33022f90e3924e80a8ab55d9e3f63ffef4456f2245d4b9ef8657b",
+          "evidenceHash": "61e03ce31afd35d42e8792f8b7e5ac73ef0d33635444f776303d0f10cb7bd862"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 20 seconds, you have -2 Energy regeneration, and you gain 1…5…6 Energy every time you hit with an attack.",
+      "text": "精英加持魔法。持續 20 秒，你有 -2 格能量再生，且每次攻擊命中時獲得 1…5…6 點能量。",
+      "reason": "能量收益必须攻击命中，负两格再生为并行效果。精确保留每次命中、能量点数和二十秒窗口。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4564/variants/skill-version:gww:4564/description",
+          "englishHash": "154ef9cf1b31f5ae1d9c1129d1c3e3c91fe7f288bb53082676bdae3998700198",
+          "evidenceHash": "ed7d75118b0d2447e484fee653ea291041010018015817eff583645ef1ea9c29"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (20 seconds.) You gain 1…5…6 Energy each time you hit with an attack. You have -2 Energy regeneration.",
+      "text": "精英加持魔法。（20 秒。）每次攻擊命中時，你獲得 1…5…6 點能量。你有 -2 格能量再生。",
+      "reason": "能量收益必须攻击命中，负两格再生为并行效果。精确保留每次命中、能量点数和二十秒窗口。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4564/variants/skill-version:gww:4564/conciseDescription",
+          "englishHash": "87892e57182b178944d7e8bf60125f64cf03b0d604bb2a2f9b29b8ca4c91ff05",
+          "evidenceHash": "ed7d75118b0d2447e484fee653ea291041010018015817eff583645ef1ea9c29"
+        }
+      ]
+    }
+  ]
+}

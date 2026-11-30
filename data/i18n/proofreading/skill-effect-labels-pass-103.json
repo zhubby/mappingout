@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Increased Damage %",
+      "text": "承受傷害比例（%）",
+      "reason": "Frenzy兩版本的175…125%與200…150%是承受原傷害的比例，不是造成傷害增幅；與33%攻速分開。減傷在Frenzy之後結算的Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1302/variants/skill-version:gww:1302/effects/growth:0:var1/label",
+          "englishHash": "5982c827472aab975090ef4937810c9748c3ee78c0d9d39425240d86808d8779",
+          "evidenceHash": "2e7e16548dc2e8cce41ea85668d8daae4c72b7635f08aa4a39f1c93e86e5ab00"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1302/variants/skill-version:gww:321794/effects/growth:0:var1/label",
+          "englishHash": "5982c827472aab975090ef4937810c9748c3ee78c0d9d39425240d86808d8779",
+          "evidenceHash": "75d4f2a830e388444226029b0eb26b34438591eb9e0174c08b82c283e504c912"
+        }
+      ]
+    },
+    {
+      "source": "Increased damage %",
+      "text": "造成傷害增幅（%）",
+      "reason": "By Ural’s Hammer提高被復活隊伍成員造成的傷害；25…33%是增幅，不是剩餘傷害比例。不得套用大小寫不同的Frenzy承傷解讀。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64072/variants/skill-version:gww:64072/effects/growth:0:var1/label",
+          "englishHash": "b1a9893d76908d2aeb020bffdeddd59c2f7b16342357d365abf681136d84271e",
+          "evidenceHash": "3659fc25db2a32845bfeb69cff163153e23534796d9a0d61f96673cf2a2d83f8"
+        }
+      ]
+    },
+    {
+      "source": "Subsequent attacks",
+      "text": "後續不可格擋的攻擊次數",
+      "reason": "Way of the Fox表值是不能被格擋的後續攻擊次數；效果在期限或次數耗盡時結束，不是攻速或傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16284/variants/skill-version:gww:16284/effects/growth:0:var2/label",
+          "englishHash": "5c98f51af01c22b764a2f388f2fc478c61dd8779d6b6dccf41adec030f95d45d",
+          "evidenceHash": "3789f63cfcf86465900f982b01be81615138c60da81f5e928c714e87e1c9aaf1"
+        }
+      ]
+    },
+    {
+      "source": "+ Critical % chance",
+      "text": "致命一擊機率加成（%）",
+      "reason": "Fear Me提高對靜止敵人近戰攻擊的致命一擊機率；這是額外機率，不是總機率。附近敵人失能與怒氣充能Notes不混入本欄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2033/variants/skill-version:gww:2033/effects/growth:0:var3/label",
+          "englishHash": "ccd6bcee0ca4040d906d58f2419b0f9a125395b0f71ed2c48d6aaf0247e4c4c5",
+          "evidenceHash": "63cf604d97d50ae04ebf7f7625b17cbec426c633c2235f0161521219b9643d10"
+        }
+      ]
+    },
+    {
+      "source": "1 Energy spell heal",
+      "text": "消耗1能量法術的治療量",
+      "reason": "Aura of Restoration兩版本及Glyph of Restoration此表列消耗1能量法術的治療量；Glyph包含基本治療與按消耗計算的額外治療。PvE Notes明定不計消耗修正，PvP未列Notes不外推。Glyph原表0級31.5而現資料32的取整差異明列，不授予數列批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2756/variants/skill-version:gww:2756/effects/growth:1:var1/label",
+          "englishHash": "dc42752668676223d73d0537fd2d40753f9eb7cd0bcd9a579ed35adcd201727a",
+          "evidenceHash": "139f963eb38ccfb1884213b28acaa8d35cdb4057135c92f7957ec436e55d1a68"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2756/variants/skill-version:gww:297010/effects/growth:1:var1/label",
+          "englishHash": "dc42752668676223d73d0537fd2d40753f9eb7cd0bcd9a579ed35adcd201727a",
+          "evidenceHash": "1e6cfd559ce33c498d4a28e3a5475c73ca15446cd11d9dad3937aa0a7b60c7eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8198/variants/skill-version:gww:8198/effects/growth:1:var1/label",
+          "englishHash": "dc42752668676223d73d0537fd2d40753f9eb7cd0bcd9a579ed35adcd201727a",
+          "evidenceHash": "982571f8b33fc4c55a175ac0809e53dda03aa46d2de9e46ee30c7cba043f9911"
+        }
+      ]
+    },
+    {
+      "source": "Damage while moving",
+      "text": "移動時傷害",
+      "reason": "四技能只在敵人移動時造成此傷害，既有標籤保持。Binding Chains與Shameful Fear正文寫每秒，Weaken Knees與Winter’s Embrace由Notes補明每秒；Winter’s Embrace現有scope為single的差異不以本欄批准消除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6361/variants/skill-version:gww:6361/effects/growth:0:var1/label",
+          "englishHash": "c9981799b3a01799b05ccc8d72277d03214278d2d0d4a69c20e8e601f72a2f55",
+          "evidenceHash": "73646735451b730f0d30fb5587ef9872743459afd11fab655b3b59219c432363"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16317/variants/skill-version:gww:16317/effects/growth:0:var1/label",
+          "englishHash": "c9981799b3a01799b05ccc8d72277d03214278d2d0d4a69c20e8e601f72a2f55",
+          "evidenceHash": "3a5cec6e50ed5b13f238f01e36c9cf23dc41c21f49d879960722e27fc9e9628e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4312/variants/skill-version:gww:4312/effects/growth:0:var3/label",
+          "englishHash": "c9981799b3a01799b05ccc8d72277d03214278d2d0d4a69c20e8e601f72a2f55",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51867/variants/skill-version:gww:51867/effects/growth:0:var2/label",
+          "englishHash": "c9981799b3a01799b05ccc8d72277d03214278d2d0d4a69c20e8e601f72a2f55",
+          "evidenceHash": "72f36e9d8fcd222b621a8f5cfcfdda4e87607bc9d9a7c1262ffe5c4645f7d9a0"
+        }
+      ]
+    },
+    {
+      "source": "Expiration rate (%)",
+      "text": "加持到期加快（%）",
+      "reason": "Tranquility兩版本令加持提早到期；表值是到期加快比例，不改寫成同百分比期限縮短。期限向下取整；完整正文與簡述對施法者或受者的範圍差異及第81輪暫緩保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:6594/effects/growth:0:var2/label",
+          "englishHash": "a4bdf8cc3da09e6126461a98c57a067f1c139ef9c87867ee339ddfff8dd2885f",
+          "evidenceHash": "b5a50dec5b8a6beae37c1b3f07d09c86266c9b95ca294093a27eb3bccccc7533"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:321744/effects/growth:0:var2/label",
+          "englishHash": "a4bdf8cc3da09e6126461a98c57a067f1c139ef9c87867ee339ddfff8dd2885f",
+          "evidenceHash": "254c13114b66eba41cc15ac1a25ebc73413614244398135d901d1187de298b8b"
+        }
+      ]
+    },
+    {
+      "source": "Item spell duration",
+      "text": "抱持魔法持續時間",
+      "reason": "Anguished Was Lingwah此欄為持有骨灰的最長期限；沿用已審抱持魔法術語，不是一般物品壽命或降咒期限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6365/variants/skill-version:gww:6365/effects/growth:0:var1/label",
+          "englishHash": "de4c77cd449cdd237a92928b2b8f6464b5f110a96f32d274828cf8d1124697d6",
+          "evidenceHash": "9a092fb81618f3e8035c6b36c3e3f24eba348c81ee02dcf324850d2bd146ac83"
+        }
+      ]
+    },
+    {
+      "source": "Knock down chance %",
+      "text": "擊倒機率（%）",
+      "reason": "Great Dwarf Weapon此欄為武器命中時擊倒的機率，與額外傷害及20秒武器魔法期限分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59251/variants/skill-version:gww:59251/effects/growth:0:var2/label",
+          "englishHash": "3728566e4d62947188ebd2d3e92c6c93adec87cadcb846c05748e3b8d878d11c",
+          "evidenceHash": "861c0c686dca73db231776e93b1d6f9b9ece315c27b422c0f9009df4c7d747f4"
+        }
+      ]
+    },
+    {
+      "source": "Knock down duration",
+      "text": "擊倒持續時間",
+      "reason": "Reaper’s Sweep在移除加持後擊倒的持續時間；既有標籤正確保持，不批准無條件擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4550/variants/skill-version:gww:4550/effects/growth:0:var2/label",
+          "englishHash": "fe8e921cb5a52c4a5e088d00e3864b1d446455a00e467c7d4c54db2b7dac83a2",
+          "evidenceHash": "7d47e56409355719215920ff08d46d3026d650f50701c7317f7d2c06d2d399fd"
+        }
+      ]
+    },
+    {
+      "source": "Lifespan in seconds",
+      "text": "達到傷害上限所需存活時間",
+      "reason": "Destruction PvP的Notes表題明定累積至150傷害所需存活時間；不是靈的30秒壽命。0級150秒是理論所需時間，不表示靈實際可活150秒；原數列與施法者羅盤範圍bug保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2823/variants/skill-version:gww:207855/effects/table:0/label",
+          "englishHash": "5dc9b101aa503a707a130f10fcb5e18f7cb1dadf6d06733ebb8ffb0673e15367",
+          "evidenceHash": "372fd9fd7cfa5d2dce6e3ce1a3e1385eebb3a74e7324753126097686a4e1a769"
+        }
+      ]
+    },
+    {
+      "source": "Max damage returned",
+      "text": "傷害轉移上限",
+      "reason": "Reversal of Damage是下一次傷害中轉移給來源的最大量；超過上限仍承受剩餘傷害，不是全額反彈。無敵人仍能防傷，轉移先於其他減傷的Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13039/variants/skill-version:gww:13039/effects/growth:0:var1/label",
+          "englishHash": "6711fee2575b75bf64c7c71eeb65dd8f8355528f2fcfbc50f1dc0767eb103a34",
+          "evidenceHash": "c35f6d2ce266f607331854e1c916034af9a94875fa747e80fd8251fb4b2385a7"
+        }
+      ]
+    },
+    {
+      "source": "Max energy per ally",
+      "text": "每名盟友對應的回能上限",
+      "reason": "Leader’s Zeal按附近盟友數讓使用者獲得能量；本欄為每名盟友對應量，不是盟友的最大能量屬性。整次回能總上限由另一欄限定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15240/variants/skill-version:gww:15240/effects/growth:0:var1/label",
+          "englishHash": "11a98e236a725dd6c9656caaead3abe4cf24555aa6d77674c808e9d76f461e23",
+          "evidenceHash": "b64f2c23ba22926726823622fb673cff455028a748dc317e686a249f5e943e82"
+        }
+      ]
+    },
+    {
+      "source": "Maximum Energy gain",
+      "text": "每次施法獲得能量上限",
+      "reason": "Arcane Zeal依使用者已有加持數回能；此欄限制每次施法獲得量，不提高最大能量。加持數在當前法術完成前計算，不包含尚未完成的新加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4541/variants/skill-version:gww:4541/effects/growth:0:var1/label",
+          "englishHash": "9c309fa6c6ca49efda8cd16525ff4acd54df37b8224a17818c172a7d600b9824",
+          "evidenceHash": "305470305619baec2078ed9b4684a41dfea3ef73157650b4c8e100bee5777915"
+        }
+      ]
+    },
+    {
+      "source": "maximum Holy damage",
+      "text": "最大神聖傷害",
+      "reason": "Signet of Mystic Wrath按自身加持數造成神聖傷害並受本欄上限限制；既有譯文正確保持，不是每個加持各自的上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12993/variants/skill-version:gww:12993/effects/growth:0:var1/label",
+          "englishHash": "0a859263e4886113d42b4c9dfec08b39cedac762b36454099f5588924f673127",
+          "evidenceHash": "19638b918bac67c67440212c0dd01e17d87691107bcaa1a7f2a87c48771f8c4a"
+        }
+      ]
+    },
+    {
+      "source": "Cast time % increase",
+      "text": "施法時間增加百分比",
+      "reason": "Enchanter’s Conundrum兩版本延長目標施放加持的施法時間；100…200%是增加幅度，不是延長後總比例或施法失敗率。既有標籤保持；PvP正文重複description標記不授予批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1476/variants/skill-version:gww:1476/effects/growth:0:var1/label",
+          "englishHash": "5da8f85b49268b6da85eeed27eae7390402ce0c6897695ae86ce682dfcb6bde9",
+          "evidenceHash": "27ce48c8e4b805b489cb90072d55d95046690e23580f0b0ea23a9eb1645cbed8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1476/variants/skill-version:gww:253948/effects/growth:0:var1/label",
+          "englishHash": "5da8f85b49268b6da85eeed27eae7390402ce0c6897695ae86ce682dfcb6bde9",
+          "evidenceHash": "33616332144a51f084c1982c345452e2cb50cd15a70bb065354ae3ce65cb8170"
+        }
+      ]
+    },
+    {
+      "source": "Enchantments removed",
+      "text": "移除加持數",
+      "reason": "四技能此欄計算移除的加持數，不是已移除狀態。Chilblains作用於範圍敵人，另三技能作用於目標；Pain of Disenchantment體力損失、Rend自身失血與Strip竊取體力各自分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15400/variants/skill-version:gww:15400/effects/growth:0:var2/label",
+          "englishHash": "b8d2502fb8f1a12b55087884190283d5ba81f1aa196fbf2a98413bec0028cff5",
+          "evidenceHash": "0b40ad9da55bc2e653103dc5ba4fb9ffb7b0dbe2e32090b0bb1e2ab582b81dc9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4318/variants/skill-version:gww:4318/effects/growth:0:var1/label",
+          "englishHash": "b8d2502fb8f1a12b55087884190283d5ba81f1aa196fbf2a98413bec0028cff5",
+          "evidenceHash": "ca6abefee295294ed2d8dfc70ea45e882e11edc11c6a1656fd3d5591bdd5033b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15404/variants/skill-version:gww:15404/effects/growth:0:var1/label",
+          "englishHash": "b8d2502fb8f1a12b55087884190283d5ba81f1aa196fbf2a98413bec0028cff5",
+          "evidenceHash": "7d8ba842cc29219949805b9c5b78012704f7c0c73125783c03164e3c42dfed0b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1776/variants/skill-version:gww:1776/effects/growth:0:var1/label",
+          "englishHash": "b8d2502fb8f1a12b55087884190283d5ba81f1aa196fbf2a98413bec0028cff5",
+          "evidenceHash": "5cde2d3f6a54961b88e05116005e0f5c52994b5b181121b6bac3e10b8a825b52"
+        }
+      ]
+    },
+    {
+      "source": "+ Critical hit chance",
+      "text": "致命一擊機率加成",
+      "reason": "Way of the Assassin持匕首時增加致命一擊機率，不是總機率；原表與正文為百分比而既有單位為points，差異明列，不授予單位批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4432/variants/skill-version:gww:4432/effects/growth:0:var2/label",
+          "englishHash": "1720618071b0109e8c1e3422e6a428792c3dded80508064e22c4fbdcc786a1bf",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        }
+      ]
+    },
+    {
+      "source": "+ Health regeneration",
+      "text": "+ 體力再生",
+      "reason": "Feel No Pain與Volfen Blessing此欄為體力再生格數；既有譯文保持，不改為每秒等量體力或最大體力加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58323/variants/skill-version:gww:58323/effects/growth:0:var1/label",
+          "englishHash": "62136b3a2c0fb647da7dea38fbd9c644fd9ca0ffed245f571660d7bee4023865",
+          "evidenceHash": "5f8ad94f906b14ff1159f6d1db05e8d89b03045efa7cb3bbce269e7dc5295087"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58326/variants/skill-version:gww:58326/effects/growth:0:var2/label",
+          "englishHash": "62136b3a2c0fb647da7dea38fbd9c644fd9ca0ffed245f571660d7bee4023865",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        }
+      ]
+    },
+    {
+      "source": "+ Wilderness Survival",
+      "text": "+ 求生",
+      "reason": "Trapper’s Focus提高求生屬性；既有術語與加號正確保持，不是技能期限或陷阱傷害直接加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4271/variants/skill-version:gww:4271/effects/growth:0:var2/label",
+          "englishHash": "bbaa1cbf1ca882471096da9e160a75e15d663b87ddc0b9b41df37849ac490b62",
+          "evidenceHash": "d0b4f296679a7d5c567fd52b517bc724e5d4488b3ad09548fe33e10cf9071f3d"
+        }
+      ]
+    },
+    {
+      "source": "Attack speed increase",
+      "text": "攻擊速度增加",
+      "reason": "Way of the Assassin持匕首時提高攻擊速度，既有標籤保持。正文為百分比而現有單位為points的差異明列；不把攻速增幅換算為相同百分比攻擊間隔縮短。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4432/variants/skill-version:gww:4432/effects/growth:0:var1/label",
+          "englishHash": "b07069f03ba591865c0018c3d601b97ebae7717632ad09043cd08bcc101ef712",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        }
+      ]
+    },
+    {
+      "source": "Corpses left on death",
+      "text": "死亡留下的屍體數",
+      "reason": "Animate Flesh Golem此欄為血肉魔像死亡後留下的可利用屍體數；不是召喚所需屍體或等級。少見生成活NPC的bug保持，既有points單位不新增批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3952/variants/skill-version:gww:3952/effects/growth:0:var2/label",
+          "englishHash": "efe0448235153af4d1c0fb8af272286c20ed8039b27d2ed622b420f60b5f0495",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        }
+      ]
+    },
+    {
+      "source": "Healing on next spell",
+      "text": "下一個法術的額外治療量",
+      "reason": "Boon Signet令下一個以盟友為目標的治療或防護祈禱法術額外治療；法術本身不必含治療，但無指定目標的群體法術不觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2899/variants/skill-version:gww:2899/effects/growth:0:var2/label",
+          "englishHash": "52279fababc4f07fc1eaa70bda010d563c41dd9838880dbe9eff5411cf9e2b4a",
+          "evidenceHash": "52a42dd7a76f4109d7a5ccc0562d262690f314d2e4d9df258e477c5f269271eb"
+        }
+      ]
+    },
+    {
+      "source": "Increased energy cost",
+      "text": "額外能量消耗",
+      "reason": "Roaring Winds使範圍內非靈生物施放戰嚎與聖歌額外消耗能量；是新增消耗點數，不是回能、能量屬性或百分比。Notes也作用於怒氣戰嚎與聖歌。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6589/variants/skill-version:gww:6589/effects/growth:0:var2/label",
+          "englishHash": "4974a11d13874abe85a0c8183aeaca30822f351971f5173386b6ddcb093c7cff",
+          "evidenceHash": "599ddca0506d9eb1bac37a073d7a77f5a5cb78bdab323f696893efe79d2c00d5"
+        }
+      ]
+    },
+    {
+      "source": "Longer Preparations %",
+      "text": "準備技能期限延長（%）",
+      "reason": "Practiced Stance延長準備技能的生效期限；不是施放準備技能所需時間。30…300%是期限增幅，與冷卻加快50%分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4086/variants/skill-version:gww:4086/effects/growth:0:var2/label",
+          "englishHash": "77f198c04c7c7cd1188b36ecddffe1d28a9fbf6bf0326ef43d044c4dd71af18e",
+          "evidenceHash": "25db7a3dc8b164e4c1f7e0e1c3759583a008aa3795c6e8457cf5158163788e66"
+        }
+      ]
+    },
+    {
+      "source": "Total Damage (Target)",
+      "text": "目標總傷害",
+      "reason": "Energy Surge此表是目標失去能量數乘7的傷害；附近敵人只受該傷害75%，不能互換。實際能量不足時依實際失去量計算，不批准無條件滿表傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1481/variants/skill-version:gww:1481/effects/growth:0:varf/label",
+          "englishHash": "f5dffe18b8f82bd2fb1c91e9c9c0d4a10e7a7f1107894ca5e7151bfb1e8ef439",
+          "evidenceHash": "5e6d5a8ce13c04241d09cf0a4b2c5e028e2a6c0da32a0889a1c950bd602afa3f"
+        }
+      ]
+    },
+    {
+      "source": "+ Damage when critical",
+      "text": "致命一擊時額外傷害",
+      "reason": "Keen Arrow兩版本在致命一擊時額外造成此傷害；與基礎攻擊加傷分開，不能把critical誤譯為關鍵。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1242/variants/skill-version:gww:1242/effects/growth:0:var2/label",
+          "englishHash": "a7f75245380cc7ac6c1a47e40bfb793880c897e32148964070066d7532e188e4",
+          "evidenceHash": "f97f012de30b73aa0143a886a002fa041148dbbe34f28f27919fd5165818ac60"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1242/variants/skill-version:gww:240764/effects/growth:0:var2/label",
+          "englishHash": "a7f75245380cc7ac6c1a47e40bfb793880c897e32148964070066d7532e188e4",
+          "evidenceHash": "fd69eed94f2526e08b9ca43d2fddb38d7e143de094cb0f9dd02eb851be5e16c7"
+        }
+      ]
+    },
+    {
+      "source": "Additional cold damage",
+      "text": "額外冰凍傷害",
+      "reason": "Mystic Twister在使用者受到加持時追加寒冷傷害；與基本寒冷傷害分開，不是無條件總量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14386/variants/skill-version:gww:14386/effects/growth:0:var2/label",
+          "englishHash": "c0af1e3508f47c42df8f0185a542ba59845d28dd8ea76f572d5ad800115d8d40",
+          "evidenceHash": "cd7c609abc70a0666758ba3ea3e86c182abab54673ccff2f7d12cc162f93a16e"
+        }
+      ]
+    },
+    {
+      "source": "Additional health gain",
+      "text": "額外獲得體力",
+      "reason": "Twin Moon Sweep兩版本因移除加持而額外獲得體力；不是治療、最大體力或健康狀態。PvE Notes的一次攻擊兩次命中與PvP每擊25%減傷條件分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:14072/effects/growth:0:var2/label",
+          "englishHash": "67e4c4976b191eba899873b4f112f1bbfdf4b6c848e207c03444af5947a84319",
+          "evidenceHash": "5de678f85b8f87023eaedb9ec9b923df961efb3533cd19d8026b1021933c5880"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:274801/effects/growth:0:var2/label",
+          "englishHash": "67e4c4976b191eba899873b4f112f1bbfdf4b6c848e207c03444af5947a84319",
+          "evidenceHash": "96915fd886f641ba1d438e58914649e4a707840cc38cfc3a2556b7522e30b22f"
+        }
+      ]
+    },
+    {
+      "source": "Cold damage upon death",
+      "text": "目標死亡時的冰凍傷害",
+      "reason": "Icy Veins在受降咒目標死亡時對附近敵人造成寒冷傷害；不是施法者死亡，也不是初始傷害。降咒先於初始傷害，因此初始擊殺也能觸發的Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4314/variants/skill-version:gww:4314/effects/growth:0:var3/label",
+          "englishHash": "4acf2b30112cbe282f1eb266e14654bf3d0a9e4b8975baa6903e34352a249b5e",
+          "evidenceHash": "ff9fde306f06389423c59f48257c3f2fec64c50304147d8b231d769f424ac382"
+        }
+      ]
+    }
+  ]
+}

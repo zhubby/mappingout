@@ -43,19 +43,6 @@
       ]
     },
     {
-      "source": "* Greater Conflagration or Stone Striker can be used to eliminate the downside of this skill.\n* Heroes do not maintain this stance and rarely use it, so it may require micromanagement. This differs from the otherwise similar stances Mantra of Flame, Mantra of Frost, Mantra of Earth, and Mantra of Lightning, which are all maintained permanently by heroes and hence easier to use against elemental damage.\nSimilar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.\nIf you use a skill or combination of skills and effects that, after subtraction of the penalty from Elemental Resistance, still grants +26 or more armor rating against physical damage, Elemental Resistance's armor penalty does not function. See also armor calculation.",
-      "text": "* Greater Conflagration 或石之打擊可消除此技能的負面效果。\n* 英雄不會持續維持此態勢，也很少使用，因此可能需要手動操作。火焰頌歌、冰霜頌歌、大地頌歌及閃電頌歌雖然類似，英雄卻會持續維持，因而更容易用來對抗元素傷害。\n與 Cracked Armor 相同，此技能不會使護甲值低於 60；若你的「核心」護甲值原本低於 60，則不會使護甲低於該核心值。\n若使用某技能或多項技能與效果後，即使扣除此技能的懲罰，仍能對物理傷害提供至少 +26 護甲，此技能的護甲懲罰就不會生效。詳見護甲計算。",
-      "reason": "區分英雄不維持與其他頌歌常駐的行為；明確 60 或較低核心護甲的下限，以及扣除懲罰後仍至少 +26 物理護甲時懲罰失效的條件。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/notes/0",
-          "englishHash": "cbf9299b2dedc28c2ab234690d066c246dca189867ec5b77470a96b1be3cffa0",
-          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
-        }
-      ]
-    },
-    {
       "source": "* This skill creates a Spirit of Displacement.\n* Often used with Shelter and Union to provide superior damage reduction.\n* Since this spirit will usually die very quickly, it is best to use this skill before the fight starts so that when it actually does begin, this skill will be ready to use again.\n* Armor of Unfeeling can be used to reduce the damage taken by this spirit due to its effect.\n* Miss effects can reduce the damage taken by this spirit, since they are resolved before this spirit's block chance.\nThere is a delay of 2-3 seconds from the spirit's creation to its effect being applied, unlike other skills.\nThe spirit will take damage even for attacks blocked by another blocking source. \nThe duration bar beneath the effects monitor skill icon does not shrink over time like other effects with durations.",
       "text": "* 此技能會創造一個 Spirit of Displacement。\n* 常與庇護及聯合搭配，提供更強的減傷保護。\n* 此精靈通常很快死亡，因此最好在開戰前先施放，讓戰鬥真正開始時，此技能已能再次使用。\n* 無情護甲可減少精靈因自身效果受到的傷害。\n* 使攻擊未命中的效果，會先於此精靈的格擋機率結算，因此可減少精靈承受的傷害。\n與其他技能不同，精靈創造後須經過 2 至 3 秒，效果才會生效。\n即使攻擊由其他格擋來源擋下，此精靈仍會受到傷害。\n效果列技能圖示下方的持續時間條，不會像其他有時限的效果那樣隨時間縮短。",
       "reason": "將 spirit 統一為精靈；保留未命中先於格擋結算、其他來源格擋仍傷害精靈，以及創造後 2–3 秒才生效與時間條異常。",
@@ -117,19 +104,6 @@
           "key": "skills/skill:gww:4539/variants/skill-version:gww:4539/notes/0",
           "englishHash": "3eb175fc6fef47a2404d4754f26e50bc7c3224ab559b64e36a42abb7538b02b3",
           "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
-        }
-      ]
-    },
-    {
-      "source": "* When the Shambling Horror dies, the spawned Jagged Horror will trigger Explosive Growth, Boon of Creation, and Spirit's Gift.\n* Shambling Horrors are good targets for Taste of Death and Feast for the Dead, since it leaves a Jagged Horror when it dies.\n* When combined with Jagged Bones, two Jagged Horrors are produced.\n* The level of the Jagged Horror is determined by the Death Magic rank of the caster when the Shambling Horror was created.\n* Masterless Shambling Horrors do not spawn a Jagged Horror when they die.\n* This skill has a much longer recharge when compared to most animation skills, and thus cannot be relied upon alone to create a full army of minions.\n* The bleeding lasts for 25 seconds.\nThe descriptions do not mention the duration of the bleeding inflicted by the Jagged Horror.",
-      "text": "* Shambling Horror 死亡後產生的 Jagged Horror，會觸發爆發增長、創物者恩賜與生靈天賦。\n* Shambling Horror 適合作為死亡滋味或死亡盛宴的目標，因為死亡後仍會留下 Jagged Horror。\n* 搭配鋸齒骸骨，可產生兩個 Jagged Horror。\n* Jagged Horror 的等級，依最初創造 Shambling Horror 時施法者的死亡魔法等級決定。\n* 無主的 Shambling Horror 死亡時，不會產生 Jagged Horror。\n* 與多數操縱僕從的技能相比，此技能冷卻時間長得多，因此不能單靠它建立完整的僕從軍團。\n* 流血持續 25 秒。\n技能說明未提及 Jagged Horror 造成的流血持續時間。",
-      "reason": "修正兩種為兩個僕從、animation 為操縱僕從；保留創造原僕從時的屬性取值、無主不再生，以及 25 秒流血未見於說明。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:14053/variants/skill-version:gww:14053/notes/0",
-          "englishHash": "6fcedc9c8f5011f389c07c67e9743812e0f03e5c9d2954a988f5ccffb89c5f10",
-          "evidenceHash": "d6cfe09dc5a25c539aa7e1f8cc742482a0168ac31abad3646e6fa56238b2a6c4"
         }
       ]
     },
@@ -325,19 +299,6 @@
           "key": "skills/skill:gww:6409/variants/skill-version:gww:6409/notes/0",
           "englishHash": "f3a124648d51ab70d15b6f6da9bdf61442264d6ffa20211528959b3e13e73697",
           "evidenceHash": "25e72ac96d5d3e8f4c195bc7d6bb33a69c3c8bf4a179c60a410b56ee76a0444f"
-        }
-      ]
-    },
-    {
-      "source": "* In PvP, most physical damage characters carry an elemental damage weapon for use against Warriors (who often have less armor against elemental damage). This stance can be quite dangerous to use since, upon seeing it used, attackers can simply swap weapons.\n* This skill is often used by Warriors when farming in the Underworld.\nSimilar to Cracked Armor, this skill will not lower your armor rating below 60 or your \"core\" armor rating, if your \"core\" armor rating is lower than 60.\nIf you use a skill or combination of skills and effects that, after subtraction of the penalty from Physical Resistance, still grants +26 or more armor rating against elemental damage, Physical Resistance's armor penalty does not function. See also armor calculation.",
-      "text": "* PvP 中，多數物理輸出角色會攜帶元素傷害武器，用來對付元素護甲通常較低的戰士。此態勢可能很危險，因為敵人看到你使用後，只須切換武器就能利用其弱點。\n* 戰士在 Underworld 刷取時常使用此技能。\n與 Cracked Armor 相同，此技能不會使護甲值低於 60；若「核心」護甲原本低於 60，則不會低於該核心值。\n若使用某技能或多項技能與效果後，即使扣除此技能的懲罰，仍能對元素傷害提供至少 +26 護甲，此技能的護甲懲罰就不會生效。詳見護甲計算。",
-      "reason": "修正 farming 與姿態用語，保留 PvP 換元素武器反制；與元素抵抗相反，此處 +26 門檻檢查元素護甲，並保留 60 或較低核心值的下限。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:1664/variants/skill-version:gww:1664/notes/0",
-          "englishHash": "748acbdf4fd93d2fe8e80fd1804dbb8f03b38e59af785d612df91d7972ecfc23",
-          "evidenceHash": "5cf938d9628319eb384505e97f66d5889480443b3d4722c36248ea2d009adb7c"
         }
       ]
     },

@@ -1,5 +1,5 @@
 /**
- * [INPUT]: 依赖统一路径模块与独立 Node 子进程。
+ * [INPUT]: 依赖统一路径、固定技能审查输入与独立 Node 子进程。
  * [OUTPUT]: 验证非工程工作目录、空格路径和显式工程根。
  * [POS]: 工程重排的路径回归；不启动或发布桌面应用。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -40,12 +40,17 @@ describe('project paths', { timeout: 30000 }, () => {
   });
   it.each([
     { name: 'quests', validate: validateQuestData, metadata: ['quest-coverage.json', 'quest-discovery.json', 'quest-images.json'] },
-    { name: 'skills', validate: validateSkillData, metadata: ['skill-library-coverage.json', 'skill-library-discovery.json', 'skill-library-images.json'] },
+    { name: 'skills', validate: validateSkillData, metadata: ['skill-library-coverage.json', 'skill-library-discovery.json', 'skill-library-images.json', 'inputs/skill-effect-bindings.json'] },
   ])('keeps $name snapshot reads inside the explicit root', async ({ validate, metadata }) => {
     const root = await fs.mkdtemp(path.join(tmpdir(), 'mappingout evidence test '));
     try {
       await fs.mkdir(path.join(root, 'data/wiki'), { recursive: true });
-      for (const file of metadata) await fs.copyFile(path.join(projectRoot, 'data/wiki', file), path.join(root, 'data/wiki', file));
+      for (const file of metadata) {
+        const target = path.join(root, 'data/wiki', file);
+        if (file.startsWith('inputs/')) await expect(validate(path.join(projectRoot, 'public'), root)).rejects.toMatchObject({ code: 'ENOENT', path: target });
+        await fs.mkdir(path.dirname(target), { recursive: true });
+        await fs.copyFile(path.join(projectRoot, 'data/wiki', file), target);
+      }
       await expect(validate(path.join(projectRoot, 'public'), root)).rejects.toMatchObject({ code: 'ENOENT', path: expect.stringContaining(path.join(root, 'data/wiki/pages')) });
     } finally { await fs.rm(root, { recursive: true, force: true }); }
   });

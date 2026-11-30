@@ -1,17 +1,18 @@
 /**
- * [INPUT]: 依赖固定技能快照、技能来源判定、成长与效果编译器。
- * [OUTPUT]: 验证动态链接、再生衰减、备注表格、固定模板与收录边界。
+ * [INPUT]: 依赖固定技能快照、来源角色审查、成长与效果编译器。
+ * [OUTPUT]: 验证空标签及 Health 误判、过载、动态链接、再生格数与备注表格及算式。
  * [POS]: 技能数据语义回归；以独立预期值核对 Wiki 规则。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
 import {describe,expect,it} from 'vitest';
 import fs from 'node:fs';
 import {compileGrowth,skillEligibility,skillNotes,skillNoteFacts} from '../scripts/wiki/lib/skill-library-facts.mjs';
-import {compileEffects,metricOf} from '../scripts/wiki/lib/skill-effects.mjs';
+import {compileEffects,metricOf,tagsOf} from '../scripts/wiki/lib/skill-effects.mjs';
 import {templates} from '../scripts/wiki/lib/wikitext.mjs';
 const page=(fields:string)=>({title:'Test skill',wikitext:`{{Skill infobox\n${fields}\n}}`});
 const definition=(rows:string)=>`<div class="attr">{{{attribute}}}</div><div class="var">{{{var1 name}}}</div>${rows}`;
 const snapshot=(pageid:number)=>JSON.parse(fs.readFileSync(`data/wiki/pages/${pageid}.json`,'utf8'));
+const effectBindingReviews=JSON.parse(fs.readFileSync('data/wiki/inputs/skill-effect-bindings.json','utf8'));
 const notePages=[snapshot(305750),snapshot(304724)];
 const tableExpectations=JSON.parse(fs.readFileSync('tests/fixtures/skill-note-tables.json','utf8')) as {
  pageid:number;revid:number;columns:string[];rows:[string,string[]][];captions:string[];sourceOrder?:boolean;tableSource?:{pageid:number;revid:number};
@@ -92,6 +93,12 @@ describe('fixed skill notes',()=>{
   expect(vow.warnings.join('\n')).toContain('This does not occur for Energy Storage, dervish nor monk enchantments. Video.');
   expect(vow.notes+vow.warnings.join('\n')).not.toContain('{{');
  });
+ it('retains the recharge calculation exponent in notes and warnings',()=>{
+  const {notes,warnings}=skillNoteFacts(snapshot(14748));
+  const formula='2^16−1 cs = 65,535 cs = 10min 55.35s';
+  expect(notes).toContain(formula);
+  expect(warnings.join('\n')).toContain(formula);
+ });
  it('rejects unknown tables and templates instead of losing their values',()=>{
   expect(()=>skillNotes({title:'Unreviewed',wikitext:'== Notes ==\n{|\n! Rank !! Value\n|-\n| 1 || 2 || 3\n|}'})).toThrow('Invalid skill note table');
   expect(()=>skillNotes({title:'Unreviewed',wikitext:'== Notes ==\n{{unknown mechanic|7}}'})).toThrow('Unparsed skill note markup');
@@ -120,6 +127,58 @@ describe('fixed skill notes',()=>{
  });
 });
 describe('fixed skill effects',()=>{
+ it('does not infer healing from Health in the fixed degeneration source',()=>{
+  const toxin=snapshot(16295),heal=snapshot(2934);
+  expect(toxin.revid).toBe(2683974);
+  expect(heal.revid).toBe(2684781);
+  const toxinFields=templates(toxin.wikitext,'Skill infobox')[0].fields;
+  const healFields=templates(heal.wikitext,'Skill infobox')[0].fields;
+  expect(tagsOf(toxinFields,[],toxinFields.description)).toEqual(['Health Degeneration','Renewal']);
+  expect(tagsOf({},[],healFields.description)).toContain('Healing');
+ });
+ it.each([
+  [4290,2726359,['Decreased Energy Cost']],
+  [14872,2733219,['Bleeding']],
+  [1733,2695708,['Bleeding']],
+  [1677,2693217,['Decreased Energy Cost']],
+ ] as const)('ignores empty optional causes and removes fields in page %i', (pageid,revid,expected)=>{
+  const source=snapshot(pageid);
+  expect(source.revid).toBe(revid);
+  const fields=templates(source.wikitext,'Skill infobox')[0].fields;
+  expect(tagsOf(fields,[],fields.description)).toEqual(expected);
+ });
+ it('distinguishes the real Glyph of Energy prevention from Soul Ignition removal',()=>{
+  const glyph=snapshot(4236),soul=snapshot(321740);
+  expect(glyph.revid).toBe(2738822);
+  expect(soul.revid).toBe(2743415);
+  const glyphFields=templates(glyph.wikitext,'Skill infobox')[0].fields;
+  const soulFields=templates(soul.wikitext,'Skill infobox')[0].fields;
+  expect(glyph.wikitext).toContain('only cancels the base overcast cost');
+  expect(tagsOf(glyphFields,[],glyphFields.description)).toEqual(['Decreased Energy Cost','Increased Attribute','Overcast Prevention']);
+  expect(tagsOf(glyphFields,['Category:Overcast removing skills'],glyphFields.description)).toEqual(['Decreased Energy Cost','Increased Attribute','Overcast Prevention']);
+  expect(tagsOf(soulFields,[],soulFields.description)).toEqual(['Burning','Overcast Removal']);
+ });
+ it('keeps the Charr qualifier after vs. in the fixed Ebon Battle Standard of Honor source',()=>{
+  const source=snapshot(59022),progression=snapshot(64694);
+  expect(source.revid).toBe(2732698);
+  const fields=templates(source.wikitext,'Skill infobox')[0].fields;
+  const growth=compileGrowth(source,{'skill progression max10':progression.wikitext});
+  const result=compileEffects(source,fields,growth,{});
+  expect(result.effects).toHaveLength(3);
+  for(const effect of result.effects)expect(effect.condition).toBe('For 14…20 seconds, non-spirit allies in this area strike for +8…15 damage and an additional +7…10 vs. Charr');
+ });
+ it.each([
+  [4100,2718854,[['fixed:1','Health regeneration',4],['fixed:2','Energy regeneration',1]]],
+  [5878,2684068,[['fixed:2','Health regeneration',3]]],
+  [2783,2659479,[['fixed:0','Health regeneration',1],['fixed:1','Energy regeneration',1]]],
+ ] as const)('classifies fixed regeneration in page %i as pips', (pageid,revid,expected)=>{
+  const source=snapshot(pageid),progression=snapshot(11540);
+  expect(source.revid).toBe(revid);
+  const fields=templates(source.wikitext,'Skill infobox')[0].fields;
+  const growth=compileGrowth(source,{'skill progression':progression.wikitext});
+  const result=compileEffects(source,fields,growth,{});
+  for(const [id,label,value]of expected)expect(result.effects.find(effect=>effect.id===id)).toMatchObject({label,metric:'regeneration',unit:'pips',scope:'per-second',conditional:true,values:{fixed:value}});
+ });
  it.each([
   [1645,'Ether Lord','5…9…10','Energy','Hex Spell. You lose all Energy. For [[MO:growth:0:var1]] seconds, target foe suffers [[MO:growth:0:var2]] Energy degeneration, and you experience [[MO:growth:0:var3]] Energy regeneration.'],
   [1751,'Life Siphon','12…22…24','Health','Hex Spell. For [[MO:growth:0:var1]] seconds, target foe suffers [[MO:growth:0:var2]] Health degeneration, and you gain [[MO:growth:0:var3]] Health regeneration.'],
@@ -128,7 +187,7 @@ describe('fixed skill effects',()=>{
   const progression=JSON.parse(fs.readFileSync('data/wiki/pages/11540.json','utf8'));
   const fields=templates(source.wikitext,'Skill infobox')[0].fields;
   const growth=compileGrowth(source,{'skill progression':progression.wikitext});
-  const result=compileEffects(source,fields,growth,{});
+  const result=compileEffects(source,fields,growth,{},effectBindingReviews);
   expect(result.descriptionParts.filter(part=>part.effectId).map(part=>({effectId:part.effectId,raw:part.raw}))).toEqual([
    {effectId:'growth:0:var1',raw:duration},
    {effectId:'growth:0:var2',raw:'-1…3…3'},

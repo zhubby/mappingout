@@ -1,0 +1,791 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "For 20 seconds, you gain 1…3…4 Energy every time an enchantment on you ends",
+      "text": "持續 20 秒，每當你身上的一項加持結束時，獲得 1…3…4 點能量。",
+      "reason": "加持結束事件屬你自身，不是施法或盟友加持；Notes冥想不觸發自身保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12855/variants/skill-version:gww:12855/effects/growth:0:var1/condition",
+          "englishHash": "d118de7754ca20403801f0adb4bb6201a8aab334c03e0e87d594007b67f550bb",
+          "evidenceHash": "211a842d378cc661d162eac0ac7139191600d32d2c4df5b15d58ce659052b24d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12855/variants/skill-version:gww:12855/effects/fixed:1/condition",
+          "englishHash": "d118de7754ca20403801f0adb4bb6201a8aab334c03e0e87d594007b67f550bb",
+          "evidenceHash": "211a842d378cc661d162eac0ac7139191600d32d2c4df5b15d58ce659052b24d"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds, you gain no benefit from it",
+      "text": "持續 20 秒，你不會從此加持獲得任何效益。",
+      "reason": "此句是加持存在時的無效益窗口；結束才取得能量屬下一句，不改成技能完全無效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1661/variants/skill-version:gww:1661/effects/fixed:1/condition",
+          "englishHash": "858f343de3513d21b5f852cf633dcad5ed9b626a3b53b656dd1fcebdd01357f2",
+          "evidenceHash": "7a613035322fb41c67323b02b2526ca05fd5cc2bef5a9adcf6e3fa5b3fc2e15a"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds, you have +24 armor and +1…3…4 Health regeneration",
+      "text": "持續 20 秒，你獲得 +24 護甲與 +1…3…4 體力再生",
+      "reason": "重審護甲及再生雙效果；三個既有owner原譯保持，新同文採同譯，更新事件在下一句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14396/variants/skill-version:gww:14396/effects/growth:0:var1/condition",
+          "englishHash": "643c6d71d2aaeba1c3757d48f971dbebc2f05d6c7809020c0ae602a72a9b9858",
+          "evidenceHash": "891e43b25f5aff521ee18c18945731cdc4219cfb48ca075c7ab416ff2a917a22"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds, you have +40…88…100 maximum Health",
+      "text": "持續 20 秒，你的最大體力增加 +40…88…100 點。",
+      "reason": "最大體力增量不是立即治療；後句治療與Notes體力取得差異不合併進本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11225/variants/skill-version:gww:11225/effects/growth:0:var1/condition",
+          "englishHash": "46e6ace2bdf2800338a1a915a67c8cdd759ccbbfdc8483825342fbe477168e13",
+          "evidenceHash": "a35c3bf3910ab1dcd231af23eb46cab28e19c15dc4ca1e1da353ac044fabc5ad"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11225/variants/skill-version:gww:11225/effects/fixed:2/condition",
+          "englishHash": "46e6ace2bdf2800338a1a915a67c8cdd759ccbbfdc8483825342fbe477168e13",
+          "evidenceHash": "a35c3bf3910ab1dcd231af23eb46cab28e19c15dc4ca1e1da353ac044fabc5ad"
+        }
+      ]
+    },
+    {
+      "source": "For 20…30 seconds you gain a random Asura benefit every time you earn experience from killing an enemy",
+      "text": "持續 20…30 秒，每當你因擊殺敵人而獲得經驗時，取得一項隨機阿蘇拉增益。",
+      "reason": "觸發條件是擊殺取得經驗，Notes至少1經驗與隨機效益表保持，不改為每次敵人死亡。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58328/variants/skill-version:gww:58328/effects/growth:0:var1/condition",
+          "englishHash": "e2cd5b81a5385d50c317ab6147a1b5e28ee49186062179087d905da9f34a9749",
+          "evidenceHash": "afdd7c303b15b1e3261f340cf203f80c300ab00fbf4718ac1bd3bb53f2bf5baa"
+        }
+      ]
+    },
+    {
+      "source": "For 20…39…44 seconds, allies in the area are immune to disease, and anyone striking those allies in melee becomes Diseased for 3…13…15 seconds",
+      "text": "持續 20…39…44 秒，該區域內的盟友免疫疾病；任何以近戰攻擊命中這些盟友者，都會染上疾病，持續 3…13…15 秒。",
+      "reason": "免疫受者為區域盟友，疾病受者為近戰攻擊者；Notes施加時移除既有疾病與指定目標異常分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4058/variants/skill-version:gww:4058/effects/growth:0:var1/condition",
+          "englishHash": "f660cc615d0eed99bf6163803c4c26e5bc25f8f5af9b99017a485e9ffd9511f2",
+          "evidenceHash": "bb082b8e715a37743de1d11fd24b1e69cff4e0c326c1c445f9a19e825aa6492b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4058/variants/skill-version:gww:4058/effects/growth:0:var2/condition",
+          "englishHash": "f660cc615d0eed99bf6163803c4c26e5bc25f8f5af9b99017a485e9ffd9511f2",
+          "evidenceHash": "bb082b8e715a37743de1d11fd24b1e69cff4e0c326c1c445f9a19e825aa6492b"
+        }
+      ]
+    },
+    {
+      "source": "For 24 seconds, foes struck by your physical attacks become Poisoned for 3…13…15 seconds",
+      "text": "持續 24 秒，被你的武技武器攻擊命中的敵人會中毒，持續 3…13…15 秒。",
+      "reason": "physical attacks按Notes指武技武器攻擊，即使造成非物理傷害也適用；不擴張至法杖或魔杖，命中後施加病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3713/variants/skill-version:gww:3713/effects/growth:0:var1/condition",
+          "englishHash": "1449b53584d9646e77a57670b52256a9c5fa74f69ef5b464b220f78b898a7d93",
+          "evidenceHash": "1a960540474afd530b72ef0ebe310c166506261fe86b468a055d70978ccd06f5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3713/variants/skill-version:gww:3713/effects/fixed:1/condition",
+          "englishHash": "1449b53584d9646e77a57670b52256a9c5fa74f69ef5b464b220f78b898a7d93",
+          "evidenceHash": "1a960540474afd530b72ef0ebe310c166506261fe86b468a055d70978ccd06f5"
+        }
+      ]
+    },
+    {
+      "source": "For 24 seconds, your arrows cause Bleeding for 3…13…15 seconds",
+      "text": "持續 24 秒，你的箭矢會造成流血，持續 3…13…15 秒。",
+      "reason": "箭矢施加流血，非任意武器；啟用時護甲懲罰屬下一句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3714/variants/skill-version:gww:3714/effects/growth:0:var1/condition",
+          "englishHash": "8dd21a7bc635fedb48cde4b56deac18840c7ebbef11ed9deab193bcc1bba94e8",
+          "evidenceHash": "ec49f9e38d6e2c19f6c3c10f5264315b87994fa09ed18438618cc2a15af17acb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3714/variants/skill-version:gww:3714/effects/fixed:1/condition",
+          "englishHash": "8dd21a7bc635fedb48cde4b56deac18840c7ebbef11ed9deab193bcc1bba94e8",
+          "evidenceHash": "ec49f9e38d6e2c19f6c3c10f5264315b87994fa09ed18438618cc2a15af17acb"
+        }
+      ]
+    },
+    {
+      "source": "For 24 seconds, your arrows deal fire damage and hit for an additional 3…20…24 fire damage",
+      "text": "持續 24 秒，你的箭矢造成火焰傷害，並額外造成 3…20…24 點火焰傷害。",
+      "reason": "箭矢傷害類型轉換與額外火傷分開；Notes額外包受護甲及物理觸發失效保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6581/variants/skill-version:gww:6581/effects/growth:0:var1/condition",
+          "englishHash": "30c53764b23059f324362b9795f995c291908dfd07013658158212e262bb1f57",
+          "evidenceHash": "303f0d67838059479458dd9a9de067cf8c255291c133e395918a1ecc1d104ac3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6581/variants/skill-version:gww:6581/effects/fixed:1/condition",
+          "englishHash": "30c53764b23059f324362b9795f995c291908dfd07013658158212e262bb1f57",
+          "evidenceHash": "303f0d67838059479458dd9a9de067cf8c255291c133e395918a1ecc1d104ac3"
+        }
+      ]
+    },
+    {
+      "source": "For 24 seconds, your arrows explode on contact, dealing 3…15…18 fire damage to target and all adjacent foes",
+      "text": "持續 24 秒，你的箭矢在接觸時爆炸，對目標及其所有相鄰敵人造成 3…15…18 點火焰傷害。",
+      "reason": "爆炸不要求箭矢成功命中，Notes未命中被格擋仍爆炸保持；不把箭矢本身轉成火傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6579/variants/skill-version:gww:6579/effects/growth:0:var1/condition",
+          "englishHash": "2320ebe40de06d2f5085a2d3e5b39b65ee16a6bf88651c2c287fbdd5672cb453",
+          "evidenceHash": "4069070e5deac6919552edefca948aed05b37d97a7f639c859d2e23d1c1e882a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6579/variants/skill-version:gww:6579/effects/fixed:1/condition",
+          "englishHash": "2320ebe40de06d2f5085a2d3e5b39b65ee16a6bf88651c2c287fbdd5672cb453",
+          "evidenceHash": "4069070e5deac6919552edefca948aed05b37d97a7f639c859d2e23d1c1e882a"
+        }
+      ]
+    },
+    {
+      "source": "For 24 seconds, your arrows move twice as fast",
+      "text": "持續 24 秒，你的箭矢飛行速度變為兩倍。",
+      "reason": "PvP只提升箭速，不加入PvE額外傷害；不是攻擊速度或射速。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2417/variants/skill-version:gww:192502/effects/fixed:0/condition",
+          "englishHash": "69a99fa74afb58f371def6f9d22c0aa49d12cf687774d91ba829c7e3933279c8",
+          "evidenceHash": "83fb09ea89c7634b0249e01d0d033ad83f85ef9dd362ef464e6c537c6247f176"
+        }
+      ]
+    },
+    {
+      "source": "For 24 seconds, your arrows move twice as fast and deal 3…9…10 extra damage",
+      "text": "持續 24 秒，你的箭矢飛行速度變為兩倍，並額外造成 3…9…10 點傷害。",
+      "reason": "PvE同時箭速與傷害增量，不把箭速誤譯攻速；Notes特殊弧線例外保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2417/variants/skill-version:gww:2417/effects/growth:0:var1/condition",
+          "englishHash": "d26188b6ce4dce6c1531f67a7b87a35bfbdb5c878f7a13195d20fb48eb620c61",
+          "evidenceHash": "9fb14d5254479cae12da24d02f93c77c40c02f8744d0387de8820373cf0b26e6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2417/variants/skill-version:gww:2417/effects/fixed:1/condition",
+          "englishHash": "d26188b6ce4dce6c1531f67a7b87a35bfbdb5c878f7a13195d20fb48eb620c61",
+          "evidenceHash": "9fb14d5254479cae12da24d02f93c77c40c02f8744d0387de8820373cf0b26e6"
+        }
+      ]
+    },
+    {
+      "source": "For 25…53…60 seconds, you are attuned to Air, Fire, Water, and Earth and gain +1…2…2 to these attributes",
+      "text": "持續 25…53…60 秒，你調和風、火、水及地四種元素，且這些屬性各增加 +1…2…2。",
+      "reason": "加值套用四項元素屬性，不是所有屬性；後句回能成本與比例獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4064/variants/skill-version:gww:4064/effects/growth:0:var1/condition",
+          "englishHash": "3ae4d914f92679de6651d7b327a9db38f05b987820124067439cc889da494a07",
+          "evidenceHash": "5d4460fef08ecd3d3129aa5b2d1700db494d036d786610b82f02e7caae373ea7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4064/variants/skill-version:gww:4064/effects/growth:0:var2/condition",
+          "englishHash": "3ae4d914f92679de6651d7b327a9db38f05b987820124067439cc889da494a07",
+          "evidenceHash": "5d4460fef08ecd3d3129aa5b2d1700db494d036d786610b82f02e7caae373ea7"
+        }
+      ]
+    },
+    {
+      "source": "For 2…13…16 seconds, target foe suffers -8 Health degeneration",
+      "text": "持續 2…13…16 秒，目標敵人承受 -8 刻度體力衰減。",
+      "reason": "負號、固定衰減刻度與成長期限分開；不改為每秒八點傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1557/variants/skill-version:gww:1557/effects/growth:0:var1/condition",
+          "englishHash": "316fc8db4a13676d9a0766c729cda389c36c2d7c4eee2b0e40c78cc16dfbfda8",
+          "evidenceHash": "a0fea26bfe6727344a3772e7bb078a7aa5013838cc093ee8db823fc169dbd177"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1557/variants/skill-version:gww:1557/effects/fixed:1/condition",
+          "englishHash": "316fc8db4a13676d9a0766c729cda389c36c2d7c4eee2b0e40c78cc16dfbfda8",
+          "evidenceHash": "a0fea26bfe6727344a3772e7bb078a7aa5013838cc093ee8db823fc169dbd177"
+        }
+      ]
+    },
+    {
+      "source": "For 2…4…4 seconds, all allies within earshot gain 1…2…2 Energy regeneration",
+      "text": "持續 2…4…4 秒，音量所及範圍內所有盟友獲得 1…2…2 刻度能量再生。",
+      "reason": "能量再生刻度不是瞬間能量取得；盟友範圍不限隊員。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4520/variants/skill-version:gww:4520/effects/growth:0:var1/condition",
+          "englishHash": "8e259e2946569a5339e3ebb56ffb981c17ed28ddd963419063ece65e44d7c53f",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4520/variants/skill-version:gww:4520/effects/growth:0:var2/condition",
+          "englishHash": "8e259e2946569a5339e3ebb56ffb981c17ed28ddd963419063ece65e44d7c53f",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        }
+      ]
+    },
+    {
+      "source": "For 2…6…7 seconds, target foe cannot be the target of enchantments",
+      "text": "持續 2…6…7 秒，目標敵人不能成為加持魔法的目標。",
+      "reason": "限制指定目標，不是不能施放任何加持；Notes無需指定目標的自我加持仍可施放保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4423/variants/skill-version:gww:321732/effects/growth:0:var1/condition",
+          "englishHash": "d734a5a110d38f7f5399db9ff402cd82310079f674b388b15c73fa53772fea93",
+          "evidenceHash": "3b75ba9f8a1ad3cf9e9f79f1bbed8cc89f2dd37fe7c825a1f60d7d374afa7781"
+        }
+      ]
+    },
+    {
+      "source": "For 2…7…8 seconds, all of touched target foe's skills are disabled, and all of your skills are disabled for 5 seconds",
+      "text": "你接觸的目標敵人的所有技能停用 2…7…8 秒；你的所有技能停用 5 秒。",
+      "reason": "兩受者停用期限不同，不能把敵人成長期限套到自身；Notes正在啟用技能失敗時序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1469/variants/skill-version:gww:1469/effects/growth:0:var1/condition",
+          "englishHash": "d058009454875037bbb8897a0da7a0c3d99b6a287b75c701f2a0d66e70e63913",
+          "evidenceHash": "f3834675e603b40f35b45f95322d516b651ae28fa1abac2f52814e991105624c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1469/variants/skill-version:gww:1469/effects/fixed:1/condition",
+          "englishHash": "d058009454875037bbb8897a0da7a0c3d99b6a287b75c701f2a0d66e70e63913",
+          "evidenceHash": "f3834675e603b40f35b45f95322d516b651ae28fa1abac2f52814e991105624c"
+        }
+      ]
+    },
+    {
+      "source": "For 2…8…10 seconds, target foe takes twice as long to activate non-attack skills",
+      "text": "持續 2…8…10 秒，目標敵人啟用非攻擊技能所需的時間變為兩倍。",
+      "reason": "限非攻擊技能啟用時間，不是冷卻或攻速，不擴張到攻擊技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51853/variants/skill-version:gww:51853/effects/growth:0:var1/condition",
+          "englishHash": "f1fabdf3b08210c1dfeefb4b0bfbd85d7973db957d1de45f7905531c06de007b",
+          "evidenceHash": "1c4fa594a53c7a7ecafb68220169cb1802f8e565119d066f275b28eed6ece00f"
+        }
+      ]
+    },
+    {
+      "source": "For 2…8…10 seconds, you attack 25% faster",
+      "text": "持續 2…8…10 秒，你的攻擊速度提高 25%。",
+      "reason": "兩版同文共同攻速與期限，不改為傷害增幅。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11236/variants/skill-version:gww:11236/effects/fixed:1/label",
+          "englishHash": "dcb3ea85e77401b03c2d6ac1f5d66f1bea7e29a52f91e445ca94e93e9d4103a1",
+          "evidenceHash": "b0674611ceda2eedf79aa4406386169b17ab89b573f5ab35a55025883759437d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11236/variants/skill-version:gww:280563/effects/fixed:1/label",
+          "englishHash": "dcb3ea85e77401b03c2d6ac1f5d66f1bea7e29a52f91e445ca94e93e9d4103a1",
+          "evidenceHash": "3c3cd6bfdd0ba82eac9bb8e56bd2648545655d60554e4ad24051532b94af7c90"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11236/variants/skill-version:gww:11236/effects/growth:0:var1/condition",
+          "englishHash": "dcb3ea85e77401b03c2d6ac1f5d66f1bea7e29a52f91e445ca94e93e9d4103a1",
+          "evidenceHash": "b0674611ceda2eedf79aa4406386169b17ab89b573f5ab35a55025883759437d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11236/variants/skill-version:gww:11236/effects/fixed:1/condition",
+          "englishHash": "dcb3ea85e77401b03c2d6ac1f5d66f1bea7e29a52f91e445ca94e93e9d4103a1",
+          "evidenceHash": "b0674611ceda2eedf79aa4406386169b17ab89b573f5ab35a55025883759437d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11236/variants/skill-version:gww:280563/effects/growth:0:var1/condition",
+          "englishHash": "dcb3ea85e77401b03c2d6ac1f5d66f1bea7e29a52f91e445ca94e93e9d4103a1",
+          "evidenceHash": "3c3cd6bfdd0ba82eac9bb8e56bd2648545655d60554e4ad24051532b94af7c90"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11236/variants/skill-version:gww:280563/effects/fixed:1/condition",
+          "englishHash": "dcb3ea85e77401b03c2d6ac1f5d66f1bea7e29a52f91e445ca94e93e9d4103a1",
+          "evidenceHash": "3c3cd6bfdd0ba82eac9bb8e56bd2648545655d60554e4ad24051532b94af7c90"
+        }
+      ]
+    },
+    {
+      "source": "For 2…8…10 seconds, you attack 33% faster",
+      "text": "持續 2…8…10 秒，你的攻擊速度提高 33%。",
+      "reason": "攻速提升獨立；結束失去所有怒氣屬下一句，Notes重施也失怒氣保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16021/variants/skill-version:gww:16021/effects/fixed:1/label",
+          "englishHash": "b54b33c1d683c2c7b87c19e280b2d2bfa2a5829d23f4033603f59940a8ea4968",
+          "evidenceHash": "b18ce07ee9294695c8894658ae8332b60f0ff71f97d516efd37aae773c0fd55c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16021/variants/skill-version:gww:16021/effects/growth:0:var1/condition",
+          "englishHash": "b54b33c1d683c2c7b87c19e280b2d2bfa2a5829d23f4033603f59940a8ea4968",
+          "evidenceHash": "b18ce07ee9294695c8894658ae8332b60f0ff71f97d516efd37aae773c0fd55c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16021/variants/skill-version:gww:16021/effects/fixed:1/condition",
+          "englishHash": "b54b33c1d683c2c7b87c19e280b2d2bfa2a5829d23f4033603f59940a8ea4968",
+          "evidenceHash": "b18ce07ee9294695c8894658ae8332b60f0ff71f97d516efd37aae773c0fd55c"
+        }
+      ]
+    },
+    {
+      "source": "For 3 seconds all foes adjacent to target ally are struck for 4…41…50 lightning damage each second",
+      "text": "持續 3 秒，每秒對目標盟友的所有相鄰敵人造成 4…41…50 點閃電傷害。",
+      "reason": "PvP每秒傷害，範圍中心為目標盟友，不是施法者；不套PvE延遲一次傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2810/variants/skill-version:gww:136082/effects/growth:0:var1/condition",
+          "englishHash": "4f29c86c50769f7d980167d8267fc0781a904cee15a3a536d4c622d273327df2",
+          "evidenceHash": "9a07bea76f0e4823dddb46cb29249a2400e3e7fa79102525442546b71762c55b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2810/variants/skill-version:gww:136082/effects/fixed:1/condition",
+          "englishHash": "4f29c86c50769f7d980167d8267fc0781a904cee15a3a536d4c622d273327df2",
+          "evidenceHash": "9a07bea76f0e4823dddb46cb29249a2400e3e7fa79102525442546b71762c55b"
+        }
+      ]
+    },
+    {
+      "source": "For 3 seconds, all damage you take is reduced by 75%",
+      "text": "持續 3 秒，你承受的所有傷害減少 75%。",
+      "reason": "75%是傷害減幅，仍承受剩餘傷害；結束回能為後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4339/variants/skill-version:gww:4339/effects/fixed:2/label",
+          "englishHash": "6a49951b2f5be5ca9c1713ba8090fa2d8940e34682c3abd5a11b2ae34c1352ed",
+          "evidenceHash": "0476cc1f34e0d960484a6b6e241c7281efcbb3ed8d677780b086a47a8abfc2ee"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4339/variants/skill-version:gww:4339/effects/fixed:1/condition",
+          "englishHash": "6a49951b2f5be5ca9c1713ba8090fa2d8940e34682c3abd5a11b2ae34c1352ed",
+          "evidenceHash": "0476cc1f34e0d960484a6b6e241c7281efcbb3ed8d677780b086a47a8abfc2ee"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4339/variants/skill-version:gww:4339/effects/fixed:2/condition",
+          "englishHash": "6a49951b2f5be5ca9c1713ba8090fa2d8940e34682c3abd5a11b2ae34c1352ed",
+          "evidenceHash": "0476cc1f34e0d960484a6b6e241c7281efcbb3ed8d677780b086a47a8abfc2ee"
+        }
+      ]
+    },
+    {
+      "source": "For 3 seconds, target ally gains 50…90…100% more Health when healed and takes 5…41…50% less damage",
+      "text": "持續 3 秒，目標盟友接受治療時恢復的體力增加 50…90…100%，且承受的傷害減少 5…41…50%。",
+      "reason": "增加的是受治療量，不是最大體力；減傷與治療增幅使用不同數列，Notes神恩與Spirit Bond時序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2625/variants/skill-version:gww:2625/effects/growth:0:var1/condition",
+          "englishHash": "e5a41bc68de524e5641bc9a060371b380bedf23374492ec8da60e5af80ee758a",
+          "evidenceHash": "90f9a2b52b833f1634fcbf4b1757b8d1d8a8a51f034cc8000d5004e9d66e6c6b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2625/variants/skill-version:gww:2625/effects/growth:0:var2/condition",
+          "englishHash": "e5a41bc68de524e5641bc9a060371b380bedf23374492ec8da60e5af80ee758a",
+          "evidenceHash": "90f9a2b52b833f1634fcbf4b1757b8d1d8a8a51f034cc8000d5004e9d66e6c6b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2625/variants/skill-version:gww:2625/effects/fixed:2/condition",
+          "englishHash": "e5a41bc68de524e5641bc9a060371b380bedf23374492ec8da60e5af80ee758a",
+          "evidenceHash": "90f9a2b52b833f1634fcbf4b1757b8d1d8a8a51f034cc8000d5004e9d66e6c6b"
+        }
+      ]
+    },
+    {
+      "source": "For 3 seconds, target and all nearby foes move 90% slower",
+      "text": "持續 3 秒，目標及所有附近敵人的移動速度降低 90%。",
+      "reason": "減速不是降至原速90%，附近與相鄰區分；結束虛弱為下一句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51871/variants/skill-version:gww:51871/effects/fixed:2/label",
+          "englishHash": "2d4cbd6d53dd784dd631d21b9a72464fda863466c2d03a82eab964e9250f8a7b",
+          "evidenceHash": "190c4aaf810c67e813b885d16152b277d2d5d3f1f1faf546316fd481479ecffc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51871/variants/skill-version:gww:51871/effects/fixed:1/condition",
+          "englishHash": "2d4cbd6d53dd784dd631d21b9a72464fda863466c2d03a82eab964e9250f8a7b",
+          "evidenceHash": "190c4aaf810c67e813b885d16152b277d2d5d3f1f1faf546316fd481479ecffc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51871/variants/skill-version:gww:51871/effects/fixed:2/condition",
+          "englishHash": "2d4cbd6d53dd784dd631d21b9a72464fda863466c2d03a82eab964e9250f8a7b",
+          "evidenceHash": "190c4aaf810c67e813b885d16152b277d2d5d3f1f1faf546316fd481479ecffc"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds you have +2…3 Health regeneration",
+      "text": "持續 30 秒，你獲得 +2…3 刻度體力再生。",
+      "reason": "再生刻度與醉酒時最大體力增益分開，不擅加入醉酒條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58323/variants/skill-version:gww:58323/effects/growth:0:var1/condition",
+          "englishHash": "b24463e7d87109a3e05646d3e245f811416ff9885c7d8f83018bd9b32db4a16a",
+          "evidenceHash": "5f8ad94f906b14ff1159f6d1db05e8d89b03045efa7cb3bbce269e7dc5295087"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58323/variants/skill-version:gww:58323/effects/fixed:2/condition",
+          "englishHash": "b24463e7d87109a3e05646d3e245f811416ff9885c7d8f83018bd9b32db4a16a",
+          "evidenceHash": "5f8ad94f906b14ff1159f6d1db05e8d89b03045efa7cb3bbce269e7dc5295087"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, Echo is replaced with the next skill you use",
+      "text": "持續 30 秒，回音被你接下來使用的技能取代。",
+      "reason": "下一個技能替換自身技能，不是複製任意當前技能；複製後另一個30秒與Notes不能複製自身等界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1305/variants/skill-version:gww:1305/effects/fixed:0/condition",
+          "englishHash": "cc96698ccb58df4603e9ff609edc9f10ad0dd13354e163192730468a10f7929d",
+          "evidenceHash": "75e2149b541e151b846c716220bb781d8099a86b784158248ca7d60100d2e292"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, all dead party members in earshot are resurrected with full Health and Energy",
+      "text": "音量所及範圍內所有死亡的隊員以全滿體力與能量復活，此效果持續 30 秒。",
+      "reason": "復活與效果期限分開，不改為連續三十秒重複復活；結束死亡與傷害增幅屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64072/variants/skill-version:gww:64072/effects/fixed:1/condition",
+          "englishHash": "8f2d257d7a8e1c6f428c2cb14810be257fc31456601bb3705248a4d06905bfc6",
+          "evidenceHash": "3659fc25db2a32845bfeb69cff163153e23534796d9a0d61f96673cf2a2d83f8"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, each time target ally attacks or casts a spell, that ally is healed for 5…17…20 Health",
+      "text": "持續 30 秒，每當目標盟友攻擊或施放法術時，為該盟友恢復 5…17…20 點體力。",
+      "reason": "攻擊事件不要求命中，法術施放亦觸發；Notes多攻擊與多次命中差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2958/variants/skill-version:gww:2958/effects/growth:0:var1/condition",
+          "englishHash": "afe51a3138ec4ac73a5b0fa8a388cdb795b101c2e7a058d42569eda62668e0d2",
+          "evidenceHash": "c0dcd8e56b22769bf8602c412b8dfe1b9e7390592a78f41c7fd8384b7580a4ed"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2958/variants/skill-version:gww:2958/effects/fixed:1/condition",
+          "englishHash": "afe51a3138ec4ac73a5b0fa8a388cdb795b101c2e7a058d42569eda62668e0d2",
+          "evidenceHash": "c0dcd8e56b22769bf8602c412b8dfe1b9e7390592a78f41c7fd8384b7580a4ed"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, each time target foe is the target of an enchantment, the caster of that enchantment takes 15…63…75 damage",
+      "text": "持續 30 秒，每當目標敵人成為一項加持魔法的目標時，該加持魔法的施法者受到 15…63…75 點傷害。",
+      "reason": "受傷者是加持施法者，不是被加持敵人；Notes更新加持也觸發保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13030/variants/skill-version:gww:13030/effects/growth:0:var1/condition",
+          "englishHash": "24c98b142c233df0470896984a463039d5fb6243859f82c3495628c92ff032e8",
+          "evidenceHash": "907022044af2fe8d0d5e2e2ac73fbf7f746823447ce4f24cd2301e16f28936db"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13030/variants/skill-version:gww:13030/effects/fixed:1/condition",
+          "englishHash": "24c98b142c233df0470896984a463039d5fb6243859f82c3495628c92ff032e8",
+          "evidenceHash": "907022044af2fe8d0d5e2e2ac73fbf7f746823447ce4f24cd2301e16f28936db"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, every time target foe is healed, the healer takes 20…68…80 damage",
+      "text": "持續 30 秒，每當目標敵人接受治療時，治療者受到 20…68…80 點傷害。",
+      "reason": "傷害受者為治療者，非被治療敵人；Notes只直接治療與施法者敵人、先傷後治療界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4310/variants/skill-version:gww:4310/effects/growth:0:var1/condition",
+          "englishHash": "8c32bed14f721c8758adc5b31dd8a0030e85726fe16efd46e253ada7b4ff59bf",
+          "evidenceHash": "b9eeee87266703a1fa6fe66c3281135d8087bd743841c91acde28b757754f015"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4310/variants/skill-version:gww:4310/effects/fixed:1/condition",
+          "englishHash": "8c32bed14f721c8758adc5b31dd8a0030e85726fe16efd46e253ada7b4ff59bf",
+          "evidenceHash": "b9eeee87266703a1fa6fe66c3281135d8087bd743841c91acde28b757754f015"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, if target ally dies, all adjacent foes take 26…85…100 damage and are Poisoned for 15 seconds",
+      "text": "持續 30 秒，若目標盟友死亡，其所有相鄰敵人受到 26…85…100 點傷害，並中毒 15 秒。",
+      "reason": "死亡才觸發，以死亡盟友為中心；Notes傷害歸施法者，十五秒為中毒期限而非傷害窗口。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16177/variants/skill-version:gww:16177/effects/growth:0:var1/condition",
+          "englishHash": "1f32f2d1612a6b64c7c7b409f9f1629fc9988576b614bbc0f71c2cf80f8b9df4",
+          "evidenceHash": "f7c9c4c78cfb5ea5e9ae640591a8af8ce08c1c07fe440c3fb2f8cd6c34feca4f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16177/variants/skill-version:gww:16177/effects/fixed:1/condition",
+          "englishHash": "1f32f2d1612a6b64c7c7b409f9f1629fc9988576b614bbc0f71c2cf80f8b9df4",
+          "evidenceHash": "f7c9c4c78cfb5ea5e9ae640591a8af8ce08c1c07fe440c3fb2f8cd6c34feca4f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16177/variants/skill-version:gww:16177/effects/fixed:2/condition",
+          "englishHash": "1f32f2d1612a6b64c7c7b409f9f1629fc9988576b614bbc0f71c2cf80f8b9df4",
+          "evidenceHash": "f7c9c4c78cfb5ea5e9ae640591a8af8ce08c1c07fe440c3fb2f8cd6c34feca4f"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, target ally and all nearby allies are enchanted with Dwayna's Sorrow",
+      "text": "持續 30 秒，目標盟友及其所有附近盟友獲得薇娜的憂傷加持。",
+      "reason": "以目標為中心加持附近盟友；死亡後治療施法者隊伍屬後句與Notes，不誤作死者隊伍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2923/variants/skill-version:gww:2923/effects/fixed:1/condition",
+          "englishHash": "17ccfacc2c9ebfd2bdc4586f54a59e5d1177aa0a14300c04a654638d3a88c264",
+          "evidenceHash": "cdf24ecccaa711f6e3ffa6f6426cd05882d5c2caed70e2c94ea7f3a9dab31b90"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, target foe has a 25% chance to miss with attacks",
+      "text": "持續 30 秒，目標敵人的攻擊有 25% 機率未命中。",
+      "reason": "未命中機率不改為格擋或減傷；後句任何未擊中回能與Notes格擋閃避範圍獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1673/variants/skill-version:gww:1673/effects/fixed:2/label",
+          "englishHash": "0a06e5429f502a64e32455d0149eb1b6115ad4cf88487991610c5b5f809e2876",
+          "evidenceHash": "223bb5a4ac34e0f9de17cd796f163d43d66c75e0bfbff9f9118507ae9a994c9e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1673/variants/skill-version:gww:1673/effects/fixed:1/condition",
+          "englishHash": "0a06e5429f502a64e32455d0149eb1b6115ad4cf88487991610c5b5f809e2876",
+          "evidenceHash": "223bb5a4ac34e0f9de17cd796f163d43d66c75e0bfbff9f9118507ae9a994c9e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1673/variants/skill-version:gww:1673/effects/fixed:2/condition",
+          "englishHash": "0a06e5429f502a64e32455d0149eb1b6115ad4cf88487991610c5b5f809e2876",
+          "evidenceHash": "223bb5a4ac34e0f9de17cd796f163d43d66c75e0bfbff9f9118507ae9a994c9e"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, target foe suffers -1…4…5 Health degeneration",
+      "text": "持續 30 秒，目標敵人承受 -1…4…5 刻度體力衰減。",
+      "reason": "負號與再生刻度保持；死亡回能由你取得但屬下一句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4325/variants/skill-version:gww:4325/effects/growth:0:var1/condition",
+          "englishHash": "5d3a6b860a8b4f4a11052e3a44ccb20647fce4286293157599cc1bcfca5d4e8a",
+          "evidenceHash": "27c0d303488f7de95df3d13a06d22773efebbdf8d80f7c8ad368624e3a5721ae"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4325/variants/skill-version:gww:4325/effects/fixed:2/condition",
+          "englishHash": "5d3a6b860a8b4f4a11052e3a44ccb20647fce4286293157599cc1bcfca5d4e8a",
+          "evidenceHash": "27c0d303488f7de95df3d13a06d22773efebbdf8d80f7c8ad368624e3a5721ae"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, target foe takes 4…14…16 more damage when hit by physical damage",
+      "text": "持續 30 秒，目標敵人每次受到物理傷害時，額外受到 4…14…16 點傷害。",
+      "reason": "物理傷害包觸發額外傷害，不限物理武器；Notes額外包獨立與武裝觸發兩次保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14858/variants/skill-version:gww:14858/effects/growth:0:var1/condition",
+          "englishHash": "bb896b4d3d20e037f05bc7237ad91b926ec513b93a6c12ba8573ab9d5ad1837f",
+          "evidenceHash": "16a0e04cbd23a1963580caf3b119baecd61a4f91e6b85a67f0e673e6b4ff89de"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14858/variants/skill-version:gww:14858/effects/fixed:1/condition",
+          "englishHash": "bb896b4d3d20e037f05bc7237ad91b926ec513b93a6c12ba8573ab9d5ad1837f",
+          "evidenceHash": "16a0e04cbd23a1963580caf3b119baecd61a4f91e6b85a67f0e673e6b4ff89de"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, that party member deals 25% more damage",
+      "text": "持續 30 秒，該隊員造成的傷害增加 25%。",
+      "reason": "傷害輸出受者是前句復活隊員，不是施法者；Notes直接傷害範圍與結束死亡保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2785/variants/skill-version:gww:2785/effects/fixed:1/label",
+          "englishHash": "29b0a3ebf7ac68d3958244a4a5dd0f7f44e3922285c94678d3f655d91ccc1b6f",
+          "evidenceHash": "a18ec64310258dafabb5beb6c47fa3b8ce23674f3bc464b21e74a12e5a41f434"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2785/variants/skill-version:gww:2785/effects/fixed:0/condition",
+          "englishHash": "29b0a3ebf7ac68d3958244a4a5dd0f7f44e3922285c94678d3f655d91ccc1b6f",
+          "evidenceHash": "a18ec64310258dafabb5beb6c47fa3b8ce23674f3bc464b21e74a12e5a41f434"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2785/variants/skill-version:gww:2785/effects/fixed:1/condition",
+          "englishHash": "29b0a3ebf7ac68d3958244a4a5dd0f7f44e3922285c94678d3f655d91ccc1b6f",
+          "evidenceHash": "a18ec64310258dafabb5beb6c47fa3b8ce23674f3bc464b21e74a12e5a41f434"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, whenever target ally sacrifices Health, Dark Aura deals 5…41…50 shadow damage to adjacent foes, and you lose 5…17…20 Health",
+      "text": "持續 30 秒，每當目標盟友犧牲體力時，暗黑靈氣對該盟友的相鄰敵人造成 5…41…50 點暗影傷害，而你失去 5…17…20 點體力。",
+      "reason": "犧牲者為目標盟友，額外失去體力者為施法者你；兩個數列與暗影傷害、相鄰中心保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14343/variants/skill-version:gww:14343/effects/growth:0:var1/condition",
+          "englishHash": "12a195e019851a7110a8fcb21f32adf994d91630d612fd7898101c613dc3ab8b",
+          "evidenceHash": "42352a3ee5b70fc8f119ac833ba575b52a12d9e9dd04d135e6c100f6894b1f3f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14343/variants/skill-version:gww:14343/effects/growth:0:var2/condition",
+          "englishHash": "12a195e019851a7110a8fcb21f32adf994d91630d612fd7898101c613dc3ab8b",
+          "evidenceHash": "42352a3ee5b70fc8f119ac833ba575b52a12d9e9dd04d135e6c100f6894b1f3f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14343/variants/skill-version:gww:14343/effects/fixed:2/condition",
+          "englishHash": "12a195e019851a7110a8fcb21f32adf994d91630d612fd7898101c613dc3ab8b",
+          "evidenceHash": "42352a3ee5b70fc8f119ac833ba575b52a12d9e9dd04d135e6c100f6894b1f3f"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, whenever target foe takes physical damage, Mark of Pain deals 10…34…40 shadow damage to adjacent foes",
+      "text": "持續 30 秒，每當目標敵人受到物理傷害時，痛苦印記對該敵人的相鄰敵人造成 10…34…40 點暗影傷害。",
+      "reason": "範圍不含受降咒目標本身；Notes零傷害物理包也觸發保持，不改成一般攻擊命中增傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4192/variants/skill-version:gww:4192/effects/growth:0:var1/condition",
+          "englishHash": "ffb9d76749abcebdf8a93f2372dffe3c953a6db86e3e34433b135d22810cc180",
+          "evidenceHash": "de987ec60b6f1c58050c3da575b12c14ba546bb4645a44f454828744ce50e370"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4192/variants/skill-version:gww:4192/effects/fixed:1/condition",
+          "englishHash": "ffb9d76749abcebdf8a93f2372dffe3c953a6db86e3e34433b135d22810cc180",
+          "evidenceHash": "de987ec60b6f1c58050c3da575b12c14ba546bb4645a44f454828744ce50e370"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, you gain 1…3…3 Energy whenever you sacrifice Health",
+      "text": "持續 30 秒，每當你犧牲體力時，獲得 1…3…3 點能量。",
+      "reason": "PvP受者為自身且每次犧牲觸發，不與PvE屬性加值混用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51861/variants/skill-version:gww:215098/effects/growth:0:var1/condition",
+          "englishHash": "96f0c27545c26904386618e3b662287fda2ba99216ca5ac6d13ad3772ef82c58",
+          "evidenceHash": "62a98ac57a4632498ee87c6255119cf5c9e1f9ef021a56ce0a6fe8d92e54079b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51861/variants/skill-version:gww:215098/effects/fixed:1/condition",
+          "englishHash": "96f0c27545c26904386618e3b662287fda2ba99216ca5ac6d13ad3772ef82c58",
+          "evidenceHash": "62a98ac57a4632498ee87c6255119cf5c9e1f9ef021a56ce0a6fe8d92e54079b"
+        }
+      ]
+    },
+    {
+      "source": "For 30 seconds, you gain 24…53…60 armor, but move 50…21…14% slower",
+      "text": "持續 30 秒，你獲得 24…53…60 點護甲，但移動速度降低 50…21…14%。",
+      "reason": "護甲增加與移速降低方向不同；成長時減速幅度遞減，不改為移速降至所列比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11193/variants/skill-version:gww:11193/effects/growth:0:var1/condition",
+          "englishHash": "34b7205838dcd9e3a6b2e741300020df03da1032b2d127ce41cab226111cadd6",
+          "evidenceHash": "a6cf302e7bb5aa4af03944df913c5f6312d9669f8a82af78a2356e10c44479ad"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11193/variants/skill-version:gww:11193/effects/growth:0:var2/condition",
+          "englishHash": "34b7205838dcd9e3a6b2e741300020df03da1032b2d127ce41cab226111cadd6",
+          "evidenceHash": "a6cf302e7bb5aa4af03944df913c5f6312d9669f8a82af78a2356e10c44479ad"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11193/variants/skill-version:gww:11193/effects/fixed:2/condition",
+          "englishHash": "34b7205838dcd9e3a6b2e741300020df03da1032b2d127ce41cab226111cadd6",
+          "evidenceHash": "a6cf302e7bb5aa4af03944df913c5f6312d9669f8a82af78a2356e10c44479ad"
+        }
+      ]
+    }
+  ]
+}

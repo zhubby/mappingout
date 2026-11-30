@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定技能与备注子页、Wiki 表格及受限算术。
- * [OUTPUT]: 提供可读备注、机制警示与实际使用的固定引用。
+ * [OUTPUT]: 提供可读备注、机制警示与实际使用的固定引用；保留算式指数。
  * [POS]: 技能备注的编译边界；先解析数值，再移除展示语法。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -119,7 +119,8 @@ export function parseSkillNotes(page,notePages,evaluate) {
  }
  function render(source){
   const expanded=expand(source).replace(/^[ \t]*:*[ \t]*\{\|[^\n]*\n[\s\S]*?^[ \t]*\|\}[ \t]*$/gm,noteTable)
-   .replace(/^={3,}\s*(.*?)\s*={3,}$/gm,'$1');
+   .replace(/^={3,}\s*(.*?)\s*={3,}$/gm,'$1')
+   .replace(/(\d)<sup>(\d+)<\/sup>/gi,'$1^$2');
   const text=plainText(expanded);
   if(/\{\{|\{\||\|\}|^\s*[|!]/m.test(text))throw Error(`Unparsed skill note markup: ${page.title}`);
   return text;

@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "anomaly: If an enchantment duration is reduced below 1 second, it behaves as if it was not applied.",
+      "text": "異常：若加持持續時間縮短到不足 1 秒，效果就如同未施加過。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1538/variants/skill-version:gww:1538/notes/1",
+          "englishHash": "96101ef585130bfc8f5800857a663cb00e41b13d47e4d87a09e9fb7cc607abbf",
+          "evidenceHash": "6d2602ff72b4acbecab6de2526d2546ab3bbc74a475e8126dd4bfd6fcdff7c0c"
+        }
+      ]
+    },
+    {
+      "source": "bug: Although the description says \"150…270…300% faster\", the actual behavior is \"at 150…270…300% the normal rate\", which is only 50…170…200% faster.",
+      "text": "錯誤：說明寫的是「快 150…270…300%」。實際速度為平常的 150…270…300%，也就是只加快 50…170…200%。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1538/variants/skill-version:gww:1538/notes/2",
+          "englishHash": "aff043ecc1a160abd7c251e38d41107b9bdd0fe36698a473bfab25e716977a56",
+          "evidenceHash": "6d2602ff72b4acbecab6de2526d2546ab3bbc74a475e8126dd4bfd6fcdff7c0c"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Arcane Echo's description omits the fact that it cannot copy itself.",
+      "text": "異常：Arcane Echo 的說明未提到，這個技能無法複製自己。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1681/variants/skill-version:gww:1681/notes/1",
+          "englishHash": "79502d6f2ed704f4b11633e68a1e0d8264eb111b224796c3d1d7a5e44c1ed279",
+          "evidenceHash": "2b1aad8f4162e0ff0207605ec3b7045336a43f976735ee436739ec7afe371f08"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: No effect if target's elite skill is Junundu Siege.",
+      "text": "異常：目標的精英技能為 Junundu Siege 時，這個技能無效。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1680/variants/skill-version:gww:1680/notes/1",
+          "englishHash": "d82bbb88a943ffcd5b845b340222a18fcdd51adfef3562acc1e8d301046f1901",
+          "evidenceHash": "248a8ff59e08d92449227fb5620e6f1ad3b557f735eb087b7047ca0cb3e28d12"
+        }
+      ]
+    },
+    {
+      "source": "* Wastrel's Worry and Demise can be used as cover hexes and to pressure the target to act prematurely.\n* The damage is triggered by successful activation of a spell, but it is applied before the spell takes effect. Accordingly, targets will take damage if they use a spell to remove Backfire; they can also die by casting a healing spell.\n* Similar to Chaos Storm, the AI in normal mode will only use this skill on a foe wielding a staff or wand, even if the potential target is a spellcaster-primary profession foe with 8 spells on their skill bar. [Source claim needs verification]",
+      "text": "* Wastrel's Worry 和 Wastrel's Demise 可用作覆蓋降咒，並迫使目標提早採取行動。\n* 成功發動法術時會觸發傷害，而且傷害早於法術效果結算。因此，目標用法術移除 Backfire 時仍會受傷，也可能在施放治療法術時死亡。\n* 如同 Chaos Storm，普通模式的 AI 只會向持法杖或魔杖的敵人使用。即使潛在目標的主職業是施法職業，技能列上有 8 個法術，也一樣。［來源待查證］",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1470/variants/skill-version:gww:1470/notes/0",
+          "englishHash": "f84213608395eb54a57d95b4330169bb5c700c1ad632236ce5623ef47ccd1329",
+          "evidenceHash": "47b5dbf4df3c956811a817951ed9c688da050a9e7b42064a1f4248eaab714062"
+        }
+      ]
+    },
+    {
+      "source": "* You can use this skill as an interrupt, since any skill being activated by the target when he is blacked out will fail at the end of the skill's activation time. This has the advantage that the skill will be interrupted even when the target is using anti-interruption skills, such as Glyph of Concentration or Mantra of Concentration.",
+      "text": "* 可用這個技能來打斷。目標在進入 Blackout 時正在發動的任何技能，都會在發動時間結束時失敗。哪怕目標使用 Glyph of Concentration 或 Mantra of Concentration 等防打斷技能，這個技能仍可打斷對方。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1469/variants/skill-version:gww:1469/notes/0",
+          "englishHash": "8f49108908ce55bfd2297269d11a8bcc5847300c5bfd536238b277a74905c01e",
+          "evidenceHash": "f3834675e603b40f35b45f95322d516b651ae28fa1abac2f52814e991105624c"
+        }
+      ]
+    },
+    {
+      "source": "* Channeling is sometimes brought as an energy management method for Monks in Heroes' Ascent due to the high energy returns in small maps and altar matches. This has lead to a tactic known as Channel tanking.",
+      "text": "* Channeling 在小地圖和祭壇戰能提供大量能量。有些英雄之路的僧侶因此用它維持能量，形成稱為 Channel tanking 的打法。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1636/variants/skill-version:gww:1636/notes/0",
+          "englishHash": "a5d5a284c18d427790c9f5e141cdc597eca59bdb7c9a1e82894292082d0fc173",
+          "evidenceHash": "bcf8c99a146386a2461c8729efbe42aab978bf3c222481c21a761293af3a3c8a"
+        }
+      ]
+    },
+    {
+      "source": "* The AI in normal mode will only cast this spell on foes wielding caster weapons.\n** The AI in hard mode will cast this spell on any foe.",
+      "text": "* 普通模式的 AI 只會向持施法武器的敵人使用此法術。\n** 困難模式的 AI 會對任何敵人施放。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1468/variants/skill-version:gww:1468/notes/0",
+          "englishHash": "56791f562cc6b52d8cca314de0d0eb7bdff932a161fe8f24c4d31e7fdbdbd44f",
+          "evidenceHash": "372367a5476bbd039d2dfae5ed2ba8354785de6e91bba44c4b5ea939b7815ef0"
+        }
+      ]
+    },
+    {
+      "source": "Skills which prevent interruptions will trigger when hexed with Clumsiness but will not prevent their target from being interrupted nor from taking damage",
+      "text": "受 Clumsiness 降咒時，防打斷技能仍會觸發，但無法阻止其目標遭到打斷或受到傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1556/variants/skill-version:gww:1556/notes/0",
+          "englishHash": "09652167a432ba1d04ca7dc26fa475cb19ef15ded260db032c382e85b0989fe3",
+          "evidenceHash": "e740e1a4ffd764c50abb04c600a5fb2d9c8a8db03c1b333b78f1ed092ab402f8"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Skills which prevent interruptions will trigger when hexed with Clumsiness but will not prevent their target from being interrupted nor from taking damage",
+      "text": "異常：受 Clumsiness 降咒時，防打斷技能仍會觸發，但無法阻止其目標遭到打斷或受到傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1556/variants/skill-version:gww:1556/notes/1",
+          "englishHash": "7d64c2f006c13ebd794a403dda08bb11eee24b27138b94a30715a7e09bc5d354",
+          "evidenceHash": "e740e1a4ffd764c50abb04c600a5fb2d9c8a8db03c1b333b78f1ed092ab402f8"
+        }
+      ]
+    },
+    {
+      "source": "* This skill functions similarly to Spectral Agony.",
+      "text": "* 這個技能的作用與 Spectral Agony 類似。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1562/variants/skill-version:gww:1562/notes/0",
+          "englishHash": "036b8e0ffcb4a542c38d8bb524df6295ad90f2a1aebef7924f94c88e08bb6497",
+          "evidenceHash": "d45b36fb7afed1d717a426746efeb9172cce1a9589ef814caae6d2e8443779e0"
+        }
+      ]
+    },
+    {
+      "source": "*The interrupt effect that is applied as an area of effect affects all actions (including basic attacks) and occurs even if the interrupt on the initial target was prevented.\n*Useful for interrupting a clumped group of spikers.\n*In hard mode, multiple copies of this skill in the hands of foes can decimate an unsuspecting party in seconds. Especially parties of heroes and/or henchmen are at risk, due to their default formation being very close to one another.\n*Damage is done even if interruption is prevented.",
+      "text": "* 範圍打斷會影響所有動作，包括普通攻擊。即使初始目標的打斷被阻止，範圍效果仍會發生。\n* 適合打斷聚在一起、集中輸出爆發傷害的敵人。\n* 在困難模式，敵人多次使用這個技能，幾秒內就能重創毫無準備的隊伍。英雄或傭兵預設站得很近，因此隊伍有這些角色時特別危險。\n* 即使打斷被阻止，仍會造成傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1473/variants/skill-version:gww:1473/notes/0",
+          "englishHash": "f4e0726049e082a532bf63cdabb24dceddf8baccfc42400725c409479336a6c5",
+          "evidenceHash": "6e05c3de5a01c5692a5f3b275d15594144377838784ac32b446669b924a746da"
+        }
+      ]
+    },
+    {
+      "source": "* Similarly to Mantra of Resolve or Pious Concentration, Distortion will trigger and allow to block once then end if the user can't afford the energy cost. \n* Consider combining with Spirit of Failure.",
+      "text": "* 和 Mantra of Resolve 或 Pious Concentration 類似，若使用者付不起能量消耗，Distortion 仍會觸發並格擋一次，接著結束。\n* 可搭配 Spirit of Failure 使用。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1560/variants/skill-version:gww:1560/notes/0",
+          "englishHash": "de166e0e7eaba212f1c1416407b878a805cfc86e4eda1b9db8d3f697c9b80f97",
+          "evidenceHash": "d6468c827b907d22d4537413782b02479374cbc9250a1fded0e9b0d07dee05e3"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill has no effect on Dash (PvP).",
+      "text": "錯誤：這個技能對 Dash（PvP）無效。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1474/variants/skill-version:gww:1474/notes/1",
+          "englishHash": "6c114eec88c6c99d15b95edb63b7c4e061e7d36101cce59ac179aed2762648c2",
+          "evidenceHash": "877ec798601a3eb627b40991a35355f73dd4cbf105b28451db3e5fbe6cc2baef"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with mesmer hexes that have an effect upon ending, such as Ether Phantom or Web of Disruption.",
+      "text": "* 適合搭配在結束時有特殊效果的幻術師降咒，例如 Ether Phantom 或 Web of Disruption。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1634/variants/skill-version:gww:1634/notes/0",
+          "englishHash": "3338d33003b0387898bc382b1f206431bfa5dc039df4098cbb0b7a5e3fde5e22",
+          "evidenceHash": "ab7a857459d8bdda7e8d27d5fe604c085253634928a37cea5ded024d73309785"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Echo's description omits the fact that it cannot copy a Signet of Capture and itself.",
+      "text": "異常：Echo 的說明未提到，它無法複製捕獲紋章或自身。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1305/variants/skill-version:gww:1305/notes/1",
+          "englishHash": "a775d833d9c9aecc638a7e2cf4e65a52b04339494e7338a14bc9e0212bec3e77",
+          "evidenceHash": "75e2149b541e151b846c716220bb781d8099a86b784158248ca7d60100d2e292"
+        }
+      ]
+    },
+    {
+      "source": "bug: If you use a skill or combination of skills and effects that, after subtraction of the penalty from Elemental Resistance, still grants +26 or more armor rating against physical damage, Elemental Resistance's armor penalty does not function. See also armor calculation.",
+      "text": "錯誤：若一個技能或多個效果在扣除 Elemental Resistance 的懲罰後，仍能提供對物理傷害的護甲 +26 或以上，Elemental Resistance 的護甲懲罰將不生效。另參見護甲計算。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/notes/2",
+          "englishHash": "f27c2f50f3a35134256174de4bdb86799616c7a3a4a0e030cdda6095a3aaf9ca",
+          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
+        }
+      ]
+    },
+    {
+      "source": "* Works well with Mind Wrack and Aneurysm for massive, consistent AoE spike.\n* Primary PvP-only Mesmers will be able to use this skill, even if it is not unlocked on your account.",
+      "text": "* 與 Mind Wrack 和 Aneurysm 搭配，可穩定地造成大量範圍爆發傷害。\n* 即使帳號未解鎖這個技能，主職業為幻術師的 PvP 專用角色也能使用。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1481/variants/skill-version:gww:1481/notes/0",
+          "englishHash": "3f8f450a69f5220ab7ad59d199dfef39a65b08ae33ac709042727fa13d35bd51",
+          "evidenceHash": "5e6d5a8ce13c04241d09cf0a4b2c5e028e2a6c0da32a0889a1c950bd602afa3f"
+        }
+      ]
+    },
+    {
+      "source": "*Despite the concise description stating the conditions are transferred to adjacent foes, they are not removed from the target.",
+      "text": "* 簡述寫的是把病症轉移給鄰近敵人，但原目標身上的病症會保留。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1679/variants/skill-version:gww:1679/notes/0",
+          "englishHash": "e91b9720a1a87949be5e7b53e3d0a06aedddd889595b288e86cf821ece6c41ba",
+          "evidenceHash": "14d0278144c47d507d5e5054715d3d974f1a080bd17b7fff0eb506e818c10cfa"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is one of the few which are always available in Codex Arena.\n\nContrary to the concise description, this skill causes healing and not health gain.",
+      "text": "* 這是少數在秘典競技場一直可用的技能之一。\n\n簡述的措辭有誤。此效果屬於治療，會按治療機制結算。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1638/variants/skill-version:gww:1638/notes/0",
+          "englishHash": "20967246836420ffbdf1c6cfb5642e1225d859fd8db55edbb74eeb9b0618a841",
+          "evidenceHash": "757d19ec8334199ea0ebd232c7868bc4f48d87a44bf67a15162483fd817ec763"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the concise description, this skill causes healing and not health gain.",
+      "text": "錯誤：簡述的措辭有誤。此效果屬於治療，會按治療機制結算。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1638/variants/skill-version:gww:1638/notes/1",
+          "englishHash": "e772a4a11e7755fd581804e369f4eca19570892af60dd5fda0fc7e22893d5485",
+          "evidenceHash": "757d19ec8334199ea0ebd232c7868bc4f48d87a44bf67a15162483fd817ec763"
+        }
+      ]
+    },
+    {
+      "source": "* The amount of energy lost as the caster of Ether Lord can be lowered through energy hiding, but not the amount of energy lost by the energy degeneration.\n* Consider using before Ether Signet.\n* Consider using just before Ether Prodigy ends- this way you will take minimal/no damage.",
+      "text": "* 施法者可用暫時隱藏能量的方法，減少施放 Ether Lord 時失去的能量。能量衰退所造成的損失不變。\n* 可先用這個技能，再使用 Ether Signet。\n* 可在 Ether Prodigy 即將結束時使用，以盡量降低甚至避免受到傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1645/variants/skill-version:gww:1645/notes/0",
+          "englishHash": "b8d759631ac2b564d60716c5bca02d7a8026745ebca8a42c8de790839934794b",
+          "evidenceHash": "4ca1dd66523c8c2b95b36d1c9e836c5be4317c56fcf698421bb5623b59784e61"
+        }
+      ]
+    },
+    {
+      "source": "Contrary to descriptions, this skill inflicts -5…8 Health degeneration in the area over 10 seconds regardless of the amount of energy lost.\n* After reaching the first allegiance rank, Kurzick/Luxon Supporter, level 20 characters may learn this skill from a Kurzick Bureaucrat or Luxon Scavenger for 3,000 faction.\n* The skill icon for the Kurzick version is on top, and the icon for the Luxon version is on the bottom.\n* Consider combining with Signet of Illusions if your allegiance rank is low and your Illusion Magic rank is high.",
+      "text": "技能說明有誤。無論失去多少能量，這個技能都會對範圍內造成體力衰退 −5…8，持續 10 秒。\n* 陣營階級達到第一級「庫茲柯／勒克森支持者」後，等級 20 的角色可用 3,000 陣營點數向 Kurzick Bureaucrat 或 Luxon Scavenger 學習此技能。\n* 上方是庫茲柯版的技能圖示，下方是勒克森版的技能圖示。\n* 陣營階級低、幻術魔法等級高時，可搭配 Signet of Illusions。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41149/variants/skill-version:gww:41149/notes/0",
+          "englishHash": "0a166ef3ced47e74058c7c211ae95ff6772ace66a9c3d04052448beafccbb325",
+          "evidenceHash": "5565ec65ca1021c8e727a549e74beb8cbc801257b28fe64098e9adee731af727"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to descriptions, this skill inflicts -5…8 Health degeneration in the area over 10 seconds regardless of the amount of energy lost.",
+      "text": "錯誤：技能說明有誤。無論失去多少能量，這個技能都會對範圍內造成體力衰退 −5…8，持續 10 秒。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41149/variants/skill-version:gww:41149/notes/1",
+          "englishHash": "f1144878e2808aabae81bb42103917ad95e3df83220007fe5048261bcb097a9e",
+          "evidenceHash": "5565ec65ca1021c8e727a549e74beb8cbc801257b28fe64098e9adee731af727"
+        }
+      ]
+    },
+    {
+      "source": "* The energy gain does trigger upon the death of the hexed foe.\n*If you cast this skill on a target which an ally has already put Ethereal Burden on, you will gain two packets of energy. One for when theirs would have normally ended, and one when yours ends",
+      "text": "* 受降咒的敵人死亡時，也會觸發能量回復。\n* 若盟友已對目標施放 Ethereal Burden，你再對同一目標施放，會分兩次獲得能量，一次在盟友的降咒原本應結束時，另一次在你的降咒結束時。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1569/variants/skill-version:gww:1569/notes/0",
+          "englishHash": "f0d7b57cd706fece6dbe6ff7e2e8b70d23c76dcbc4c3b9aa146d3e990abd2ad1",
+          "evidenceHash": "3ad5085ccdcd3b268b2a7828a62fb1f6aaec0bf547ecc7a3d905d67bdae394aa"
+        }
+      ]
+    },
+    {
+      "source": "* This does not increase the duration of conditions on your target.\n* If two foes are close to each other you can permanently maintain conditions on all nearby foes.\n* The duration cap is applied before other extending effects. Upgrade components (e.g. Silencing prefixes) can be used to increase durations beyond 30 seconds.",
+      "text": "* 不會延長原目標身上的病症。\n* 兩名敵人彼此靠近時，可使所有附近敵人的病症持續存在。\n* 先套用病症時間上限，再套用其他延長效果。可用 Silencing 詞首等升級組件，將病症延長到超過 30 秒。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1642/variants/skill-version:gww:1642/notes/0",
+          "englishHash": "0fa77e3e2b3b2b9dc4429973656b328c56998bf6c9b39c9cda89ddda8b26389b",
+          "evidenceHash": "ed36fee4504c7c126c2b34d807e9656617627d3d30248332188dae901ea54c70"
+        }
+      ]
+    },
+    {
+      "source": "* Fragility deals no damage upon reapplying a condition.\n** It's best to keep conditions on the target almost non-stop, letting conditions expire and directly afterwards re-apply the condition again.\n* Shockwave and Virulence can apply three conditions in one skill.\n* Synergizes well with Avatar of Balthazar and Reap Impurities in dealing large amounts of damage over a short period of time.\n* With enough conditions, Epidemic, Crystal Wave or Hypochondria can cause a massive AoE spike.",
+      "text": "* 重複施加現有病症時，Fragility 不會造成傷害。\n** 讓目標身上的病症剛結束就立刻重新施加，可使病症幾乎一直存在並重複造成傷害。\n* Shockwave 和 Virulence 能以一個技能同時施加三種病症。\n* 可搭配 Avatar of Balthazar 和 Reap Impurities，在短時間內造成大量傷害。\n* 病症數量夠多時，可用 Epidemic、Crystal Wave 或 Hypochondria 造成大量範圍爆發傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:202641/variants/skill-version:gww:202641/notes/0",
+          "englishHash": "af0931401d11f28488154c9d255f69db3d9c2206713ea6661158797093bbf924",
+          "evidenceHash": "cbb3de151c3c77b830b85923b50649c234ebf4364ccb0f793bd8be24177ec8b4"
+        }
+      ]
+    },
+    {
+      "source": "* Fragility only triggers when the target receives a new condition. Reapplying already applied conditions doesn't trigger Fragility.\n* Casting Fragility while under the effect of Glyph of Immolation will cause the burning condition to be applied before Fragility, causing Fragility to not trigger. \n* Synergizes well with Virulence, even with low Death Magic attribute.",
+      "text": "* Fragility 只會在目標獲得新病症時觸發。重新施加已存在的病症不會觸發。\n* 受 Glyph of Immolation 影響時施放 Fragility，燃燒會先於 Fragility 生效，因此當次燃燒不會觸發 Fragility。\n* 即使死亡魔法屬性低，搭配 Virulence 仍很有效。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:202641/variants/skill-version:gww:1566/notes/0",
+          "englishHash": "6c5ca01825ba55aabe8a47598cff283e0c9d157726b79ab5758e1ab383107561",
+          "evidenceHash": "9ef94d4b2abc95a7c58bc0f3e093ef4cef06dc3c0eecc125df47178de4884ba2"
+        }
+      ]
+    },
+    {
+      "source": "* Damage triggers when an interrupt is registered on the target. Unconditional interrupt effects will not trigger damage unless the target is also attacking or using a skill with an activation time.\n* Damage will still trigger if auto attacks are interrupted (e.g. by Wailing Weapon, Clumsiness, Savage Shot or Leech Signet).\n\nA target will still take damage even if an effect prevents interruption.",
+      "text": "* 目標被判定遭到打斷時才會觸發傷害。即使技能的打斷效果沒有其他條件，也要在目標攻擊或發動有發動時間的技能時才會觸發傷害。\n* 普通攻擊被打斷時，也會觸發傷害，例如受到 Wailing Weapon、Clumsiness、Savage Shot 或 Leech Signet。\n\n即使有其他效果阻止打斷，目標仍會受到傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1573/variants/skill-version:gww:1573/notes/0",
+          "englishHash": "8211670d3ed2510ee37cbf237463d300390417e52d9367e512f3546f6f24807c",
+          "evidenceHash": "4a7ee560532c6dd7c48a8626cc691ca1a55b9e078007d3fa7d17fec8654e0447"
+        }
+      ]
+    },
+    {
+      "source": "bug: A target will still take damage even if an effect prevents interruption.",
+      "text": "錯誤：即使有其他效果阻止打斷，目標仍會受到傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1573/variants/skill-version:gww:1573/notes/1",
+          "englishHash": "8fde709263bee451e07ada84624ef89c56606f7a2614b1d770a0978657e8f11e",
+          "evidenceHash": "4a7ee560532c6dd7c48a8626cc691ca1a55b9e078007d3fa7d17fec8654e0447"
+        }
+      ]
+    },
+    {
+      "source": "* Contrary to the description, this skill deals damage whenever a target would be interrupted. This is relevant for effects such as Mantra of Concentration.",
+      "text": "* 技能說明未反映實際行為。只要目標原本會遭打斷，這個技能就會造成傷害，例如目標有 Mantra of Concentration 時仍會受傷。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1573/variants/skill-version:gww:253806/notes/0",
+          "englishHash": "ed3ba29c8d1f2eaa310534c43f867319d4e3c19aecad453a48638aadbdb8be80",
+          "evidenceHash": "c23c3a116e05add39d17de0c000ec5f11197573aa9b9301320108d76aabab4f0"
+        }
+      ]
+    },
+    {
+      "source": "* The AI will cast this on foes with no spells.\n\nContrary to the concise description, Guilt will take effect if the hexed character attempts to cast a spell on any NPC hostile to them, including other foes. For example, in Varajar Fells, an Ice Imp's Maelstrom will fail if they attempt to cast it on a Modniir Hunter.",
+      "text": "* AI 也會對沒有法術的敵人施放。\n\n簡述的說法有誤。受降咒的角色試圖向任何對其敵對的 NPC 施法時，Guilt 都會生效，包括其他敵方 NPC。例如在 Varajar Fells，Ice Imp 嘗試向 Modniir Hunter 施放 Maelstrom 時，法術會失敗。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1480/variants/skill-version:gww:1480/notes/0",
+          "englishHash": "f43b37fe2dea348087ee8617752a012640dd364b43709c139766ea572c276ca9",
+          "evidenceHash": "65d41c985389d73a515e7efb638f42b315c046e49884b26e32634190cec6be63"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Contrary to the concise description, Guilt will take effect if the hexed character attempts to cast a spell on any NPC hostile to them, including other foes. For example, in Varajar Fells, an Ice Imp's Maelstrom will fail if they attempt to cast it on a Modniir Hunter.",
+      "text": "異常：簡述的說法有誤。受降咒的角色試圖向任何對其敵對的 NPC 施法時，Guilt 都會生效，包括其他敵方 NPC。例如在 Varajar Fells，Ice Imp 嘗試向 Modniir Hunter 施放 Maelstrom 時，法術會失敗。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1480/variants/skill-version:gww:1480/notes/1",
+          "englishHash": "eff8870388fcd022e760855bae5e152b6bbd8501bd67374cac2ec5e72272ef62",
+          "evidenceHash": "65d41c985389d73a515e7efb638f42b315c046e49884b26e32634190cec6be63"
+        }
+      ]
+    },
+    {
+      "source": "* The conditions are applied to the target before being removed from the foes in the area, so Fevered Dreams will not re-apply the conditions.\n* Can be used for an AoE Fragility spike.",
+      "text": "* 先把病症施加到目標身上，再從範圍內敵人身上移除病症。因此 Fevered Dreams 不會再施加這些病症。\n* 可搭配 Fragility 造成範圍爆發傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1685/variants/skill-version:gww:1685/notes/0",
+          "englishHash": "888c2b90dd46878e64934517ecac8220248a405db0ec803c26c46ab1802cc52d",
+          "evidenceHash": "ca41f311416cf698b5becf42295be9b93bac745c3e2aefffbfd512e427b55b0d"
+        }
+      ]
+    },
+    {
+      "source": "* The cripple is applied even when reapplying the skill.\n** However, the cripple duration is reduced to just 1 second if using both a \"Swift as the Wind\" inscription and Rune of Restoration. By reactivating Illusion of Haste during this second, the cripple condition will effectively have no impact on your movement. Consider using a weapon of Enchanting simultaneously to maximize the skill's effect.",
+      "text": "* 即使重新施放，仍會施加殘廢。\n** 同時使用「Swift as the Wind」銘文和 Rune of Restoration，可將殘廢縮短至 1 秒。在這一秒內重新發動 Illusion of Haste，殘廢就幾乎不影響移動。可一併使用帶有 of Enchanting 詞綴的武器，延長加持效果。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1574/variants/skill-version:gww:296991/notes/0",
+          "englishHash": "0260e21e7dcb66be3bdf30fa351842cbf44a5beb1c2e7ecbd74d4d40c7831338",
+          "evidenceHash": "7c2cf63762f3f5d2bbc40bc2377cb3af43a20a78ceb2353afec6dde451c43627"
+        }
+      ]
+    },
+    {
+      "source": "*Consider combining with Mantra of Persistence, which increases its duration.",
+      "text": "* 可搭配 Mantra of Persistence，延長持續時間。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1576/variants/skill-version:gww:296992/notes/0",
+          "englishHash": "cb91010ec92313b5e77b6ba20277bf4a1301f3fc6968d08f6142a13cdf3ef618",
+          "evidenceHash": "2c62a9e1e7d67588808232349fd0f590b29287079e31a04a8ba67dfe0c02f448"
+        }
+      ]
+    },
+    {
+      "source": "bug: Despite the skill descriptions, this skill heals rather than provide health gain.",
+      "text": "錯誤：技能說明的措辭有誤。此效果屬於治療，會按治療機制結算。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1584/variants/skill-version:gww:1584/notes/1",
+          "englishHash": "1fa824616364948674aace8881a7e64e47c3ae9d07d7a6cd94234e47a0f51516",
+          "evidenceHash": "cb5d70585cbbb0f67aa6029d6a4b0bb5f8fee564a5ed4e4dfd62f209964bb6b9"
+        }
+      ]
+    },
+    {
+      "source": "* Inflicts Blindness before the attack, usually causing it to miss.",
+      "text": "* 攻擊前先施加盲目，通常會使該次攻擊落空。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1593/variants/skill-version:gww:1593/notes/0",
+          "englishHash": "08a391678d9a03ee20907e309ce69b82ca2d2157f13ab04afa58e7c4e4409d1c",
+          "evidenceHash": "3383e32db27cd23d508f2460fd7983876ee4bd4e3735f239155649eb13375c60"
+        }
+      ]
+    },
+    {
+      "source": "bug: Some non-English descriptions incorrectly expand the area of effect beyond adjacent foes: the French full description adds nearby foes and the German concise description adds the target.",
+      "text": "錯誤：有些非英文說明把作用範圍錯誤地擴大到鄰近敵人以外。法文完整說明另列附近敵人，德文簡述另列目標本身。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1653/variants/skill-version:gww:1653/notes/1",
+          "englishHash": "7952bd3268d33d6bd521a6ab3631a5b26880de5f99ecc9c56b35fbf871062786",
+          "evidenceHash": "91ac38f0f8d50ea4d13576e7ca70e9d2ea4313e5a8afbbe02a7054c0763a7d0f"
+        }
+      ]
+    },
+    {
+      "source": "bug: At ranks 0-1 Fast Casting, all signets activated within the duration will deal damage and interrupt foes.",
+      "text": "錯誤：快速施法為 0–1 級時，效果期間發動的所有紋章都會造成傷害並打斷敵人。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1653/variants/skill-version:gww:1653/notes/2",
+          "englishHash": "56230bb3fd9c7f6508a536ccd33552d31aba8a3cae0fc62e05a3f16e04a569c7",
+          "evidenceHash": "91ac38f0f8d50ea4d13576e7ca70e9d2ea4313e5a8afbbe02a7054c0763a7d0f"
+        }
+      ]
+    },
+    {
+      "source": "* The energy gain does trigger upon the death of the hexed foe.\n*If you cast this skill on a target which an ally has already put Kitah's Burden on, you will gain two packets of energy. One for when theirs would have normally ended, and one when yours ends",
+      "text": "* 受降咒的敵人死亡時，也會觸發能量回復。\n* 若盟友已對目標施放 Kitah's Burden，你再對同一目標施放，會分兩次獲得能量，一次在盟友的降咒原本應結束時，另一次在你的降咒結束時。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1592/variants/skill-version:gww:1592/notes/0",
+          "englishHash": "63bff1574af3a535778efdc178902b0e66f72aeaf8b778854c5fd83b55a8f31a",
+          "evidenceHash": "d8e9f48f9dfb0829a0c9d913d1b5516b926caa71e3e9733ae3cb92087b0e59d7"
+        }
+      ]
+    },
+    {
+      "source": "*Grants energy even if the interruption is prevented.",
+      "text": "* 即使打斷被阻止，仍會獲得能量。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1652/variants/skill-version:gww:1652/notes/0",
+          "englishHash": "131274dd19865b6959aaac09a799dbcc72a7a590ba2927e1a3c1563bdba17bf8",
+          "evidenceHash": "3e3486d2df187854e72c3e47499d1c0a2f0943737d9beefc392ef0d4b6d83b9c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1666/variants/skill-version:gww:1666/notes/0",
+          "englishHash": "131274dd19865b6959aaac09a799dbcc72a7a590ba2927e1a3c1563bdba17bf8",
+          "evidenceHash": "1abbeb99f6cbd710592acb1cdd1e9291d8339e1354b6b32f9f448c3be32cedf9"
+        }
+      ]
+    }
+  ]
+}

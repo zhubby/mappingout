@@ -1,7 +1,7 @@
 /**
  * [INPUT]: 依赖固定 Wiki 文本、模板解析和表格解析。
- * [OUTPUT]: 编译攻略分节、奖励模式、比较符、导师占位与路线图。
- * [POS]: 任务编译器的内容适配；前端不解释 Wiki 标记或 HTML。
+ * [OUTPUT]: 编译攻略分节、奖励与路线图。保留按键、表格兵种、职业及货币数量。
+ * [POS]: 先展开 Wiki 链接分隔符，再清理标记与解码正文。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
 import { plainText, templates, links } from './wikitext.mjs';
@@ -38,7 +38,8 @@ function missionRewardText(fields) {
 }
 
 function expandQuestTemplates(raw = '') {
-  let value = raw.replace(/<!--[\s\S]*?-\s*->/g, '').replace(/<gallery\b[^>]*>[\s\S]*?<\/gallery>/gi, '').replace(/<ref\b[^>]*>[\s\S]*?<\/ref>|<ref\b[^>]*\/>/gi, '').replace(/__\w+__/g, '');
+  // 固定快照使用 de/fr 跨语言导航；前置冒号的可见链接保留。
+  let value = raw.replace(/\[\[(?:de|fr):[^\]]+\]\]/gi, '').replace(/<!--[\s\S]*?-\s*->/g, '').replace(/<gallery\b[^>]*>[\s\S]*?<\/gallery>/gi, '').replace(/<ref\b[^>]*>[\s\S]*?<\/ref>|<ref\b[^>]*\/>/gi, '').replace(/__\w+__/g, '');
   for (let attempt = 0; attempt < 4; attempt++) {
     const found = templates(value); let changed = false;
     for (const item of found) {
@@ -47,16 +48,18 @@ function expandQuestTemplates(raw = '') {
       if (/infobox|navbar| nav$| missions$|^explorable areas in |^dungeons$|^quest icon$|^hmquest$|^quotation$|^other ?uses$|^clear$|^stub$|^toc|^cleanup$/.test(name)) replacement = '';
       else if (name === 'standard prerequisites') replacement = standardPrerequisites(fields);
       else if (name === 'reforgedmode') replacement = 'Reforged Mode';
-      else if (name === 'plat') replacement = `${fields[1] || '1'} platinum`;
+      else if (name === 'plat') replacement = `${fields[1] || (/\d\s*$/.test(value.slice(0,value.indexOf(item.raw))) ? '' : '1')} platinum`;
       else if (name === 'cost') replacement = `${fields[1]} gold`;
       else if (name === 'skill bar') replacement = Object.entries(fields).filter(([key]) => /^\d+$/.test(key)).map(([, value]) => value).join(' · ');
       else if (name === 'vanquisher') replacement = `Vanquishing: ${fields.low || fields.count}–${fields.high || fields.count} foes.${fields.notes ? ' ' + fields.notes : ''}`;
-      else if (['energy','activation','recharge','key'].includes(name)) replacement = name;
+      else if (name === 'key') replacement = fields[1] || name;
+      else if (['energy','activation','recharge'].includes(name)) replacement = name;
       else if (name === 'tyria') replacement = 'Tyria';
       else if (name === 'spoiler' || name === 'quote') replacement = fields[1] || '';
       else if (name === 'more' || name === 'note link') replacement = Object.values(fields).join(' ');
       else if (/^(?:skill|item|npc|monster skill) icon$/.test(name)) replacement = fields[1] || '';
       else if (name === 'sic') replacement = '';
+      else if (name === '!' || name === 'pipe') replacement = '|';
       else if (name === 'verify') replacement = '[Source claim needs verification]';
       else if (/^(?:bug|anomaly|note|warning|disputed)$/.test(name)) replacement = fields[1] || '';
       else if (name === '#tag:ref') replacement = '';
@@ -64,7 +67,7 @@ function expandQuestTemplates(raw = '') {
       else if (/^quest list|^mission list/.test(name)) replacement = '';
       else if (name === 'mission rewards') replacement = missionRewardText(fields);
       else if (/^mission (?:objectives|bonus|reward)/.test(name)) replacement = Object.values(fields).join('\n');
-      else if (['y', 'yes', 'n', 'no'].includes(name)) replacement = name === 'y' || name === 'yes' ? 'Yes' : 'No';
+      else if (['y', 'yes', 'no'].includes(name)) replacement = name === 'no' ? 'No' : 'Yes';
       if (replacement !== undefined) { value = value.replace(item.raw, replacement); changed = true; }
     }
     if (!changed) break;
@@ -82,7 +85,8 @@ export function cleanQuestText(raw = '') {
   // 固定来源的导师占位不是 HTML；只转换已核实的字面量。
   value=value.replaceAll('<Trainer>','[Trainer]');
   // 比较符之间不是 HTML 标签；仅移除具有合法标签名的标记。
-  return plainText(value).replace(/\[https?:\/\/[^\s\]]+\]/g, '').replace(/<\/?[A-Za-z][\w:-]*(?:\s[^<>]*?)?\s*\/?>/g, '').replace(/&rarr;|&#8594;/g, ' → ').replace(/&(?:larr|darr|uarr);/g, ' · ').replace(/&(?:ndash|mdash);/g, ' — ').replace(/&lt;|&#0*60;|&#x0*3c;/gi, '<').replace(/&gt;|&#0*62;|&#x0*3e;/gi, '>').replace(/&le;|&#0*8804;|&#x0*2264;/gi, '≤').replace(/&ge;|&#0*8805;|&#x0*2265;/gi, '≥').replace(/&nbsp;|&#160;/g, ' ').replace(/[ \t]+/g, ' ').trim();
+  value=value.replace(/\[https?:\/\/[^\s\]]+\]/g, '').replace(/<br\s*\/?\s*>/gi, '\n').replace(/<\/?[A-Za-z][\w:-]*(?:\s[^<>]*?)?\s*\/?>/g, '');
+  return plainText(value);
 }
 const sectionKinds = [
   [/^(?:overview|summary)$/i, 'overview'],
@@ -93,6 +97,12 @@ const sectionKinds = [
   [/environment|spawn/i, 'environment'], [/notes|bug|anomal|tips/i, 'notes'],
   [/order of quest|optional quest|before guild wars beyond|guild wars beyond|finding thackeray|gwen and thackeray/i, 'story'],
 ];
+function tableCellText(raw) {
+  // 仅将独占单元格的职业图标链接还原为兵种列头。
+  const icon=/^\s*\[\[(?:File|Image):(?:Warrior|Ranger|Monk|Necromancer|Mesmer|Elementalist|Assassin|Ritualist|Paragon|Dervish)-tango-icon-20\.png((?:\|[^\]]*)?)\]\]\s*$/i.exec(raw);
+  const target=icon?.[1].split('|').map(part=>/^\s*link\s*=\s*(.*?)\s*$/i.exec(part)?.[1]).find(Boolean);
+  return cleanQuestText(target||raw);
+}
 export function contentBlocks(raw, prefix) {
   const blocks = []; let paragraph = [];
   const push = (kind, text, extra = {}) => { if (text.trim() || extra.cells?.length) blocks.push({ id: `${prefix}-${blocks.length + 1}`, kind, text: text.trim(), ...extra }); };
@@ -104,7 +114,7 @@ export function contentBlocks(raw, prefix) {
   for (const line of raw.replace(/<!--[\s\S]*?-\s*->/g, '').split('\n')) {
     const table = /^MO_TABLE_(\d+)$/.exec(line.trim());
     if (table) { flush(); for (const rows of wikiTables(tables[Number(table[1])], {raw:true})) {
-      const cells = (Array.isArray(rows) ? rows : rows.rows || []).map(row => (Array.isArray(row) ? row : row.cells || []).map(cell => cleanQuestText(typeof cell === 'string' ? cell : cell.text || cell.value || '')));
+      const cells = (Array.isArray(rows) ? rows : rows.rows || []).map(row => (Array.isArray(row) ? row : row.cells || []).map(cell => tableCellText(typeof cell === 'string' ? cell : cell.text || cell.value || '')));
       if (cells.some(row => row.some(Boolean))) push('table', '', { cells });
     } continue; }
     const item = /^\s*([*#:;]+)\s*(.*)$/.exec(line), heading = /^\s*(={3,6})\s*([^=].*?)\s*\1\s*$/.exec(line);

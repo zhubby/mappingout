@@ -1,0 +1,891 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Total",
+      "text": "總計",
+      "reason": "Blood Renewal 1736/r2733072。原成長表把持續再生和結束時恢復的體力合計為獨立欄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1736/variants/skill-version:gww:1736/effects/growth:0:varx/label",
+          "englishHash": "c9b3c38247f744e17dd26fda097d6a9ba9332586b6bdaa038bf8f313a863f2b8",
+          "evidenceHash": "2f3927982a82199f3860aae286b87683d5164ee283b701cdb8a980a4a016c31f"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is using a skill, that foe and all foes in the area are interrupted and suffer 15…63…75 damage and foes in the area take 75% of that damage",
+      "text": "若目標敵人正在使用技能，中斷該敵人及其周圍區域內所有敵人。目標受到 15…63…75 點傷害，周圍區域內其他敵人受到該傷害的 75%",
+      "reason": "Cry of Frustration 1473/r2731226。原句重複 foes in the area。固定成長表的 Target damage 和 Area damage 兩欄確認兩種傷害量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1473/variants/skill-version:gww:1473/effects/fixed:2/label",
+          "englishHash": "22134f84d20afbf710e52520f749decde377d7b6515dc288b8877d128b77c1ae",
+          "evidenceHash": "6e05c3de5a01c5692a5f3b275d15594144377838784ac32b446669b924a746da"
+        }
+      ]
+    },
+    {
+      "source": "Energy reduction",
+      "text": "能量消耗減少量",
+      "reason": "Cultist's Fervor 1742/r2738924。固定施放句指魔法的能量消耗，沿用同名已審數值欄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1742/variants/skill-version:gww:1742/effects/growth:0:var1/label",
+          "englishHash": "5f91dcf78a686293ec3c42333ffd4de05dffa7b36b5da281bd84aed071b2913e",
+          "evidenceHash": "3e0a00ff89a39bd6fc03ce1df7f29fa011b391433a41c5176bce3da42d5aba1b"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds you have an additional 90…258…300 Health, an additional 20 armor, and you take -1…8…10 less damage",
+      "text": "持續 20 秒，你額外獲得 90…258…300 點體力與 20 護甲，所受傷害調整 -1…8…10 點",
+      "reason": "Defy Pain 4072/r2733091。沿用同一固定完整說明的負號與三個量值。成長表與備註確認第三項為固定減傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4072/variants/skill-version:gww:4072/effects/fixed:3/label",
+          "englishHash": "cb1c41337141a9e5dcdff6e61266eacf4b062aed7973e171858fc5964d1d34a9",
+          "evidenceHash": "89b607d95f48157f9694d5922df3253f83dbe1d234a127eac7235c5d4956877e"
+        }
+      ]
+    },
+    {
+      "source": "Energy degeneration",
+      "text": "能量衰減",
+      "reason": "Ether Lord 1645/r2733068。固定說明以 degeneration 指目標敵人承受的衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1645/variants/skill-version:gww:1645/effects/growth:0:var2/label",
+          "englishHash": "16fb1609dbc77c6be88cfe5aafb83c25ddab51429c28eb24b049e4e60247c410",
+          "evidenceHash": "4ca1dd66523c8c2b95b36d1c9e836c5be4317c56fcf698421bb5623b59784e61"
+        }
+      ]
+    },
+    {
+      "source": "Disable duration",
+      "text": "停用持續時間",
+      "reason": "Expunge Enchantments 16305/r2738340。固定成長欄對應技能停用時長。適用對象與各自條件依正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16305/variants/skill-version:gww:16305/effects/growth:0:var1/label",
+          "englishHash": "f1e22de7682088d2e1d5f757982eaffc418c64cb0e51287e5639fc5f6ac0c105",
+          "evidenceHash": "592c3fde7f402425e032527c7f761c1cee1b23a1eb132715a5430ea312866be0"
+        }
+      ]
+    },
+    {
+      "source": "Spells affected",
+      "text": "影響的魔法數量",
+      "reason": "Glyph of Immolation 51870/r2683953。固定成長欄計算受符號影響的魔法件數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51870/variants/skill-version:gww:51870/effects/growth:0:var1/label",
+          "englishHash": "b741fcb8a6ce4ecd02232f03739d053c16d52f3945bfed38dd1662752c51627c",
+          "evidenceHash": "428d7b69ed27ec58d8410a7640d10e1a407ceb714498306430f4763631ec767e"
+        }
+      ]
+    },
+    {
+      "source": "Energy reduction",
+      "text": "能量消耗減少量",
+      "reason": "Glyph of Lesser Energy 1677/r2693217。固定施放句指魔法的能量消耗，沿用同名已審數值欄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1677/variants/skill-version:gww:1677/effects/growth:0:var1/label",
+          "englishHash": "5f91dcf78a686293ec3c42333ffd4de05dffa7b36b5da281bd84aed071b2913e",
+          "evidenceHash": "71f4a6dc376d42af9510b369ec1ac002e0fe657f8f4c75c3b4eaeb454fe9107f"
+        }
+      ]
+    },
+    {
+      "source": "Spells affected",
+      "text": "影響的魔法數量",
+      "reason": "Glyph of Swiftness 51875/r2686551。固定成長欄計算受符號影響的魔法件數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51875/variants/skill-version:gww:51875/effects/growth:0:var1/label",
+          "englishHash": "b741fcb8a6ce4ecd02232f03739d053c16d52f3945bfed38dd1662752c51627c",
+          "evidenceHash": "477161b4c9b5544bd1e1b5d53354e079eaa9a3101b1fe51fa10fcb6608e19cc1"
+        }
+      ]
+    },
+    {
+      "source": "Energy reduction",
+      "text": "能量消耗減少量",
+      "reason": "Healer's Covenant 2935/r2726520。固定施放句指魔法的能量消耗，沿用同名已審數值欄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2935/variants/skill-version:gww:2935/effects/growth:0:var1/label",
+          "englishHash": "5f91dcf78a686293ec3c42333ffd4de05dffa7b36b5da281bd84aed071b2913e",
+          "evidenceHash": "c677f358d3f3fa5c2e5beb53548db46019ecd10c07acd01cf7c2ecb187b4a114"
+        }
+      ]
+    },
+    {
+      "source": "Increased Adrenaline %",
+      "text": "怒氣累積速度 %",
+      "reason": "Infuriating Heat (PvP) 321772/r2738647。成長欄寫 Increased，但固定正文以 33…59…66% as fast 指基準速度的百分比。標籤採中性速度命名，保留百分比。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:148278/variants/skill-version:gww:321772/effects/growth:0:var3/label",
+          "englishHash": "7f77755bcb4d8bcbf3d2d6965d2c75967d425cd46973977f4e10477a8cfdbdec",
+          "evidenceHash": "19e34a7e331bd974ea520b0abce44309f95b786a7c02dc0bebe6e274798d053c"
+        }
+      ]
+    },
+    {
+      "source": "% Damage reduction",
+      "text": "傷害減少百分比",
+      "reason": "Life Barrier 4106/r2732822。固定數值對應承受或造成的傷害比例減少。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4106/variants/skill-version:gww:4106/effects/growth:0:var1/label",
+          "englishHash": "4a3b5091ab4239171418426bd01a5d57cb9bdb6d6391a78028bdf42927d5d721",
+          "evidenceHash": "38e4cfcd378a77559090092ad25eb4ec065d342aca0a1ad8e856fe02f091ae76"
+        }
+      ]
+    },
+    {
+      "source": "Disable duration",
+      "text": "停用持續時間",
+      "reason": "Lyssa's Assault 13460/r2684185。固定成長欄對應技能停用時長。適用對象與各自條件依正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13460/variants/skill-version:gww:13460/effects/growth:0:var1/label",
+          "englishHash": "f1e22de7682088d2e1d5f757982eaffc418c64cb0e51287e5639fc5f6ac0c105",
+          "evidenceHash": "e0d7da50335b975c318ba63ec6a7f082ed958b9f4614eb6f36890deb7e1bfec5"
+        }
+      ]
+    },
+    {
+      "source": "Sacrifice",
+      "text": "犧牲體力",
+      "reason": "Necrotic Traversal 16184/r2741260。固定正文的 sacrifice 指扣除施術者體力。欄位與標籤本身未指定單位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16184/variants/skill-version:gww:16184/effects/growth:0:var1/label",
+          "englishHash": "33403d8f77f3caa9aa8f59a1a0290c3e349fe6a5893c3b812340601ac4a0629a",
+          "evidenceHash": "f036afb0ab0e90f4ef5de3bf25cca0404ce1112ae93d22797480186ab2052fbd"
+        }
+      ]
+    },
+    {
+      "source": "Disable duration",
+      "text": "停用持續時間",
+      "reason": "Oath Shot 2694/r2712716。固定成長欄對應技能停用時長。適用對象與各自條件依正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2694/variants/skill-version:gww:2694/effects/growth:0:var1/label",
+          "englishHash": "f1e22de7682088d2e1d5f757982eaffc418c64cb0e51287e5639fc5f6ac0c105",
+          "evidenceHash": "06d585090a57b874856bc77469860bc269ec3795e909baf2d0cc31c05c2c8f80"
+        }
+      ]
+    },
+    {
+      "source": "Disable duration",
+      "text": "停用持續時間",
+      "reason": "Power Lock 51848/r2733278。固定成長欄對應技能停用時長。適用對象與各自條件依正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51848/variants/skill-version:gww:51848/effects/growth:0:var1/label",
+          "englishHash": "f1e22de7682088d2e1d5f757982eaffc418c64cb0e51287e5639fc5f6ac0c105",
+          "evidenceHash": "b09171167eb060095aff34b05c47670b286f8dbce3a7af99ddc19e1ac1aa8cd1"
+        }
+      ]
+    },
+    {
+      "source": "Faster condition expiration %",
+      "text": "病症消退速度提高 %",
+      "reason": "Purifying Veil 51895/r2732873。固定正文對應病症消退速度的百分比。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51895/variants/skill-version:gww:51895/effects/growth:0:var1/label",
+          "englishHash": "ef911e21232399775eca8c0e0c80de99a1a3f32058911be13ed5944f79ccd1fb",
+          "evidenceHash": "c29279d174548b845790b639d83198c4558f26c0795c86108958ea309c1284ff"
+        }
+      ]
+    },
+    {
+      "source": "Disease duration",
+      "text": "疾病持續時間",
+      "reason": "Radiation Field 58306/r2734338。固定句的 Disease 是病症名，成長值為持續秒數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58306/variants/skill-version:gww:58306/effects/growth:0:var2/label",
+          "englishHash": "7a48bb2c2145bb12f65c692db7aa2d73aea0815d342036a1a9fe02a2add8d8d5",
+          "evidenceHash": "3e36928ab061e37def19dac0cf5f40fc73bed7fd2ec9e56a93e60733cce78b3c"
+        }
+      ]
+    },
+    {
+      "source": "4 Party Members",
+      "text": "4 名隊伍成員",
+      "reason": "Rejuvenation (PvP) 207694/r2675909。固定 PvP 成長表第2組，標示四人情境。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51865/variants/skill-version:gww:207694/effects/growth:1:var1/label",
+          "englishHash": "24dfc45d98b2b9baf4c90795b19ad5cb06b2c84fd35dc97e6508e9f68fef0705",
+          "evidenceHash": "e450b0a48d5e08282a61a7ed5b55e6461decb90579f1aecc68694645f54c7d3a"
+        }
+      ]
+    },
+    {
+      "source": "8 Party Members",
+      "text": "8 名隊伍成員",
+      "reason": "Rejuvenation (PvP) 207694/r2675909。固定 PvP 成長表第2組，標示八人情境。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51865/variants/skill-version:gww:207694/effects/growth:1:var3/label",
+          "englishHash": "a30b2cc40acd68c56c9126b7624263b02d51a106c2dc0960f36aa775591ffc94",
+          "evidenceHash": "e450b0a48d5e08282a61a7ed5b55e6461decb90579f1aecc68694645f54c7d3a"
+        }
+      ]
+    },
+    {
+      "source": "Disease duration",
+      "text": "疾病持續時間",
+      "reason": "Signet of Infection 65950/r2645617。固定句的 Disease 是病症名，成長值為持續秒數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65950/variants/skill-version:gww:65950/effects/growth:0:var1/label",
+          "englishHash": "7a48bb2c2145bb12f65c692db7aa2d73aea0815d342036a1a9fe02a2add8d8d5",
+          "evidenceHash": "bf8caa1d7a1ff0368b0b2f67bdcb2b2a0a747f1246a1bcdd95901669cda8f66c"
+        }
+      ]
+    },
+    {
+      "source": "Sacrifice",
+      "text": "犧牲體力",
+      "reason": "Soul Taker 313294/r2733320。固定正文的 sacrifice 指扣除施術者體力。欄位與標籤本身未指定單位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313294/variants/skill-version:gww:313294/effects/growth:0:var3/label",
+          "englishHash": "33403d8f77f3caa9aa8f59a1a0290c3e349fe6a5893c3b812340601ac4a0629a",
+          "evidenceHash": "0ef7af4acce4c5da9b3ee8145eddfd4ba424a223c352dac1840d141dfb23453d"
+        }
+      ]
+    },
+    {
+      "source": "Disease duration",
+      "text": "疾病持續時間",
+      "reason": "Tainted Flesh 4058/r2727552。固定句的 Disease 是病症名，成長值為持續秒數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4058/variants/skill-version:gww:4058/effects/growth:0:var2/label",
+          "englishHash": "7a48bb2c2145bb12f65c692db7aa2d73aea0815d342036a1a9fe02a2add8d8d5",
+          "evidenceHash": "bb082b8e715a37743de1d11fd24b1e69cff4e0c326c1c445f9a19e825aa6492b"
+        }
+      ]
+    },
+    {
+      "source": "% Damage reduction",
+      "text": "傷害減少百分比",
+      "reason": "Triple Shot 41144/r2710816。固定數值對應承受或造成的傷害比例減少。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41144/variants/skill-version:gww:41144/effects/growth:0:var1/label",
+          "englishHash": "4a3b5091ab4239171418426bd01a5d57cb9bdb6d6391a78028bdf42927d5d721",
+          "evidenceHash": "0c4e135b7be69a280d08562cb910d3e3663ef10d2d9687657632f0b2b64ae9be"
+        }
+      ]
+    },
+    {
+      "source": "Bleeding and Deep Wound duration",
+      "text": "流血與重傷持續時間",
+      "reason": "Wounding Strike 4551/r2733239。固定成長表兩種病症共用時長，完整說明各保留觸發條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:4551/effects/growth:0:var2/label",
+          "englishHash": "efa20dac2a51e636cbf7389bc3f25a1c1290cd75a40b7932bc6782e1b35ea160",
+          "evidenceHash": "accd7304f494295af5e2f067a58f9986fc0be9094ef19a694d8fe2b4c522c990"
+        }
+      ]
+    },
+    {
+      "source": "Bleeding and Deep Wound duration",
+      "text": "流血與重傷持續時間",
+      "reason": "Wounding Strike (PvP) 280169/r2676419。固定成長表兩種病症共用時長，完整說明各保留觸發條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:280169/effects/growth:0:var1/label",
+          "englishHash": "efa20dac2a51e636cbf7389bc3f25a1c1290cd75a40b7932bc6782e1b35ea160",
+          "evidenceHash": "b72647e0b5cabd2ac2f81cbb5ea027d7f0c8312d65c219a46930fe0bcd57d9ca"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is using a skill, that foe and all foes in the area are interrupted and suffer 15…63…75 damage and foes in the area take 75% of that damage",
+      "text": "若目標敵人正在使用技能，中斷該敵人及其周圍區域內所有敵人。目標受到 15…63…75 點傷害，周圍區域內其他敵人受到該傷害的 75%",
+      "reason": "Cry of Frustration 1473/r2731226。原句重複 foes in the area。固定成長表的 Target damage 和 Area damage 兩欄確認兩種傷害量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1473/variants/skill-version:gww:1473/effects/growth:0:var1/condition",
+          "englishHash": "22134f84d20afbf710e52520f749decde377d7b6515dc288b8877d128b77c1ae",
+          "evidenceHash": "6e05c3de5a01c5692a5f3b275d15594144377838784ac32b446669b924a746da"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is using a skill, that foe and all foes in the area are interrupted and suffer 15…63…75 damage and foes in the area take 75% of that damage",
+      "text": "若目標敵人正在使用技能，中斷該敵人及其周圍區域內所有敵人。目標受到 15…63…75 點傷害，周圍區域內其他敵人受到該傷害的 75%",
+      "reason": "Cry of Frustration 1473/r2731226。原句重複 foes in the area。固定成長表的 Target damage 和 Area damage 兩欄確認兩種傷害量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1473/variants/skill-version:gww:1473/effects/fixed:2/condition",
+          "englishHash": "22134f84d20afbf710e52520f749decde377d7b6515dc288b8877d128b77c1ae",
+          "evidenceHash": "6e05c3de5a01c5692a5f3b275d15594144377838784ac32b446669b924a746da"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds you have an additional 90…258…300 Health, an additional 20 armor, and you take -1…8…10 less damage",
+      "text": "持續 20 秒，你額外獲得 90…258…300 點體力與 20 護甲，所受傷害調整 -1…8…10 點",
+      "reason": "Defy Pain 4072/r2733091。沿用同一固定完整說明的負號與三個量值。成長表與備註確認第三項為固定減傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4072/variants/skill-version:gww:4072/effects/growth:0:var1/condition",
+          "englishHash": "cb1c41337141a9e5dcdff6e61266eacf4b062aed7973e171858fc5964d1d34a9",
+          "evidenceHash": "89b607d95f48157f9694d5922df3253f83dbe1d234a127eac7235c5d4956877e"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds you have an additional 90…258…300 Health, an additional 20 armor, and you take -1…8…10 less damage",
+      "text": "持續 20 秒，你額外獲得 90…258…300 點體力與 20 護甲，所受傷害調整 -1…8…10 點",
+      "reason": "Defy Pain 4072/r2733091。沿用同一固定完整說明的負號與三個量值。成長表與備註確認第三項為固定減傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4072/variants/skill-version:gww:4072/effects/growth:0:var2/condition",
+          "englishHash": "cb1c41337141a9e5dcdff6e61266eacf4b062aed7973e171858fc5964d1d34a9",
+          "evidenceHash": "89b607d95f48157f9694d5922df3253f83dbe1d234a127eac7235c5d4956877e"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds you have an additional 90…258…300 Health, an additional 20 armor, and you take -1…8…10 less damage",
+      "text": "持續 20 秒，你額外獲得 90…258…300 點體力與 20 護甲，所受傷害調整 -1…8…10 點",
+      "reason": "Defy Pain 4072/r2733091。沿用同一固定完整說明的負號與三個量值。成長表與備註確認第三項為固定減傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4072/variants/skill-version:gww:4072/effects/fixed:2/condition",
+          "englishHash": "cb1c41337141a9e5dcdff6e61266eacf4b062aed7973e171858fc5964d1d34a9",
+          "evidenceHash": "89b607d95f48157f9694d5922df3253f83dbe1d234a127eac7235c5d4956877e"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds you have an additional 90…258…300 Health, an additional 20 armor, and you take -1…8…10 less damage",
+      "text": "持續 20 秒，你額外獲得 90…258…300 點體力與 20 護甲，所受傷害調整 -1…8…10 點",
+      "reason": "Defy Pain 4072/r2733091。沿用同一固定完整說明的負號與三個量值。成長表與備註確認第三項為固定減傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4072/variants/skill-version:gww:4072/effects/fixed:3/condition",
+          "englishHash": "cb1c41337141a9e5dcdff6e61266eacf4b062aed7973e171858fc5964d1d34a9",
+          "evidenceHash": "89b607d95f48157f9694d5922df3253f83dbe1d234a127eac7235c5d4956877e"
+        }
+      ]
+    },
+    {
+      "source": "Non-spirit creatures within its range gain adrenaline 33…59…66% as fast",
+      "text": "其範圍內非靈生物累積怒氣的速度為原本的 33…59…66%",
+      "reason": "Infuriating Heat (PvP) 321772/r2738647。固定 PvP 正文所指為原速比例。統一靈及怒氣用語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:148278/variants/skill-version:gww:321772/effects/growth:0:var3/condition",
+          "englishHash": "270e84453b5540fe48f09d869110125429e97b797d9d4e29582e8ccdbe25a0af",
+          "evidenceHash": "19e34a7e331bd974ea520b0abce44309f95b786a7c02dc0bebe6e274798d053c"
+        }
+      ]
+    },
+    {
+      "source": "For 6…17…20 seconds, non-spirit allies in this area cast spells 15…19…20% faster and recharge skills 15…19…20% faster",
+      "text": "持續 6…17…20 秒，此區域內的非靈盟友施放魔法所需時間縮短 15…19…20%，技能冷卻時間也縮短 15…19…20%",
+      "reason": "Time Ward 313296/r2738635。沿用同文已審條件，區分兩個作用時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313296/variants/skill-version:gww:313296/effects/growth:0:var1/condition",
+          "englishHash": "d85d66f8944bf1dc18fdb2e85c9f3ed47ac872dd9e8ff5257e350a63e77b637e",
+          "evidenceHash": "b5a5b6499f5612879c912bcbb240ec1f55dbeb7935a86c6f73f9660007da5e20"
+        }
+      ]
+    },
+    {
+      "source": "Enchantments cast by non-spirit creatures within its range expire 20…44…50% faster",
+      "text": "其範圍內非靈生物施放的加持，持續時間縮短 20…44…50%",
+      "reason": "Tranquility 6594/r2738362。固定成長表為加持消退比例，原備註補充持續時間向下取整。保留 PvE 數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:6594/effects/growth:0:var2/condition",
+          "englishHash": "aeec449d3a25317ac74b9447959f469839bafa0fb3dd61b1aaee332231aa4b32",
+          "evidenceHash": "b5a50dec5b8a6beae37c1b3f07d09c86266c9b95ca294093a27eb3bccccc7533"
+        }
+      ]
+    },
+    {
+      "source": "Enchantments cast by non-spirit creatures within its range expire 10…26…30% faster",
+      "text": "其範圍內非靈生物施放的加持，持續時間縮短 10…26…30%",
+      "reason": "Tranquility (PvP) 321744/r2738519。固定成長表為加持消退比例，原備註補充持續時間向下取整。保留 PvP 數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:321744/effects/growth:0:var2/condition",
+          "englishHash": "488fec28124c0b06dc813609fa34d85cc78aa6d2c298ffc4c2d2ad551a7a1d1f",
+          "evidenceHash": "254c13114b66eba41cc15ac1a25ebc73413614244398135d901d1187de298b8b"
+        }
+      ]
+    },
+    {
+      "source": "Tuila the Club (Bukdek Byway (Winds of Change), before completion of A Chance Encounter)",
+      "text": "Tuila the Club（巴德克小徑（變幻之風），完成《A Chance Encounter》前）",
+      "reason": "Rush 15219/r2684543。固定取得行指向任務完成前。繁中地名模板 12594/r18042 及事件 18060/r32094。人物和任務沿用英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15219/variants/skill-version:gww:15219/acquisition/7/text",
+          "englishHash": "65e1eee9488c3c607dbed764efec5f94126b321000d91d40a4703c53113c7003",
+          "evidenceHash": "0a58a93135780b8abb3026b2d26b9b36ead765fb4556043c5dbe68480f5129e3"
+        }
+      ]
+    },
+    {
+      "source": "Gowan Chobak (Bukdek Byway (Winds of Change), after A Chance Encounter",
+      "text": "Gowan Chobak（巴德克小徑（變幻之風），完成《A Chance Encounter》後）",
+      "reason": "Rush 15219/r2684543。固定取得行以文字表示任務完成後。補齊顯示標點。地名與事件採固定繁中名稱，人物和任務沿用英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15219/variants/skill-version:gww:15219/acquisition/8/text",
+          "englishHash": "5969193b7274947f1663fe71728b28ed03f4cca18738199f4ce968ba2703f941",
+          "evidenceHash": "0a58a93135780b8abb3026b2d26b9b36ead765fb4556043c5dbe68480f5129e3"
+        }
+      ]
+    },
+    {
+      "source": "corpse",
+      "text": "屍體",
+      "reason": "Animate Flesh Golem 3952/r2743404。固定資訊框與利用屍體的正文一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3952/variants/skill-version:gww:3952/target",
+          "englishHash": "42c75396af1d6fe606131f7da21191ff3ef10f5a0cda55bf3246d868341de540",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        }
+      ]
+    },
+    {
+      "source": "animals",
+      "text": "動物",
+      "reason": "Charm Animal 1490/r2730833。固定資訊框的目標類別；可馴服條件由完整說明保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1490/variants/skill-version:gww:1490/target",
+          "englishHash": "ee9c1331c074457bded9b9bdd0ff27bf8db1bba1d8babf771d89550f9b9db17f",
+          "evidenceHash": "7cf1ebcd7251e9da12b45cc5687870252fd864a5b9f20c1ab246561a3f3b3db2"
+        }
+      ]
+    },
+    {
+      "source": "Foes",
+      "text": "敵人",
+      "reason": "Chilblains 15400/r2695847。固定資訊框目標欄，保留原類別。目標人數及範圍由正文顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15400/variants/skill-version:gww:15400/target",
+          "englishHash": "5fef5168c410b8df66a1acaa8e0a1de5ba56004e729b5549b94f8d2469632292",
+          "evidenceHash": "0b40ad9da55bc2e653103dc5ba4fb9ffb7b0dbe2e32090b0bb1e2ab582b81dc9"
+        }
+      ]
+    },
+    {
+      "source": "Foes",
+      "text": "敵人",
+      "reason": "Drain Enchantment 1633/r2683731。固定資訊框目標欄，保留原類別。目標人數及範圍由正文顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1633/variants/skill-version:gww:1633/target",
+          "englishHash": "5fef5168c410b8df66a1acaa8e0a1de5ba56004e729b5549b94f8d2469632292",
+          "evidenceHash": "0cbf8019249f54c87eb95c2e463c842fece5c1075c3fa17b1fd510e74de1dc82"
+        }
+      ]
+    },
+    {
+      "source": "foe",
+      "text": "敵人",
+      "reason": "Magnetic Surge 51877/r2726537。固定資訊框目標欄，保留原類別。目標人數及範圍由正文顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51877/variants/skill-version:gww:51877/target",
+          "englishHash": "4608c52cd46a96450a48ae518c7f0c3c874024b54a64d7505d85bf86f9b27277",
+          "evidenceHash": "0829f8715afd9e316df147711f03319f7c648129007dcc85537c8b978ba7744f"
+        }
+      ]
+    },
+    {
+      "source": "Foes",
+      "text": "敵人",
+      "reason": "Shatter Enchantment 1503/r2727771。固定資訊框目標欄，保留原類別。目標人數及範圍由正文顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1503/variants/skill-version:gww:1503/target",
+          "englishHash": "5fef5168c410b8df66a1acaa8e0a1de5ba56004e729b5549b94f8d2469632292",
+          "evidenceHash": "cdb6a8cd3607febea3db1cdca9845b64ae1e3d72bd1b52305c7fa89af4539bc1"
+        }
+      ]
+    },
+    {
+      "source": "summoned creatures",
+      "text": "召喚生物",
+      "reason": "Signet of Ghostly Might (PvP) 176114/r2733305。固定資訊框的召喚生物目標類別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4347/variants/skill-version:gww:176114/target",
+          "englishHash": "0fa72c2c8b5586751a946768cb2c41fa4bc0db172cedb2275856874236ea9aff",
+          "evidenceHash": "199ffec0d21ca8d5a3240f7260c8f0bc1ef0fd7d47ad9a48cb5276eb917ca38d"
+        }
+      ]
+    },
+    {
+      "source": "Foes",
+      "text": "敵人",
+      "reason": "Strip Enchantment 1776/r2684283。固定資訊框目標欄，保留原類別。目標人數及範圍由正文顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1776/variants/skill-version:gww:1776/target",
+          "englishHash": "5fef5168c410b8df66a1acaa8e0a1de5ba56004e729b5549b94f8d2469632292",
+          "evidenceHash": "5cde2d3f6a54961b88e05116005e0f5c52994b5b181121b6bac3e10b8a825b52"
+        }
+      ]
+    },
+    {
+      "source": "summoned creatures",
+      "text": "召喚生物",
+      "reason": "Swap 16275/r2736909。固定資訊框的召喚生物目標類別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16275/variants/skill-version:gww:16275/target",
+          "englishHash": "0fa72c2c8b5586751a946768cb2c41fa4bc0db172cedb2275856874236ea9aff",
+          "evidenceHash": "3a5ede367fda622cfa93b0068825d06d3f4bf275dc222588e428aef90ff3112b"
+        }
+      ]
+    },
+    {
+      "source": "linear",
+      "text": "直線",
+      "reason": "Lightning Javelin 1942/r2738951。固定範圍為 linear，正文指定施法者與目標間的敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1942/variants/skill-version:gww:1942/aoe",
+          "englishHash": "7f2fe580edb35154041fa3d4b41dd6d3adaef0c85d2ff6309f1d4b520eeecda3",
+          "evidenceHash": "b105a10a571d767f48aefd374fbe7228434ee4725ac4e9e2d3907640fbf4705d"
+        }
+      ]
+    },
+    {
+      "source": "Decreased Attribute",
+      "text": "屬性降低",
+      "reason": "Atrophy 51866/r2680282。固定 causes 或技能分類與正文降低屬性的效果一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51866/variants/skill-version:gww:51866/tags/0",
+          "englishHash": "7d2a49b6e27bc139bed0565821911395d0c2e1ea10ee382ed9578102e65f4261",
+          "evidenceHash": "7c58e26078a62127ee0cb110185082f432146eb2a09e28064a7b32a8ca3b78b2"
+        }
+      ]
+    },
+    {
+      "source": "Dark Damage",
+      "text": "黑暗傷害",
+      "reason": "Avatar of Grenth 2024/r2723117。固定 Dark Damage 與同版技能正文一致，保留傷害類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2024/variants/skill-version:gww:2024/tags/1",
+          "englishHash": "e2f150862b5683d440fe24d934359a064dd0e6de24f69892a21a54ee59e9e14c",
+          "evidenceHash": "a43597372b17593cfa16d278ba2096a2792c0e6584563c1b2030a2c8c6883b24"
+        }
+      ]
+    },
+    {
+      "source": "Chaos Damage",
+      "text": "混沌傷害",
+      "reason": "Avatar of Lyssa 2217/r2664510。固定 Chaos Damage 與同版技能正文一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2217/variants/skill-version:gww:2217/tags/0",
+          "englishHash": "1a96c3496c59386d91b64e044e714b5f063672400ddf7a60857b8de6a5df1ee3",
+          "evidenceHash": "42c7c25e38f8f2d6c85c833f02899d40d1fdad4ef69b059c199e9cf14c5b1ef8"
+        }
+      ]
+    },
+    {
+      "source": "Minion removal",
+      "text": "移除僕從",
+      "reason": "Feast for the Dead 16014/r2683704。固定移除標籤對應摧毀指定不死僕從。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16014/variants/skill-version:gww:16014/tags/1",
+          "englishHash": "afaf0eb61843c5ac2dc31c4679ed521a9e31759542c3a6f20dc1e1d0f22e14f5",
+          "evidenceHash": "d60beffaa29b1854bafe985a9615a765d1158c61c1fc209fa8ae4f86f2a31a9d"
+        }
+      ]
+    },
+    {
+      "source": "minion removal",
+      "text": "移除僕從",
+      "reason": "Feast for the Dead 16014/r2683704。固定移除標籤對應摧毀指定不死僕從。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16014/variants/skill-version:gww:16014/tags/2",
+          "englishHash": "7ef253a6599c884db5207c0aef4625cc614312789f0d8f12ed727048de51c7f1",
+          "evidenceHash": "d60beffaa29b1854bafe985a9615a765d1158c61c1fc209fa8ae4f86f2a31a9d"
+        }
+      ]
+    },
+    {
+      "source": "Increased Healing",
+      "text": "治療量增加",
+      "reason": "Healer's Boon 1078/r2629266。固定 Increased Healing 對應恢復體力量增加。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1078/variants/skill-version:gww:1078/tags/2",
+          "englishHash": "595fb9d3d3196e681fa8ac1520ea17e6d42c953fc000a594673af1d89239c14d",
+          "evidenceHash": "7ce4cfe4f9e6df95a8d7b16f99fe4920c8ed050332ac7a5948715f50153da468"
+        }
+      ]
+    },
+    {
+      "source": "Slashing Damage",
+      "text": "砍擊傷害",
+      "reason": "Hundred Blades 3282/r2738456。固定 Slashing Damage 與各技能已審完整說明用語一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3282/variants/skill-version:gww:3282/tags/0",
+          "englishHash": "5a25acc30bf6e31ba6a0c45090c8f1fe54589e4cb2614dd037ff55981b3a1e41",
+          "evidenceHash": "681e31a6ef2c594c430552733c1337f27277afb0585eb57aa6e2308593cc8842"
+        }
+      ]
+    },
+    {
+      "source": "Slashing Damage",
+      "text": "砍擊傷害",
+      "reason": "Hundred Blades (PvP) 321777/r2738536。固定 Slashing Damage 與各技能已審完整說明用語一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3282/variants/skill-version:gww:321777/tags/0",
+          "englishHash": "5a25acc30bf6e31ba6a0c45090c8f1fe54589e4cb2614dd037ff55981b3a1e41",
+          "evidenceHash": "4bb013af3fe242868f5cea4d4b5313690653112b3c6b219af854aa05e0c1d11d"
+        }
+      ]
+    },
+    {
+      "source": "condition removal",
+      "text": "移除病症",
+      "reason": "Martyr 1519/r2726518。固定 condition removal 指移除病症。Martyr 正文以轉移實現。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1519/variants/skill-version:gww:1519/tags/2",
+          "englishHash": "295debf5e0378e3235ce468ac1beb438338880cc012c36566fa9da7c9b1bd35e",
+          "evidenceHash": "15b52ebac5e3a3264f8853c875fa27ba434121e0dfa0fc2f901a6bc59badb2fa"
+        }
+      ]
+    },
+    {
+      "source": "Minion removal",
+      "text": "移除僕從",
+      "reason": "Putrid Flesh 16011/r2689963。固定移除標籤對應摧毀指定不死僕從。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16011/variants/skill-version:gww:16011/tags/1",
+          "englishHash": "afaf0eb61843c5ac2dc31c4679ed521a9e31759542c3a6f20dc1e1d0f22e14f5",
+          "evidenceHash": "9f702f674e62b2ca943f77e7bf41bc33c357869f99ed19787d13cb73fcc10e05"
+        }
+      ]
+    },
+    {
+      "source": "minion removal",
+      "text": "移除僕從",
+      "reason": "Putrid Flesh 16011/r2689963。固定移除標籤對應摧毀指定不死僕從。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16011/variants/skill-version:gww:16011/tags/2",
+          "englishHash": "7ef253a6599c884db5207c0aef4625cc614312789f0d8f12ed727048de51c7f1",
+          "evidenceHash": "9f702f674e62b2ca943f77e7bf41bc33c357869f99ed19787d13cb73fcc10e05"
+        }
+      ]
+    },
+    {
+      "source": "spirit removal",
+      "text": "移除靈",
+      "reason": "Reclaim Essence 4214/r2640704。固定 spirit removal 指靈受到移除，與精神概念區分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4214/variants/skill-version:gww:4214/tags/3",
+          "englishHash": "65ecf17fc41b7ba5a31f8e598ef0d338bbbc12869c1c64b144c00cb071e9ebcb",
+          "evidenceHash": "c5675d743208152b3f8f4ff84d81b011336abe2b397c9dd99afdf6e787c474c7"
+        }
+      ]
+    },
+    {
+      "source": "Decreased Attribute",
+      "text": "屬性降低",
+      "reason": "Shadow Theft 313303/r2723543。固定 causes 或技能分類與正文降低屬性的效果一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313303/variants/skill-version:gww:313303/tags/0",
+          "englishHash": "7d2a49b6e27bc139bed0565821911395d0c2e1ea10ee382ed9578102e65f4261",
+          "evidenceHash": "847daea865a5dfb69c101be1f520aec985237119836fd2900f23c37fb203de63"
+        }
+      ]
+    },
+    {
+      "source": "spirit removal",
+      "text": "移除靈",
+      "reason": "Signet of Ghostly Might (PvP) 176114/r2733305。固定 spirit removal 指靈受到移除，與精神概念區分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4347/variants/skill-version:gww:176114/tags/1",
+          "englishHash": "65ecf17fc41b7ba5a31f8e598ef0d338bbbc12869c1c64b144c00cb071e9ebcb",
+          "evidenceHash": "199ffec0d21ca8d5a3240f7260c8f0bc1ef0fd7d47ad9a48cb5276eb917ca38d"
+        }
+      ]
+    },
+    {
+      "source": "condition removal",
+      "text": "移除病症",
+      "reason": "Smite Condition 51884/r2686607。固定 condition removal 指移除病症。Martyr 正文以轉移實現。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51884/variants/skill-version:gww:51884/tags/2",
+          "englishHash": "295debf5e0378e3235ce468ac1beb438338880cc012c36566fa9da7c9b1bd35e",
+          "evidenceHash": "c2175b28db20683a4151cdc595159d8903aece7ee4c5ee94dc628efa2b2c1efd"
+        }
+      ]
+    },
+    {
+      "source": "Sacrifice",
+      "text": "犧牲體力",
+      "reason": "Soul Taker 313294/r2733320。固定正文的 sacrifice 指扣除施術者體力。欄位與標籤本身未指定單位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313294/variants/skill-version:gww:313294/tags/1",
+          "englishHash": "33403d8f77f3caa9aa8f59a1a0290c3e349fe6a5893c3b812340601ac4a0629a",
+          "evidenceHash": "0ef7af4acce4c5da9b3ee8145eddfd4ba424a223c352dac1840d141dfb23453d"
+        }
+      ]
+    },
+    {
+      "source": "condition removal",
+      "text": "移除病症",
+      "reason": "Spear of Redemption 51824/r2733293。固定 condition removal 指移除病症。Martyr 正文以轉移實現。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51824/variants/skill-version:gww:51824/tags/1",
+          "englishHash": "295debf5e0378e3235ce468ac1beb438338880cc012c36566fa9da7c9b1bd35e",
+          "evidenceHash": "17f495eed581fb251e2f56838b618e9b499ec02007f07219c906a58f57ac8102"
+        }
+      ]
+    },
+    {
+      "source": "spirit removal",
+      "text": "移除靈",
+      "reason": "Spirit to Flesh 5070/r2684083。固定 spirit removal 指靈受到移除，與精神概念區分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5070/variants/skill-version:gww:5070/tags/2",
+          "englishHash": "65ecf17fc41b7ba5a31f8e598ef0d338bbbc12869c1c64b144c00cb071e9ebcb",
+          "evidenceHash": "5403e08b638279b43de7fed38f2fc46b01a6a49fd301c6ac86c776d636f05597"
+        }
+      ]
+    },
+    {
+      "source": "Slashing Damage",
+      "text": "砍擊傷害",
+      "reason": "Vow of Strength 4539/r2691165。固定 Slashing Damage 與各技能已審完整說明用語一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4539/variants/skill-version:gww:4539/tags/0",
+          "englishHash": "5a25acc30bf6e31ba6a0c45090c8f1fe54589e4cb2614dd037ff55981b3a1e41",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        }
+      ]
+    },
+    {
+      "source": "Decreased Attribute",
+      "text": "屬性降低",
+      "reason": "Wail of Doom 4315/r2738220。固定 causes 或技能分類與正文降低屬性的效果一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4315/variants/skill-version:gww:4315/tags/0",
+          "englishHash": "7d2a49b6e27bc139bed0565821911395d0c2e1ea10ee382ed9578102e65f4261",
+          "evidenceHash": "2d4a910cb439a8428a833803d899969c152bc26baff78e3df428235f9223a8b3"
+        }
+      ]
+    }
+  ]
+}

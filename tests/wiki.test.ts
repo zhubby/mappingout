@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖被测领域或构建接口与固定测试资料。
- * [OUTPUT]: 验证 wiki 的行为与拒绝条件。
+ * [OUTPUT]: 验证 Wiki 事实、跨行注释、NPC 服务单元格与来源拒绝条件。
  * [POS]: 独立回归测试；不向生产环境写入数据。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -42,6 +42,15 @@ describe('Wiki extraction uses the meaning of the source templates', () => {
     expect(plainText('{{gr|10|35}} {{gr2|10|20}} {{3/4}}')).toBe('10…30…35 10…20 0.75');
     expect(plainText('Damage: {{unknown formula|12}}')).toContain('{{unknown formula|12}}');
   });
+  it('decodes pinned HTML entities after Wiki parsing without expanding escaped markup twice', async () => {
+    const verata = await page('Verata (Zaishen quest)');
+    expect(verata.pageid).toBe(201957);
+    expect(plainText(verata.wikitext)).toContain('Zehnchu [Zaishen Challenge]');
+    expect(plainText('Remaining: [3&hellip;0]; &#91;Guide&#x5d; &mdash; A &rarr; B &rArr; C.')).toBe('Remaining: [3…0]; [Guide] — A → B ⇒ C.');
+    expect(plainText('&lt;25 &amp; &gt;40; &#43;5 &#45;3 &#37; &#x1F43B;')).toBe('<25 & >40; +5 -3 % 🐻');
+    expect(plainText('&amp;#91; &#x110000; &#0; &#xD800; &unknown;')).toBe('&#91; &#x110000; &#0; &#xD800; &unknown;');
+    expect(plainText('&#91;[File:Route.jpg]] &lt;span&gt;text&lt;/span&gt;')).toBe('[[File:Route.jpg]] <span>text</span>');
+  });
   it('keeps Wiki sic tooltips out of game descriptions and effect templates', async () => {
     const source = await page('Arcane Conundrum');
     const facts = skillFacts(source);
@@ -58,9 +67,63 @@ describe('Wiki extraction uses the meaning of the source templates', () => {
     expect(facts.acquisition.some((source: any) => source.title === 'Core')).toBe(false);
     expect(facts.acquisition).toContainEqual(expect.objectContaining({ title: 'Dassk Arossyss', campaign: 1, areas: ['Dunes of Despair'] }));
   });
+  it('ignores multiline HTML comments in skill acquisition sections', async () => {
+    const source = await page('Mantra of Recovery');
+    expect(source).toMatchObject({ pageid: 1518, revid: 2717989 });
+    const captures = skillFacts(source).acquisition.filter((entry: any) => entry.method === 'capture');
+    expect(captures.map(({ campaign, title }: any) => [campaign, title])).toEqual([
+      [1, 'Ayassah Hess'],
+      [1, 'Tiss Danssir'],
+      [1, 'Goss Aleessh'],
+      [2, 'Mugra Swiftspell'],
+      [3, 'Olunoss Windwalker'],
+    ]);
+    const boundary = skillFacts({ title: 'Comment boundary', pageid: 1, revid: 1, wikitext: `
+{{Skill infobox|name=Comment boundary|campaign=Prophecies|profession=Mesmer|elite=y|description=Test.}}
+== Notes ==
+<!--
+== Acquisition ==
+** [[Keymaster of Murakai]] ([[Cathedral of Flames]])
+-->
+== Acquisition ==
+'''[[Signet of Capture]]'''
+* [[Prophecies]]
+** [[Ayassah Hess]] ([[Dunes of Despair]])
+== Related skills ==
+` });
+    expect(boundary.acquisition.map(({ title, campaign }: any) => [campaign, title])).toEqual([[1, 'Ayassah Hess']]);
+  });
   it('reads profession aliases and mission locations on actual Boss pages', async () => {
     expect(npcFacts(await page('Arlak Stoneleaf'))).toMatchObject({ boss: true, profession: 1, areas: ['Ice Caves of Sorrow'] });
     expect(npcFacts(await page('Flint Fleshcleaver')).drops).toContain("Flint's Fleshcleaver");
+  });
+  it.each([
+    { title: 'Kurzick Bureaucrat', pageid: 26945, revid: 2695172 },
+    { title: 'Luxon Scavenger', pageid: 26944, revid: 2695173 }
+  ])('reads the rendered NPC service cell from $title without leaking cell attributes', async ({ title, pageid, revid }) => {
+    const source = await page(title);
+    expect(source).toMatchObject({ pageid, revid });
+    expect(npcFacts(source).service).toBe('Faction reward');
+  });
+  it.each([
+    ['Merchant', 'Merchant'],
+    ['[[Faction rewards|Faction reward]]', 'Faction reward'],
+    ['[[Faction rewards{{pipe}}Faction reward]]', 'Faction reward'],
+    ['Faction reward &#124; Merchant', 'Faction reward | Merchant'],
+    ['{{unknown service|Faction rewards|Faction reward}}', '{{unknown service|Faction rewards|Faction reward}}'],
+    ['', '']
+  ])('preserves NPC service syntax that is not a top-level cell separator: %s', (service, expected) => {
+    expect(npcFacts({ title: 'Service syntax', wikitext: `{{NPC infobox|service=${service}}}` }).service).toBe(expected);
+  });
+  it('keeps generic plain text pipes outside NPC service cells', () => {
+    expect(plainText('Faction rewards{{pipe}}Faction reward')).toBe('Faction rewards|Faction reward');
+    expect(plainText('First{{!}}Second{{pipe}}Third')).toBe('First|Second|Third');
+  });
+  it.each([
+    ['First{{!}}Second{{pipe}}Third', 'Second|Third'],
+    ['class="service"{{pipe}}[[Faction rewards|Faction reward]]', 'Faction reward']
+  ])('discards only the first NPC service cell attribute segment: %s', (service, expected) => {
+    expect(npcFacts({ title: 'Service cell', wikitext: `{{NPC infobox|service=${service}}}` }).service).toBe(expected);
   });
   it('retains third professions and separates historical sources from current spawns', async () => {
     expect(npcFacts(await page('Blade Ancient Syu-Shai'))).toMatchObject({ profession: 7, secondaryProfession: 8, thirdProfession: 1 });

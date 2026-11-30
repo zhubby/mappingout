@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Because the recharge reduction of \"None Shall Pass!\" is applied after percentile reductions such as Quickening Zephyr, the recharge can be reduced below 0. The skill will display as 'recharging' indefinitely but actually can be used again after 10 minutes and 55 seconds, which indicates that Guild Wars uses an unsigned 16 bit integer to store the recharge time in hundredths of a second (2^16−1 cs = 65,535 cs = 10min 55.35s).\n\n* Useful for kiting melee foes.",
+      "text": "「無人可過！」的冷卻縮短量會在活力微風等按百分比縮短冷卻的效果之後套用，因此冷卻時間可能減到低於 0。技能會一直顯示為「冷卻中」，但在 10 分鐘 55 秒後就能再次使用。這表示《激戰》可能以無號 16 位元整數儲存冷卻時間，單位為百分之一秒（2^16−1 cs = 65,535 cs = 10 分 55.35 秒）。\n\n* 可用來拉開和近戰敵人的距離。",
+      "reason": "固定技能頁 14748/r2683400。原始上標保留了十六次方。區分百分比減冷卻的套用順序、介面顯示異常和 Wiki 對溢位表示的推論。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14748/variants/skill-version:gww:14748/notes/0",
+          "englishHash": "1f1502f977c3778b45e514a2a2f461d1ab236c3e8a4eb7afddb92c7fd5bb708a",
+          "evidenceHash": "bc65d371b0c7d150c9d93fdf8c23cb33968838c7eafc7b4f2071a4f002b2c96c"
+        }
+      ]
+    },
+    {
+      "source": "bug: Because the recharge reduction of \"None Shall Pass!\" is applied after percentile reductions such as Quickening Zephyr, the recharge can be reduced below 0. The skill will display as 'recharging' indefinitely but actually can be used again after 10 minutes and 55 seconds, which indicates that Guild Wars uses an unsigned 16 bit integer to store the recharge time in hundredths of a second (2^16−1 cs = 65,535 cs = 10min 55.35s).",
+      "text": "錯誤：「無人可過！」的冷卻縮短量會在活力微風等按百分比縮短冷卻的效果之後套用，因此冷卻時間可能減到低於 0。技能會一直顯示為「冷卻中」，但在 10 分鐘 55 秒後就能再次使用。這表示《激戰》可能以無號 16 位元整數儲存冷卻時間，單位為百分之一秒（2^16−1 cs = 65,535 cs = 10 分 55.35 秒）。",
+      "reason": "固定技能頁 14748/r2683400。原始上標保留了十六次方。區分百分比減冷卻的套用順序、介面顯示異常和 Wiki 對溢位表示的推論。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14748/variants/skill-version:gww:14748/notes/1",
+          "englishHash": "534cc288ca83f8ab22ff551ca34f413f23ca49f0d63f6c618e01ef46176807c7",
+          "evidenceHash": "bc65d371b0c7d150c9d93fdf8c23cb33968838c7eafc7b4f2071a4f002b2c96c"
+        }
+      ]
+    }
+  ]
+}

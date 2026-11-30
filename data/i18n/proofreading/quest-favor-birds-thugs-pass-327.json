@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Start from Aspenwood Gate (Luxon). Listen to Meijun, Vengeful Eye and then head north to the yeti cave (refer to the map). The cave has two entrances: the southwest and the east. As you approach, a dialogue between Yuun, Kisai, and Mai will trigger. Soon after that, the trio will be attacked by waves of yeti. Your task is to protect them; the quest is failed if any of them dies.",
+      "text": "從楊木大門（勒克森）出發。聽完 Meijun, Vengeful Eye 的對話後，向北前往雪人洞，可參考地圖。洞穴有兩個入口，分別在西南方和東方。靠近時會觸發 Yuun、Kisai 與 Mai 的對話。不久後，雪人會分批攻擊他們。保護三人，任何一人死亡都會讓任務失敗。",
+      "reason": "保留陣營限定、對話和雪人出現次序、兩處入口與任一人死亡的失敗條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-1/text",
+          "englishHash": "2bd6a1ceecf175afd3ca4e6ad0d334571ae8d833c6b692b36bad2cd78c8962fe",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "That small cliff overlooking the east entrance is a good place to make your stand. Keep an eye on the NPC health bars, especially Mai's, since she has a tendency to shadow step right into the fray. Although the yeti are light damage dealers, they are capable of wearing down your party due to their large numbers, especially in hard mode. After you've killed all the Yetis, Yuun will thank you and you will finish the quest.",
+      "text": "俯瞰東入口的小懸崖適合防守。留意 NPC 的體力條，尤其是 Mai。她經常用暗影步伐直接衝進混戰。雪人單次輸出不高，但數量多，能逐漸耗盡隊伍的戰力，困難模式尤其如此。消滅所有雪人後，Yuun 會向你道謝，任務也會完成。",
+      "reason": "保留防守位置、Mai 位移、難度條件及全數擊殺後的完成觸發。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-3/text",
+          "englishHash": "90fe69fe9c8d405240cff31f127fce6147d6a47a205367ad9bdf7ff30f770cab",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "Alternative",
+      "text": "另一種打法",
+      "reason": "此標題引出另一種保護三名 NPC 的路線。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-h4/text",
+          "englishHash": "b59b72be37f30c7aa30ce458ed9284d6af6a7a180de2b0081d384d944017387b",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "If you have trouble keeping Mai alive, you can buy yourself some extra time by avoiding triggering the quest dialogues until after you have cleared out a path to the cave entrance. If you follow the colored dots on the legend in order, you should be fine!",
+      "text": "如果難以保住 Mai，可先清出通往洞穴入口的路，之後再觸發任務對話，以爭取時間。按地圖圖例上的彩色標記依序前進即可。",
+      "reason": "保留清路先於觸發對話，以及依地圖標記順序行進。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-4-1/text",
+          "englishHash": "42eeda27ac6f03b66dcf992d8dc7206f7f46114605b509934e48e29953d8bcb2",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "Starting from Aspenwood Gate, clear your way north through the Rot Wallows and the Island Guardian. Take a left along the path and defeat the hidden Oni before continuing north (beware the wandering group of Rot Wallows). Then flag your heroes just south of the western cave entrance. Now make your way back to the outpost along the clear path, and go near enough to Meijun, Vengeful Eye to begin the dialogue. (You can alternatively trigger his dialogue from the ledge to his northeast where the Oni were hidden). Once Meijun begins talking, head back along the clear route to the cave and when the dialogue stops the yeti will spawn - due to your direction of approach, the vulnerable NPCs will not immediately be added to the party list.",
+      "text": "從楊木大門出發，向北清掉腐敗獸和島嶼守護者。沿路左轉，擊敗藏著的 Oni，再繼續往北。小心巡邏的腐敗獸。把英雄標記在洞穴西側入口正南方。沿已清出的路回到據點，靠近 Meijun, Vengeful Eye 來觸發對話。也可從他東北方、Oni 原先藏身的崖台上觸發。Meijun 一開口，就沿原路回洞穴。對話結束時，雪人會出現。由於你從這個方向接近，需保護的 NPC 不會立即加入隊伍清單。",
+      "reason": "保留敵群、標記位置、兩種觸發點、返程時序與隊伍清單的變化。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-4-2/text",
+          "englishHash": "9a2156697edebce1c0d4c575f521e9d66965a023b92382c08d864cf063f689bf",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "Now sweep your way through the cave past the now invulnerable NPCs to kill the various incoming Yeti groups. Once you have killed the waves of yeti immediately moving into the cave, you can head east to kill the stationary foes - just bear in mind that moving far enough north will trigger the NPCs to become vulnerable. If more dialogue begins, run back to the cave to protect the NPCs.",
+      "text": "穿過洞穴，越過暫時不會受傷的 NPC，擊敗來襲的各群雪人。清完立刻進洞的幾波雪人後，可往東擊殺留在原處的敵人。若往北走得太遠，NPC 就會變得可受傷害。聽到後續對話時，立刻跑回洞穴保護他們。",
+      "reason": "保留 NPC 暫時無敵、清完進洞敵人再東進，以及北行觸發和聽到對話時折返。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-4-3/text",
+          "englishHash": "c8a90da3bf40d049af264b722664b46d8afd26386fe7ce7f94bfc3ba16248a92",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "See talk page for further elaboration of this method.",
+      "text": "這個方法的詳細說明可參閱 Wiki 討論頁。",
+      "reason": "此句指向原攻略討論頁的補充說明。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-4-4/text",
+          "englishHash": "cc220c0404e95cec69e731d6455b74800cc7bc63f0482eb47c7f75ae6223e699",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "Spirit spammers and/or minion masters, to help distract the yeti.",
+      "text": "可帶擅長反覆召靈的隊員、專門召喚不死僕從的隊員，或兩者都帶，以分散雪人的注意力。",
+      "reason": "保留可選或並用的兩種配置與牽制用途。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-5-1/text",
+          "englishHash": "a3b8e8b576e7cbca2f32b8460c2d82dd58f6fc68bc451652c6b579eb73cb19c7",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "Blood is Power to replenish energy.",
+      "text": "用血之權能補充能量。",
+      "reason": "保留技能用途。技能名稱採繁中固定修訂 28261。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-5-2/text",
+          "englishHash": "2f4b9f274dce59e267e20c099e5902379c6b06097eabdd2894bfe434b1be4b87",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "Well spells, such as Well of Silence and Well of Suffering.",
+      "text": "可帶法井魔法，例如靜寂之池和痛苦之池。",
+      "reason": "保留技能類別與兩個例子。技能名稱採繁中固定修訂 20412、5894。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289143/sections/shared-quest:gww:289096-walkthrough-1/blocks/shared-quest:gww:289096-walkthrough-1-5-3/text",
+          "englishHash": "321dd28380c494ad82ab282d3f6b2950138f144767cf6cab90ccf5aec151de63",
+          "evidenceHash": "42d41c208d0d8072743f7702e1efac36d935d6b22e635df8097679e90e127cbf"
+        }
+      ]
+    },
+    {
+      "source": "Meet up with Soar Honorclaw and her Angchu Tengu allies east of the entrance to Senji's Corner. Note that Soar's group of Angchu will resurrect after a short time out of earshot of foes. Head north, being careful not to aggro too many Ministry fighters at the same time. Once you reach The Roost, wait for the short dialogue between Elite Ministry Captain and the party leader, after which the Ministry will turn hostile and Tengu from the Roost will become allies. More Ministry fighters will arrive; defeat them and lead the Tengu to the exit to Shenzun Tunnels. Map travel back to Ran Musu Gardens and return to Aerie to claim your reward.",
+      "text": "在山吉之街入口東邊，與光榮之爪 索爾及她的 Angchu 天狗盟友會合。只要敵人不在聽距內一小段時間，索爾的 Angchu 同伴就會復活。往北走，小心別一次引到太多 Ministry of Purity 的戰士。抵達 The Roost 後，等 Elite Ministry Captain 與隊長簡短交談。之後 Ministry of Purity 會轉為敵對，The Roost 的天狗則會成為盟友。擊敗接下來趕到的援軍，帶天狗走到通往申贊通道的出口。再用地圖傳送回嵐穆蘇花園，向 Aerie 領取獎勵。",
+      "reason": "保留會合和復活條件、交談後陣營變化、護送出口與領獎地點。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-1/text",
+          "englishHash": "566b9bb499bfa35b1ec90a3521b3d3671aef6ae02d33b28cda786751358aa16b",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "The Ministry foes here are very aggressive: they will chase your party farther than most other foes.",
+      "text": "這裡的 Ministry of Purity 敵人很具攻擊性，追擊距離比多數敵人更遠。",
+      "reason": "固定英文說明較長的追擊距離。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-2/text",
+          "englishHash": "7e5957045f779c67ead47769af384b5115b25a217590ea9b07352371808da001",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "If you're having trouble keeping the prisoners alive, you can take several steps before approaching the prisoners.",
+      "text": "如果難以保住俘虜，可在接近他們之前先做好幾項準備。",
+      "reason": "保留準備時機是在接近俘虜之前。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-3/text",
+          "englishHash": "80e54f8735cae4f119b8d0bc5b92434ee3e79cd5519c5b44fd16844b802cb167",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "Clear the path to Shenzun Tunnels.",
+      "text": "先清出通往申贊通道的路。",
+      "reason": "保留清路和目的地。申贊通道採繁中固定修訂 18047。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-4/text",
+          "englishHash": "f144079f4ce15e0ec722b3c38963ce3c61578c0fb94d5541aa927adbb6bbe596",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "Setup a Spirit wall before the fight begins, to delay the Ministry reinforcements from south.",
+      "text": "開戰前先排出一列靈來堵路，拖延從南方趕來的 Ministry of Purity 援軍。",
+      "reason": "保留開戰前配置、堵路對象與南側援軍。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-5/text",
+          "englishHash": "7f6e660e86e8e2d38dfdd0ca37f9d062b4452dc2db9fed2f3e0a239d29fea2d6",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "Bring speed boosts for two reasons",
+      "text": "攜帶加速技能有兩個用途。",
+      "reason": "引出下方兩項加速技能用途。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-7/text",
+          "englishHash": "310bf8e83f74ded4080128b1a9b66dafffac5193ea544bfecf207d09ce7a0556",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "This will help you pull speed-boosted foes away from the slower-moving casters.",
+      "text": "可幫你把有加速效果的敵人引離移動較慢的施法者。",
+      "reason": "保留拉離的是加速敵人，以及被分開的是較慢的施法者。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-8/text",
+          "englishHash": "c8bfce28c0a5a530620d888b1a95dbf15f1cb01d7d37af65a0fb9bc03afd0c72",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "To help counter the snares used by the Ministry.",
+      "text": "也能對抗 Ministry of Purity 的減速技能。",
+      "reason": "保留減速效果和使用者。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-9/text",
+          "englishHash": "beb99692c529cbc9c1650c664373104bf933b4fddfae5ae249e11a1d790a9a61",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "Skills that affect allies in an area are very effective due to the large amount of allies in this quest, especially Ebon Battle Standard of Honor.",
+      "text": "這項任務有許多盟友。能在一定範圍內影響盟友的技能格外有效，尤其是 Ebon Battle Standard of Honor。",
+      "reason": "保留盟友多與範圍增益的因果，以及例示技能。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:289186/sections/shared-quest:gww:289122-walkthrough-1/blocks/shared-quest:gww:289122-walkthrough-1-10/text",
+          "englishHash": "6447b910a0c21692924f103805c5e305510310112ad0f86c653a2d01e63d2cf9",
+          "evidenceHash": "355794e6b0febab18acfdbdec1c128c158b9be6bb7482617c8e6b93ce6fdb534"
+        }
+      ]
+    },
+    {
+      "source": "During this solo quest, you will be under the effects of the Dastardly Disguise, which makes you look like a member of one of various thug groups. The quest is straightforward: enter the area, talk to several NPCs, listen to a speech, and then make a hasty retreat. However, there are several pitfalls that can cause the quest to fail:",
+      "text": "這是單人任務。Dastardly Disguise 會讓你看起來像某個幫派的成員。進入區域後，先與幾名 NPC 交談，聽完演說，再迅速撤離。以下幾種情況會導致任務失敗。",
+      "reason": "保留單人、偽裝身份、交談和撤離順序，以及失敗條件的導語。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-1/text",
+          "englishHash": "50707ee0e61ff7ba08e84d09704611c10f32035cedd60190e66fe0fa3a7148c8",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "During the talking phase, giving three bad answers or talking to an NPC that recognizes you as an impostor (i.e. you are disguised as one of them).",
+      "text": "交談階段若給出三個負面回答，或與能識破你偽裝的 NPC 交談，任務便會失敗。你偽裝成哪一個幫派的成員，該幫派成員就能認出你是冒牌的。",
+      "reason": "保留三個負面回答門檻及偽裝同一幫派會被識破。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-2/text",
+          "englishHash": "ca161aa09acebb82f4ed12a371244e6f4e7f4bd30d0c151898dd6c6742f1c961",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "During the speech phase, getting too far away from the crowd (e.g. to prepare to escape) — this causes everyone to become hostile and the quest will fail.",
+      "text": "聽演說時離人群太遠，例如為了提早撤離，會讓所有人轉為敵對，並導致任務失敗。",
+      "reason": "保留離群距離、敵對轉換和失敗時機。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-3/text",
+          "englishHash": "88b3a22945899cee8e181bc2d374bb97ed99a0be4382ceb9a79884a1587001cc",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "During the escape phase, if you leave the area too quickly — wait until your quest log updates your success, otherwise you will not get credit (even if you have done everything else correctly).",
+      "text": "逃離時不要太早離開區域。請等任務日誌更新並顯示成功後再離開。即使其餘步驟都正確，太早離開仍不會記為完成。",
+      "reason": "保留先確認日誌成功、再離區，以及沒有完成判定的後果。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-4/text",
+          "englishHash": "8ed566245bd9885b91ea7b9e0ef22024e46945ba98ac0fa5a5583c60f0d466da",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "Key triggers",
+      "text": "關鍵觸發條件",
+      "reason": "標題指推進任務所需的觸發條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-5/text",
+          "englishHash": "555ef2c6f813cb8fe53b4a8d5afe9b322e1e2977ea6dd9ad49df6e4653162b7d",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "You need to give at least three good answers to the relevant NPCs.",
+      "text": "必須向相關的 NPC 給出至少三個正面回答。",
+      "reason": "保留至少 3 個正面回答和適用的對話對象。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-6/text",
+          "englishHash": "c91e864bb033eca7dcea391a399cc35d631f03d1aa791da43adbcae1018dbfca",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "You can start moving away once the PC says \"What, no, I'm not an imposter.\"",
+      "text": "玩家角色說出「什麼？不，我不是冒牌的。」（What, no, I'm not an imposter.）時，就可以開始離開。",
+      "reason": "PC 指玩家角色。保留可安全開始移動的台詞及固定英文。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-7/text",
+          "englishHash": "9eb163ef373dfc3da58b9cf67d0cdf142dcc134514552ebb85641e4bbd05a4bb",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "A speed boost (even Drunken Master) is helpful to keep you ahead of any foes, but the quest can be completed without one.",
+      "text": "加速效果有助於讓你跑在敵人前面，Drunken Master 也有效。沒有加速技能仍可完成任務。",
+      "reason": "保留加速有幫助但非必要，以及可用技能例子。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-9/text",
+          "englishHash": "8bfc646e1c114ef10a158fbec49f8010f2c3ce313e75a5e584187c7c52bb0fec",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    },
+    {
+      "source": "It is also possible to distract the foes using spirits and minions.",
+      "text": "也可以用靈和不死僕從分散敵人的注意力。",
+      "reason": "保留兩種召喚物與牽制用途。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:295340/sections/shared-quest:gww:295170-walkthrough-1/blocks/shared-quest:gww:295170-walkthrough-1-10/text",
+          "englishHash": "1fe2afca9494673e424be79d18dbdf27f5d0fc1f49f6da2c1556194178ac6f03",
+          "evidenceHash": "16ea4058ded2d245b21ab9c16edc3aa73da92701f0a5926777bd0ec7c15e1b75"
+        }
+      ]
+    }
+  ]
+}

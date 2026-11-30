@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Conditions transferred",
+      "text": "轉移病症數",
+      "reason": "Grenth’s Fingers、Plague Sending與Plague Touch均計算從自身轉移的病症數；不是條件轉讓。範圍與技能種類各自分開；Grenth施法者死亡不轉移及無敵人仍移除的Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14084/variants/skill-version:gww:14084/effects/growth:0:var2/label",
+          "englishHash": "4eaf8ccc57386137eda58f1cbf208666cc362811b46f47febff58c049a885993",
+          "evidenceHash": "59eddc7e56f259f61dbbf11c2b31b1a500fbdaba0b29feb7010bf21911712f1b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15403/variants/skill-version:gww:15403/effects/growth:0:var1/label",
+          "englishHash": "4eaf8ccc57386137eda58f1cbf208666cc362811b46f47febff58c049a885993",
+          "evidenceHash": "ccbbeeb80b970bae32da27a5f6ef784c8e4d39c736e5eae78664afe07465b7bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7051/variants/skill-version:gww:7051/effects/growth:0:var1/label",
+          "englishHash": "4eaf8ccc57386137eda58f1cbf208666cc362811b46f47febff58c049a885993",
+          "evidenceHash": "df191806e91e310a28f8c8adfe23aaf5dfc2d113e3e557337b87ee074024b6ed"
+        }
+      ]
+    },
+    {
+      "source": "Damage (adjacent foes)",
+      "text": "傷害（相鄰敵人）",
+      "reason": "Death Blossom兩版本此欄是命中後對目標相鄰敵人的傷害，與目標的攻擊加傷分開；既有標籤保持。PvE Notes指出無視護甲，未外推PvP未列Notes為遊戲實測。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:14061/effects/growth:0:var2/label",
+          "englishHash": "34c27f43de1f1bec76d28b2f6a085ae3559694ad5ddef033942b075a0c67a2bd",
+          "evidenceHash": "def0456f0f3fb3ac5c550860b872e7e49d5a158ead8519e5ea4b5f55fa6e3c6c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:221975/effects/growth:0:var2/label",
+          "englishHash": "34c27f43de1f1bec76d28b2f6a085ae3559694ad5ddef033942b075a0c67a2bd",
+          "evidenceHash": "ec4bada0e7f4dfeddeb7bd5e58b7d62a510f7416ebd38e680e558c326e65886e"
+        }
+      ]
+    },
+    {
+      "source": "Damage per enchantment",
+      "text": "每個加持的額外傷害",
+      "reason": "Defile與Desecrate Enchantments依各受害敵人身上的加持數追加傷害；不是施法者的加持數，也不是總傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15399/variants/skill-version:gww:15399/effects/growth:0:var2/label",
+          "englishHash": "47c2b9574f7dcd397ccc5d4531c0f55fd2ec01bb700403b4507363295d3353c3",
+          "evidenceHash": "29e73fc2dfece56ba40a9a787d6ae2fd46eb54752de94766b068d3b6fcdc98af"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15398/variants/skill-version:gww:15398/effects/growth:0:var2/label",
+          "englishHash": "47c2b9574f7dcd397ccc5d4531c0f55fd2ec01bb700403b4507363295d3353c3",
+          "evidenceHash": "b8b3f2f0a27d347a7d2fbe2aab923aa1963f27f258e65d7bc3b5373694e7f7d3"
+        }
+      ]
+    },
+    {
+      "source": "Health gain per second",
+      "text": "每秒獲得體力",
+      "reason": "Spirit Light Weapon此欄是每秒獲得體力，不是治療或再生格數；Notes明列簡述將條件效果寫成healing不正確。現有metric為healing不因標籤校對授予批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4221/variants/skill-version:gww:4221/effects/growth:0:var1/label",
+          "englishHash": "54a2aedf0683d2776e8306b5e474ead29d2f56d6489feb469ebaf9b5042db1ce",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        }
+      ]
+    },
+    {
+      "source": "% of energy cost healed",
+      "text": "基本能量消耗的治療比例（%）",
+      "reason": "Glyph of Restoration按法術基本能量消耗計算額外治療；Notes不受消耗修正影響。與基本治療分開，不是能量恢復或消耗折扣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8198/variants/skill-version:gww:8198/effects/growth:0:var2/label",
+          "englishHash": "9398cd75de3173e7c2c60a4f3ac5f386cf916842909efb98f05f4d58a1d86aaf",
+          "evidenceHash": "982571f8b33fc4c55a175ac0809e53dda03aa46d2de9e46ee30c7cba043f9911"
+        }
+      ]
+    },
+    {
+      "source": "+ Armor-ignoring damage",
+      "text": "無視護甲的額外傷害",
+      "reason": "Melandru’s Assault PvE成長表明列無視護甲；Notes指出實為對目標與其附近敵人的獨立傷害包，並非寵物攻擊每個附近敵人。加傷支援不放大附近傷害的差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:2840/effects/growth:0:var1/label",
+          "englishHash": "452d55cc01d45a54ea5e9e1bf8269784a62b5008ffd9154ba9b92b4d776885fb",
+          "evidenceHash": "438fb1a0100a4b97293cab90024dbcfa61b0f1f8ed001cdee9a653aea113979a"
+        }
+      ]
+    },
+    {
+      "source": "Additional crit chance%",
+      "text": "致命一擊機率加成（%）",
+      "reason": "Way of the Master持非匕首武器時增加致命一擊機率；不是總機率，也不適用匕首。沿用已審致命一擊術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51836/variants/skill-version:gww:51836/effects/growth:0:var1/label",
+          "englishHash": "272563bdbca9cf6240597a08df6f4c3c580ba4a7a2ea8bed7738fa2a62699e4b",
+          "evidenceHash": "be7e229da584c48696c2b43918839087dabf408a166107d3227c0bb3f4163ef9"
+        }
+      ]
+    },
+    {
+      "source": "Cold damage reduction %",
+      "text": "承受冰凍傷害降低（%）",
+      "reason": "Mantra of Frost此欄為承受冰凍傷害的降低幅度；不是剩餘比例或造成傷害降低，與受傷回能分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1655/variants/skill-version:gww:1655/effects/growth:0:var2/label",
+          "englishHash": "3a0b0b6c0fac5ffc1aeca8916e8376376ac850bc5c1c81d263d0c8f1ba35716c",
+          "evidenceHash": "4e2676024a51a4c3e69063604e75e71c2065cca26ed4dfa031b496c7bf3ee7fe"
+        }
+      ]
+    },
+    {
+      "source": "Damage to adjacent foes",
+      "text": "相鄰敵人傷害",
+      "reason": "Cleave此欄為目標相鄰敵人承受的傷害。Notes指出無視護甲的物理傷害、不觸發命中效果；表述為slashing的來源差異及額外敵人數差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4050/variants/skill-version:gww:4050/effects/growth:0:var3/label",
+          "englishHash": "ca4f7d1cc33f5160ce6630b1efa4ffeac5bca9858e91c4e7908b77e02dd4fc48",
+          "evidenceHash": "eb748179efacf012f3cb9423f50cf3a4d69428422832969cf369089f5df26855"
+        }
+      ]
+    },
+    {
+      "source": "Energy cost reduction %",
+      "text": "基本能量消耗減少（%）",
+      "reason": "Attuned Was Songkai持骨灰時減少法術及縛靈儀式的基本能量消耗；表值是減少幅度，不是剩餘消耗。Notes減少量從0.5向下取整，結果按原表另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5084/variants/skill-version:gww:5084/effects/growth:0:var1/label",
+          "englishHash": "269c8ea05946a698d650030d7eba5c81185036d5228e4af1650017550066a562",
+          "evidenceHash": "22e7b4b21e1252ea18d75253c1be1deff96ee8c5c276abcc52965ae70f4c7720"
+        }
+      ]
+    },
+    {
+      "source": "Faster recharge per foe",
+      "text": "每名擊倒敵人的冷卻縮短量",
+      "reason": "None Shall Pass每擊倒一名敵人縮短自身冷卻若干秒，合計最多25秒；不是敵人回充加快比例。既有metric speed與points單位不新增批准；負值冷卻的bug保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14748/variants/skill-version:gww:14748/effects/growth:0:var1/label",
+          "englishHash": "22ecf8420b7c043ce7673f3c5bbcd48dad3020b1d58d92638dfa40e1c5ea4159",
+          "evidenceHash": "bc65d371b0c7d150c9d93fdf8c23cb33968838c7eafc7b4f2071a4f002b2c96c"
+        }
+      ]
+    },
+    {
+      "source": "Fire damage reduction %",
+      "text": "承受火焰傷害降低（%）",
+      "reason": "Mantra of Flame此欄為承受火焰傷害的降低幅度；與受傷回能分開，不解作剩餘比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1656/variants/skill-version:gww:1656/effects/growth:0:var2/label",
+          "englishHash": "69302fed184c85ac224e1d9cde0765813c5b0a7ac2a1506e50cf190a8d5ba580",
+          "evidenceHash": "e33131c3a77a6f4e6f16735fe3f16e24499651e707175ddef2e0c507d8850927"
+        }
+      ]
+    },
+    {
+      "source": "+ Damage\n(on moving foe)",
+      "text": "對移動中敵人的額外傷害",
+      "reason": "Enraged Smash PvP僅命中移動中的敵人時追加傷害並擊倒；與命中回怒氣分開。英文換行保持在完整來源身份內，中文自然換行由版面決定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4241/variants/skill-version:gww:294250/effects/growth:0:var2/label",
+          "englishHash": "9c089f92ec3131d5d6f64fcba07483b47d8eb17bc8745e3222fca9241d3a3763",
+          "evidenceHash": "d5fe0937e4ee046da114a1fee0ad557a511b6499a204dc644fb010e7ce9f99d3"
+        }
+      ]
+    },
+    {
+      "source": "+ Damage (enchanted foe)",
+      "text": "目標有加持時的額外傷害",
+      "reason": "Melandru’s Assault PvP以攻擊命中的目標有加持為前提，對目標及相鄰敵人追加傷害；不要求每名相鄰敵人各自有加持，不套用PvE附近範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:215110/effects/growth:0:var2/label",
+          "englishHash": "fe7184866ac05f81b86a9f2ffcedb8f66ad6139b2154068bff5fdad454733e9f",
+          "evidenceHash": "bfa7bca230d1ecd1221ea594b198dccda4bc51c09c85fd26cd79aed0cbade68a"
+        }
+      ]
+    },
+    {
+      "source": "+ Damage (on moving foe)",
+      "text": "對移動中敵人的額外傷害",
+      "reason": "Enraged Smash PvE僅命中移動中的敵人時追加傷害並擊倒；與命中回怒氣分開。PvE與PvP怒氣數列保持獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4241/variants/skill-version:gww:4241/effects/growth:0:var2/label",
+          "englishHash": "3d5bad4518a5e84f10a2a2b413ca95175f3d5ac740266961446183b0e333e803",
+          "evidenceHash": "e98c88df7c7d047d978ac411ef65e96cda56c384c02d26042314f426a7b6b037"
+        }
+      ]
+    },
+    {
+      "source": "+ Enchantment % duration",
+      "text": "加持期限延長（%）",
+      "reason": "Extend Enchantments此表為加持期限增幅，不是延長後總比例。Notes指出下一個施加在使用者身上的神喚使加持均能受益，不限自己施放，包含重新施加；來源差異明列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12826/variants/skill-version:gww:12826/effects/growth:0:var1/label",
+          "englishHash": "ddf9313e9dcafb6643facedba0e556f49ce4df164ae0f75fca808531c404f68e",
+          "evidenceHash": "4538f1187cce4a913044c287628d8b116fecacc4d6ab708078b2ef1edad8408f"
+        }
+      ]
+    },
+    {
+      "source": "Earth damage reduction %",
+      "text": "承受土系傷害降低（%）",
+      "reason": "Mantra of Earth此欄為承受土系傷害的降低幅度；與受傷回能分開，不解作剩餘比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1657/variants/skill-version:gww:1657/effects/growth:0:var2/label",
+          "englishHash": "40885d93bb602e07cbfde87cde38ba6de96791b19c93aa4415afb08491cdc512",
+          "evidenceHash": "a2c57a1c4b0fa5786cbe4eb328b8aed002b085c114235d0f856052232d22f75d"
+        }
+      ]
+    },
+    {
+      "source": "conditional Earth damage",
+      "text": "攻擊中敵人的額外土系傷害",
+      "reason": "Mystic Sandstorm對正在攻擊的敵人追加此土系傷害；與每秒基本傷害分開。既有scope single與conditional false不因標籤校對授予批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1386/variants/skill-version:gww:1386/effects/growth:0:var2/label",
+          "englishHash": "ce07034d33027909e32c0545552c2e36591ddfda3fd0e67228bcc292da6c12fb",
+          "evidenceHash": "15969e72fe5ff36ba1ed0b689acfbd5862b7541d15c119367e49bc9d017f70b9"
+        }
+      ]
+    },
+    {
+      "source": "Damage taken to reach cap",
+      "text": "觸及反傷上限的原傷害門檻",
+      "reason": "Pain Inverter此表列讓反傷達到基礎80上限的原傷害門檻，不是已達上限狀態。傷害由受降咒敵人造成，反傷回到該敵人；多目標與多傷害包分別觸發。僅沿用原表，表值與倍率公式的換算未另核准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58305/variants/skill-version:gww:58305/effects/growth:0:var3/label",
+          "englishHash": "932e41fe36a1080859ae79ac53e760e673443518e390652df20aced849c316ec",
+          "evidenceHash": "90e4740a5e1254078f3920c2f4f2ffb19d408629483afb2160fdcad924bfad17"
+        }
+      ]
+    },
+    {
+      "source": "Additional piercing damage",
+      "text": "額外穿刺傷害",
+      "reason": "Ebon Vanguard Sniper Support此欄是機率觸發的額外穿刺傷害，不是基礎或無條件總傷害；一般10%與夏爾25%條件分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65953/variants/skill-version:gww:65953/effects/growth:0:var2/label",
+          "englishHash": "2426a5bdd6689edff88fe9724a5d7dfbace2d37f9095d3b6442f15db11b9fa14",
+          "evidenceHash": "1f2c830dcf909c04260ea46458784e7a8e6e9156c7d81f52abdf11ea889e927d"
+        }
+      ]
+    },
+    {
+      "source": "Damage to foes in the area",
+      "text": "範圍內敵人傷害",
+      "reason": "Splinter Shot僅被格擋時對目標周圍範圍敵人造成此傷害；Notes明列目標本身不受這項條件傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2427/variants/skill-version:gww:2427/effects/growth:0:var2/label",
+          "englishHash": "f28597dd8505d63886130ac15744dfced5735bf902b6da570b1de6b706df7953",
+          "evidenceHash": "47e7a02195f952ae5f2c4a2073691a3b617ac1ed21da28eea300ca6ae96629c8"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment cast reduction",
+      "text": "加持施法時間縮短量",
+      "reason": "Jaundiced Gaze移除加持後，下一個加持法術縮短施法時間；表值是秒數，不是百分比。既有points單位不新增批准；不能移動施放及仍有後搖的Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1749/variants/skill-version:gww:1749/effects/growth:0:var2/label",
+          "englishHash": "5d4710c570c91a1b732a294da426117d7ec8c7e3b662c2c2c5db47355a72a33a",
+          "evidenceHash": "f52f996cefe0f273991515e2153e416bc975ebf93506c912902033c7e029a521"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment cost reduction",
+      "text": "加持能量消耗減少",
+      "reason": "Jaundiced Gaze移除加持後，下一個加持法術少消耗此能量點數；不是回能或消耗百分比。與施法縮短及生效窗口分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1749/variants/skill-version:gww:1749/effects/growth:0:var3/label",
+          "englishHash": "32cb1566c683592bfc6c6ed4a1f8c8244d00a49747a629f861ccf208bf3aa18e",
+          "evidenceHash": "f52f996cefe0f273991515e2153e416bc975ebf93506c912902033c7e029a521"
+        }
+      ]
+    },
+    {
+      "source": "unconditional Earth damage",
+      "text": "基本土系傷害",
+      "reason": "Mystic Sandstorm每秒對施法初始位置附近敵人造成此基本土系傷害；攻擊中敵人另受額外傷害。加持只令沙暴期限加倍，不使本欄數值加倍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1386/variants/skill-version:gww:1386/effects/growth:0:var1/label",
+          "englishHash": "296daa57758ffd725b213f3403d4e8d0f6d3bbc46f8075dfc94a42aad1fb7e4a",
+          "evidenceHash": "15969e72fe5ff36ba1ed0b689acfbd5862b7541d15c119367e49bc9d017f70b9"
+        }
+      ]
+    },
+    {
+      "source": "Additional lightning damage",
+      "text": "額外閃電傷害",
+      "reason": "Lightning Bolt命中移動中敵人時追加閃電傷害；Notes為獨立傷害包，與基礎傷害及25%護甲穿透分開。沿用已審閃電傷害術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1937/variants/skill-version:gww:1937/effects/growth:0:var2/label",
+          "englishHash": "ae79f41f755ee324a041a3458df40bc00f2dbd8aac050bf368f37ac386832e88",
+          "evidenceHash": "3f67f16d146f99303d2f778f8237abeb78871148704496bc994a245dc68e3378"
+        }
+      ]
+    },
+    {
+      "source": "Speed increase % (if drunk)",
+      "text": "醉酒啟用：移動與攻擊速度提升（%）",
+      "reason": "Drunken Master在啟用時醉酒，改用較高的移動與攻擊速度增幅；不是兩欄相加，也不要求整段期限持續醉酒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65948/variants/skill-version:gww:65948/effects/growth:0:var3/label",
+          "englishHash": "20041edda7d0e3a30b7bd94ffeb559e9c226e10ae2fe7a4147d001bd126eb2bb",
+          "evidenceHash": "467b87dbfb448a81970d5196798ae1a48ad112a2e5ec700a56a5ab26e1ed22a1"
+        }
+      ]
+    },
+    {
+      "source": "Speed increase % (if sober)",
+      "text": "清醒啟用：移動與攻擊速度提升（%）",
+      "reason": "Drunken Master在啟用時清醒，使用此移動與攻擊速度增幅；與醉酒替代增幅分開，不只表示移動速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65948/variants/skill-version:gww:65948/effects/growth:0:var2/label",
+          "englishHash": "ff0057bf21414f2edbaeca8ccd975e8d9f9426391bdfbff107ccb4b4acfa36c8",
+          "evidenceHash": "467b87dbfb448a81970d5196798ae1a48ad112a2e5ec700a56a5ab26e1ed22a1"
+        }
+      ]
+    },
+    {
+      "source": "Conditional + maximum Health",
+      "text": "醉酒啟用時的最大體力加成",
+      "reason": "Feel No Pain在啟用時醉酒才增加最大體力；表值是加成，不是設定最大體力為該數值，也不是普通體力獲得或再生。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58323/variants/skill-version:gww:58323/effects/growth:0:var2/label",
+          "englishHash": "292949ac7fc6c3c5cfcfe83576e414cefd11c09db210217a76264724bfa2fa18",
+          "evidenceHash": "5f8ad94f906b14ff1159f6d1db05e8d89b03045efa7cb3bbce269e7dc5295087"
+        }
+      ]
+    },
+    {
+      "source": "Damage to summoned creatures",
+      "text": "對敵方召喚生物的傷害",
+      "reason": "Spiritual Pain兩版本此欄作用於目標範圍內的敵方召喚生物；與直接目標傷害分開，不傷害友方召喚生物。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1508/variants/skill-version:gww:1508/effects/growth:0:var2/label",
+          "englishHash": "3bc3032ceef626bf43d57e83d9a00bd0d4887497c253a9b6a3064544fbd78bbe",
+          "evidenceHash": "c7cbbf555f77b1352642853097eab313326a46af19886fc02f593d5199df4972"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1508/variants/skill-version:gww:253938/effects/growth:0:var2/label",
+          "englishHash": "3bc3032ceef626bf43d57e83d9a00bd0d4887497c253a9b6a3064544fbd78bbe",
+          "evidenceHash": "384715f21d8973b1f4b26f13b782e4f79546e3972179a855b97913428fe7d0c3"
+        }
+      ]
+    }
+  ]
+}

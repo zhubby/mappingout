@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* The amount of energy regained is rounded; for example, a 5 energy spell returns 3 energy instead of 2.5 energy, and a 15 energy spell returns 6 energy instead of 5.5 energy.",
+      "text": "* 回復的能量會四捨五入。例如消耗 5 點能量的法術會回復 3 點，原值為 2.5 點。消耗 15 點能量的法術會回復 6 點，原值為 5.5 點。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1740/variants/skill-version:gww:1740/notes/0",
+          "englishHash": "2efc3ef61f4cde04787797818827b7f23ee481b5f92e726482e4e5eda8028cca",
+          "evidenceHash": "ed77a2ab0341273e0fec1a408304e70b8beac33ed48af27cebd44080c612f425"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8196/variants/skill-version:gww:8196/notes/0",
+          "englishHash": "2efc3ef61f4cde04787797818827b7f23ee481b5f92e726482e4e5eda8028cca",
+          "evidenceHash": "14897fef93d1204690fdcb8f2c9f706a9a536631f31e27df3c22208e6d1d821b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2774/variants/skill-version:gww:2774/notes/0",
+          "englishHash": "2efc3ef61f4cde04787797818827b7f23ee481b5f92e726482e4e5eda8028cca",
+          "evidenceHash": "4a26af1be05b96e95b5c40b8d8fd2831cfae501294e3ff406803b32a0aafcbef"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes do not use this skill unless in combat below 80 % health.",
+      "text": "* 英雄只會在戰鬥中且體力低於 80% 時使用這個技能。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11193/variants/skill-version:gww:11193/notes/0",
+          "englishHash": "4a5e434d18bd744c87674d5271f5426e09d00f09bf6fce2fa1064fa21bc4dedf",
+          "evidenceHash": "a6cf302e7bb5aa4af03944df913c5f6312d9669f8a82af78a2356e10c44479ad"
+        }
+      ]
+    },
+    {
+      "source": "* Due to its short cast time and low energy cost, Aura of Restoration makes a good cover enchantment.\n* The healing from this enchantment considers only the base cost of the spells, without any modifiers, such as Glyph of Lesser Energy or Quickening Zephyr.",
+      "text": "* Aura of Restoration 施法快且消耗低，適合用作覆蓋加持。\n* 治療量只按法術的基礎消耗計算，Glyph of Lesser Energy、Quickening Zephyr 等效果帶來的消耗變化不計入。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2756/variants/skill-version:gww:2756/notes/0",
+          "englishHash": "edea46d390d91f42b555fa225f0884fc02b0f674edeb4be747ac9854653e096b",
+          "evidenceHash": "139f963eb38ccfb1884213b28acaa8d35cdb4057135c92f7957ec436e55d1a68"
+        }
+      ]
+    },
+    {
+      "source": "*When timed correctly this skill synergizes well with Meteor Shower in PvE, as enemies generally fail to spread out before the first packet of Meteor Shower damage (and knock down) hits.\n*The animation for this skill was not changed since its area of effect size changed from nearby to adjacent. The AoE range of this ability therefore looks larger than it actually is.",
+      "text": "* 在 PvE 抓準時機使用時，這個技能很適合搭配 Meteor Shower，敵人通常無法在第一波傷害及擊倒前散開。\n* 作用範圍由「附近」縮小為「鄰近」後，技能動畫仍沿用舊版，因此看起來比實際範圍大。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2608/variants/skill-version:gww:2608/notes/0",
+          "englishHash": "804421c5455e268db5e1de5094e36e28e5b165d9b9ce3d4831de8d0d772217e5",
+          "evidenceHash": "6b20c62833f8728b60b4866d49a35eecb9c716c1b32075791337dc2052c1d986"
+        }
+      ]
+    },
+    {
+      "source": "* In Normal mode, the AI will only use this skill on a foe wielding a martial weapon (similar to Eruption and Signet of Midnight). In Hard mode, the AI will only use this skill on a martial primary profession foe wielding a martial weapon. This is similar to Throw Dirt. \nThis skill can be used on a spirit but it will not inflict blindness.",
+      "text": "* 普通模式中，AI 只會對持物理武器的敵人使用此技能，和 Eruption、Signet of Midnight 類似。困難模式中，AI 只會用在主職業屬物理系且持物理武器的敵人身上，和 Throw Dirt 類似。\n可以對靈魂使用此技能，但不會施加盲目。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1788/variants/skill-version:gww:1788/notes/0",
+          "englishHash": "69934495f8ffe3ebb0ae679a0f943ea09669b601bc29e687d55ff8220fbdf911",
+          "evidenceHash": "a47323a3d9172d96a4f1cd56dc24b87882edb6c5eda2206ff38f641c7c867518"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill can be used on a spirit but it will not inflict blindness.",
+      "text": "異常：可以對靈魂使用此技能，但不會施加盲目。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1788/variants/skill-version:gww:1788/notes/1",
+          "englishHash": "1f97934cefc960fb9015224f1186ed9f08f0db159eb943dcc910b9dcb9e4ebca",
+          "evidenceHash": "a47323a3d9172d96a4f1cd56dc24b87882edb6c5eda2206ff38f641c7c867518"
+        }
+      ]
+    },
+    {
+      "source": "Unlike all other Elementalist skills that deal both damage and additional damage (except Sandstorm and Teinai's Wind), this skill's additional damage is not dealt in a separate packet.",
+      "text": "其他同時造成基本傷害與額外傷害的元素使技能通常會分開結算兩筆傷害。這個技能的額外傷害會併入同一筆，Sandstorm 和 Teinai's Wind 也有相同行為。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1793/variants/skill-version:gww:1793/notes/0",
+          "englishHash": "47ea4c64caa60b5bb3e572ba374427a4a1c288c7652e6c9c2aaf2e43add6eb45",
+          "evidenceHash": "0a54bf66d76563d4824d2b117fd6744ae0cf613eb0bee01765e9ef46dfcfbd98"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike all other Elementalist skills that deal both damage and additional damage (except Sandstorm and Teinai's Wind), this skill's additional damage is not dealt in a separate packet.",
+      "text": "異常：其他同時造成基本傷害與額外傷害的元素使技能通常會分開結算兩筆傷害。這個技能的額外傷害會併入同一筆，Sandstorm 和 Teinai's Wind 也有相同行為。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1793/variants/skill-version:gww:1793/notes/1",
+          "englishHash": "138a8164b6166d75661b1078073311ba2b39412d471a482abf493f423197494e",
+          "evidenceHash": "0a54bf66d76563d4824d2b117fd6744ae0cf613eb0bee01765e9ef46dfcfbd98"
+        }
+      ]
+    },
+    {
+      "source": "* The AI only uses this skill on a target equipped with a martial weapon.",
+      "text": "* AI 只會對裝備物理武器的目標使用這個技能。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16254/variants/skill-version:gww:16254/notes/0",
+          "englishHash": "bd4ba3fb7b4c7a76cd0ff443947e55c863bdfbc52471c4ccceedc48206d32c77",
+          "evidenceHash": "a174ece610fcf9d1e0e2f6fd8a5aa1fcacc2f11b58511bc87627c577fc1fb7a4"
+        }
+      ]
+    },
+    {
+      "source": "* Each of the targets struck will be in roughly a straight line compared to each other. This sometimes causes the third foe affected to be farther than nearby from the initial target (although it will still be near the second one); this also results in some closer foes avoiding damage altogether.",
+      "text": "* 命中的目標大致排成直線。有時第三名敵人超出初始目標的「附近」範圍，但仍在第二名敵人附近。部分較接近初始目標的敵人反而可能完全不受傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1795/variants/skill-version:gww:1795/notes/0",
+          "englishHash": "755c4684b3e3909f730906b0e2fa3aca830a9616f0bec6505cb94f95ba13ecaf",
+          "evidenceHash": "79a6dcae4d2d540ff7611c0b181e1486bc4adf94b50763b879c2a0c17cad5143"
+        }
+      ]
+    },
+    {
+      "source": "* As described by the concise description, \"a hexed foe\" in the non-concise description implies a foe hexed with Chilling Winds.\nBoth descriptions fail to mention that the target and all adjacent foes also become hexed with Chilling Winds in addition to being struck with cold damage.",
+      "text": "* 如簡述所示，完整說明的「受降咒的敵人」指受到 Chilling Winds 降咒的敵人。\n兩份說明都漏寫了目標及所有鄰近敵人除了受到冰凍傷害，也會被 Chilling Winds 降咒。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1797/variants/skill-version:gww:1797/notes/0",
+          "englishHash": "9ef80d5018122deeb04243daacad742189d88b8d99648973fb9113ea8f1e5b8f",
+          "evidenceHash": "d292094f313f147752ae1f6caa023e9d0a47002c6df127b70bcfd48e5b96d3c7"
+        }
+      ]
+    },
+    {
+      "source": "bug: Both descriptions fail to mention that the target and all adjacent foes also become hexed with Chilling Winds in addition to being struck with cold damage.",
+      "text": "錯誤：兩份說明都漏寫了目標及所有鄰近敵人除了受到冰凍傷害，也會被 Chilling Winds 降咒。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1797/variants/skill-version:gww:1797/notes/1",
+          "englishHash": "a8dc25c9adee3848edd029c92559842bc9d93309d759302da8a04d4ecfefaa2e",
+          "evidenceHash": "d292094f313f147752ae1f6caa023e9d0a47002c6df127b70bcfd48e5b96d3c7"
+        }
+      ]
+    },
+    {
+      "source": "* Shameful Fear can be used to increase the speed of a foe within this spell's area of effect and trigger its knock down.\n* Particularly useful in Hard Mode due to enemy creatures gaining an inherent speed boost.",
+      "text": "* 可用 Shameful Fear 提高法術範圍內一名敵人的移動速度，進而觸發擊倒。\n* 在困難模式特別有用，因為敵人本身有速度加成。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12301/variants/skill-version:gww:12301/notes/0",
+          "englishHash": "66cb3a3bb656eee92e0d380dde951f88fe87b757d8fea38156127a31858d7603",
+          "evidenceHash": "21ee3dc0eb4130e0cfe5798916e6ea54b9d16337b6cfa2d529694def547b769b"
+        }
+      ]
+    },
+    {
+      "source": "* Greater Conflagration or Kindle Arrows negates the need for a fiery upgrade.\n* The skill's armor-ignoring damage is added on every hit, including those from skills dealing multiple attacks, scythe attacks, and dual attacks.",
+      "text": "* 使用 Greater Conflagration 或 Kindle Arrows，即可省去火焰武器改裝。\n* 技能的無視護甲傷害會附加在每次命中，包括多次攻擊類技能、鐮刀及雙重攻擊的所有命中。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10804/variants/skill-version:gww:10804/notes/0",
+          "englishHash": "697176897c9e4e394c0c25bcc1e2fc57a4f1d062cd2f0549e4717aba5b253e1e",
+          "evidenceHash": "a7e33eed50ab3beac8b4c5636c695b37edea56e1eaee8220697e61939799e8f5"
+        }
+      ]
+    },
+    {
+      "source": "* In lieu of an icy weapon upgrade, consider using a skill that changes your damage to cold like Grenth's Fingers.\n* The skill's armor-ignoring damage is added on every hit, including those from skills dealing multiple attacks, scythe attacks, and dual attacks.",
+      "text": "* 可改用 Grenth's Fingers 等把傷害轉為冰凍的技能，代替冰凍武器改裝。\n* 技能的無視護甲傷害會附加在每次命中，包括多次攻擊類技能、鐮刀及雙重攻擊的所有命中。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14856/variants/skill-version:gww:14856/notes/0",
+          "englishHash": "fc91c5fb0023d536476d9f8ebf9f3c4b63d64fedb3320f0e46891ce90f152ca5",
+          "evidenceHash": "5b187af54a61d43acc608075326b9a78a8bc0f9efb1c54a09f0e6e139dcbb0ce"
+        }
+      ]
+    },
+    {
+      "source": "* The skill's armor-ignoring damage is added on every hit, including those from skills dealing multiple attacks, scythe attacks, and dual attacks.",
+      "text": "* 技能的無視護甲傷害會附加在每次命中，包括多次攻擊類技能、鐮刀及雙重攻擊的所有命中。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1801/variants/skill-version:gww:1801/notes/0",
+          "englishHash": "50a21091d941b2b31308b72bec4215940048485d47e98f633c2a744490033c74",
+          "evidenceHash": "de81267b0360997ee0b2d79138b67f703d873f50d90d3d1c38bc47a9975a379b"
+        }
+      ]
+    },
+    {
+      "source": "*The non-concise description redundantly mentions \"negative conditions\" when there are no positive conditions.\n*Synergizes with Shockwave and Fragility.\n*The damage from removing conditions is not a separate packet of damage.",
+      "text": "* 完整說明多寫了「負面病症」，因為遊戲沒有正面的病症。\n* 適合搭配 Shockwave 和 Fragility。\n* 移除病症所造成的傷害會併入同一筆傷害結算。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14814/variants/skill-version:gww:14814/notes/0",
+          "englishHash": "b7c2f3b3475795cdff727367e527bdc5e06b22a414980706ca94fed8505092c3",
+          "evidenceHash": "e29effc7d7c8108ee54ffe5bced6e73be804faf22b0aef3cd519dad48399f141"
+        }
+      ]
+    },
+    {
+      "source": "* All other Water Magic skills that reduce the movement speed of multiple targets have a significantly shorter duration than Deep Freeze even on high Water Magic ranks. As such, Deep Freeze can be used effectively to hinder enemy movement even without any investment in Water Magic.",
+      "text": "* 即使水系魔法等級很高，其他可對多個目標減速的水系魔法技能，持續時間仍明顯比 Deep Freeze 短。因此，即使沒有投資水系魔法屬性，也能用 Deep Freeze 有效限制敵人移動。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14668/variants/skill-version:gww:14668/notes/0",
+          "englishHash": "0ca48e3209ebbfe29c1f8351008ffc5ce95145e457de03b4f660a18f90c4d6b9",
+          "evidenceHash": "bc5648ee716a4c8f2e0789b4bd137adb530f0e2b013b31079a355166b941394f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: If a foe with a spell targeting prevention skill is targeted, Double Dragon will fail, despite the enchantment applying to the ally nearest to the target foe.",
+      "text": "異常：若以受到防止被法術指定效果影響的敵人為目標，Double Dragon 會失敗。這個加持原本應套用在最靠近該敵人的盟友身上。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3618/variants/skill-version:gww:3618/notes/1",
+          "englishHash": "839aa180187096d8c7a32ba4f4f8d953c2c81685f493c11831884ca0de2f0f3f",
+          "evidenceHash": "a75e18bc135e874ce6eba7148e5af81f85adb6993a8b37975f5e8f6cdfd7a7ad"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Whenever a target under the effects of Double Dragon is interrupted, the animation restarts.",
+      "text": "異常：受 Double Dragon 影響的目標每次被打斷時，技能動畫都會重新播放。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3618/variants/skill-version:gww:3618/notes/2",
+          "englishHash": "97cad9cf26c1f831247865b60e238d19acb60363696283d2df7b1db021c3187f",
+          "evidenceHash": "a75e18bc135e874ce6eba7148e5af81f85adb6993a8b37975f5e8f6cdfd7a7ad"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most area damage over time skills, Double Dragon does not cause AI to scatter.",
+      "text": "異常：多數範圍持續傷害技能會使 AI 散開。Double Dragon 不會引發此反應。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3618/variants/skill-version:gww:3618/notes/3",
+          "englishHash": "003eb4d72e23c6b53eae9f05c0045f2e650f8f46c6816e5d815621c6569c1f32",
+          "evidenceHash": "a75e18bc135e874ce6eba7148e5af81f85adb6993a8b37975f5e8f6cdfd7a7ad"
+        }
+      ]
+    },
+    {
+      "source": "* This is one of the few spells that makes full use of Glyph of Energy.",
+      "text": "* 這是少數能充分利用 Glyph of Energy 的法術之一。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13623/variants/skill-version:gww:13623/notes/0",
+          "englishHash": "84f511e6079313ed00b396636500d73c82689da5348ee36bf8eb1fa897112c02",
+          "evidenceHash": "8b175b6eab72a2525cdddb0b34f4329014e17eb2ab23c2abbfc9a9bdc1c6cf3e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13640/variants/skill-version:gww:13640/notes/0",
+          "englishHash": "84f511e6079313ed00b396636500d73c82689da5348ee36bf8eb1fa897112c02",
+          "evidenceHash": "134498fe3126b3f05d3499e5089c413ed516af61e35e41d783a59a6c1f5bbc3c"
+        }
+      ]
+    },
+    {
+      "source": "* This skill can serve as an opener for Stoning and/or Glowstone.\n* Unlike Enervating Charge, Weakness is applied before calculating damage.",
+      "text": "* 可在使用 Stoning 或 Glowstone 前先施放這個技能。\n* 和 Enervating Charge 不同，這個技能先施加虛弱，再計算傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14067/variants/skill-version:gww:14067/notes/0",
+          "englishHash": "97d0f5d78198c080a79360b4a98b48a23a35a62ed7bf1b1b8418cf0b5d2cce27",
+          "evidenceHash": "75531ab4b9dc8c074132dd2c0ed9b3a765d0b0d9a479969eeb7e80543cd879d8"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is used by the Mursaat Elementalist created by Summon Mursaat.\n* Weakness is applied after dealing damage.",
+      "text": "* Summon Mursaat 召出的 Mursaat Elementalist 會使用這個技能。\n* 先造成傷害，再施加虛弱。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1804/variants/skill-version:gww:1804/notes/0",
+          "englishHash": "4b0bafcbdba8b1ded3763b727594c1a5c4c96f04455259233598008ff39088f9",
+          "evidenceHash": "985d88ee46575c8a6abd8ced72229466368fd13f6dae8d06d2b9abb4a56ebd3f"
+        }
+      ]
+    },
+    {
+      "source": "* The AI will only use this skill on a foe wielding a martial weapon, regardless of it being Normal or Hard mode. This is similar to Signet of Midnight, but unlike Blinding Flash and Throw Dirt.",
+      "text": "* 普通和困難模式中，AI 都只會對持物理武器的敵人使用這個技能。這與 Signet of Midnight 相同，但與 Blinding Flash 和 Throw Dirt 不同。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14073/variants/skill-version:gww:14073/notes/0",
+          "englishHash": "c25b002b3bb3cd5070ceae902cd4edbeba022424b4e9b24df374fbb4bf630e42",
+          "evidenceHash": "5572707dfa84337c86e55e9d2b96a874db9a6af7e51759705ed0ea6ceb38df30"
+        }
+      ]
+    },
+    {
+      "source": "* Re-applying this enchantment while it is active will cause you to lose all enchantments, including this one, thereby triggering the health loss.\n* Consider Glyph of Essence or Ether Lord, or a low-energy weapon swap to hide energy, to counter the health loss.",
+      "text": "* 此加持生效時重新施放，會使你失去所有加持，包括它本身，因而觸發體力損失。\n* 可考慮用 Glyph of Essence、Ether Lord，或換上低能量武器來暫時隱藏能量，以減輕體力損失。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3477/variants/skill-version:gww:3477/notes/0",
+          "englishHash": "0e9eb6f24464e2b0fb7ad2cecc23ebe813b7ed50894cd4bed5ec0d1f532c6bb1",
+          "evidenceHash": "7815de68f0d04751a4183b041a1a78ee222ac31c8d22619ae7c0f48493bb81eb"
+        }
+      ]
+    },
+    {
+      "source": "* Works well with builds that have monk maintained enchantments (see Emo).\n* The healing from Ether Renewal happens before the health loss from skills like Infuse Health and Illusion of Weakness.\n* Can be maintained when used with Glyph of Swiftness and an of Enchanting weapon.\nContrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "* 適合搭配含僧侶維持型加持的配置，見原頁 Emo。\n* Ether Renewal 的治療會在 Infuse Health 和 Illusion of Weakness 等技能造成體力損失之前發生。\n* 搭配 Glyph of Swiftness 和帶 of Enchanting 詞綴的武器，就能維持這個效果。\n技能說明的措辭有誤。這個效果屬於治療，遊戲會按治療機制結算。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4228/variants/skill-version:gww:4228/notes/0",
+          "englishHash": "11abbf444c63967ef1c0bcc409adba7ea02103e66f166801e17e53d6f8b130c8",
+          "evidenceHash": "114bb75687a42cc3e213055d1a3a42358407309b0fa890e72a213d7baac8ab7e"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "錯誤：技能說明的措辭有誤。這個效果屬於治療，遊戲會按治療機制結算。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4228/variants/skill-version:gww:4228/notes/1",
+          "englishHash": "adbeb593320f391d99b68958a1fcb04ced2e4525c94a4a210a25f17e800e96f2",
+          "evidenceHash": "114bb75687a42cc3e213055d1a3a42358407309b0fa890e72a213d7baac8ab7e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4228/variants/skill-version:gww:136071/notes/0",
+          "englishHash": "adbeb593320f391d99b68958a1fcb04ced2e4525c94a4a210a25f17e800e96f2",
+          "evidenceHash": "95317d6d2b3636a700e9fe9c35903dba1a7a97b861463ea9b56a9fa6a9f1623d"
+        }
+      ]
+    },
+    {
+      "source": "* This spell won't fail even if your target dies while you are casting it.",
+      "text": "* 施法期間目標死亡，這個法術也不會失敗。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2780/variants/skill-version:gww:2780/notes/0",
+          "englishHash": "3918e817338ed4f8d54711d05fe6645d215a3fbbab788c57343ec53e5fc4ef68",
+          "evidenceHash": "16cfb02801da15a540b1d77713c3f1c7322dca3ad821820ebe0ff60b4d11aa97"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike other PBAoE skills, Flame Burst has a special on-hit animation which resembles the flame bursts in the skill icon.",
+      "text": "* 其他以施法者為中心的範圍技能通常沒有這個效果。Flame Burst 命中時會播放類似技能圖示的火焰爆發動畫。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2784/variants/skill-version:gww:2784/notes/0",
+          "englishHash": "1c4185d26054a931c958ce0a6138871fc64ff9ee078881b969b09d42adbd82fd",
+          "evidenceHash": "bb42f0d42a9604e0e65c78db5de07dc080cc50d80ff638b7ed40bd5153563f3e"
+        }
+      ]
+    },
+    {
+      "source": "* Even at low rank in Water Magic, this skill increases survivability in burning-heavy areas (e.g. Catacombs of Kathandrax), helps prevent conditional Burning from triggering (e.g. from Glyph of Immolation), and prevents burning-dependent effects (e.g. from Searing Flames).\n\nThis skill does not remove existing Burning, unlike other skills that grant immunity to a condition (e.g. Tainted Flesh removes Disease).",
+      "text": "* 即使水系魔法等級低，也能在燃燒頻繁的地區提高生存能力，例如卡山卓司墓穴。它可阻止 Glyph of Immolation 等技能的條件式燃燒，也可防止 Searing Flames 等依賴燃燒的效果。\n\n這個技能不會移除已存在的燃燒。其他病症免疫技能有時會移除對應病症，例如 Tainted Flesh 會移除疾病。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14649/variants/skill-version:gww:14649/notes/0",
+          "englishHash": "0cdb5a5cb09a88afb7118f23ccb17fbc5c2133b37308f3ca9bd433e4311ddce0",
+          "evidenceHash": "0dfdaddebd0575d9609e42424f4da255e7da191da0a285d122f3ac62d2424107"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill does not remove existing Burning, unlike other skills that grant immunity to a condition (e.g. Tainted Flesh removes Disease).",
+      "text": "異常：這個技能不會移除已存在的燃燒。其他病症免疫技能有時會移除對應病症，例如 Tainted Flesh 會移除疾病。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14649/variants/skill-version:gww:14649/notes/1",
+          "englishHash": "ac8aedc2589fdd76fa6dbdd6f3a8e3fbf8daae1c2011a7272e3d2789f18ae2bf",
+          "evidenceHash": "0dfdaddebd0575d9609e42424f4da255e7da191da0a285d122f3ac62d2424107"
+        }
+      ]
+    },
+    {
+      "source": "Some foes (notably Ice Elementals in pre-Searing) will sometimes overestimate this skill's range and use it while foes are slightly out of it.",
+      "text": "部分敵人，尤其是崩壞前的 Ice Elemental，有時會高估技能範圍，對略超出作用範圍的敵人使用。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16257/variants/skill-version:gww:16257/notes/0",
+          "englishHash": "2a7ac0c1371fc862e4d56e1a8e00ea90c6bf395d304ca40235867b055f5d5700",
+          "evidenceHash": "1f6bcd6c0db6829a3a01ec86ab0537163010f97e807dbfecd7f21f451ed3f859"
+        }
+      ]
+    },
+    {
+      "source": "bug: Some foes (notably Ice Elementals in pre-Searing) will sometimes overestimate this skill's range and use it while foes are slightly out of it.",
+      "text": "錯誤：部分敵人，尤其是崩壞前的 Ice Elemental，有時會高估技能範圍，對略超出作用範圍的敵人使用。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16257/variants/skill-version:gww:16257/notes/1",
+          "englishHash": "be0349063bafbac7df3c1040cfab7c341d80e33296b31fe81f7efb2c4ae274c4",
+          "evidenceHash": "1f6bcd6c0db6829a3a01ec86ab0537163010f97e807dbfecd7f21f451ed3f859"
+        }
+      ]
+    },
+    {
+      "source": "bug: The concise description fails to specify the duration of the Blind condition",
+      "text": "錯誤：簡述未說明盲目病症的持續時間。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1813/variants/skill-version:gww:1813/notes/1",
+          "englishHash": "c466bedd87dcd8394cc6f21624b847d3514bbc7c0336461a8a90b5b0511baa11",
+          "evidenceHash": "21ed62574d661fd93f9bde97a4e8d3e920569f132a889dbab5fde1996f15d8d0"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most area damage over time skills, Glimmering Mark does not cause AI to scatter.",
+      "text": "異常：多數範圍持續傷害技能會使 AI 散開。Glimmering Mark 不會引發此反應。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1813/variants/skill-version:gww:1813/notes/2",
+          "englishHash": "3a613f966eb781fdea32371dbf31cde5f4c360d4f99cc27502eb068e06bece13",
+          "evidenceHash": "21ed62574d661fd93f9bde97a4e8d3e920569f132a889dbab5fde1996f15d8d0"
+        }
+      ]
+    },
+    {
+      "source": "* The conditional energy will be granted to the caster if the caster is under the effects of Double Dragon or Glyph of Immolation or the target is under the effects of Mark of Rodgort, since those skills apply Burning to the target before Glowing Gaze takes effect.",
+      "text": "* 施法者受 Double Dragon 或 Glyph of Immolation 影響，或者目標受 Mark of Rodgort 影響時，施法者都能取得條件式能量。這些技能會在 Glowing Gaze 生效前就對目標施加燃燒。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2791/variants/skill-version:gww:2791/notes/0",
+          "englishHash": "e94395178a646203e2417f2a51e955e5efc345779ba33d80f6356db9ba9af6e8",
+          "evidenceHash": "9d2bb27390b91d49acdbb149e3b3b4acb0120d8cac728af1c845a2a7f8d462b2"
+        }
+      ]
+    },
+    {
+      "source": "* Use of the glyph will not prevent skills that disable the affected spell, e.g. it does not prevent Power Block.\n\nIt is sometimes possible to be interrupted by a Destroyer of Deeds using Broad Head Arrow in Glint's Challenge or by the environment effect Cathedral Collapse in Arborstone while this glyph is still active.",
+      "text": "* 使用此符號仍無法防止其他技能停用受影響的法術，例如 Power Block。\n\n即使此符號仍生效，仍可能被 Glint's Challenge 中 Destroyer of Deeds 的 Broad Head Arrow，或 Arborstone 的環境效果 Cathedral Collapse 打斷。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16251/variants/skill-version:gww:16251/notes/0",
+          "englishHash": "770891542eb2ac0163f48b57c51877401a0baa9e62c90d44bb246c5ce8583c5e",
+          "evidenceHash": "25baa748982f46d33daba42d80bbbf6018bcc9813a1bda5ab806d4f0c8c7a6d8"
+        }
+      ]
+    },
+    {
+      "source": "bug: It is sometimes possible to be interrupted by a Destroyer of Deeds using Broad Head Arrow in Glint's Challenge or by the environment effect Cathedral Collapse in Arborstone while this glyph is still active.",
+      "text": "錯誤：即使此符號仍生效，仍可能被 Glint's Challenge 中 Destroyer of Deeds 的 Broad Head Arrow，或 Arborstone 的環境效果 Cathedral Collapse 打斷。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16251/variants/skill-version:gww:16251/notes/1",
+          "englishHash": "bc8e16034d36064233f7a6070acd570a463fccdf2df137e9961053142d9c353f",
+          "evidenceHash": "25baa748982f46d33daba42d80bbbf6018bcc9813a1bda5ab806d4f0c8c7a6d8"
+        }
+      ]
+    },
+    {
+      "source": "* While under the effect of this glyph, heroes will not use non-elemental spells.\nThis skill actually behaves identically to Glyph of Energy, in that your elemental attributes are boosted for all purposes while under the effects of this glyph.\n* Non-spell skills (Lightning Touch, Shock, Glyph of Immolation and Glyph of Swiftness) will take advantage of the bonus and will not count as a use of the glyph. \n* Any elemental attribute raised to at least 9 will trigger the bonus armor from Prismatic Insignia.",
+      "text": "* 這個符號生效時，英雄不會使用非元素法術。\n這個技能的實際行為和 Glyph of Energy 一樣。生效期間，元素屬性加成會影響所有相關效果。\n* Lightning Touch、Shock、Glyph of Immolation 和 Glyph of Swiftness 等非法術技能也會獲得加成，而且不會消耗符號的使用次數。\n* 任一元素屬性升至至少 9 級，就會觸發 Prismatic Insignia 的護甲加成。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14041/variants/skill-version:gww:14041/notes/0",
+          "englishHash": "0c649d02c7c02a307e83eb50037bca7fb67771d836f5d4d1f2b60d47da529ffc",
+          "evidenceHash": "a698924993d7d22af4019bec7f7bc6e3cc42b7ad5eadbdd81718c7ef16edfeed"
+        }
+      ]
+    }
+  ]
+}

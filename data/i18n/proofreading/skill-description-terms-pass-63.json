@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Stance. For 30…78…90 seconds, You gain +40 armor against elemental damage, but you lose 24…14…12 armor against physical damage.",
+      "text": "態勢。持續 30…78…90 秒，你獲得對元素傷害的 +40 護甲，但對物理傷害的護甲降低 24…14…12。",
+      "reason": "完整區分元素傷害護甲加成與物理傷害護甲降低；持續時間限定兩者。lose後原數值保持正數，不另加負號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/description",
+          "englishHash": "c5a6ffebd2cee6a0a9377edbe695858a3e2818feac2060e341f0a76d84252c15",
+          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (30…78…90 seconds.) You have +40 armor against elemental damage. You have -24…14…12 armor against physical damage.",
+      "text": "態勢。持續 30…78…90 秒。你對元素傷害有 +40 護甲，對物理傷害有 -24…14…12 護甲。",
+      "reason": "簡述明示負護甲，保留-24與完整成長序列；與正文lose正數的表達分開。兩類傷害不互換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/conciseDescription",
+          "englishHash": "226189556bcb922dfcda02e686fa9b91748ba0ec7cb50913c1117b5c0b87d526",
+          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
+        }
+      ]
+    },
+    {
+      "source": "Stance. For [[MO:growth:0:var1]] seconds, You gain +40 armor against elemental damage, but you lose [[MO:growth:0:var2]] armor against physical damage.",
+      "text": "態勢。持續 [[MO:growth:0:var1]] 秒，你獲得對元素傷害的 +40 護甲，但對物理傷害的護甲降低 [[MO:growth:0:var2]]。",
+      "reason": "完整模板對應正文；var1為期限，var2為物理護甲降低量。固定+40與動態效果身份、順序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1641/variants/skill-version:gww:1641/descriptionTemplate",
+          "englishHash": "3e409fdc4146c17f68b1169d98efce88c6c72deb4aa9cddf1fac000d57619810",
+          "evidenceHash": "2137354b4ee19631734e4ce4f06067d1e53b781a8d2cb1dde168d41e3efcee24"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 5 seconds, target foe suffers -1…4…5 Health degeneration. If that foe is moving when Enduring Toxin would end, Enduring Toxin is renewed for another 5 seconds.",
+      "text": "降咒魔法。持續 5 秒，目標敵人受到 -1…4…5 體力衰減效果。當 Enduring Toxin 即將結束時，若該敵人正在移動，Enduring Toxin 便會再續期 5 秒。",
+      "reason": "體力衰減是持續效果，不改成一般傷害。移動條件在即將結束時判定；renewed用續期，完整技能專名與兩個5秒保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16295/variants/skill-version:gww:16295/description",
+          "englishHash": "03f40a2d5369be20df8e4369e419bdecf1059aa3d33875d917549c23b325f495",
+          "evidenceHash": "aed202d2e88b9380c23e878a53d32d80fdd851147d588331d0492ade5b5158ef"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (5 seconds.) Causes -1…4…5 Health degeneration. Renewal: if the target foe is moving when this hex ends.",
+      "text": "降咒魔法。持續 5 秒。造成 -1…4…5 體力衰減效果。續期條件：此降咒結束時，目標敵人正在移動。",
+      "reason": "簡述Renewal是續期條件，不能譯成軟體更新。保留此降咒結束時與目標移動的同時條件，不補入簡述未寫的第二個期限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16295/variants/skill-version:gww:16295/conciseDescription",
+          "englishHash": "a540a8e2368e801731037c121e478b1f643b649841f61088b5343a1a9e2e29f4",
+          "evidenceHash": "aed202d2e88b9380c23e878a53d32d80fdd851147d588331d0492ade5b5158ef"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 5 seconds, target foe suffers [[MO:growth:0:var1]] Health degeneration. If that foe is moving when Enduring Toxin would end, Enduring Toxin is renewed for another 5 seconds.",
+      "text": "降咒魔法。持續 5 秒，目標敵人受到 [[MO:growth:0:var1]] 體力衰減效果。當 Enduring Toxin 即將結束時，若該敵人正在移動，Enduring Toxin 便會再續期 5 秒。",
+      "reason": "模板var1只替換體力衰減；兩個固定5秒及結束時移動的條件保持。技能專名、續期與一般傷害界限同正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16295/variants/skill-version:gww:16295/descriptionTemplate",
+          "englishHash": "2592b834f1ffee74b5bacf5414cb368fc210abbf3b7f3fc7c393b3cff6ef53c3",
+          "evidenceHash": "aed202d2e88b9380c23e878a53d32d80fdd851147d588331d0492ade5b5158ef"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. Hold Lee Sa's ashes for 5…13…15 seconds. While you hold her ashes, you gain +2 Energy regeneration. When you drop her ashes, you gain +1…8…10 Energy.",
+      "text": "抱持魔法。持有 Lee Sa 的骨灰 5…13…15 秒。持有她的骨灰期間，你獲得 +2 能量再生。放下她的骨灰時，你獲得 +1…8…10 能量。",
+      "reason": "Item Spell沿用固定中文種類抱持魔法；hold是持有，不是儲存；drop是放下，不是撒灰。期間能量再生與放下時直接獲能分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51888/variants/skill-version:gww:51888/description",
+          "englishHash": "adf199b3e42d58a35d91a2bf2ea43eb5c34c03a8cae1d38edbbabbf3ffb56824",
+          "evidenceHash": "4b28dcb2dc9f26e1c16fe1d01870851fdf704dbe72abd9f808c255f1413faa2d"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. (5…13…15 seconds.) You have +2 Energy regeneration. Drop effect: you gain +1…8…10 Energy.",
+      "text": "抱持魔法。持續 5…13…15 秒。你有 +2 能量再生。放下效果：你獲得 +1…8…10 能量。",
+      "reason": "簡述保留期限、再生與Drop effect三個部分；放下不譯成物品掉落來源。全部帶號數值順序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51888/variants/skill-version:gww:51888/conciseDescription",
+          "englishHash": "c1a6cfced64e143e678136e0e985c47e4c71c16df8692e94fe307f0f390ff3f7",
+          "evidenceHash": "4b28dcb2dc9f26e1c16fe1d01870851fdf704dbe72abd9f808c255f1413faa2d"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. Hold Lee Sa's ashes for [[MO:growth:0:var1]] seconds. While you hold her ashes, you gain +2 Energy regeneration. When you drop her ashes, you gain [[MO:growth:0:var2]] Energy.",
+      "text": "抱持魔法。持有 Lee Sa 的骨灰 [[MO:growth:0:var1]] 秒。持有她的骨灰期間，你獲得 +2 能量再生。放下她的骨灰時，你獲得 [[MO:growth:0:var2]] 能量。",
+      "reason": "完整模板var1為持有期限、var2為放下時獲能；固定+2再生保持。代名詞及兩個時序與正文一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51888/variants/skill-version:gww:51888/descriptionTemplate",
+          "englishHash": "2e3aae2e16a863b7446de1980bbc653f56e5ad011648604cd9e03172f8b571ec",
+          "evidenceHash": "4b28dcb2dc9f26e1c16fe1d01870851fdf704dbe72abd9f808c255f1413faa2d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe takes 1…2…2 damage for each point of Energy you have (maximum 130 damage).",
+      "text": "咒文魔法。你每有一點能量，目標敵人便受到 1…2…2 點傷害，總傷害最高為 130。",
+      "reason": "each point計算施放者持有的能量；受傷者是目標敵人。130是總傷害上限，不是每點能量的上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51881/variants/skill-version:gww:51881/description",
+          "englishHash": "510d8e08053b28e9373dd5b2d29d0330071af87b24e307163e3a550c5454084f",
+          "evidenceHash": "01e42127a4b51d08c8d77fe6217bad59fbc26bfd6a21290cfd6969cf50666e66"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 1…2…2 damage (maximum 130) for each point of Energy you have.",
+      "text": "咒文魔法。依你持有的每點能量造成 1…2…2 點傷害，總傷害最高為 130。",
+      "reason": "簡述保留施放者能量、逐點傷害及總上限。重排maximum的位置以明示總量，不新增傷害類型或目標能量條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51881/variants/skill-version:gww:51881/conciseDescription",
+          "englishHash": "c27f6605e2281953167e23fd5e0c8a31b9c43b46c3638365b14da9ce40b3890a",
+          "evidenceHash": "01e42127a4b51d08c8d77fe6217bad59fbc26bfd6a21290cfd6969cf50666e66"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe takes [[MO:growth:0:var1]] damage for each point of Energy you have (maximum 130 damage).",
+      "text": "咒文魔法。你每有一點能量，目標敵人便受到 [[MO:growth:0:var1]] 點傷害，總傷害最高為 130。",
+      "reason": "var1為每點施放者能量的傷害，固定130為總上限；模板效果身份與順序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51881/variants/skill-version:gww:51881/descriptionTemplate",
+          "englishHash": "91c2520db8437a59089ea8cdd4e8a5410af72e051144a35df7c7b4ad3d89be02",
+          "evidenceHash": "01e42127a4b51d08c8d77fe6217bad59fbc26bfd6a21290cfd6969cf50666e66"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for 25…45…50 lightning damage and suffers from Weakness for 5…17…20 seconds. This spell has 25% armor penetration.",
+      "text": "咒文魔法。目標敵人受到 25…45…50 點閃電傷害，並陷入虛弱 5…17…20 秒。此魔法有 25% 護甲穿透。",
+      "reason": "完整保留閃電傷害、虛弱期限與護甲穿透三項機制。25%不改成傷害加成；期限只限定虛弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1804/variants/skill-version:gww:1804/description",
+          "englishHash": "62ff7116fea56c853719f269508e64da42f65f9d88063fd34238d5a74c05f78f",
+          "evidenceHash": "985d88ee46575c8a6abd8ced72229466368fd13f6dae8d06d2b9abb4a56ebd3f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 25…45…50 lightning damage. Inflicts Weakness condition (5…17…20 seconds). 25% armor penetration.",
+      "text": "咒文魔法。造成 25…45…50 點閃電傷害。造成虛弱病症，持續 5…17…20 秒。具有 25% 護甲穿透。",
+      "reason": "簡述三項逐句對應；以護甲統一裝甲用語。虛弱採固定中文病症名，不改成衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1804/variants/skill-version:gww:1804/conciseDescription",
+          "englishHash": "f3ec019620533a8d9f81f77638b7f12b1302c5ab747812a77b72456d22f5ae9f",
+          "evidenceHash": "985d88ee46575c8a6abd8ced72229466368fd13f6dae8d06d2b9abb4a56ebd3f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] lightning damage and suffers from Weakness for [[MO:growth:0:var2]] seconds. This spell has 25% armor penetration.",
+      "text": "咒文魔法。目標敵人受到 [[MO:growth:0:var1]] 點閃電傷害，並陷入虛弱 [[MO:growth:0:var2]] 秒。此魔法有 25% 護甲穿透。",
+      "reason": "var1為閃電傷害，var2為虛弱期限。固定25%護甲穿透與兩個效果身份分別保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1804/variants/skill-version:gww:1804/descriptionTemplate",
+          "englishHash": "87bbf705cd8155f310ba6200ac0602730f6d44dd0543f677aea4440b55bc3693",
+          "evidenceHash": "985d88ee46575c8a6abd8ced72229466368fd13f6dae8d06d2b9abb4a56ebd3f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target suffers from Weakness for 10…26…30 seconds.",
+      "text": "咒文魔法。目標陷入虛弱，持續 10…26…30 秒。",
+      "reason": "完整原文Target不擅增敵人或盟友。虛弱與期限保留；PvE與PvP同文但各自固定修訂仍綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:15397/description",
+          "englishHash": "0443910f35392af261dfac7a287321afc748e44c212a7973acea02a1ea5562cb",
+          "evidenceHash": "60bc079cb9f5a9da66205393a5b1b6bc55d5f09245f1ad7358e8eb0e5068730b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:136091/description",
+          "englishHash": "0443910f35392af261dfac7a287321afc748e44c212a7973acea02a1ea5562cb",
+          "evidenceHash": "d22be1d6634d682f9a5365a7708a1c72cd66aa34c052791259ce31f72812442f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Inflicts Weakness condition (10…26…30 seconds).",
+      "text": "咒文魔法。造成虛弱病症（10…26…30 秒）。",
+      "reason": "現譯完整保留技能種類、固定中文虛弱、病症角色與期限；兩版本同文閉包可接受現譯。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:15397/conciseDescription",
+          "englishHash": "9aa445f613aaa5392e780d5725e4cd2de76ccb4256b81213185762762ceffe02",
+          "evidenceHash": "60bc079cb9f5a9da66205393a5b1b6bc55d5f09245f1ad7358e8eb0e5068730b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:136091/conciseDescription",
+          "englishHash": "9aa445f613aaa5392e780d5725e4cd2de76ccb4256b81213185762762ceffe02",
+          "evidenceHash": "d22be1d6634d682f9a5365a7708a1c72cd66aa34c052791259ce31f72812442f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target suffers from Weakness for [[MO:growth:0:var1]] seconds.",
+      "text": "咒文魔法。目標陷入虛弱，持續 [[MO:growth:0:var1]] 秒。",
+      "reason": "模板完整對應Target及虛弱期限；同文兩版本共享譯文但保持各自證據hash。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:15397/descriptionTemplate",
+          "englishHash": "2718c73d766b8d7caf513379f96a25ecf2fe671f59f5f14a51cd0f526f3a0797",
+          "evidenceHash": "60bc079cb9f5a9da66205393a5b1b6bc55d5f09245f1ad7358e8eb0e5068730b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15397/variants/skill-version:gww:136091/descriptionTemplate",
+          "englishHash": "2718c73d766b8d7caf513379f96a25ecf2fe671f59f5f14a51cd0f526f3a0797",
+          "evidenceHash": "d22be1d6634d682f9a5365a7708a1c72cd66aa34c052791259ce31f72812442f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe and all nearby foes suffer from Weakness for 5…17…20 seconds.",
+      "text": "咒文魔法。目標敵人及附近所有敵人陷入虛弱，持續 5…17…20 秒。",
+      "reason": "保留目標敵人加附近所有敵人的範圍，與PvP較短期限分開；附近不改為相鄰或音量範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:15395/description",
+          "englishHash": "7c4e1be61cd192a37ecc7654c6fe33a1f2e035437c3031dbb2eb058a7fe298bd",
+          "evidenceHash": "4b593ca7be9c66990deef1c3d1adb4104752d8e01cdbeff33c8dbafb1eebd69b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Inflicts Weakness condition (5…17…20 seconds) on this foe and nearby foes.",
+      "text": "咒文魔法。對此敵人及附近敵人造成虛弱病症，持續 5…17…20 秒。",
+      "reason": "簡述保留this foe及nearby foes，虛弱統一病症用語。期限與PvE來源保持，不從PvP取值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:15395/conciseDescription",
+          "englishHash": "c1e1dc62313ec04658bfb3e624ee58ac104fb7db533dfb66e815762f078d843f",
+          "evidenceHash": "4b593ca7be9c66990deef1c3d1adb4104752d8e01cdbeff33c8dbafb1eebd69b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe and all nearby foes suffer from Weakness for [[MO:growth:0:var1]] seconds.",
+      "text": "咒文魔法。目標敵人及附近所有敵人陷入虛弱，持續 [[MO:growth:0:var1]] 秒。",
+      "reason": "兩版本共享完整模板；var1依各版本獨立效果取值。保留目標及附近所有敵人的範圍，不固定成單一版本秒數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:15395/descriptionTemplate",
+          "englishHash": "31141f9a91acf1bf7050583c4779a5cc9f68ac054f20ee4d88814cdcdd2205de",
+          "evidenceHash": "4b593ca7be9c66990deef1c3d1adb4104752d8e01cdbeff33c8dbafb1eebd69b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:148642/descriptionTemplate",
+          "englishHash": "31141f9a91acf1bf7050583c4779a5cc9f68ac054f20ee4d88814cdcdd2205de",
+          "evidenceHash": "fe0c51eb95626a5920063e606d10c4cb205b8a285b477f4a5e2aaabf4c1c2fbd"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe and all nearby foes suffer from Weakness for 1…13…16 seconds.",
+      "text": "咒文魔法。目標敵人及附近所有敵人陷入虛弱，持續 1…13…16 秒。",
+      "reason": "PvP期限1…13…16與PvE分開，目標及所有附近敵人的範圍保持。英文second[s]的編譯秒數不另改。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:148642/description",
+          "englishHash": "a9a23433820d406934f825e070406633c899204d086b114ce60dbc0d73ea6c7f",
+          "evidenceHash": "fe0c51eb95626a5920063e606d10c4cb205b8a285b477f4a5e2aaabf4c1c2fbd"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Inflicts Weakness condition (1…13…16 seconds) on this foe and nearby foes.",
+      "text": "咒文魔法。對此敵人及附近敵人造成虛弱病症，持續 1…13…16 秒。",
+      "reason": "PvP簡述與自身固定頁綁定，保留虛弱病症和附近敵人；不套用PvE期限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:148642/conciseDescription",
+          "englishHash": "3902c159f06d1a6a8bf646ea835fcefbf8d706680cbb5e1d328036ab232e7227",
+          "evidenceHash": "fe0c51eb95626a5920063e606d10c4cb205b8a285b477f4a5e2aaabf4c1c2fbd"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Target touched foe loses 5…53…65 Health and suffers from Weakness for 5…17…20 seconds.",
+      "text": "技能。接觸的目標敵人失去 5…53…65 體力，並陷入虛弱 5…17…20 秒。",
+      "reason": "touched是接觸目標敵人，不是目標碰觸施放者。Health loss是體力損失，不改成一般傷害或偷取；虛弱期限獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14860/variants/skill-version:gww:14860/description",
+          "englishHash": "d81223426631531858b960b40d4eeb19703d6cf1a4032f6e867882df6c9bb89d",
+          "evidenceHash": "54e1a22e5d50b7bb6bd5f8adf695525baf13dc3bd65389fbc6a0f96e33a73d68"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. Causes 5…53…65 Health loss. Inflicts Weakness condition (5…17…20 seconds).",
+      "text": "觸碰技能。造成 5…53…65 體力損失。造成虛弱病症，持續 5…17…20 秒。",
+      "reason": "Touch Skill沿用觸碰技能，修正觸控的普通詞義。體力損失及病症期限分句，不改成傷害或遺失物品。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14860/variants/skill-version:gww:14860/conciseDescription",
+          "englishHash": "e83a5ff1bf598f60c8ebe2e9c81c73d331da7b5c241de7fef9a43d68206ab36b",
+          "evidenceHash": "54e1a22e5d50b7bb6bd5f8adf695525baf13dc3bd65389fbc6a0f96e33a73d68"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Target touched foe loses [[MO:growth:0:var1]] Health and suffers from Weakness for [[MO:growth:0:var2]] seconds.",
+      "text": "技能。接觸的目標敵人失去 [[MO:growth:0:var1]] 體力，並陷入虛弱 [[MO:growth:0:var2]] 秒。",
+      "reason": "var1為體力損失，var2為虛弱期限；接觸方向與完整正文一致，兩個效果不互換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14860/variants/skill-version:gww:14860/descriptionTemplate",
+          "englishHash": "782b63517a844124a46a0e32af0fc4b9a6883e2156076dd588082a1b0322e0f2",
+          "evidenceHash": "54e1a22e5d50b7bb6bd5f8adf695525baf13dc3bd65389fbc6a0f96e33a73d68"
+        }
+      ]
+    },
+    {
+      "source": "Elite Pet Attack. Your animal companion attempts an Enraged Lunge that applies a Deep Wound to target foe for 5…17…20 seconds and deals +10…42…50 damage.",
+      "text": "精英寵物攻擊。你的動物夥伴嘗試使用 Enraged Lunge，使目標敵人陷入重傷 5…17…20 秒，並造成 +10…42…50 點傷害。",
+      "reason": "寵物是攻擊執行者，attempts保留嘗試。Enraged Lunge使用完整英文；PvE重傷期限及帶正號傷害與PvP版本分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:211/description",
+          "englishHash": "08f09f7a3555affc23ab0d5ad5b66d6770d1f065387dacb93499e3b89e145c7b",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:211/skill/description",
+          "englishHash": "08f09f7a3555affc23ab0d5ad5b66d6770d1f065387dacb93499e3b89e145c7b",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:2569/description",
+          "englishHash": "08f09f7a3555affc23ab0d5ad5b66d6770d1f065387dacb93499e3b89e145c7b",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        }
+      ]
+    },
+    {
+      "source": "Elite Pet Attack. Inflicts Deep Wound condition (5…17…20 seconds) and deals +10…42…50 damage.",
+      "text": "精英寵物攻擊。造成重傷病症，持續 5…17…20 秒，並造成 +10…42…50 點傷害。",
+      "reason": "簡述保留精英寵物攻擊、重傷病症期限與帶正號傷害。未加入PvP的冷卻技能計數。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:211/skill/conciseDescription",
+          "englishHash": "1c6b538a92cc34558c0a428d7906d5988be64ba2bc522bf54b804b1cbdbd9ac1",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:2569/conciseDescription",
+          "englishHash": "1c6b538a92cc34558c0a428d7906d5988be64ba2bc522bf54b804b1cbdbd9ac1",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        }
+      ]
+    },
+    {
+      "source": "Elite Pet Attack. Your animal companion attempts an Enraged Lunge that applies a Deep Wound to target foe for [[MO:growth:0:var1]] seconds and deals [[MO:growth:0:var2]] damage.",
+      "text": "精英寵物攻擊。你的動物夥伴嘗試使用 Enraged Lunge，使目標敵人陷入重傷 [[MO:growth:0:var1]] 秒，並造成 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "完整PvE模板保留寵物執行者與嘗試語氣；var1為重傷期限，var2為正號傷害，技能專名保持英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:2569/descriptionTemplate",
+          "englishHash": "8f97e98bb1aa6a37d20c3f49295ba9126d65d929549b4d61cf302f1654852f93",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        }
+      ]
+    },
+    {
+      "source": "Elite Pet Attack. Your animal companion attempts an Enraged Lunge that deals +3…19…23 damage (maximum bonus 60) for each recharging Beast Mastery skill.",
+      "text": "精英寵物攻擊。你的動物夥伴嘗試使用 Enraged Lunge；你每有一個正在冷卻的野獸支配技能，此攻擊便額外造成 +3…19…23 點傷害，總傷害加成最高為 60。",
+      "reason": "完整重審兩個不同舊譯。recharging是正在冷卻，不是充電；每個施放者野獸支配技能分別計數，寵物執行攻擊。60限制總加成，技能專名完整英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:211/skill/pvp/description",
+          "englishHash": "73bce4eb23733169713a24aab73d62f43c7c32ea7136fe8a71177aea610353e0",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:215073/description",
+          "englishHash": "73bce4eb23733169713a24aab73d62f43c7c32ea7136fe8a71177aea610353e0",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        }
+      ]
+    },
+    {
+      "source": "Elite Pet Attack. Deals +3…19…23 damage (maximum 60) for each of your recharging Beast Mastery skills.",
+      "text": "精英寵物攻擊。你每有一個正在冷卻的野獸支配技能，此攻擊便額外造成 +3…19…23 點傷害，總傷害加成最高為 60。",
+      "reason": "簡述your明示技能屬於施放者。for each是按冷卻技能個數計算，maximum60是總傷害加成上限，不是每個技能單獨上限。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:211/skill/pvp/conciseDescription",
+          "englishHash": "11b544fea45d09fc5f01bbe0224e02faf348556bb137addc57ee7dd0e0709126",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:215073/conciseDescription",
+          "englishHash": "11b544fea45d09fc5f01bbe0224e02faf348556bb137addc57ee7dd0e0709126",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        }
+      ]
+    },
+    {
+      "source": "Elite Pet Attack. Your animal companion attempts an Enraged Lunge that deals [[MO:growth:0:var1]] damage (maximum bonus 60) for each recharging Beast Mastery skill.",
+      "text": "精英寵物攻擊。你的動物夥伴嘗試使用 Enraged Lunge；你每有一個正在冷卻的野獸支配技能，此攻擊便額外造成 [[MO:growth:0:var1]] 點傷害，總傷害加成最高為 60。",
+      "reason": "完整PvP模板var1是每個冷卻技能的傷害加成，固定60限制總加成。寵物執行者、嘗試語氣與專名保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:215073/descriptionTemplate",
+          "englishHash": "08166a57f6d5fe24f3cc4a1646357ed814e50c6237ad273361c76d3c8d0b65e5",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Entangling Asp must follow a lead attack. Target foe is knocked down and becomes Poisoned for 5…17…20 seconds.",
+      "text": "咒文魔法。Entangling Asp 必須接續引導攻擊。目標敵人被擊倒，並陷入中毒 5…17…20 秒。",
+      "reason": "lead attack沿用固定中文引導攻擊，不改主導或首擊新術語。必須接續的前提、擊倒及中毒期限完整保留；技能專名使用英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16302/variants/skill-version:gww:16302/description",
+          "englishHash": "71d4c41c43e5ef558b56b67675d1ef52a012d7331b7ea2641bb5b7c7040b3e77",
+          "evidenceHash": "68dff66be1fcae8bcedcd9cff25fe890735e51a95f5a7c114b2be4dc25c2ca31"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Causes knock-down. Inflicts Poisoned condition (5…17…20 seconds). Must follow a lead attack.",
+      "text": "咒文魔法。造成擊倒。造成中毒病症，持續 5…17…20 秒。必須接續引導攻擊。",
+      "reason": "簡述逐句保留擊倒、中毒期限及引導攻擊前提，未把本魔法分類成副手攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16302/variants/skill-version:gww:16302/conciseDescription",
+          "englishHash": "8fcdff8690ceee072e51772e3d61e6e2631d29a178a0d4bd7ea740ff5bcd9257",
+          "evidenceHash": "68dff66be1fcae8bcedcd9cff25fe890735e51a95f5a7c114b2be4dc25c2ca31"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Entangling Asp must follow a lead attack. Target foe is knocked down and becomes Poisoned for [[MO:growth:0:var1]] seconds.",
+      "text": "咒文魔法。Entangling Asp 必須接續引導攻擊。目標敵人被擊倒，並陷入中毒 [[MO:growth:0:var1]] 秒。",
+      "reason": "完整模板保留技能專名及引導攻擊前提；var1只替換中毒期限，不套用擊倒時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16302/variants/skill-version:gww:16302/descriptionTemplate",
+          "englishHash": "ff249940bb0b8444fdb63b7a9988582f016a05b7073e7cf655fbb3e5d3dcd849",
+          "evidenceHash": "68dff66be1fcae8bcedcd9cff25fe890735e51a95f5a7c114b2be4dc25c2ca31"
+        }
+      ]
+    }
+  ]
+}

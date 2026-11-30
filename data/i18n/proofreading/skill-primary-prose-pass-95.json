@@ -1,0 +1,503 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Axe Attack. Deals +10…22…25 damage. 20% armor penetration.",
+      "text": "斧術技能。額外造成 +10…22…25 點傷害。具有 20% 護甲穿透力。",
+      "reason": "額外傷害與20%護甲穿透分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7830/variants/skill-version:gww:7830/conciseDescription",
+          "englishHash": "0329dc8dd2f6370652be4ae9b9706027ad2d3793212789f04e7a50e1a891485e",
+          "evidenceHash": "67a825afde98c665e825d3c469c3b61cadb8a0c4a8835891c11d6bb58148fc89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7829/variants/skill-version:gww:7829/conciseDescription",
+          "englishHash": "0329dc8dd2f6370652be4ae9b9706027ad2d3793212789f04e7a50e1a891485e",
+          "evidenceHash": "34246bb1663f602b66b78e7c74d0d4fb0677e29bd0ac4fdfaf0ae7993328651b"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. Deals +15…39…45 damage.",
+      "text": "斧術技能。額外造成 +15…39…45 點傷害。",
+      "reason": "額外傷害不反轉為使用者受傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5232/variants/skill-version:gww:5232/conciseDescription",
+          "englishHash": "eaedf85674382bcfa09016f77bb45314a33aa303a558ee1798750d7872de51dd",
+          "evidenceHash": "8dbb210d38487d42e7cd425c5078834852b9a915a5f134c0a245b210a9780f23"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. Deals +5…29…35 damage. Gives you 3 strikes of adrenaline if blocked.",
+      "text": "斧術技能。額外造成 +5…29…35 點傷害。若此攻擊被格擋，你獲得 3 格怒氣。",
+      "reason": "格擋觸發3格怒氣，不是3次攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7826/variants/skill-version:gww:7826/conciseDescription",
+          "englishHash": "08d344de09618487d7476f677c9202b28fe22040caaf3eeadf194d1886444351",
+          "evidenceHash": "75ed7b80f8e79a244c6114519fbc91385c5a7af8db04bbb06c603c69a6b86038"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. If Furious Axe hits, you strike for +5…29…35 damage. If it is blocked you gain 3 strikes worth of adrenaline.",
+      "text": "斧術技能。若狂怒之斧命中，額外造成 +5…29…35 點傷害。若此攻擊被格擋，你獲得 3 格怒氣。",
+      "reason": "命中加傷與被格擋回怒為獨立分支。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7826/variants/skill-version:gww:7826/description",
+          "englishHash": "b40707aa5a5e8a85ddb9cd04135520fea22e7140270bff43d2aec06f136ed5f4",
+          "evidenceHash": "75ed7b80f8e79a244c6114519fbc91385c5a7af8db04bbb06c603c69a6b86038"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. If this attack hits, you strike for +10…22…25 damage. This axe attack has 20% armor penetration.",
+      "text": "斧術技能。若此攻擊命中，額外造成 +10…22…25 點傷害。此斧術攻擊具有 20% 護甲穿透力。",
+      "reason": "命中造成傷害；護甲穿透屬此斧術攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7830/variants/skill-version:gww:7830/description",
+          "englishHash": "4614b8b2a554fe633c5edbb115a1c564e6255db4a584c2011151261b181a71da",
+          "evidenceHash": "67a825afde98c665e825d3c469c3b61cadb8a0c4a8835891c11d6bb58148fc89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7829/variants/skill-version:gww:7829/description",
+          "englishHash": "4614b8b2a554fe633c5edbb115a1c564e6255db4a584c2011151261b181a71da",
+          "evidenceHash": "34246bb1663f602b66b78e7c74d0d4fb0677e29bd0ac4fdfaf0ae7993328651b"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. If this attack hits, you strike for +15…39…45 damage.",
+      "text": "斧術技能。若此攻擊命中，額外造成 +15…39…45 點傷害。",
+      "reason": "命中造成額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5232/variants/skill-version:gww:5232/description",
+          "englishHash": "d72203302a33e1b1435c79a41c820eccfef1c91779c2284a2eac3d05d04f9959",
+          "evidenceHash": "8dbb210d38487d42e7cd425c5078834852b9a915a5f134c0a245b210a9780f23"
+        }
+      ]
+    },
+    {
+      "source": "Elite Bow Attack. Deals +10…22…25 damage. You gain 1…7…9 Energy if you have a preparation active.",
+      "text": "精英弓術技能。額外造成 +10…22…25 點傷害。若你受到準備技能的效果影響，獲得 1…7…9 點能量。",
+      "reason": "準備技能生效觸發使用者回能；保留簡述的條件範圍。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:46/skill/conciseDescription",
+          "englishHash": "3965d4df67f6d634791581f0539b50f7001a2e498de0f4f556ae54adbfcae4c0",
+          "evidenceHash": "f52c9553eaf775bea3497a9dfaf069c6941bb414f9ab782b7b2b3a8c9a8f720d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1243/variants/skill-version:gww:1243/conciseDescription",
+          "englishHash": "3965d4df67f6d634791581f0539b50f7001a2e498de0f4f556ae54adbfcae4c0",
+          "evidenceHash": "f52c9553eaf775bea3497a9dfaf069c6941bb414f9ab782b7b2b3a8c9a8f720d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Bow Attack. If this attack hits, you strike for +10…22…25 damage. If you are under the effects of a preparation, you gain 1…7…9 Energy.",
+      "text": "精英弓術技能。若此攻擊命中，造成 +10…22…25 點額外傷害。若你受到準備技能的效果影響，獲得 1…7…9 點能量。",
+      "reason": "沿用既有技能owner；將同文catalog兩位置補齊。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:46/description",
+          "englishHash": "45073b1beb7cc2db0279539614cd23a7a8880f454dbe58c69cac8a3553a2f6c4",
+          "evidenceHash": "f52c9553eaf775bea3497a9dfaf069c6941bb414f9ab782b7b2b3a8c9a8f720d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:46/skill/description",
+          "englishHash": "45073b1beb7cc2db0279539614cd23a7a8880f454dbe58c69cac8a3553a2f6c4",
+          "evidenceHash": "f52c9553eaf775bea3497a9dfaf069c6941bb414f9ab782b7b2b3a8c9a8f720d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Sword Attack. Deals +10…34…40 damage. Inflicts Dazed condition (10 seconds) if target foe was moving.",
+      "text": "精英劍術技能。額外造成 +10…34…40 點傷害。若目標敵人原本正在移動，使其暈眩 10 秒。",
+      "reason": "移動目標的暈眩病症；10秒不變。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:207/skill/conciseDescription",
+          "englishHash": "7992889ca07ddea34e93ff31535e44c4384338b13d5c542ba2d2dc20977b29ae",
+          "evidenceHash": "4381b598e41752a1ad44e85ce5a092155d077f4456a7351426d8a1e6f098f900"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3611/variants/skill-version:gww:3611/conciseDescription",
+          "englishHash": "7992889ca07ddea34e93ff31535e44c4384338b13d5c542ba2d2dc20977b29ae",
+          "evidenceHash": "4381b598e41752a1ad44e85ce5a092155d077f4456a7351426d8a1e6f098f900"
+        }
+      ]
+    },
+    {
+      "source": "Elite Sword Attack. If Quivering Blade hits, you strike for +10…34…40 damage. If this attack hits a moving foe, that foe is Dazed for 10 seconds.",
+      "text": "精英劍術技能。顫動之刃命中時，額外造成 +10…34…40 點傷害。若此攻擊擊中正在移動的敵人，使其暈眩 10 秒。",
+      "reason": "沿用兩個catalog owner；補齊技能正文的傷害方向。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3611/variants/skill-version:gww:3611/description",
+          "englishHash": "166b2bff0c72e63752dc356a36c8a44ad6cac41f367210f92b687efd9367d63a",
+          "evidenceHash": "4381b598e41752a1ad44e85ce5a092155d077f4456a7351426d8a1e6f098f900"
+        }
+      ]
+    },
+    {
+      "source": "Elite Sword Attack. If Quivering Blade hits, you strike for [[MO:growth:0:var1]] damage. If this attack hits a moving foe, that foe is Dazed for 10 seconds.",
+      "text": "精英劍術技能。顫動之刃命中時，額外造成 [[MO:growth:0:var1]] 點傷害。若此攻擊擊中正在移動的敵人，使其暈眩 10 秒。",
+      "reason": "模板沿用正文語義；數值符號由既有槽位提供。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3611/variants/skill-version:gww:3611/descriptionTemplate",
+          "englishHash": "ed5d3f3612ffb824fbbb8c45ff522f3b5a36e19d4a803aa7818a5f5c9e1d0972",
+          "evidenceHash": "4381b598e41752a1ad44e85ce5a092155d077f4456a7351426d8a1e6f098f900"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. Deals +10…34…40 damage.",
+      "text": "鎚術技能。額外造成 +10…34…40 點傷害。",
+      "reason": "正號表示額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13941/variants/skill-version:gww:13941/conciseDescription",
+          "englishHash": "7782dc63b4fa0001ae28388f9410ac9b2b9cad02dcf54c6258b6aa08d3fea716",
+          "evidenceHash": "c1b6a464ae318c5735bc1b70f4f3a981fcc082ccc94388b27cfc6b5a182a2313"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. Deals +5…17…20 damage and you gain 2 strikes of adrenaline.",
+      "text": "鎚術技能。額外造成 +5…17…20 點傷害，且你獲得 2 格怒氣。",
+      "reason": "攻擊造成傷害，使用者獲得2格怒氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16179/variants/skill-version:gww:16179/conciseDescription",
+          "englishHash": "601074ba7103d1f634c4b7d5a568891641c10b9b25f45676767ccd1f7cbdc051",
+          "evidenceHash": "53ebc2f5104039dc60f49a3282b725d98ee4744c174922049ec61a54f113ede9"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. Deals +5…17…20 damage. Inflicts Deep Wound (1…7…8 seconds) if target foe is Weakened.",
+      "text": "鎚術技能。額外造成 +5…17…20 點傷害。若目標敵人受到虛弱影響，使其受到重傷，持續 1…7…8 秒。",
+      "reason": "Weakened指虛弱病症；重傷不是傷害量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14639/variants/skill-version:gww:14639/conciseDescription",
+          "englishHash": "ac380aec0b21c3c801c1bdb97f3b1028cb89a83bf62bcd0124c8c5e9e245021e",
+          "evidenceHash": "c4605d9f0d8bda9c3437c1cd3977b2765c5a6d63b0c853507e5f7ff10296c8d4"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. If Fierce Blow hits, you strike for +5…17…20 damage. If target foe was suffering from Weakness, that foe also suffers from a Deep Wound for 1…7…8 seconds.",
+      "text": "鎚術技能。兇猛打擊命中時，額外造成 +5…17…20 點傷害。若目標敵人已受到虛弱影響，也使其受到重傷，持續 1…7…8 秒。",
+      "reason": "命中造成額外傷害；先有虛弱才施加重傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14639/variants/skill-version:gww:14639/description",
+          "englishHash": "ac0aecf44a37113dd2e76462f94132598ecff30e3bb1705beecdb7282478f445",
+          "evidenceHash": "c4605d9f0d8bda9c3437c1cd3977b2765c5a6d63b0c853507e5f7ff10296c8d4"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. If Fierce Blow hits, you strike for [[MO:growth:0:var1]] damage. If target foe was suffering from Weakness, that foe also suffers from a Deep Wound for [[MO:growth:0:var2]] seconds.",
+      "text": "鎚術技能。兇猛打擊命中時，額外造成 [[MO:growth:0:var1]] 點傷害。若目標敵人已受到虛弱影響，也使其受到重傷，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "完整正文與兩個數值槽位一致；不改槽位或數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14639/variants/skill-version:gww:14639/descriptionTemplate",
+          "englishHash": "1af743bc91631d32ccf0b79bd0aab99f19905d13f608ec7acc412fe7fe4efcf2",
+          "evidenceHash": "c4605d9f0d8bda9c3437c1cd3977b2765c5a6d63b0c853507e5f7ff10296c8d4"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. If this attack hits, you strike for +10…34…40 damage.",
+      "text": "鎚術技能。若此攻擊命中，額外造成 +10…34…40 點傷害。",
+      "reason": "命中造成額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13941/variants/skill-version:gww:13941/description",
+          "englishHash": "e40b6676019cb1fea6acefb422c189224bc0d45526b8927fa54c94410af9ce4b",
+          "evidenceHash": "c1b6a464ae318c5735bc1b70f4f3a981fcc082ccc94388b27cfc6b5a182a2313"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. If this attack hits, you strike for +5…17…20 damage and gain 2 strikes of adrenaline.",
+      "text": "鎚術技能。若此攻擊命中，額外造成 +5…17…20 點傷害，且你獲得 2 格怒氣。",
+      "reason": "命中同時加傷與獲得2格怒氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16179/variants/skill-version:gww:16179/description",
+          "englishHash": "e9a6eb307fec6fc0a12aa7973aa6a3d3eebc32cfb7d9c10f206b51810603ffaa",
+          "evidenceHash": "53ebc2f5104039dc60f49a3282b725d98ee4744c174922049ec61a54f113ede9"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage and gain 2 strikes of adrenaline.",
+      "text": "鎚術技能。若此攻擊命中，額外造成 [[MO:growth:0:var1]] 點傷害，且你獲得 2 格怒氣。",
+      "reason": "怒氣固定2格；加傷數值由原槽位提供。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16179/variants/skill-version:gww:16179/descriptionTemplate",
+          "englishHash": "f8689be6dd9446905f5b0ebb1db342a6c4966b42733711c98d0ae7e9ce2e9bc5",
+          "evidenceHash": "53ebc2f5104039dc60f49a3282b725d98ee4744c174922049ec61a54f113ede9"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage.",
+      "text": "鎚術技能。若此攻擊命中，額外造成 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "加傷槽位符號保持；不反轉受益角色。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13941/variants/skill-version:gww:13941/descriptionTemplate",
+          "englishHash": "de0ea031fa44efbc640a57dc71d98912de92b84feba787de6f52ead8d7b31396",
+          "evidenceHash": "c1b6a464ae318c5735bc1b70f4f3a981fcc082ccc94388b27cfc6b5a182a2313"
+        }
+      ]
+    },
+    {
+      "source": "Lead Attack. Deals +19…29…31 damage. Deals 15…63…75 more damage if target foe's Health is above 90%.",
+      "text": "引導攻擊。額外造成 +19…29…31 點傷害。另造成 15…63…75 點傷害，但僅限目標敵人的體力高於 90% 時。",
+      "reason": "高於90%為嚴格門檻；後段為另一項額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14604/variants/skill-version:gww:14604/conciseDescription",
+          "englishHash": "8901a1f9b8cc62f71e176b31d397a4eb9d16741db9f1950e6f4abfb5c411cc51",
+          "evidenceHash": "ab7a50f06b4c003319f373956e3c216f892ea0788ee6dd45e8f4505c39805309"
+        }
+      ]
+    },
+    {
+      "source": "Lead Attack. If this attack hits, you strike for +19…29…31 damage. If your target was above 90% Health you deal an additional 15…63…75 damage.",
+      "text": "引導攻擊。若此攻擊命中，額外造成 +19…29…31 點傷害。若目標命中前的體力高於 90%，另造成 15…63…75 點傷害。",
+      "reason": "was above以命中前體力判定；不將90%包含在內。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14604/variants/skill-version:gww:14604/description",
+          "englishHash": "ead27345554e7f102c462780786c6111cea3d3f9036e577a10ac1034f3b5f9f1",
+          "evidenceHash": "ab7a50f06b4c003319f373956e3c216f892ea0788ee6dd45e8f4505c39805309"
+        }
+      ]
+    },
+    {
+      "source": "Lead Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage. If your target was above 90% Health you deal an additional [[MO:growth:0:var2]] damage.",
+      "text": "引導攻擊。若此攻擊命中，額外造成 [[MO:growth:0:var1]] 點傷害。若目標命中前的體力高於 90%，另造成 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "保留兩項傷害槽位與90%門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14604/variants/skill-version:gww:14604/descriptionTemplate",
+          "englishHash": "b926a5e9f4107947f1eee9c7fa6c66493ea691b428e6ac54155b9027bc37cc93",
+          "evidenceHash": "ab7a50f06b4c003319f373956e3c216f892ea0788ee6dd45e8f4505c39805309"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +10…34…40 damage if target is moving.",
+      "text": "近身攻擊技能。若目標正在移動，額外造成 +10…34…40 點傷害。",
+      "reason": "移動目標才獲得額外傷害；簡述正號保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16224/variants/skill-version:gww:16224/conciseDescription",
+          "englishHash": "caed641b5bf9209af5c06b9cfe069cc32a57637ad02e8ac3b4db4b271d667c7a",
+          "evidenceHash": "0e256a17de9a6d449b6e292f853d6ff2754a5a6127c0eb498aef2f1992619608"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16224/variants/skill-version:gww:321783/conciseDescription",
+          "englishHash": "caed641b5bf9209af5c06b9cfe069cc32a57637ad02e8ac3b4db4b271d667c7a",
+          "evidenceHash": "095e469c6807ffe7a19ce93fdff826ea906b1878ef7c222da1d6774e64af0bc4"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack hits, you strike for +5…17…20 damage. If this attack is blocked, your target is knocked down and suffers 10…29…34 damage.",
+      "text": "近身攻擊技能。若此攻擊命中，造成 +5…17…20 點額外傷害。若此攻擊被格擋，則擊倒目標並造成 10…29…34 點傷害。",
+      "reason": "沿用Griffon owner；被格擋分支的傷害沒有正號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13450/variants/skill-version:gww:13450/description",
+          "englishHash": "7bff65942283739a766b6d9f8aac140e1a3904c7ae71fa85606bf7095941c677",
+          "evidenceHash": "77f3dacb556fd5e88e83780c2023b466f79c75969a268489454e4abe3d14fdf7"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage. If this attack is blocked, your target is knocked down and suffers [[MO:growth:0:var2]] damage.",
+      "text": "近身攻擊技能。若此攻擊命中，造成 [[MO:growth:0:var1]] 點額外傷害。若此攻擊被格擋，則擊倒目標並造成 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "沿用既有模板owner；兩個傷害槽位與格擋分支保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13450/variants/skill-version:gww:13450/descriptionTemplate",
+          "englishHash": "f27ecdaf21dc7a8140c58e49b589ba49e75fd95073574c18b471c89ca4583a34",
+          "evidenceHash": "77f3dacb556fd5e88e83780c2023b466f79c75969a268489454e4abe3d14fdf7"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack strikes a moving foe, you strike for 10…34…40 more damage.",
+      "text": "近身攻擊技能。若此攻擊擊中正在移動的敵人，額外造成 10…34…40 點傷害。",
+      "reason": "擊中移動敵人才有額外傷害；原數字不補正號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16224/variants/skill-version:gww:16224/description",
+          "englishHash": "8d824050face4a62f103f6b61c4d3ef0e8f80e802967b08d081b14bf2cbe50e9",
+          "evidenceHash": "0e256a17de9a6d449b6e292f853d6ff2754a5a6127c0eb498aef2f1992619608"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16224/variants/skill-version:gww:321783/description",
+          "englishHash": "8d824050face4a62f103f6b61c4d3ef0e8f80e802967b08d081b14bf2cbe50e9",
+          "evidenceHash": "095e469c6807ffe7a19ce93fdff826ea906b1878ef7c222da1d6774e64af0bc4"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If this attack strikes a moving foe, you strike for [[MO:growth:0:var1]] more damage.",
+      "text": "近身攻擊技能。若此攻擊擊中正在移動的敵人，額外造成 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "原模板槽位與來源more語義保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16224/variants/skill-version:gww:16224/descriptionTemplate",
+          "englishHash": "b59fe550e99d437026751f3cf9e9d00bb65e8d5e6ae64e3f07fc078567b2dfa9",
+          "evidenceHash": "0e256a17de9a6d449b6e292f853d6ff2754a5a6127c0eb498aef2f1992619608"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16224/variants/skill-version:gww:321783/descriptionTemplate",
+          "englishHash": "b59fe550e99d437026751f3cf9e9d00bb65e8d5e6ae64e3f07fc078567b2dfa9",
+          "evidenceHash": "095e469c6807ffe7a19ce93fdff826ea906b1878ef7c222da1d6774e64af0bc4"
+        }
+      ]
+    },
+    {
+      "source": "Off-Hand Attack. Deals +15…31…35 damage; you gain 1…10…12 Energy. No effect unless target foe is knocked-down.",
+      "text": "副手攻擊。額外造成 +15…31…35 點傷害；你獲得 1…10…12 點能量。目標敵人倒地時才有效。",
+      "reason": "倒地為生效前提；能量由使用者獲得。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51828/variants/skill-version:gww:51828/conciseDescription",
+          "englishHash": "c146a5845498104d5b5024d3598e669fea3508674ce6442061e19cedc6dd7c8b",
+          "evidenceHash": "20c4224954ceaa3e997ef820cd4e7d6d876c6067aebcb0c5ee546ce1eac17a6e"
+        }
+      ]
+    },
+    {
+      "source": "Off-Hand Attack. Must strike a knocked-down foe. If it hits, you strike for +15…31…35 damage and gain 1…10…12 Energy.",
+      "text": "副手攻擊。必須擊中倒地的敵人。若命中，額外造成 +15…31…35 點傷害，且你獲得 1…10…12 點能量。",
+      "reason": "倒地敵人命中時加傷與回能；不添加副手連段前置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51828/variants/skill-version:gww:51828/description",
+          "englishHash": "46cfbe7480cd1c8335ab63eb905e40d21f0b75802d4f029d658ee377572cfc49",
+          "evidenceHash": "20c4224954ceaa3e997ef820cd4e7d6d876c6067aebcb0c5ee546ce1eac17a6e"
+        }
+      ]
+    },
+    {
+      "source": "Off-Hand Attack. Must strike a knocked-down foe. If it hits, you strike for [[MO:growth:0:var1]] damage and gain [[MO:growth:0:var2]] Energy.",
+      "text": "副手攻擊。必須擊中倒地的敵人。若命中，額外造成 [[MO:growth:0:var1]] 點傷害，且你獲得 [[MO:growth:0:var2]] 點能量。",
+      "reason": "兩個原槽位分別為加傷與能量；倒地前提保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51828/variants/skill-version:gww:51828/descriptionTemplate",
+          "englishHash": "36eadee385b0f0e01da435a4863a3770c10dca249478b2920c97288f1c0f16a3",
+          "evidenceHash": "20c4224954ceaa3e997ef820cd4e7d6d876c6067aebcb0c5ee546ce1eac17a6e"
+        }
+      ]
+    },
+    {
+      "source": "Sword Attack. Deals +1…24…30 damage. Unblockable unless you are in a stance.",
+      "text": "劍術技能。額外造成 +1…24…30 點傷害。未處於姿態時，此攻擊無法被格擋。",
+      "reason": "姿態決定不可格擋；不可格擋不等於必中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16228/variants/skill-version:gww:16228/conciseDescription",
+          "englishHash": "8fc0149b6924b7e8a1f6b098e05ee1a8d88ce00897915b0c0609f456f7f62576",
+          "evidenceHash": "a3609b3a4b1645a49e0a78b36d5732821363a5c00f3937951ac984b53b81cab0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16229/variants/skill-version:gww:16229/conciseDescription",
+          "englishHash": "8fc0149b6924b7e8a1f6b098e05ee1a8d88ce00897915b0c0609f456f7f62576",
+          "evidenceHash": "eac47aff3e58a03df940aa93b7a1c6f6390ba066cbfd41b7c301def49ed11416"
+        }
+      ]
+    },
+    {
+      "source": "Sword Attack. If Pure Strike hits, you strike for +1…24…30 damage. If you are not using a stance, Pure Strike cannot be blocked.",
+      "text": "劍術技能。若強力衝擊命中，額外造成 +1…24…30 點傷害。未處於姿態時，強力衝擊無法被格擋。",
+      "reason": "命中加傷與未使用姿態的不可格擋分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16229/variants/skill-version:gww:16229/description",
+          "englishHash": "d95867b5f1b922233f29c3df7258c70ef130a20465a8b1357d84d8098ff7e0a7",
+          "evidenceHash": "eac47aff3e58a03df940aa93b7a1c6f6390ba066cbfd41b7c301def49ed11416"
+        }
+      ]
+    },
+    {
+      "source": "Sword Attack. If Pure Strike hits, you strike for [[MO:growth:0:var1]] damage. If you are not using a stance, Pure Strike cannot be blocked.",
+      "text": "劍術技能。若強力衝擊命中，額外造成 [[MO:growth:0:var1]] 點傷害。未處於姿態時，強力衝擊無法被格擋。",
+      "reason": "模板與正文同義；原正號由槽位提供。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16229/variants/skill-version:gww:16229/descriptionTemplate",
+          "englishHash": "da8265f81b861c38ac9d8fbf83325704ca37954134b582e8e9fb0da15c3deb0a",
+          "evidenceHash": "eac47aff3e58a03df940aa93b7a1c6f6390ba066cbfd41b7c301def49ed11416"
+        }
+      ]
+    }
+  ]
+}

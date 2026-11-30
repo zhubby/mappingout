@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* This skill can only be captured from Mursaat monk bosses.\n\n;Game mechanics\n* Unlike Healer's Boon and Unyielding Aura, this skill also affects other healing sources, including Divine Favor and Divine Boon. \n** Aura of Faith increases the Divine Favor healing of itself.\n* If you cast Spirit Bond first and then Aura of Faith, it will increase Spirit Bond's healing and then decrease the damage. But if you cast Aura of Faith first, it will reduce the incoming damage before Spirit Bond checks if it is over 50 (resulting in fewer heals from Spirit Bond).",
+      "text": "* 此技能僅能從馬賽特僧侶頭目身上捕捉。\n\n遊戲機制\n* 此技能也會增強神恩與神之恩賜等其他治療來源。治癒者恩賜和堅毅靈氣不影響這些來源。\n** 此技能會增加自身觸發的神恩治療。\n* 若先施放精神連結再施放 Aura of Faith，便會先提高精神連結的治療量，再減少傷害。若先施放 Aura of Faith，便會先降低所受傷害，再由精神連結檢查傷害是否大於 50，因而可能較少觸發治療。",
+      "reason": "Aura of Faith 2625/r2732819。保留捕捉來源、自身神恩、兩種施放順序和嚴格傷害門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2625/variants/skill-version:gww:2625/notes/0",
+          "englishHash": "55af1d2778f61af1cc7347917906a4d706f14645e31ea4488680cb1d2f477083",
+          "evidenceHash": "90f9a2b52b833f1634fcbf4b1757b8d1d8a8a51f034cc8000d5004e9d66e6c6b"
+        }
+      ]
+    },
+    {
+      "source": "Doesn't work against Psychic Instability or Tremor.",
+      "text": "無法對抗精神失衡或 Tremor。",
+      "reason": "Balthazar's Pendulum 3962/r2742808。保留兩個擊倒來源例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3962/variants/skill-version:gww:3962/notes/0",
+          "englishHash": "97bf177bd22cc0038988a8ca36a7c40bca0a7fe02cddcbb50b0f1732d505be6e",
+          "evidenceHash": "9e87b1c4d3141c493c27d5ed8497f9d5a7ab6ef35e3f8acb0707301f5bd2b277"
+        }
+      ]
+    },
+    {
+      "source": "bug: Doesn't work against Psychic Instability or Tremor.",
+      "text": "錯誤：無法對抗精神失衡或 Tremor。",
+      "reason": "Balthazar's Pendulum 3962/r2742808。保留異常標記及兩個技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3962/variants/skill-version:gww:3962/notes/1",
+          "englishHash": "249e0b417b286988f4eafa59601cbe2587b6c1fbae2969b1864f16adf0396312",
+          "evidenceHash": "9e87b1c4d3141c493c27d5ed8497f9d5a7ab6ef35e3f8acb0707301f5bd2b277"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with skills that redirect damage, such as Life Bond.\n* Adrenaline gained from this spell is in the form of points (1/25th of a strike of adrenaline).\n* You will still gain energy even if you take a packet of 0 damage.",
+      "text": "* 可搭配生命連結等會轉移傷害的技能。\n* 此魔法以點數提供怒氣，每點為一擊的 1/25。\n* 即使受到 0 點傷害，也仍會獲得能量。",
+      "reason": "Balthazar's Spirit 5891/r2731704。保留傷害轉移、怒氣單位換算和零傷害事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5891/variants/skill-version:gww:5891/notes/0",
+          "englishHash": "3587e98e84ce7a64ec30d1f58cc1f997ae7cec81fecd05944b57d6870c0ef82f",
+          "evidenceHash": "155570b1952c794fa824e098137c2101580c9bb677b34393bffeb4e6b9adfde2"
+        }
+      ]
+    },
+    {
+      "source": "* Since holy damage is already doubled against undead creatures, minions take quadruple the listed damage from this skill.",
+      "text": "* 神聖傷害對不死生物本來就會加倍，因此僕從會受到此技能所列傷害的四倍。",
+      "reason": "Banish 1548/r2738550。保留不死與僕從的傷害倍數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1548/variants/skill-version:gww:1548/notes/0",
+          "englishHash": "2de1103282901b14a2e3c7bdcd651529f316a1b583cb39a5e5a1155db336d739",
+          "evidenceHash": "2b5b0a7e13df353e881f8808eaf8c893bb448d114610804daf93a7ca6f92f393"
+        }
+      ]
+    },
+    {
+      "source": "* The effect stacks with an \"of Enchanting\" weapon modifier, with the order depending on which effect was active on the character first (see of Enchanting for details). The duration is rounded after each effect.",
+      "text": "* 效果會與「of Enchanting」武器強化疊加。角色較早獲得哪項效果，就先計算哪項效果。詳見 of Enchanting。每次套用效果後，都會對持續時間取整。",
+      "reason": "Blessed Aura 2897/r2742449。保持疊加順序、兩次獨立取整及原條目。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2897/variants/skill-version:gww:2897/notes/0",
+          "englishHash": "05b79864b5626c48f0b18f54774302afeafe2bde8cfc3b82344453134ec50c42",
+          "evidenceHash": "7c67b88a5a88d6a97aa451993e248555df6a6f972b50760473f017ff3819ea42"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is commonly used by bonder monks, with skills like Life Bond and Life Barrier. \n* Hero monks tend to spam this skill if they have less than maximum energy. This is at the expense of casting needed healing or protection prayers during heated battles. Consider disabling this skill before battling large mobs and activate the skill manually when energy is low.",
+      "text": "* 維持加持的僧侶常搭配生命連結或生命屏障使用此技能。\n* 英雄僧侶未達最大能量時傾向頻繁用此技能，可能因而無法在激戰中及時施放所需的治療祈禱或防護祈禱。可在與大群敵人交戰前停用此技能，待能量低時手動啟動。",
+      "reason": "Blessed Signet 1119/r2683515。保留兩種搭配、英雄施放條件與手動時點。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1119/variants/skill-version:gww:1119/notes/0",
+          "englishHash": "5391347f322ae9599fe16a0692c99078716bebbe9bffdd3d2fb6a4d50a52037b",
+          "evidenceHash": "cc058aa7c9b25bd2936f36289f0beda39873677692823b5843ec37dfdff91074"
+        }
+      ]
+    },
+    {
+      "source": "Convert Hexes only grants +10 armor, whether it removes one or more Necromancer hexes. \n* If this skill functioned as intended it could be used to achieve the highest armor rating possible for any profession. If all Necromancer hexes were used against you, you would gain an additional 430 armor rating.",
+      "text": "Convert Hexes 即使移除多項死靈法師降咒，也只會提供 +10 護甲。\n* 若此技能按原設計生效，任何職業都可用它取得最高的可能護甲。若所有死靈法師降咒都施加到你身上，可額外獲得 430 護甲。",
+      "reason": "Convert Hexes 1216/r2693703。區分實測固定值與來源的假設值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1216/variants/skill-version:gww:1216/notes/0",
+          "englishHash": "fc472cf7009d5ba6cbc49fd0303bf98de3bab28aebe98f66011e415b4cd48db1",
+          "evidenceHash": "cfb1cd9ab0f8b8b0d693d822dd43eb1e3006c7c3b0b601a5d807f46e43b9cca9"
+        }
+      ]
+    },
+    {
+      "source": "bug: Convert Hexes only grants +10 armor, whether it removes one or more Necromancer hexes.",
+      "text": "錯誤：Convert Hexes 即使移除一項以上的死靈法師降咒，也只會提供 +10 護甲。",
+      "reason": "Convert Hexes 1216/r2693703。保留最低觸發數與固定護甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1216/variants/skill-version:gww:1216/notes/1",
+          "englishHash": "c0f0e97338420fbb645bfd1c5161e2c6ac579c621fb27325aa203a048934a1e4",
+          "evidenceHash": "cfb1cd9ab0f8b8b0d693d822dd43eb1e3006c7c3b0b601a5d807f46e43b9cca9"
+        }
+      ]
+    },
+    {
+      "source": "* This skill removes the condition before applying any healing, which allows it to heal at full strength when removing Deep Wound.\n* Dismiss Condition always heals enchanted targets, whether a condition is removed or not.\n\nUnlike most other skills with a healing component, Dismiss Condition can target spirits.",
+      "text": "* 此技能先移除病症，再施加治療，因此移除重傷時可以完整治療量結算。\n* 破除病症一定會治療受加持的目標，無論是否移除了病症。\n\n不同於大部分含有治療效果的技能，破除病症可以指定靈為目標。",
+      "reason": "Dismiss Condition 7831/r2686526。保留先移除再治療、加持條件和靈只可成為目標的特例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7831/variants/skill-version:gww:7831/notes/0",
+          "englishHash": "1dec6352f4bc320c87f29d96f15f6ae0f35901d772f74a3a3ae0e93a0fa20b30",
+          "evidenceHash": "7c33023101b58964ac3fc7c650a3793b9a9e3ab842ee9847079935349d4855ca"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most other skills with a healing component, Dismiss Condition can target spirits.",
+      "text": "異常：不同於大部分含有治療效果的技能，破除病症可以指定靈為目標。",
+      "reason": "Dismiss Condition 7831/r2686526。保留指定與實際治療的邊界。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7831/variants/skill-version:gww:7831/notes/1",
+          "englishHash": "9921423b462616e137726062f2c7a584951cd65eca850504c413b0eab08d05ff",
+          "evidenceHash": "7c33023101b58964ac3fc7c650a3793b9a9e3ab842ee9847079935349d4855ca"
+        }
+      ]
+    },
+    {
+      "source": "* Divine Boon requires strong energy management, since it increases skill costs and decreases natural regeneration.\n* Unlike the Divine Favor bonus, untargeted skills will neither heal the caster, nor cause the energy loss.\n* Divine Boon's healing always takes effect first, before the effects of the spell that triggered it. For example, its healing will occur before Zealous Benediction checks its target's health. When using Mend Condition to remove a Deep Wound, Divine Boon's healing is still reduced by the Deep Wound.",
+      "text": "* 神之恩賜需要良好的能量調節，因為它提高技能消耗，並降低自然回復速度。\n* 無指定目標的技能不會治療施法者，也不會使其失去能量。神恩加成的行為則不同。\n* 神之恩賜的治療會在觸發它的魔法生效前結算。例如，它會先治療，狂熱祝福才檢查目標的體力。用治療病症移除重傷時，神之恩賜的治療仍會被重傷削減。",
+      "reason": "Divine Boon 1125/r2695697。保留能量負擔、無目標和先治療引發的兩個例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1125/variants/skill-version:gww:1125/notes/0",
+          "englishHash": "57a83cc58da9a3b46275345747ea2674546eec80c5d7682801478e3a00f7dfa1",
+          "evidenceHash": "fdd847cbf99a24e78cbd6ae31b8f27ecc1b73028e405d26aa85fa43d1e81f05f"
+        }
+      ]
+    },
+    {
+      "source": "* Only the caster receives any bonus healing from Divine Favor.\n* AI will use Divine Healing when 2 party members are below 75% health or as a self heal when below 50% health.",
+      "text": "* 只有施術者會獲得神恩的額外治療。\n* 有 2 名隊伍成員的體力低於 75% 時，AI 會使用神聖治癒。自己的體力低於 50% 時，也會用來治療自己。",
+      "reason": "Divine Healing 2902/r2711723。保留兩個體力門檻、隊伍人數和神恩對象。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2902/variants/skill-version:gww:2902/notes/0",
+          "englishHash": "72d449286689c139e7fef4770bf927a453710d27a902635d888b02d0be935e81",
+          "evidenceHash": "1e832c79ac9adcf51155eef27e3dca9eede493f5460a535a29924959c9d4d67c"
+        }
+      ]
+    },
+    {
+      "source": "This skill does not prevent damage; rather, it heals the enchanted target to the stated amount when they would die.\n* The heal triggers from any damage, health degeneration, health loss, and health sacrifice that would otherwise kill you.\n* Heroes seem to only use this skill when an ally is around 25% health.\n* Heroes and henchmen will use this skill on minions at low health.",
+      "text": "目標即將死亡時，此技能會將受加持目標治療至所列體力，所受傷害仍會結算。\n* 任何原本會使你死亡的傷害、體力衰減、體力損失和犧牲體力，都會觸發治療。\n* 英雄似乎只在盟友體力約為 25% 時使用此技能。\n* 英雄和傭兵也會對體力偏低的僕從使用該技能。",
+      "reason": "Divine Intervention 1129/r2695791。區分防止傷害與死亡前治療、四種致死原因及兩項 AI 行為。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1129/variants/skill-version:gww:1129/notes/0",
+          "englishHash": "43ba219e068a22395755fcd852520ab8701339aaa34714f30f4f30fc9a2ca886",
+          "evidenceHash": "e69c630f30046b4fc88d8394a1a363414b7430becb57099d550392c3db998386"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill does not prevent damage; rather, it heals the enchanted target to the stated amount when they would die.",
+      "text": "錯誤：目標即將死亡時，此技能會將受加持目標治療至所列體力，所受傷害仍會結算。",
+      "reason": "Divine Intervention 1129/r2695791。保留死亡時點、加持目標與已結算傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1129/variants/skill-version:gww:1129/notes/1",
+          "englishHash": "27df046148c964330258822801280fa6d94365dad7077f62eede60de129050ad",
+          "evidenceHash": "e69c630f30046b4fc88d8394a1a363414b7430becb57099d550392c3db998386"
+        }
+      ]
+    },
+    {
+      "source": "* The full description mentioning \"negative conditions\" is redundant, as every condition has a negative effect.",
+      "text": "* 完整說明寫「負面病症」是多餘的，因為所有病症都有負面效果。",
+      "reason": "Draw Conditions 1217/r2695696。保留術語涵義和來源評論。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1217/variants/skill-version:gww:1217/notes/0",
+          "englishHash": "abf9cf6262361b3a1c188a17b9e891d41f6bbad4fc46dec9219148f17d4a0e84",
+          "evidenceHash": "d127095ee1b63e5c85439764ed66d425603545534919746c78e6b3c16e654b6f"
+        }
+      ]
+    },
+    {
+      "source": "* The caster's party is healed, not the party of the dead ally.\n* This skill can be remarkably effective when used on minions.\n* Heroes use this skill on allies under 75% health.\n** Heroes may roam far away from the party to use this skill on an ally even if set on guard.",
+      "text": "* 受治療的是施術者的隊伍，與死亡盟友的隊伍無關。\n* 對僕從使用可特別有效。\n* 英雄會對體力低於 75% 的盟友使用此技能。\n** 即使設為守衛，英雄也可能遠離隊伍，對盟友使用此技能。",
+      "reason": "Dwayna's Sorrow 2923/r2714927。保留施術者隊伍、僕從搭配、英雄門檻和守衛行為。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2923/variants/skill-version:gww:2923/notes/0",
+          "englishHash": "104992c768760d7c1f928d70a23f87affde996c80ea47dbd3d7c6085d5dca67f",
+          "evidenceHash": "cdf24ecccaa711f6e3ffa6f6426cd05882d5c2caed70e2c94ea7f3a9dab31b90"
+        }
+      ]
+    },
+    {
+      "source": "* Consider using with Healer's Boon or Holy Haste to reduce the casting time and therefore interruptibility of this skill.",
+      "text": "* 可搭配治癒者恩賜或神聖速度縮短施法時間，從而減少被中斷的機會。",
+      "reason": "Ethereal Light 2925/r2683566。保留兩個技能及中斷窗口。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2925/variants/skill-version:gww:2925/notes/0",
+          "englishHash": "28f3a8ece1a9746404964773ec1f2d94c6c689965403287644b68cfab0612009",
+          "evidenceHash": "925e26cffed37acf6f4e49e24220c84b252323a6391fdb1028514800a762d3e7"
+        }
+      ]
+    },
+    {
+      "source": "* An effective heal with low attribute points in Healing Prayers, making it a good choice for a healing spell on Protection or Smiting monks.",
+      "text": "* 即使治療祈禱點數低，也能有效治療。因此，適合以防護祈禱或懲戒祈禱為主的僧侶選用。",
+      "reason": "Gift of Health 2930/r2683568。保留低點數及兩種配置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2930/variants/skill-version:gww:2930/notes/0",
+          "englishHash": "811bf7ad68c457bb9ab2f0bc2bf5b7759134dae7de388ba01fef98f12bdae59e",
+          "evidenceHash": "facc0b1f57c172f5b0d4a77d40f85e390e68a27ff2f8ad8622b3796a5c7ab3f8"
+        }
+      ]
+    },
+    {
+      "source": "*Only the caster receives any bonus healing from the Monk primary attribute, Divine Favor.\n*This will not heal spirits because spirits are immune to healing.\n*AI will have a very low priority in casting this spell when foes are within its range.",
+      "text": "* 只有施術者會獲得僧侶主屬性神恩的額外治療。\n* 不能治療靈，因為靈對治療免疫。\n* 敵人在作用範圍內時，AI 會以很低的優先度施放此魔法。",
+      "reason": "Heal Area 2932/r2692843。保留神恩對象、靈免疫和 AI 範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2932/variants/skill-version:gww:2932/notes/0",
+          "englishHash": "e17776ca30f42372be42cb0fb75419afb79ba2bb39798a7b0058894b5285cd08",
+          "evidenceHash": "f6152bae7e73bc12bae69433d2d5530fbf81f45f6f03fc69503c42127d58b422"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Even though this skill has the same description as Karei's Healing Circle, they have different concise descriptions.",
+      "text": "異常：完整說明與嘉黎光環相同，但兩者的簡述不同。",
+      "reason": "Heal Area 2932/r2692843。保留兩個描述層級差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2932/variants/skill-version:gww:2932/notes/1",
+          "englishHash": "1398503ac87533ccca042905911ccb21901e09264260fcbea53bf0fcc2dd5089",
+          "evidenceHash": "f6152bae7e73bc12bae69433d2d5530fbf81f45f6f03fc69503c42127d58b422"
+        }
+      ]
+    },
+    {
+      "source": "* Does not increase the Divine Favor healing bonus. Even though healing done by enchantments is not normally enhanced, Patient Spirit is. For details, see healing modifiers.\n* Since the duration of Healer's Boon is the same as its recharge time with no attribute rank in Divine Favor, it proves usable by secondary monk healers as long as energy permits.\n* Its faster activation effect stacks with Fast Casting, as long as the Healing Prayers spell's original casting time is 2 seconds or longer.",
+      "text": "* 此技能不會提高神恩的額外治療。此技能通常不會增強加持所提供的治療，但 Patient Spirit 是例外。詳見治療修正。\n* 即使神恩屬性沒有投入點數，治癒者恩賜的持續時間仍等於冷卻時間。因此，只要能量足夠，以僧侶為副職業的治療者也能使用。\n* 只要治療祈禱魔法的原始施法時間至少為 2 秒，縮短啟動時間的效果就會與快速施法疊加。",
+      "reason": "Healer's Boon 1078/r2629266。保留神恩排除、加持例外、無神恩時的持續及兩秒門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1078/variants/skill-version:gww:1078/notes/0",
+          "englishHash": "1026fc0d7af22df7183ef3ca0e8f73e5cbbcf5fa6579f1745be5ffd153f850e1",
+          "evidenceHash": "7ce4cfe4f9e6df95a8d7b16f99fe4920c8ed050332ac7a5948715f50153da468"
+        }
+      ]
+    },
+    {
+      "source": "* Healer's Covenant can help offset this skill's high energy cost without reducing its effectiveness.",
+      "text": "* 治癒者契約有助於抵銷此技能的高能量消耗，並維持其效果。",
+      "reason": "Healing Breeze 1137/r2733087。保留降低消耗且效果不降。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1137/variants/skill-version:gww:1137/notes/0",
+          "englishHash": "4a99308e737797dbb7cd9d7571c79d94c59b7465ca1ab307dc312daaabeb883b",
+          "evidenceHash": "3d2dbfbee872b0ab8ea9ce4440075b7a828aa00c1cd5fc530f0e3f8cb19c06da"
+        }
+      ]
+    },
+    {
+      "source": "* The earshot healing is granted to the caster's party members, rather than the target's (unlike Seed of Life).\n* The target does not benefit from the additional party healing, however does benefit from Divine Favor.\n* Skills that increase the healing of spells will increase the party healing beyond your Divine Favor bonus.\nContrary to the descriptions, this skill causes healing in earshot and not health gain.",
+      "text": "* 音量所及範圍內受治療的是施術者的隊伍成員。Seed of Life 則以目標的隊伍為準。\n* 目標不會得到額外的隊伍治療，但會受神恩治療。\n* 提高魔法治療的技能也會使隊伍治療量超過神恩原有的加成。\n技能說明有誤，音量所及範圍內發生的是治療，與直接獲得體力不同。",
+      "reason": "Healing Burst 2938/r2731300。保留以施術者為中心、主要目標及隊伍治療修正和事件類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2938/variants/skill-version:gww:2938/notes/0",
+          "englishHash": "65d28c4fc496c0839e8503423c7da55651d0f4c277677f2074d4a43466cde24e",
+          "evidenceHash": "34a30c301946f8ad77e64491c4268a15d1f7c3d8916cbd16e98f6b8d5e8e6fe4"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes healing in earshot and not health gain.",
+      "text": "錯誤：技能說明有誤，音量所及範圍內發生的是治療，與直接獲得體力不同。",
+      "reason": "Healing Burst 2938/r2731300。保持範圍及治療事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2938/variants/skill-version:gww:2938/notes/1",
+          "englishHash": "4ecce1e7996ff1848bc6df856c77a89a7e5051c4c886b47f2c9e91c15839e154",
+          "evidenceHash": "34a30c301946f8ad77e64491c4268a15d1f7c3d8916cbd16e98f6b8d5e8e6fe4"
+        }
+      ]
+    },
+    {
+      "source": "* While Healing Ring does not heal the user, the user still gains the Divine Favor healing.\n* This will not heal spirits because spirits are immune to healing.",
+      "text": "* Healing Ring 不會直接治療使用者。使用者仍會得到神恩治療。\n* 不能治療靈，因為靈對治療免疫。",
+      "reason": "Healing Ring 2940/r2683584。區分技能與神恩的自己治療，以及靈免疫。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2940/variants/skill-version:gww:2940/notes/0",
+          "englishHash": "bd19279c7105fa8f9231a5793e5e803482dd4237d77f357ecbeec86c5da3fd79",
+          "evidenceHash": "fbe53303a9c4226b46240b637b31c67bc99e7a94d754f64278728bfe17e053ba"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only monk skill capable of healing spirits because it causes health gain and affects adjacent allies. \nThis skill seems to also cause miniatures to gain health.",
+      "text": "* 這是唯一能恢復靈的體力的僧侶技能，因為它直接增加相鄰盟友的體力。\n此技能似乎也會使迷你寵物獲得體力。",
+      "reason": "Healing Seed 1141/r2695692。保留直接增加體力、相鄰盟友及未確認迷你寵物。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1141/variants/skill-version:gww:1141/notes/0",
+          "englishHash": "296fbb5ced66758d0df341d749330ce31cc7eb318a319ef0c00cad18829794bf",
+          "evidenceHash": "926b81974f9a80a6b4ede3fb0ca2cfb864a6a1bf9f2e0ff9956e73de6df6cc91"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill seems to also cause miniatures to gain health.",
+      "text": "異常：此技能似乎也會使迷你寵物獲得體力。",
+      "reason": "Healing Seed 1141/r2695692。保留來源未確認語氣和體力事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1141/variants/skill-version:gww:1141/notes/1",
+          "englishHash": "121ff717c78ee08567b8fa93e4a6e1bd358984cca4da5dd86651c851138778ba",
+          "evidenceHash": "926b81974f9a80a6b4ede3fb0ca2cfb864a6a1bf9f2e0ff9956e73de6df6cc91"
+        }
+      ]
+    },
+    {
+      "source": "* This skill takes the rank of Divine Favor and rounds it down, then multiplies it by 2.",
+      "text": "* 此技能以神恩等級向下取整，再乘以 2。",
+      "reason": "Healing Touch 1142/r2738562。保留運算次序和倍率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1142/variants/skill-version:gww:1142/notes/0",
+          "englishHash": "c8f5fec6c917b90c0ee786e0924ddbab3c31a2ca81020c00a0a72a4de5c4cd51",
+          "evidenceHash": "16c800d866bb1cd7062b38cecc8d8207f6ac97d840f3b145e6450d3410d9142e"
+        }
+      ]
+    },
+    {
+      "source": "* Only the caster receives any bonus healing from Divine Favor.\n* AI will use Heaven's Delight when 2 party members are below 75% health or as a self heal when below 50% health.",
+      "text": "* 只有施術者會獲得神恩的額外治療。\n* 有 2 名隊伍成員的體力低於 75% 時，AI 會使用天堂喜悅。自己的體力低於 50% 時，也會用來治療自己。",
+      "reason": "Heaven's Delight 2904/r2711722。保留兩個體力門檻、隊伍人數和神恩對象。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2904/variants/skill-version:gww:2904/notes/0",
+          "englishHash": "a9e0876d39fea675e3ccbca4c056a695e6acbbd33a0e98349a01af55e0e117b2",
+          "evidenceHash": "1a167c96ebfd9b6a3cf498fde17fcc0558f5e84621a2137283ca046bbdb30a54"
+        }
+      ]
+    },
+    {
+      "source": "* Holy Wrath deals holy damage.\n* Holy Wrath will only trigger on the damage from attacks, not on the indirect damage from skills such as Hundred Blades or Vow of Strength.",
+      "text": "* Holy Wrath 造成神聖傷害。\n* 只有攻擊傷害會觸發 Holy Wrath。快速劍或力量誓約等技能間接造成的傷害不會觸發。",
+      "reason": "Holy Wrath 13729/r2731702。保留傷害類型及直接攻擊和間接技能傷害區分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13729/variants/skill-version:gww:13729/notes/0",
+          "englishHash": "c39331dab72e6cd5a1cf00149c777748b0c90ef5685005e10042df0829aa5e0f",
+          "evidenceHash": "695c47cf08f9661d0ccd22df8e78ac9b89ece4eec12096dee381b168d9dbcf1d"
+        }
+      ]
+    },
+    {
+      "source": "* Exceptionally useful against spikes, due to its fast casting time and large amount of healing.",
+      "text": "* 此魔法施放快、治療量大，特別適合用來應對集中爆發傷害。",
+      "reason": "Infuse Health 1175/r2732823。保留兩個原因。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1175/variants/skill-version:gww:1175/notes/0",
+          "englishHash": "d66ed430704df1b20df435f0d98cb8fbdb9b471b943a8906f93a0a2c24e5a3a9",
+          "evidenceHash": "2d63f697461c814317934fc53427dc19ae4db6a6fe1e8130bb543fcc2e38964b"
+        }
+      ]
+    },
+    {
+      "source": "* Named after Jamei.",
+      "text": "* 技能以 Jamei 命名。",
+      "reason": "Jamei's Gaze 2946/r2683571。保留原人物身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2946/variants/skill-version:gww:2946/notes/0",
+          "englishHash": "dad216bed54b2b19280e9ba0eddfa121ef3837b5129d1b306dd6b5605a3d73d9",
+          "evidenceHash": "8030cc49e48e78f71844cd244770b43e59afa8182b26c1ce9e9b254314197522"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike Sundering Weapon, this skill causes bonus armor penetration, and stacks with Strength and armor penetrating attacks.\n* The holy damage caused by this spell is not armor ignoring.\n* Heroes do not know how to use this skill effectively. They will seemingly prioritize party members with melee weapons that are not yet enchanted with this spell, but can otherwise also cast this on party members who are not even attacking.",
+      "text": "* Sundering Weapon 的行為不同。此技能會提供額外護甲穿透，並可與力量及具護甲穿透的攻擊疊加。\n* 此魔法造成的神聖傷害會被護甲減免。\n* 英雄不會有效使用此技能。它們似乎優先選擇持近戰武器且未受此加持的隊伍成員，也可能對沒有在攻擊的隊伍成員施放。",
+      "reason": "Judge's Insight 1577/r2709724。保留穿透疊加、傷害類型與英雄偏好。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1577/variants/skill-version:gww:1577/notes/0",
+          "englishHash": "bb905ca8d040e35a1ad11a840eba56fe0ac40d1345d46e75697c8155fdbd9ca9",
+          "evidenceHash": "7d2426fa1e8ba24189706a7821009f2701553bd335f48596c5b3397b4a79e6a7"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most other monk spells, Judge's Intervention does not invoke an animation upon the target.",
+      "text": "異常：多數僧侶魔法會在目標身上播放動畫，Judge's Intervention 不會。",
+      "reason": "Judge's Intervention 13043/r2683585。異常在目標動畫。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13043/variants/skill-version:gww:13043/notes/1",
+          "englishHash": "c14045c4e2eab6cadee8a46b9612e128aa74700621ff40eb0b25779e5206ccd8",
+          "evidenceHash": "ac1279351108f6c8f9f0cd77b9436de68034257f7338d9fe63e83e0ca09593da"
+        }
+      ]
+    },
+    {
+      "source": "* Judgment Strike is a single attack that can hit multiple foes.\n** When wielding a scythe, each target will only be hit once.\n* The foes hit by this skill are those adjacent to the user, not the target.\n** This attack will fail to hit kiting opponents, including the target, if they have moved away by the time the attack would have connected.\n* The damage type of the base attack is converted to armor-respecting holy damage for this attack, resulting in double damage to undead but voiding any damage boost from skills such as Conjure Frost.",
+      "text": "* Judgment Strike 只發動一次攻擊，可命中多名敵人。\n** 使用鐮刀時，每個目標只會受擊一次。\n* 受擊敵人與使用者相鄰。\n** 敵人若在攻擊原本應命中的時刻已經跑開，就不會受擊，目標也一樣。\n* 此次攻擊的基礎傷害轉為受護甲減免的神聖傷害，對不死生物造成雙倍傷害，召喚冰霜等技能的傷害加成則失效。",
+      "reason": "Judgment Strike 313305/r2733321。保留攻擊次數、相鄰範圍、走位及傷害轉換結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313305/variants/skill-version:gww:313305/notes/0",
+          "englishHash": "bf63edbf8018566f813969e44f4cb35e0d4db74c3a9c226498fdafe419e43b2e",
+          "evidenceHash": "9e072b3848279cad2fcdbed0bc4a50f7355c930cc52464ec021eb5739a920819"
+        }
+      ]
+    },
+    {
+      "source": "* Creatures include both ally and foe.\n* Only the caster receives any bonus healing from the Monk primary attribute, Divine Favor.\n* This will not heal spirits because spirits are immune to healing.\nEven though this has the exact same description as Heal Area, this has a different concise description.",
+      "text": "* 生物包含盟友與敵人。\n* 只有施術者會獲得僧侶主屬性神恩的額外治療。\n* 不能治療靈，因為靈對治療免疫。\n完整說明與區域治癒完全相同，但兩者的簡述不同。",
+      "reason": "Karei's Healing Circle 2944/r2683572。保留雙方生物、神恩、靈免疫及描述差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2944/variants/skill-version:gww:2944/notes/0",
+          "englishHash": "ab55962b45b3eae291014a6063f02bd9cd444f9392645c18f1198334297df79d",
+          "evidenceHash": "138c6e5dba1f08050266b220560e729673fec6b6cefa59dd53965f19cc7e387d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Even though this has the exact same description as Heal Area, this has a different concise description.",
+      "text": "異常：完整說明與區域治癒完全相同，但兩者的簡述不同。",
+      "reason": "Karei's Healing Circle 2944/r2683572。保留兩種來源文字差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2944/variants/skill-version:gww:2944/notes/1",
+          "englishHash": "05a7fec8444f336402ee7a590af7a980abda0cfdac5181d1c5d2b5f21ebd6e83",
+          "evidenceHash": "138c6e5dba1f08050266b220560e729673fec6b6cefa59dd53965f19cc7e387d"
+        }
+      ]
+    },
+    {
+      "source": "* This skill increases all forms of healing, including the Divine Favor bonus. It does not affect non-healing forms of health gain like life stealing. For details, see healing modifiers.\nSimilar to Flurry, the damage reduction only applies to the equipped weapon's base damage. It will not reduce damage dealt by skills or effects, not even bonus damage from attack skills.",
+      "text": "* 此技能增強所有治療，包含神恩加成。偷取體力等直接增加體力的效果不受影響。詳見治療修正。\n如同疾風攻勢，減傷只作用於所裝備武器的基礎傷害。技能或效果造成的傷害維持原值，包含攻擊技能附加的額外傷害。",
+      "reason": "Life Attunement 13880/r2732816。區分治療與體力增加及基礎傷害與技能傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13880/variants/skill-version:gww:13880/notes/0",
+          "englishHash": "4261dcf70fe0ed6c53457f245a8f3c16026528981e9a210aeff32e0f8c62cc83",
+          "evidenceHash": "2b1b5a22dfba4bd8895d30cfca2040b5f2d23f541c50b70a6e72a8cd0ef68992"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Similar to Flurry, the damage reduction only applies to the equipped weapon's base damage. It will not reduce damage dealt by skills or effects, not even bonus damage from attack skills.",
+      "text": "異常：如同疾風攻勢，減傷只作用於所裝備武器的基礎傷害。技能或效果造成的傷害維持原值，包含攻擊技能附加的額外傷害。",
+      "reason": "Life Attunement 13880/r2732816。保留減傷對象及兩種技能傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13880/variants/skill-version:gww:13880/notes/1",
+          "englishHash": "120120160e9c849c67f171b838f19fc4fe1603ab3c24141cb64cfbcb6618392d",
+          "evidenceHash": "2b1b5a22dfba4bd8895d30cfca2040b5f2d23f541c50b70a6e72a8cd0ef68992"
+        }
+      ]
+    },
+    {
+      "source": "* If using with Life Bond, make sure to cast Life Barrier before Life Bond is on the ally (See: Order of damage modifiers).",
+      "text": "* 若搭配生命連結，先對該盟友施放生命屏障，再施放生命連結。詳見傷害修正順序。",
+      "reason": "Life Barrier 4106/r2732822。同一盟友和施放次序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4106/variants/skill-version:gww:4106/notes/0",
+          "englishHash": "26e02c204988e5f83035f5041dbbf5dd2d11ef19c5908ebce932a0b842c4f420",
+          "evidenceHash": "38e4cfcd378a77559090092ad25eb4ec065d342aca0a1ad8e856fe02f091ae76"
+        }
+      ]
+    },
+    {
+      "source": "* If being used with Life Barrier, make sure to cast Life Bond after Life Barrier is on the ally (See: Order of damage modifiers).\n** Synergy with Balthazar's Spirit and Seed of Life (when cast on the bonder).\n* The redirected damage is typeless.\n* The redirected damage does not trigger Vengeful Weapon or Reversal of Damage.\n* This spell does not reduce instances of health sacrifice or loss of health caused by skills such as Soul Taker or Dark Aura",
+      "text": "* 搭配生命屏障時，先對該盟友施放生命屏障，再施放生命連結。詳見傷害修正順序。\n** 可搭配巴薩澤的精神，以及施加在維持加持者身上的 Seed of Life。\n* 被轉移的傷害沒有類型。\n* 被轉移的傷害不會觸發復仇武裝或傷害反轉。\n* 此魔法不會降低 Soul Taker 或暗黑靈氣等技能造成的犧牲體力或體力損失。",
+      "reason": "Life Bond 1220/r2705194。保留施加順序、搭配條件、無類型和不受減免的體力事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1220/variants/skill-version:gww:1220/notes/0",
+          "englishHash": "4f89c99462b796a7b1f85dbb4128f578dfdf705c2b1129e475bc2ec927ab4f97",
+          "evidenceHash": "04ab28f1e8cf8603c6f4b31258b0428dd6bd3d494e0976dfa7c70e6a02df24f9"
+        }
+      ]
+    },
+    {
+      "source": "Contrary to the full description, this skill causes healing and not health gain.",
+      "text": "完整說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Life Sheath 4294/r2670903。區分體力增加與治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4294/variants/skill-version:gww:4294/notes/0",
+          "englishHash": "f344934aa4337a54dbf1384ee95cd3d028e0002b405f4986cfd3f5b9e124aff6",
+          "evidenceHash": "699d2828a9326fce587786e8ad63b4013e149378851a2471f046457f3e5a718b"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Contrary to the full description, this skill causes healing and not health gain.",
+      "text": "異常：完整說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Life Sheath 4294/r2670903。保留異常標籤。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4294/variants/skill-version:gww:4294/notes/1",
+          "englishHash": "f5935e8e9de06c0c9586b6f295144090aaa940a332bc9eed32b191a6fa29f037",
+          "evidenceHash": "699d2828a9326fce587786e8ad63b4013e149378851a2471f046457f3e5a718b"
+        }
+      ]
+    }
+  ]
+}

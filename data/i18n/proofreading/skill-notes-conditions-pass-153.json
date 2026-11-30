@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* After defeating Drinkmaster Tahnu as part of the quest The Drunken Master, he will walk slowly back towards the portal to Kaineng Center. If he does not get stuck on the way there, he will die and players will be able to capture this skill.\n* Use with Auspicious Blow for easy spamming of this skill.",
+      "text": "* 在任務 The Drunken Master 中擊敗 Drinkmaster Tahnu 後，他會慢慢走回通往凱寧中心的傳送門。如果他途中沒有卡住，他就會死亡，玩家便可捕捉此技能。\n* 配合幸運打擊使用，可輕鬆反覆施放此技能。",
+      "reason": "保留任務內擊敗、返回傳送門、途中沒有卡住、死亡後才能捕捉的順序。spam指反覆施放，不是垃圾郵件。兩個缺少固定中文身份的專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4241/variants/skill-version:gww:4241/notes/0",
+          "englishHash": "8656241d136aa9d49de1056c376298d765a8b0944fef9245f0c472926f067276",
+          "evidenceHash": "e98c88df7c7d047d978ac411ef65e96cda56c384c02d26042314f426a7b6b037"
+        }
+      ]
+    },
+    {
+      "source": "* All actions (including skill activations, attacks, and movement) will be canceled when this form ends.\n* The +30 Armor reduces incoming elemental damage by roughly 40%. \n* This form uses female ranger animations, regardless of your character's gender or profession.\n*The hero M.O.X. has a unique model for this form.",
+      "text": "* 此型態結束時，所有動作（包括技能啟動、攻擊和移動）都會被取消。\n* +30點護甲使受到的元素傷害約減少40%。\n* 不論角色的性別或職業，此型態都使用女性遊俠的動作。\n* 英雄M.O.X.在此型態下有獨有的模型。",
+      "reason": "保留型態結束時取消所有動作、+30護甲只減少元素承傷約40%、動作不受角色性別與職業影響，以及M.O.X.專用模型。約40%不是新增精確保證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:2218/notes/0",
+          "englishHash": "fa20d7f0af6baca1a89b4398835afe706bd7a99da4ace0c4d6b85578c53dc018",
+          "evidenceHash": "097d2ae6e93fa54826a8a4dbc692af0757ada32cc62577b038ad753b869da41b"
+        }
+      ]
+    },
+    {
+      "source": "* Ancestor's Visage coupled with Famine (and, to a lesser extent, Mind Wrack) is extremely powerful when used on a single tank who is absorbing damage. It is one of the combinations that becomes more and more powerful as the number of enemies (particularly melee enemies) increases.\n* Can be effectively used as a prot against adrenaline-using builds, hampering their ability to pressure/spike effectively.",
+      "text": "* 將先人容貌與飢荒搭配使用（與心靈破壞搭配的效果稍弱），施加在一名正在承受傷害的坦克身上，效果極強。這個組合的效果會隨敵人數量增加而增強，尤其是近戰敵人。\n* 對付使用怒氣的配技時，可有效提供保護，削弱其持續壓制或集中爆發的能力。",
+      "reason": "保留對單一承傷坦克施加、Famine搭配與較弱Mind Wrack搭配的區別，以及敵人數量增加的效果。adrenaline為怒氣，pressure與spike分別為持續壓制與集中爆發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1541/variants/skill-version:gww:1541/notes/0",
+          "englishHash": "f0864a9d17aa9d2fb14568f2db13f86cb94c4dd50f27207a2c8ceac47fc01274",
+          "evidenceHash": "7306c09b7d680e15e4adc0f1864d3bc127a2653bfa520c10098faed270685b39"
+        }
+      ]
+    },
+    {
+      "source": "* As shouts can be used while activating other skills, this allows for useful tactics:\n** It can always be timed to hit at the right moment when another skill would benefit from its knockdown, such as Bed of Coals.\n** It can be used to interrupt enemies before they can use skills that would prevent the currently channeled skill from activating, such as Spellbreaker. \n* Often shortened to YMLAD.",
+      "text": "* 戰嚎可在啟動其他技能時使用，因此可運用以下戰術：\n** 在恰當時點使擊倒命中，配合能從擊倒獲益的其他技能，例如燒炭地床。\n** 可先中斷敵人，避免其使用 Spellbreaker 等技能，阻止你目前正在施放的技能生效。\n* 常縮寫為YMLAD。",
+      "reason": "保留戰嚎可在其他技能啟動期間使用、擊倒的配合時點，以及先中斷敵人以免其防止目前技能生效的順序。Spellbreaker缺少固定中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58320/variants/skill-version:gww:58320/notes/0",
+          "englishHash": "df57a3f2d08f2e85280296a493487fb00a904d6d0533ac1dc74d9741c8576e22",
+          "evidenceHash": "a807b8be8e509a4d504dfe6212d366c8e139f24a9fe04587147e171752582674"
+        }
+      ]
+    },
+    {
+      "source": "* As specified in the skill descriptions, auto attacks do not trigger the effect.\n* Does not block Pet attacks, despite them technically being attack skills. This is because they buff the next attack of their owner's pet rather than affecting an enemy directly like other attack skills. \n* Unlike most effects that guarantee blocking, attack skills can still miss instead (and will not trigger this skill's effect).",
+      "text": "* 如技能說明所述，自動攻擊不會觸發此效果。\n* 此技能不會格擋寵物攻擊技能，儘管它們在分類上屬於攻擊技能。這類技能會強化施放者寵物的下一次攻擊，而不像其他攻擊技能直接作用於敵人。\n* 與多數保證格擋的效果不同，攻擊技能仍可能改為失手，且不會觸發此技能的效果。",
+      "reason": "將Does not block譯成機制陳述，保留寵物攻擊先強化下一次攻擊的原因。自動攻擊不觸發，攻擊技能仍能失手而不觸發效果；不把失手當成功格擋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16238/variants/skill-version:gww:16238/notes/0",
+          "englishHash": "a72e25cc4c6ae85e594947787078e9a078c7899d8ff6bcab0c811051b437abe4",
+          "evidenceHash": "0d3fd9c51ec7942bdc74336500231b03d8901126730e467d89efcd4deda1ce67"
+        }
+      ]
+    },
+    {
+      "source": "* As with any doublecast skill, NPCs will use this skill as soon as there is an enemy within the spell's area of effect range of an ally.\n* Foes suffer two damage packets if the caster is targeted.\n* If a foe is targeted when Gust is cast, then the enchantment will automatically target the ally nearest to the foe.",
+      "text": "* 與其他雙重施放技能相同，只要有敵人進入以盟友為中心的法術效果範圍，NPC就會使用此技能。\n* 若以施法者為目標，敵人會受到兩次獨立傷害。\n* 若施放噴發時以敵人為目標，加持會自動以距離該敵人最近的盟友為目標。",
+      "reason": "保留NPC以盟友周圍敵人作為使用條件、指定施法者時的兩次傷害，以及指定敵人時自動轉向最近盟友。中文頁是舊版敵方冰凍咒文，只支持噴發名稱，舊機制不導入。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1921/variants/skill-version:gww:1921/notes/0",
+          "englishHash": "0f30a2d048e73bea9e3b885073bec05960dc33f868e024e40775e7c3d42cf413",
+          "evidenceHash": "20d3c41963668d1f13f6d07efef601fb43b1c9d2befda6d48076081f774d9ad3"
+        }
+      ]
+    }
+  ]
+}

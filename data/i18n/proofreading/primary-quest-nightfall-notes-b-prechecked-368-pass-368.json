@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Unlike the other Veldrunner Centaurs, the Veldrunner Centaur boss does not appear in the party window and gives the party a morale boost if killed by enemies. It is sometimes possible for NPCs to walk through the final gate while it is still closed. This is most likely to happen to the Kournan Priests inside, as they try to heal enemies outside. Because the Veldrunner Centaur and Haroj Firemane allies only follow the party leader and do not follow Hero/Henchmen \"flag\" move commands, it is possible to get permanently boxed into corners by these allied NPCs with no escape, forcing the player to resign or quit.",
+      "text": "與其他 Veldrunner 半人馬不同，Veldrunner 半人馬頭目不會出現在隊伍面板。若他被敵人殺死，隊伍會獲得士氣提升。最後一道門即使還關著，NPC 有時也能穿過。門內的庫爾納祭司試圖治療外面的敵人時，最容易遇到這種情況。友方 Veldrunner 半人馬和 Haroj Firemane 只跟隨隊長，不會執行英雄或傭兵的旗標移動指令。有時玩家會被這兩名盟友堵在角落，最後只能認輸或退出。",
+      "reason": "Kodonur Crossroads 3508/r2738156。保留頭目顯示、士氣、穿門及盟友阻擋。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3508/sections/notes-1/blocks/notes-1-5/text",
+          "englishHash": "138eace87352b85c7a5097f04f7a4766dc8498e06b2ccf2ce1fdd5f64f5c7523",
+          "evidenceHash": "43d6928a4abb945fa30bfcbee190b026313a0ae2aaaf33b4d3356c075638fd8b"
+        }
+      ]
+    },
+    {
+      "source": "After accepting the quest reward for this quest, both Master of Whispers and Margrid will offer their follow-up quest. Do note that these quests are mutually exclusive and accepting one will cancel the other. Player characters who accept the quests leading to obtaining one hero will not be able to participate in another PC's mission (although they will be able to participate in the quests) to obtain the other hero until their own mission is complete. Each of their branches eventually lead to your character unlocking the hero you selected.",
+      "text": "領取此任務的獎勵後，Master of Whispers 和 Margrid 都會提供後續任務。兩項任務互斥，接取其中一項就會取消另一項。選擇其中一名英雄的玩家，在完成自己的任務關卡前，仍可參與其他玩家取得另一名英雄的前置任務，但不能加入那名玩家的任務關卡。各分支最後都會解鎖你選擇的英雄。",
+      "reason": "Mysterious Message (Nightfall quest) 22947/r2722997。保留分支、互斥及任務與關卡的參與差異。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:22947/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "68a77bd3d19e7e06f1aab1f20deb1a4b79eafb3d8ddb0538fab84a3299a8b1dc",
+          "evidenceHash": "8ca2991d55ba97f73c954812b72cde345d7d425fe9b7803f9443c74d1f9f730c"
+        }
+      ]
+    },
+    {
+      "source": "When multiple players are in the party, once a player accepts one of the follow-up quests, the quest exclamation mark will no longer show above that corresponding hero's head. This is just a graphical issue; that hero will still offer their quest to players who have not selected. All players in the party can make their own choice about which quest to take.",
+      "text": "多人隊伍中，一名玩家接下其中一項後續任務後，對應英雄頭上的任務驚嘆號便會消失。這只是顯示異常，英雄仍會向未選擇的玩家提供任務。隊中每名玩家都可自行選擇。",
+      "reason": "Mysterious Message (Nightfall quest) 22947/r2722997。保留介面異常及個人選擇。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:22947/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "6a6f7cbb6ed00ed29beb29728e5c38daac1dbda4b855f2c0d8cb97ed610acd07",
+          "evidenceHash": "8ca2991d55ba97f73c954812b72cde345d7d425fe9b7803f9443c74d1f9f730c"
+        }
+      ]
+    },
+    {
+      "source": "If, however, you leave after completion Margrid will wait for you in Marga Coast in front of Yohlon Haven where you first picked her up.",
+      "text": "若在任務完成後離開，Margrid 會在馬加海岸靠近猶朗避難所入口處等你，就是你第一次找到她的位置。",
+      "reason": "For a Price 22951/r2640618。保留完成後的位置及會合地點。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:22951/sections/notes-1/blocks/notes-1-3/text",
+          "englishHash": "0cd49e9ea0c7928434624832b9cd30416fa6e82eb6e6702df555ac8c22eba4cf",
+          "evidenceHash": "79c6ab773e26b7891371e7c8dbda06d34eec6b4e16945f9fda08400dcae47992"
+        }
+      ]
+    },
+    {
+      "source": "Should you abandon the quest, Margrid can be found in Marga Coast just outside Yohlon Haven, where she will offer you the quest again.",
+      "text": "若放棄任務，可在馬加海岸的猶朗避難所外找到 Margrid。她會再次提供此任務。",
+      "reason": "No Me, No Kormir 22989/r2728546。保留重接對象與位置。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:22989/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "ea645c8d311b4b47e9a6c0d71ef17fa881b363aaaf2157c93da7c577be5887b7",
+          "evidenceHash": "192ab45dced7368a1080457b681b395eeca256a1a5c61e9629d4cdb67575301b"
+        }
+      ]
+    },
+    {
+      "source": "If you have already been to Pogahn Passage you can travel there directly by map. You can alternatively start in Kodonur Crossroads, but you will have to defeat many more enemies.",
+      "text": "如果以前到過波甘驛站，可以直接用地圖旅行前往。也可從科登諾入口出發，但要擊敗的敵人會多很多。",
+      "reason": "No Me, No Kormir 22989/r2728546。保留兩條路及交戰差異。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:22989/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "a5ebdbae4d0bb0314ef0cf1c8b90d300271d825028476a3e3dea80201ea0f33d",
+          "evidenceHash": "192ab45dced7368a1080457b681b395eeca256a1a5c61e9629d4cdb67575301b"
+        }
+      ]
+    },
+    {
+      "source": "Occasionally, Kormir and/or Shahai may get stuck in the prison around the bridge. Make sure they are following as they are required to reach the docks to complete the mission.",
+      "text": "Kormir、Shahai 或兩人有時會卡在監獄靠近橋樑的位置。務必確認他們仍在跟隨，因為兩人都必須抵達碼頭，任務才會完成。",
+      "reason": "Pogahn Passage 7330/r2710723。保留可能卡住的角色與共同抵達條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:7330/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "4856f7a9b6dc28ba8f6e412562a9608526087d08814256b054e4310214740e93",
+          "evidenceHash": "5295f1f7cc416fe84e1f37c8674d1b05e487f22454e096f083cbe841f6e0bd55"
+        }
+      ]
+    },
+    {
+      "source": "Before entering the fortress gate, you can explore the Gandara, the Moon Fortress area, which is completely free of foes.",
+      "text": "進入堡壘大門前，可先探索 Gandara, the Moon Fortress 區域。此時該區域沒有敵人。",
+      "reason": "Pogahn Passage 7330/r2710723。保留進門前時點與區域狀態。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:7330/sections/notes-1/blocks/notes-1-3/text",
+          "englishHash": "2093f1220baa12296e05a8f824141eb5a327d26eef3541cf75dd1d426c7373d8",
+          "evidenceHash": "5295f1f7cc416fe84e1f37c8674d1b05e487f22454e096f083cbe841f6e0bd55"
+        }
+      ]
+    },
+    {
+      "source": "There is a dialogue sequence between a Kournan Guard and a Kournan Captain that seems to be reversed, that is, the Guard speaks the Captain's lines, and the Captain, the Guard's.",
+      "text": "庫爾納守衛和庫爾納隊長有一段對話看起來互換了台詞。守衛說的是隊長的台詞，隊長說的是守衛的台詞。",
+      "reason": "Pogahn Passage 7330/r2710723。保留觀察語氣及互換雙方。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:7330/sections/notes-1/blocks/notes-1-4/text",
+          "englishHash": "93825d9a5f20b2a0113c2d3c3d0440643c854233cc72b3af3b0368659897a17a",
+          "evidenceHash": "5295f1f7cc416fe84e1f37c8674d1b05e487f22454e096f083cbe841f6e0bd55"
+        }
+      ]
+    },
+    {
+      "source": "Using your keyboard to move around during the end mission cinematic will contribute about 0.1% to the Elonian Cartographer title.",
+      "text": "在任務結尾的過場用鍵盤移動，可讓伊洛那版圖頭銜進度增加約 0.1%。",
+      "reason": "Pogahn Passage 7330/r2710723。保留操作、時間與約數。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:7330/sections/notes-1/blocks/notes-1-5/text",
+          "englishHash": "2e05bf068bf8f65c5ece3bf620a73374d11e906d9c17e73ac304d04bbdcc3832",
+          "evidenceHash": "5295f1f7cc416fe84e1f37c8674d1b05e487f22454e096f083cbe841f6e0bd55"
+        }
+      ]
+    },
+    {
+      "source": "Sometimes Guard Linko will not show up. In that case you will have to re-do the mission for the bonus. Mercenary Heroes will always transform into a male Kournan soldier even if they are female. For some characters the map will not be uncovered during the cinematic, even after moving using the keyboard. Sometimes the mission will fail when encountering the last group of enemies even without Kormir / Shahai dying and with time still available. Of the two groups that have to be killed to free Kormir, the northern one will sometimes spawn inside of a prison cell, out of reach of melee attacks for both them and players.",
+      "text": "Guard Linko 有時不會出現，這時若要完成額外目標，須重做任務。自訂傭兵英雄無論性別，都會變成男性庫爾納士兵。部分角色即使用鍵盤在過場移動，也無法揭開地圖迷霧。有時遇到最後一群敵人就會判定失敗，即使 Kormir 與 Shahai 仍活著、倒數也尚未結束。救出 Kormir 需要消滅兩群敵人，北側一群有時會出現在牢房內，無論玩家或敵人都無法以近戰攻擊打到對方。",
+      "reason": "Pogahn Passage 7330/r2710723。保留各項獨立異常及雙方近戰限制。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:7330/sections/notes-1/blocks/notes-1-8/text",
+          "englishHash": "17bad5c7f65f834589add154f35d7a7450fe0e146ae3abfae422779801099439",
+          "evidenceHash": "5295f1f7cc416fe84e1f37c8674d1b05e487f22454e096f083cbe841f6e0bd55"
+        }
+      ]
+    },
+    {
+      "source": "Some have claimed that the Master of Whispers will not give out the reward if one party member is dead on completion of the quest. As such, make sure that all party members are alive before talking to the Master of Whispers.",
+      "text": "有玩家指出，完成任務時若有一名隊員死亡，Master of Whispers 可能不會發放獎勵。與他交談前，先確認全員存活。",
+      "reason": "Secrets in the Shadow 25619/r2602322。保留玩家回報、可能性與交談條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:25619/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "7ca44a1a015ca875fc43245ecd239546334c07574de1ed6edb6ca6828bafa00d",
+          "evidenceHash": "d815a86cb5e011baa23e6e5577e117a4e38e17b94a17fb22a80970591f9fa9be"
+        }
+      ]
+    },
+    {
+      "source": "Since you gain the standard reward if you switch off any more than one pump, the only practical benefit for skipping pumps after turning off two is that it will make the mission slightly faster.",
+      "text": "關閉超過一台水泵，就只能領取標準獎勵。因此，關掉兩台後，略過其餘水泵的唯一實際好處是能稍微縮短任務時間。",
+      "reason": "Rilohn Refuge 3580/r2703640。保留超過一台的門檻及兩台後的取捨。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3580/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "116d6fbe646a48fe65c34967d1ffbdffa94b48a5f4c714d6bca0c8dca60ac998",
+          "evidenceHash": "148f26dbd3ffd6f6351891af573788da271f8dde2cbdb9ed962af997565a3845"
+        }
+      ]
+    },
+    {
+      "source": "To capture Sandstorm from the Drought, ensure it is killed before the two Droughtlings adjacent to it.",
+      "text": "若要從 The Drought 身上捕捉沙塵暴，務必在牠身旁的兩隻 Droughtling 死亡前先擊殺牠。",
+      "reason": "Rilohn Refuge 3580/r2703640。保留技能及擊殺次序。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3580/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "ffd1ad03a7451ff4acc0079bb3cecb4401fdcdb2ddf6b0962ca969708cc66ab3",
+          "evidenceHash": "148f26dbd3ffd6f6351891af573788da271f8dde2cbdb9ed962af997565a3845"
+        }
+      ]
+    },
+    {
+      "source": "If you are having trouble keeping Dehjah alive to open the gate, do not approach her as you start the mission. Stay tight into the shadow of the cliffs, and clear the route to the gate. Then have a party member run back to trigger Dehjah.",
+      "text": "若難以讓 Dehjah 活到開門，開場時先不要接近她。緊貼峭壁的陰影前進，清掉通往大門的敵人。接著派一名隊員跑回去觸發 Dehjah。",
+      "reason": "Rilohn Refuge 3580/r2703640。保留不接近、路線、先清除及回頭觸發。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3580/sections/notes-1/blocks/notes-1-3/text",
+          "englishHash": "59d1a063006488d8d440b00e3a0947ed1250812cd7a7ffb321b662237c118bf5",
+          "evidenceHash": "148f26dbd3ffd6f6351891af573788da271f8dde2cbdb9ed962af997565a3845"
+        }
+      ]
+    },
+    {
+      "source": "Survivors beware, for even in Normal mode, the Drought could kill a player in a single hit when going for the Master's reward.",
+      "text": "追求生存者頭銜時要小心。即使是一般模式，挑戰大師獎勵時，The Drought 也可能單次命中就殺死玩家。",
+      "reason": "Rilohn Refuge 3580/r2703640。保留模式、獎勵目標與單次擊殺。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3580/sections/notes-1/blocks/notes-1-4/text",
+          "englishHash": "cba8b010f5467297f78fe984c0822c8335793c712371c37160942e6d15679ac8",
+          "evidenceHash": "148f26dbd3ffd6f6351891af573788da271f8dde2cbdb9ed962af997565a3845"
+        }
+      ]
+    },
+    {
+      "source": "As with any underground location, the area is represented on the world map with a slightly larger, inset version of the mission map.",
+      "text": "如同其他地下地點，世界地圖會以略為放大的任務地圖作為本區的內嵌圖。",
+      "reason": "Moddok Crevice 3608/r2715097。保留地下區、兩種地圖與放大。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3608/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "4163d8e1adac6b1d98f9f007801d8edf249c60cc4863b35b6adeeae6f69b91a1",
+          "evidenceHash": "ac2c54c6eb262e34f80ce1d830670e22929028b40d47198bd8b7758592129bbc"
+        }
+      ]
+    },
+    {
+      "source": "If you are going for the bonus don't kill any of the insect bosses. Even if you have already achieved all 4 suggestions, the game mechanics will \"think\" that you haven't followed the first suggestion and all the work you've done will be lost.",
+      "text": "若要完成額外目標，請勿擊殺任何昆蟲頭目。即使已依照全部 4 項建議行動，遊戲仍會判定第一項未完成，之前的進度也會失去。",
+      "reason": "Moddok Crevice 3608/r2715097。保留限制、數量及判定異常。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3608/sections/notes-1/blocks/notes-1-3/text",
+          "englishHash": "db389991f9b5724b045938ff078033aa5cbba8be0b9ba16747e33a556a86af09",
+          "evidenceHash": "ac2c54c6eb262e34f80ce1d830670e22929028b40d47198bd8b7758592129bbc"
+        }
+      ]
+    },
+    {
+      "source": "After completion of Tihark Orchard you will find yourself in Kodash Bazaar. The only point in going there before you complete the Tihark Orchard mission is to unlock it a little bit earlier.",
+      "text": "完成 Tihark Orchard 後，你會抵達庫丹西市集廣場。提早前往市集的唯一好處，是可以稍早解鎖該處。",
+      "reason": "Rally The Princes 23000/r2709906。保留抵達時點及提早造訪用途。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:23000/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "c52ab7e8eef8ecb95ca1800bde67fc93af7daf85ca2967fcf661b439920fb02a",
+          "evidenceHash": "7884dce4115830e40e4e09d081313ab6a5f6d81e398a2c7b5927e14b241f0aa8"
+        }
+      ]
+    },
+    {
+      "source": "If you accept the quest reward for this quest with a full inventory, you will not receive the trade contracts and you might not be able to continue the primary quest line.",
+      "text": "若在背包已滿時領取此任務的獎勵，便拿不到貿易契約，可能無法繼續主線。",
+      "reason": "Rally The Princes 23000/r2709906。保留背包條件、失去物品及主線後果。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:23000/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "ec5af1de9022b5c85d774323a00b3d1693a0d4a8aeb50d9d537498c4c7913e72",
+          "evidenceHash": "7884dce4115830e40e4e09d081313ab6a5f6d81e398a2c7b5927e14b241f0aa8"
+        }
+      ]
+    },
+    {
+      "source": "Complete exploration of this area contributes approximately 3.2% to the Elonian Cartographer title.",
+      "text": "完整探索本區，可讓伊洛那版圖頭銜進度增加約 3.2%。",
+      "reason": "Tihark Orchard 3963/r2728545。保留頭銜與約數。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3963/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "4abaaff844bc40ee51c2677bbb9b7a7ea4e834d82b66649e8ad193be77867211",
+          "evidenceHash": "f119f4a0ef683d0f995e498ad630f8070aa3da781901cf1b02b2649287bdf70e"
+        }
+      ]
+    },
+    {
+      "source": "If you let the guards by the north stairwell fall to the Harpies and leave the Harpies on the south balcony (near Dende and Mina), you can take the north stairwell to explore the entire orchard area for the Elonian Cartographer title. You can come back to the south Harpies to finish the mission after you have finished exploring. Exploring the whole map this way takes about 25 minutes with speed boosts.",
+      "text": "讓北側階梯的守衛被鷹身女妖擊倒，並留下南側陽臺、Dende 和 Mina 附近的鷹身女妖，就能走北側階梯探索整座果園，增加伊洛那版圖頭銜進度。探索完畢後，再回南側擊殺鷹身女妖，以完成任務。搭配移速加成，用這個方法探索全圖約需 25 分鐘。",
+      "reason": "Tihark Orchard 3963/r2728545。保留兩側處理、探索後完成及移速條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3963/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "f210e9c142fa9619bdffc0fb1a8cfa1a56889d3d5e9e462ddaff27d3a9eaf1b1",
+          "evidenceHash": "f119f4a0ef683d0f995e498ad630f8070aa3da781901cf1b02b2649287bdf70e"
+        }
+      ]
+    },
+    {
+      "source": "Alternatively, bring Death's Retreat, Return, Heart of Shadow or Ebon Escape and shadow step past the guards (e.g. by using the skill on a dropped item).",
+      "text": "也可帶致命撤退、Return、Heart of Shadow 或 Ebon Escape，以暗影步通過守衛。例如，可對掉落在地上的物品使用技能。",
+      "reason": "Tihark Orchard 3963/r2728545。保留四種技能、位移方式和物品例子。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3963/sections/notes-1/blocks/notes-1-3/text",
+          "englishHash": "318b7476c34dbdf14136cea7d5fa338169c09b14cbd6cc31e50f076ae2fd3a43",
+          "evidenceHash": "f119f4a0ef683d0f995e498ad630f8070aa3da781901cf1b02b2649287bdf70e"
+        }
+      ]
+    },
+    {
+      "source": "Looting a Food or Drink tray before the final Harpies are killed by the guards will cause your character to be holding it in the final cinematic. This has no impact on the story.",
+      "text": "若在守衛擊殺最後幾隻鷹身女妖前拾取食物或飲料托盤，角色會在結尾過場拿著托盤。劇情不會受影響。",
+      "reason": "Tihark Orchard 3963/r2728545。保留時點、兩種托盤及過場結果。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3963/sections/notes-1/blocks/notes-1-4/text",
+          "englishHash": "6200e3daad6cee703d8548e88d201c52816e43164e229d9df1ac93eb57f210f1",
+          "evidenceHash": "f119f4a0ef683d0f995e498ad630f8070aa3da781901cf1b02b2649287bdf70e"
+        }
+      ]
+    },
+    {
+      "source": "If you leave the Harpies be and take the north-eastern way to the back of the garden, you will see the princes, Norgu, Goren, Talhkora and Vabbi Guards standing ready for the final cinematic.",
+      "text": "若先不打鷹身女妖，從東北方走到花園後方，會看見王子們、Norgu、Goren、Tahlkora 與瓦貝守衛已站好，準備演出結尾過場。",
+      "reason": "Tihark Orchard 3963/r2728545。保留路線、角色及等待狀態。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3963/sections/notes-1/blocks/notes-1-5/text",
+          "englishHash": "f7c20ef7f4488b33519a6666b9fa6f5429a7b8394dc63ebface7bd05c28775b6",
+          "evidenceHash": "f119f4a0ef683d0f995e498ad630f8070aa3da781901cf1b02b2649287bdf70e"
+        }
+      ]
+    },
+    {
+      "source": "Tahlkora appears in the mission as a level 12 Monk, wearing her own armor and weapons (wand and focus item).",
+      "text": "Tahlkora 在此任務中是 12 級僧侶，穿著自己的護甲，持有魔杖與聚能器。",
+      "reason": "Tihark Orchard 3963/r2728545。保留等級、職業及武器種類。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3963/sections/notes-1/blocks/notes-1-6/text",
+          "englishHash": "46743895bd8e322145006200d099b174ad7f2170fe5e8c72c2f9213d5be90a2c",
+          "evidenceHash": "f119f4a0ef683d0f995e498ad630f8070aa3da781901cf1b02b2649287bdf70e"
+        }
+      ]
+    },
+    {
+      "source": "You can participate in six festival activities: the dance, the mime duel, the re-enactment, the drinking duel, obtaining the vase, and bribing the finance minister. To obtain Master's Reward, you only need to participate in five.",
+      "text": "可參加六項節慶活動，包含跳舞、默劇比賽、戰鬥重演、飲酒比賽、取得花瓶和賄賂財政大臣。只須參加五項即可取得大師獎勵。",
+      "reason": "Tihark Orchard 3963/r2728545。保留六項完整清單與五項門檻。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:3963/sections/notes-1/blocks/notes-1-8/text",
+          "englishHash": "6d7153bcbf1da59de3c0118fb29518f75c9c21f1e2a6b4680ff72d3551c97fa3",
+          "evidenceHash": "f119f4a0ef683d0f995e498ad630f8070aa3da781901cf1b02b2649287bdf70e"
+        }
+      ]
+    }
+  ]
+}

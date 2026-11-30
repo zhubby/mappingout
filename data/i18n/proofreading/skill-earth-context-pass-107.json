@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Elite Enchantment Spell. For 5…17…20 seconds, you and target ally have +1…24…30 armor and are immune to critical hits. When you cast this spell, all foes near you and your target take 15…59…70 earth damage and are Weakened for 5…17…20 seconds.",
+      "text": "精英加持魔法。持續 5…17…20 秒，你和目標盟友獲得 +1…24…30 護甲，並免疫致命一擊。施放此魔法時，你和你的目標附近的所有敵人受到 15…59…70 點土系傷害，並受到虛弱影響，持續 5…17…20 秒。",
+      "reason": "Stone Sheath沿用skills已審完整正文；兩個catalog字段新增owner，舊owner原位保持。保留雙方護甲、免疫致命一擊、施法時傷害與虛弱。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:84/description",
+          "englishHash": "d7a475414eca60084796fad53aacec4be3099e1fb1b114cf3b573a069d4d45f1",
+          "evidenceHash": "2731d1a6c684ad9bdd4f3c68ed0b80da3bf00a11b3c78377b9384a6af47e64da"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:84/skill/description",
+          "englishHash": "d7a475414eca60084796fad53aacec4be3099e1fb1b114cf3b573a069d4d45f1",
+          "evidenceHash": "2731d1a6c684ad9bdd4f3c68ed0b80da3bf00a11b3c78377b9384a6af47e64da"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. (10…74…90 seconds.) You have +150 maximum Health, +30 elemental armor, and your attacks deal earth damage. Cure 1 condition from all party members in earshot whenever you lose a Dervish enchantment. This skill is disabled for 45 seconds.",
+      "text": "精英型態。（持續10…74…90秒。）你的體力上限增加+150，針對元素傷害獲得+30護甲，且攻擊造成土系傷害。每當你失去神喚使加持，移除音量所及範圍內所有隊員各1種病症。此技能停用45秒。",
+      "reason": "Avatar of Melandru PvE移除音量所及範圍內全隊各1種病症；體力上限+150。保留45秒停用，不能誤作冷卻時間。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:133/skill/conciseDescription",
+          "englishHash": "2f2d6c82bf6900213f9ae2026a27d7439525ece3fa01351131dc2ae7eea669c5",
+          "evidenceHash": "097d2ae6e93fa54826a8a4dbc692af0757ada32cc62577b038ad753b869da41b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:2218/conciseDescription",
+          "englishHash": "2f2d6c82bf6900213f9ae2026a27d7439525ece3fa01351131dc2ae7eea669c5",
+          "evidenceHash": "097d2ae6e93fa54826a8a4dbc692af0757ada32cc62577b038ad753b869da41b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. (10…74…90 seconds.) You have +100 maximum Health, +30 elemental armor, and your attacks deal earth damage. Cure 2 conditions from yourself whenever you lose a Dervish enchantment. This skill is disabled for 45 seconds.",
+      "text": "精英型態。（持續10…74…90秒。）你的體力上限增加+100，針對元素傷害獲得+30護甲，且攻擊造成土系傷害。每當你失去神喚使加持，移除你身上的2種病症。此技能停用45秒。",
+      "reason": "Avatar of Melandru PvP只移除自身2種病症；體力上限+100。與PvE全隊效果分開，沿用型態及神喚使術語。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:133/skill/pvp/conciseDescription",
+          "englishHash": "97d187e39d588c836e9431b5a2cf4db42894bfca9637446da2298bf0addfc77a",
+          "evidenceHash": "bcf9010c42de577233ae415bb6477ab2c639d0d48790e5f571917178513665c6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:274757/conciseDescription",
+          "englishHash": "97d187e39d588c836e9431b5a2cf4db42894bfca9637446da2298bf0addfc77a",
+          "evidenceHash": "bcf9010c42de577233ae415bb6477ab2c639d0d48790e5f571917178513665c6"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 5…10…11 seconds, you have 25…45…50% chance to block attacks and whenever you are the target of a hostile spell or attack one nearby foe is struck for 5…29…35 earth damage.",
+      "text": "加持魔法。持續5…10…11秒，你有25…45…50%機率格擋攻擊。每當你成為敵方法術或攻擊的目標，對附近一名敵人造成5…29…35點土系傷害。",
+      "reason": "Sliver Armor在成為敵方法術或攻擊目標時觸發；不是自己發動攻擊，也不要求承傷或成功格擋。傷害只作用於附近一名敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14388/variants/skill-version:gww:14388/description",
+          "englishHash": "1a4ab27751fae48bda26730e36fc7d29a4a3ddaaf59fb5fae9e987c0607fe1fe",
+          "evidenceHash": "7a2027539c6581744aaba42a58cc89ac73cc8378c853a7e7ecb7413460f2db28"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 5…25…30 seconds, whenever you take or deal elemental or physical damage, that damage is converted to earth damage.",
+      "text": "加持魔法。持續5…25…30秒，每當你承受或造成元素或物理傷害，將該傷害轉為土系傷害。",
+      "reason": "Stone Striker正文保留承受與造成兩個方向，以及元素或物理傷害範圍。第106輪bug保留；不批准待verify的其他傷害類型聲明。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16244/variants/skill-version:gww:16244/description",
+          "englishHash": "432900712fe2d2c0e8d51156c89c37d3899b094a9617d9b37de6543f9311ecef",
+          "evidenceHash": "b9077c465162c148ba331a672d08cb349eb79c95aeca0c2b2b7fe1ef76643407"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. You create Unsteady Ground at target foe's location. For 5 seconds, nearby foes take 10…34…40 earth damage each second. Attacking foes struck by Unsteady Ground are knocked down.",
+      "text": "精英咒文魔法。在目標敵人所在位置造成地動山搖。持續 5 秒，附近敵人每秒受到 10…34…40 點土系傷害。被地動山搖擊中時正在攻擊的敵人會倒地。",
+      "reason": "Unsteady Ground沿用catalog已審完整正文；兩個舊owner原位保持，只為skills新增owner。逐秒傷害固定於目標初始位置；擊倒要求正在攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4326/variants/skill-version:gww:4326/description",
+          "englishHash": "4883ad46e9cffe222be2a2120a981a7dba50b3e6004eda7ae8470b37461d93d4",
+          "evidenceHash": "906fd13ec14dc217a103d5a9b6d04af1f4a7f2831e3d044353ca93a2ba13d942"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. (3…7…8 seconds) Cripples target foe. If your health is greater than target foe's, all adjacent foes take 10…26…30 earth damage.",
+      "text": "鐮刀攻擊。使目標敵人殘廢，持續3…7…8秒。若你的體力高於目標敵人，對所有相鄰敵人造成10…26…30點土系傷害。",
+      "reason": "Crippling Victory修正Cripples病症及體力比較。簡述只提目標，Notes指出所有命中敵人皆受殘廢；本譯沒有增加「僅限目標」限制，也不擴寫未選定Notes。 第108輪依zh-TW-editorial的Crippled用詞統一為「殘廢」；只改字形，條件、數值與既有語義保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51899/variants/skill-version:gww:51899/conciseDescription",
+          "englishHash": "f0a3ecf316c89a29077eae55501747b99766a7f113d7a8a22106f1b06d556690",
+          "evidenceHash": "5925778c2b21e790988c357b8b2396a45d9d1f081960cfafdb9d08202002f4c8"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (5…10…11 seconds.) You have 25…45…50% chance to block. Deals 5…29…35 earth damage to one nearby foe whenever you are the target of a hostile spell or attack.",
+      "text": "加持魔法。（持續5…10…11秒。）你有25…45…50%機率格擋。每當你成為敵方法術或攻擊的目標，對附近一名敵人造成5…29…35點土系傷害。",
+      "reason": "Sliver Armor簡述保留成為敵方目標的觸發與一名附近敵人的範圍，並將block沿用格擋術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14388/variants/skill-version:gww:14388/conciseDescription",
+          "englishHash": "ef8a4e11c5f2ead6af7749a7bf2435d30d3b9f3b83f21c8e8603da8409cc0f13",
+          "evidenceHash": "7a2027539c6581744aaba42a58cc89ac73cc8378c853a7e7ecb7413460f2db28"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (5…25…30 seconds.) Converts elemental and physical damage you take or deal to earth damage.",
+      "text": "加持魔法。（持續5…25…30秒。）將你承受或造成的元素及物理傷害轉為土系傷害。",
+      "reason": "Stone Striker簡述保留雙向元素及物理傷害轉換；不將合併Notes中待核實的混沌等傷害聲明加進正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16244/variants/skill-version:gww:16244/conciseDescription",
+          "englishHash": "8f7f5d59183511e9b3af87729a15cf80a9855994fea0c82dbe74da126bdb25a8",
+          "evidenceHash": "b9077c465162c148ba331a672d08cb349eb79c95aeca0c2b2b7fe1ef76643407"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For [[MO:growth:0:var1]] seconds, you have [[MO:growth:0:var2]] chance to block attacks and whenever you are the target of a hostile spell or attack one nearby foe is struck for [[MO:growth:0:var3]] earth damage.",
+      "text": "加持魔法。持續[[MO:growth:0:var1]]秒，你有[[MO:growth:0:var2]]機率格擋攻擊。每當你成為敵方法術或攻擊的目標，對附近一名敵人造成[[MO:growth:0:var3]]點土系傷害。",
+      "reason": "Sliver Armor模板保留期限、含百分比格擋率與傷害三個原MO槽位；觸發前提與靜態正文對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14388/variants/skill-version:gww:14388/descriptionTemplate",
+          "englishHash": "29e6e42bdda8278a56e8572f1d3bebccb9a521b64493d1b6e7ad5ef069f8ed38",
+          "evidenceHash": "7a2027539c6581744aaba42a58cc89ac73cc8378c853a7e7ecb7413460f2db28"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For [[MO:growth:0:var1]] seconds, whenever you take or deal elemental or physical damage, that damage is converted to earth damage.",
+      "text": "加持魔法。持續[[MO:growth:0:var1]]秒，每當你承受或造成元素或物理傷害，將該傷害轉為土系傷害。",
+      "reason": "Stone Striker模板保留原期限槽位與雙向傷害範圍；來源bug差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16244/variants/skill-version:gww:16244/descriptionTemplate",
+          "englishHash": "acd53464050bdaeb16cff7bc3006d0abbbbf328fc6b413d102cdca07b8591949",
+          "evidenceHash": "b9077c465162c148ba331a672d08cb349eb79c95aeca0c2b2b7fe1ef76643407"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. You create Unsteady Ground at target foe's location. For 5 seconds, nearby foes take [[MO:growth:0:var1]] earth damage each second. Attacking foes struck by Unsteady Ground are knocked down.",
+      "text": "精英咒文魔法。在目標敵人所在位置造成地動山搖。持續5秒，附近敵人每秒受到[[MO:growth:0:var1]]點土系傷害。被地動山搖擊中時正在攻擊的敵人會倒地。",
+      "reason": "Unsteady Ground模板保留逐秒傷害槽位、五秒窗口與正在攻擊的擊倒前提，與既有catalog完整正文對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4326/variants/skill-version:gww:4326/descriptionTemplate",
+          "englishHash": "319327e66cd0dfbeb24a2f56bceda55be6300312234fa1df62e03466f899130a",
+          "evidenceHash": "906fd13ec14dc217a103d5a9b6d04af1f4a7f2831e3d044353ca93a2ba13d942"
+        }
+      ]
+    },
+    {
+      "source": "+ Earth damage",
+      "text": "+ 土系傷害",
+      "reason": "Aftershock的+ Earth damage標籤沿用Ebon Dust Aura已審同文與加號；只為Aftershock新增owner，倒地敵人前提仍在原效果條件中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8197/variants/skill-version:gww:8197/effects/growth:0:var2/label",
+          "englishHash": "60e474356e9d0658c23b40da7da27631269576a8fa530c2bb1c3d20a0c6db704",
+          "evidenceHash": "024b02c06b3fe7bb0c60708dda028e5820f28dd7a0fad91956d81a023507914f"
+        }
+      ]
+    },
+    {
+      "source": "The damage dealt is armor-ignoring earth damage.",
+      "text": "造成的是無視護甲的土系傷害。",
+      "reason": "Dust Trap完整Notes保留無視護甲與土系兩個傷害屬性；不重算原始數列或更改分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6571/variants/skill-version:gww:6571/notes/0",
+          "englishHash": "830ac515f34129b36adf4487cd5f3f8a099bbb0eeb13767154390134e44ce38f",
+          "evidenceHash": "037ced949bb9ae746b4600403261476b8743e2fee038d70acbf4e98d9bdfa509"
+        }
+      ]
+    },
+    {
+      "source": "bug: The damage dealt is armor-ignoring earth damage.",
+      "text": "錯誤：造成的是無視護甲的土系傷害。",
+      "reason": "Dust Trap獨立bug保留錯誤標記；與合併Notes同文並存，來源字段不刪除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6571/variants/skill-version:gww:6571/notes/1",
+          "englishHash": "adbfb5accf772c2e8ccd66b695711914ef40a419c013989097f2af9fdd87d3e3",
+          "evidenceHash": "037ced949bb9ae746b4600403261476b8743e2fee038d70acbf4e98d9bdfa509"
+        }
+      ]
+    }
+  ]
+}

@@ -82,19 +82,6 @@
       ]
     },
     {
-      "source": "* When used against Charr, the Ebon Vanguard Assassin can survive long enough to complete up to two attack chains. When used against other foes, the Assassin only has enough time for a single attack chain.\n** All its skills are unblockable\n** His Iron Palm will knock down foes that are hexed or suffering from a condition.\n* You can create multiple Assassins in an area.\n* It is not infused nor does it leave an exploitable corpse.\n* When its summoning period ends, it appears to Shadow Step into nothingness.\n* It will be higher than level 20 if cast under the effects of Signet of Illusions with an Illusion Magic rank 17 or more.\n\nThe Assassin doesn't shadow step; it is spawned directly next to the target.\nThe Assassin is counted as a created creature for Spirit's Gift, Explosive Growth, and Boon of Creation. However, it does not count as a summoned creature and is not affected by Spawning Power. Despite this classification, it is not affected by sulfur.\nThough the Assassin does not count towards the minion cap, summoning one will cause the game to check the players minion control limit, potentially destroying any minions over the limit.\nThe Assassin does not always target the foe targeted by the caster, but instead targets the foe closest to its creation point.\nVery rarely, the assassin may survive indefinitely. This can occur if resurrected by an enemy-created Restoration spirit, as by Reborn Irukandji.",
-      "text": "* 對夏爾使用時，黑檀先鋒隊暗殺者的存在時間足以完成最多兩套連擊；對其他敵人使用時，只夠完成一套。\n** 他的所有技能都無法被格擋。\n** 他的鐵掌會擊倒帶有降咒或病症的敵人。\n* 同一區域可同時創造多名暗殺者。\n* 他未經灌注魔力，也不會留下可利用的屍體。\n* 召喚時間結束時，他看起來會以暗影步消失。\n* 若在幻術魔法等級至少 17 的幻術紋章效果下施放，暗殺者的等級會超過 20。\n\n暗殺者實際上不會以暗影步抵達，而是直接生成在目標旁。\n對生靈天賦、爆發增長及創物者恩賜而言，暗殺者算是被創造的生物。然而，他不算召喚生物，也不受召喚屬性影響。儘管如此，他仍不受硫磺影響。\n暗殺者本身不計入僕從上限，但召喚他時，遊戲仍會檢查玩家的僕從控制上限，因而可能摧毀超出上限的僕從。\n暗殺者不一定攻擊施法者指定的敵人，而會攻擊距離生成位置最近的敵人。\n極少數情況下，暗殺者可永久存活。例如，他被敵方創造的復甦精靈復活時就可能發生，Reborn Irukandji 所創造的精靈便是一例。",
-      "reason": "將 condition 校正為病症而非疾病，修正召喚屬性、灌注魔力及僕從上限的主語，保留直接生成、最近敵人與敵方復活的例外。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/notes/0",
-          "englishHash": "11a270c16aac2966c25d5629535cf208f0d5fa346ca74b658d9aa0aef941e565",
-          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
-        }
-      ]
-    },
-    {
       "source": "* While under the effect of this skill, attacks with a bow will deal armor-respecting fire damage to all foes in an area adjacent to the landing area of each shot arrow, before the arrow itself hits.\n** The explosion occurs regardless of whether the arrow actually hits its target (even if it misses, strays or is blocked).\n** Multiple-arrow attacks (Dual Shot, Forked Arrow, Triple Shot and Incendiary Arrows) will trigger an explosion for each arrow.\n** The fact that the explosion triggers first is relevant for skills such as Reversal of Fortune or Reversal of Damage.\n** Unlike Kindle Arrows, the damage type of the arrows is not converted to fire, thus:\n*** This skill alone will not be enough to make the arrows meet the condition of Conjure Flame's bonus damage without using a fiery bowstring.\n*** The fire damage of the explosion, however, can be used to trigger burning on foes hexed with Mark of Rodgort without the need of a fiery bowstring. \n*** This also allows the main arrow attack to benefit from physical damage triggers, such as Winnowing, Mark of Pain or Barbs, even if the secondary preparation-caused explosions deal fire damage.\n** The explosion itself is not an attack. The damage will not be increased by effects increasing the damage of attacks such as modifiers on the bow or skills like Ursan Roar or \"Together as One!\". However it is increased by Ebon Battle Standard of Honor.",
       "text": "* 此技能生效時，每支弓箭都會在箭矢本身命中前，先對落點緊鄰範圍內的所有敵人造成受護甲減免的火焰傷害。\n** 不論箭矢是否命中目標，爆炸都會發生；未命中、偏離或被格擋也不例外。\n** 多箭攻擊（雙重箭、雙箭、Triple Shot 及燃燒之箭）會讓每支箭各觸發一次爆炸。\n** 爆炸先於箭矢命中的順序，會影響幸運逆轉或傷害反轉等技能。\n** 與火箭不同，此技能不會將箭矢的傷害類型轉成火焰，因此：\n*** 未使用火焰弓弦時，單靠此技能無法讓箭矢符合召喚火焰的額外傷害條件。\n*** 但爆炸的火焰傷害可使帶有洛葛特的印記降咒的敵人陷入燃燒，無須火焰弓弦。\n*** 即使準備技能造成的次要爆炸是火焰傷害，箭矢本身仍可觸發吹拂之風、痛苦印記或荊棘等依賴物理傷害的效果。\n** 爆炸本身不是攻擊。弓的傷害修正，或 Ursan Roar、「Together as One!」等提高攻擊傷害的效果，都不會提高爆炸傷害；Ebon Battle Standard of Honor 則能提高它。",
       "reason": "區分箭矢物理傷害與受護甲減免的火焰爆炸，保留爆炸先結算、每箭一次，以及攻擊增傷無效但戰旗有效的例外。",
@@ -121,19 +108,6 @@
       ]
     },
     {
-      "source": "*Intensity's area of effect damage triggers on one elemental damage packet done by a spell after Intensity is activated.\n**The concise description is correct; untargeted spells such as Inferno can still trigger Intensity.\n**High damage packets from spells such as Fireball, Rodgort's Invocation, Lightning Orb, Lightning Surge or Lightning Hammer are usually better to optimize intensity's effect. \n**Try to target foes with the lowest armor rating, typically casters and foes affected with Cracked Armor.\n**Conjure spells do not trigger Intensity (nor does any non-spell source of damage, such as attacks, regardless of damage type).\n*The damage ignores armor.\n*This skill can be activated while moving or activating a skill; you can also use it after you cast the spell to be intensified if there is a delay between the end of the casting and the damage packet, e.g. Meteor Shower &rarr; Intensity.\n*Outside of elementalist skills, high elemental damage is mostly found in Death Magic (Deathly Swarm and Icy Veins being of note), and Spawning Power/Channeling Magic (Rupture Soul, Spirit Rift and Destructive was Glaive being of note). Some PvE skills are also eligible, namely Snow Storm and (combined with other effects to convert it to elemental damage) Ebon Vanguard Sniper Support.\n\nWhen sorting skills by campaign, this is listed under Core although it's a Nightfall skill.",
-      "text": "* Intensity 發動後，法術造成的一次元素傷害會觸發它的範圍傷害。\n** 簡短說明的描述正確；地獄火等不指定目標的法術仍能觸發 Intensity。\n** 使用單次傷害較高的法術，通常更能發揮效果，例如火球、洛葛特的魔咒、閃電球、閃電震盪或閃電之鎚。\n** 優先攻擊護甲最低的敵人，通常是施法者或帶有護甲破損的敵人。\n** Conjure 系列法術不會觸發 Intensity；任何非法術來源的傷害也不會觸發，例如攻擊，不論其傷害類型為何。\n* 此技能的傷害無視護甲。\n* 移動中或正在發動其他技能時，都能發動此技能。若法術施放完畢與傷害結算之間有延遲，也可先施放要強化的法術，再使用 Intensity，例如「隕石雨 → Intensity」。\n* 除元素使技能外，較高的元素傷害也常見於死亡魔法（尤其是致命蟲群與冰冷紋理），以及召喚／導引魔法（尤其是生靈迸裂、生靈裂縫與毀滅者葛雷薇）。部分 PvE 技能也符合條件，包括 Snow Storm，以及搭配其他效果將傷害轉為元素傷害的 Ebon Vanguard Sniper Support。\n\n按戰役排序技能時，此技能雖屬黑暗逆襲，卻會列在核心分類。",
-      "reason": "釐清一次元素傷害觸發與額外範圍傷害無視護甲的區別；修正護甲破損及 Conjure 系列，保留施法後延遲發動與分類錯誤。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:41117/variants/skill-version:gww:41117/notes/0",
-          "englishHash": "51cf98e2472bd194a04ab7d8a0a6717af058b3395a1c6ee62072d4813b1d9a9b",
-          "evidenceHash": "5a96b9add5245deadf886bd5e59e0a7b5743e7998d328fd045b7c90ad57bc023"
-        }
-      ]
-    },
-    {
       "source": "* This skill creates a Spirit of Vampirism that uses the Vampirism attack skill.\n* The attacks used by this spirit steal life, so it does not receive the bonus damage from Signet of Ghostly Might.\n* The amount which you are healed will always be the same because Vampirism heals you. The amount of health left on a target only affects how much the spirit is healed by the life stealing, not how much you are healed. Therefore, additional life stealing from Spiritleech Aura does not give additional healing to you.\n\nContrary to the description, the healing from this skill is gained through life stealing rather than a heal. Therefore, the heal is unaffected by hexes that reduce healing such as Lingering Curse or Defile Flesh, and the spirit will not take damage from healer-punishing hexes such as Scourge Healing or Soul Bind.\n\nThe distance of healing is much greater than spirit range and it seems that healing covers all the current location.\n\nThe Spirit of Vampirism's attack skill is a monster skill independent of the Sunspear rank. Unlike the progression of other Sunspear skills after the May 17, 2012 update, Vampirism's life stealing continues to follow the progression prior to that update (i.e. maximum effectiveness is reached at Sunspear rank 10 instead of 5) even though the descriptions display 20 life stealing from rank 5 to 9.",
       "text": "* 此技能會創造一個使用 Vampirism 攻擊技能的 Spirit of Vampirism。\n* 此精靈的攻擊會偷取生命，因此不會獲得生靈神力紋章的額外傷害。\n* Vampirism 給你的恢復量固定不變。目標剩餘體力只會影響精靈透過偷取生命恢復多少體力，不會影響你的恢復量。因此，Spiritleech Aura 額外偷取的生命不會讓你獲得更多恢復。\n\n與說明不同，此技能透過偷取生命恢復體力，並非治療。因此，強力詛咒或肉體敗壞等降低治療量的降咒不會影響其恢復量；精靈也不會受到災禍治癒或靈魂束縛等懲罰治療者的降咒傷害。\n\n恢復體力的距離遠大於精靈範圍，看來可涵蓋目前所在的整個區域。\n\nSpirit of Vampirism 的攻擊技能是獨立於日戟等級的怪物技能。其他日戟技能在 2012 年 5 月 17 日更新後採用新的成長曲線，但 Vampirism 的偷取生命量仍遵循更新前的曲線：日戟等級 10 才達到最大效果，而非等級 5。即使等級 5 至 9 的說明都顯示偷取 20 點生命，實際效果仍是如此。",
       "reason": "區分玩家固定恢復量與精靈偷取生命量，補回生靈神力紋章不增傷及非治療性質，完整保留 2012 更新與等級 10/5 的說明差異。",
@@ -143,32 +117,6 @@
           "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/notes/0",
           "englishHash": "6128078c7e837a29a701218df517d49e725e50ef2662e36d6d9ac1110a51322e",
           "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
-        }
-      ]
-    },
-    {
-      "source": "* Although it only allows you to disconnect one minion or to take control of one, its quick recharge and low energy cost is good for taking small groups of minions or taking masterless undead.\n* Good synergy with Malign Intervention.\n* Although it is possible to take control of a minion, it is not possible to take control of effects on that minion. For example, Death Nova will damage the enemies of whoever cast it and not the present controller of the minion. Similarly, Dwayna's Sorrow will heal the party of the caster. The exception to this is Jagged Bones, which will create a minion under the control of whoever controls the minion when it dies.\nWhen casting Verata's Gaze on a masterless minion that was in a well, the effects of that well will persist even after the minion leaves, until the well expires.\nWhen used on a Bone Horror immediately after it was created via Malign Intervention, the Bone Horror becomes stuck and will not move until you engage an enemy.\nIf this is cast on a minion, it will still follow its original owner, not the new owner. If the minion is turned hostile and then has this skill used on it as it is being summoned, it will follow the user of this skill, however if too slow it will follow its original owner again.\nThis skill has no aftercast delay.",
-      "text": "* 雖然每次只能解除一個僕從的控制權或取得一個僕從的控制權，但冷卻短、耗能低，適合奪取小群僕從或收編無主的不死生物。\n* 可與惡性感染良好搭配。\n* 奪取僕從不會改變它身上效果的歸屬。例如死亡新星會傷害原施法者的敵人，而非依目前僕從控制者判定敵我；薇娜的憂傷也會治療原施法者的隊伍。鋸齒骸骨則是例外：它會為僕從死亡當下的控制者創造新的僕從。\n對身處井類法術範圍內的無主僕從施放 Verata's Gaze 後，即使僕從離開井的範圍，該井的效果仍會持續，直到井本身結束。\n若對剛由惡性感染創造的 Bone Horror 立即使用此技能，它會卡在原地，直到你與敵人交戰才移動。\n對僕從施放此技能後，它仍會跟隨原主人，而非新主人。不過，若先讓僕從轉為敵對，再在它被召喚出來的過程中使用此技能，它會跟隨此技能的使用者；若施放太慢，它仍會跟隨原主人。\n此技能沒有施法後延遲。",
-      "reason": "將 disconnect 校正為解除控制權，釐清死亡新星和薇娜的憂傷沿用原施法者、鋸齒骸骨採死亡時控制者；保留井效果及跟隨原主人的異常。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/notes/0",
-          "englishHash": "575cf97ba59a44a35d9673713b5bee10141c01a1938fc356a6ec26e497cabc9c",
-          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
-        }
-      ]
-    },
-    {
-      "source": "* Combat stats at level 20 (rank 5 or above): \n** It will normally do three attacks between Stoning with one cast every 6 seconds. However, it benefits from its staff's chance for half recharge time of spells 20% of the time. On these occasions it will complete its second normal attack at 2.625 seconds before casting Stoning again (see Activation Time and Attack speed). \n** Its normal attacks deal between 16 and 46 earth damage on targets with 60 armor, and can benefit from weapon spells.\n** It has 15 in Earth Magic.\n** It has enough energy to use stoning 10 times during its lifespan, and will use it 9-10 times depending on the staff's recharge effect. As such, using a skill that reduces recharge time, like Ebon Battle Standard of Wisdom, will not have any noticable effect unless combined with a skill that grants energy. \n* When the summon dies, it leaves a non-exploitable corpse. \n* The summoned Naga is not infused against Spectral Agony.\n* Its Stoning works best if one or more members of the party inflict Weakness on targets. However, it will not always cast the spell on weakened foes.\n* It is considered a non-spirit ally.\n\nThe description is misleading: you can have one active Asura Summon per player.",
-      "text": "* 召喚物等級 20 時的戰鬥數據（聲望等級 5 以上）：\n** 通常每兩次石箭之間會進行三次普通攻擊，石箭每 6 秒施放一次。但其法杖有 20% 機率使法術冷卻時間減半；觸發時，它會在 2.625 秒完成第二次普通攻擊，隨即再次施放石箭，詳見施展時間與攻擊速度。\n** 普通攻擊對護甲 60 的目標造成 16 至 46 點土系傷害，並可受武裝法術加成。\n** 地系魔法等級為 15。\n** 存在期間的能量足以施放 10 次石箭；依法杖冷卻減半效果，實際會施放 9 至 10 次。因此，單用 Ebon Battle Standard of Wisdom 等縮短冷卻的技能不會產生明顯效果，還須搭配提供能量的技能。\n* 召喚物死亡時，會留下一具無法利用的屍體。\n* 召喚出的納迦未經灌注魔力，無法藉此抵禦 Spectral Agony。\n* 隊伍中若有人對目標施加虛弱，便能充分發揮其石箭效果；但它不一定會對帶有虛弱的敵人施放。\n* 它算是非精靈盟友。\n\n說明具有誤導性：每名玩家同時只能有一個阿修羅召喚物。",
-      "reason": "修正 staff 為法杖及 20% 冷卻減半機率，保留 2.625 秒、9–10 次與能量瓶頸；釐清非精靈盟友及每位玩家共用一個阿修羅召喚物限制。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:58309/variants/skill-version:gww:58309/notes/0",
-          "englishHash": "5ee59b1dbb7c36192c29039b7edc5b5098335ebdccde98bee7bc142fb04255b2",
-          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
         }
       ]
     },
@@ -187,8 +135,8 @@
     },
     {
       "source": "* As with all life stealing, this skill can only heal you for the amount of health that the target has left. As such, be sure you target a minion with plenty of health if you need the healing effect.\n* Can be combined with Death Nova, although Putrid Flesh may be preferred in that regard.\n* The health of minions follows the formula health=level*20+80, so the life stealing is a guaranteed kill on minions with level equal to your level of Death Magic+1, unless the minion's health has been increased by Spawning Power. \n** Assuming a caster both summons the minion and steals health from it, and stays at the same Death Magic rank while doing so, the minion is guaranteed to die if it was a jagged horror or a bone minion. Any other minion (except Star Servant or Flesh Golem) will die if the caster is at rank 7 or less in Death Magic, and be left with maximum 20 health at higher ranks. Flesh Golems will lose around 70% of their health.\n*** Can be used with Jagged Bones as a steady source of jagged horrors.\n*** Using Aura of the Lich will spawn a bone horror and then increase the Death Magic rank by 1, effectively allowing to kill the summoned bone horror from full health at any Death Magic rank.",
-      "text": "* 與所有偷取生命效果相同，此技能能為你恢復的體力，不會超過目標的剩餘體力。因此，需要恢復體力時，應選擇體力充足的僕從。\n* 可搭配死亡新星，但若為此用途，惡臭肉體可能更適合。\n* 僕從體力的公式為「體力＝等級 × 20 ＋ 80」。因此，若僕從等級等於你的死亡魔法等級加 1，此技能的偷取生命量必定足以殺死它；但召喚屬性提高了僕從體力時除外。\n** 假設同一施法者召喚僕從並偷取其生命，且過程中死亡魔法等級不變，Jagged Horror 或 Bone Minion 必定會死亡。其他僕從（Star Servant 與鮮血高崙除外）在施法者死亡魔法等級不高於 7 時也會死亡；高於 7 時，則最多剩下 20 點體力。鮮血高崙約會失去 70% 體力。\n*** 可搭配鋸齒骸骨，持續獲得 Jagged Horror。\n*** 巫妖靈氣會先創造 Bone Horror，再使死亡魔法等級提高 1。因此，無論原本的死亡魔法等級多少，都能用此技能殺死剛召喚、體力全滿的 Bone Horror。",
-      "reason": "補回「必定殺死」的結論與召喚屬性例外；逐一保留僕從體力公式、死亡魔法 7 級分界及巫妖靈氣先召喚後加 1 的時序。",
+      "text": "* 與所有偷取生命效果相同，此技能能為你恢復的體力，不會超過目標的剩餘體力。因此，需要恢復體力時，應選擇體力充足的僕從。\n* 可將死亡滋味與死亡新星搭配使用。若目的是觸發死亡新星，惡臭肉體可能更適合。\n* 僕從體力的公式為「體力＝等級 × 20 ＋ 80」。因此，若僕從等級等於你的死亡魔法等級加 1，此技能的偷取生命量必定足以殺死它；但召喚屬性提高了僕從體力時除外。\n** 假設同一施法者召喚僕從並偷取其生命，且過程中死亡魔法等級不變，Jagged Horror 或 Bone Minion 必定會死亡。其他僕從（Star Servant 與鮮血高崙除外）在施法者死亡魔法等級不高於 7 時也會死亡；高於 7 時，則最多剩下 20 點體力。鮮血高崙約會失去 70% 體力。\n*** 可搭配鋸齒骸骨，持續獲得 Jagged Horror。\n*** 巫妖靈氣會先創造 Bone Horror，再使死亡魔法等級提高 1。因此，無論原本的死亡魔法等級多少，都能用此技能殺死剛召喚、體力全滿的 Bone Horror。",
+      "reason": "補回「必定殺死」的結論與召喚屬性例外；逐一保留僕從體力公式、死亡魔法 7 級分界及巫妖靈氣先召喚後加 1 的時序。 第375輪：明確指出死亡滋味搭配死亡新星，兩種觸發手段及僕從體力公式照原文。",
       "bindings": [
         {
           "dataset": "skills",

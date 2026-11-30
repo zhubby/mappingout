@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Because this chant reduces cost at the beginning of skill activation and doesn't end until activation is completed, using a shout in the middle of a chant's activation will allow both skills to benefit from this chant.",
+      "text": "此聖歌在技能開始施放時減少能量消耗，直到施放完成才結束。因此，在施放聖歌的過程中使用戰嚎，可讓這兩個技能都受益於此聖歌。",
+      "reason": "减耗发生于技能开始施放，效果到施放完成才结束。另一个圣歌施放中穿插战嚎可令两技能受益；不改成各触发一次。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15237/variants/skill-version:gww:15237/notes/0",
+          "englishHash": "c62c88fe05f3337626c797df8e0371d6e652d0cb39d42268580d46feb3e6cd3a",
+          "evidenceHash": "9ff3c6c9576f04ae1f13a70ccf6daadfae9cd3a962abb43eddae9145b12fc1f0"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Because this chant reduces cost at the beginning of skill activation and doesn't end until activation is completed, using a shout in the middle of a chant's activation will allow both skills to benefit from this chant.",
+      "text": "異常：此聖歌在技能開始施放時減少能量消耗，直到施放完成才結束。因此，在施放聖歌的過程中使用戰嚎，可讓這兩個技能都受益於此聖歌。",
+      "reason": "独立异常字段保留同一时序与两技能受益；异常身份不因全文已出现而省略。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15237/variants/skill-version:gww:15237/notes/1",
+          "englishHash": "8399ea4fc7ef70af0f52b90b7f7504e73bcf626c2ed31ffde4f309939938aae0",
+          "evidenceHash": "9ff3c6c9576f04ae1f13a70ccf6daadfae9cd3a962abb43eddae9145b12fc1f0"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike some other doublecast skills, the effects are not doubled when you target yourself.\n* This can increase a minion's health, presumably by 1…3…3 times its energy gain, which is visible to the caster.\n* The concise description is more ambiguous than the complete description regarding maximum health increase.\n\nChanging your maximum energy lower than what it was when this was cast on you, will lower your health bonus accordingly to your new energy, however swapping back to higher energy will not bring it back up and it will remain at the lower amount, even if recast on you at higher energy before its duration ends.",
+      "text": "* 與部分其他雙重施放技能不同，以自己為目標時，效果不會加倍。\n* 此技能能增加不死僕從的體力，推測增幅為其能量獲得量的 1…3…3 倍，施放者可觀察到此效果。\n* 關於最大體力增幅，簡述比完整說明更含糊。\n\n若將最大能量降至低於此技能施加於你身上時的數值，體力加成會隨新的能量數值降低。但再換回較高能量時，加成不會回升，仍維持較低值；即使原持續時間結束前，在較高能量下再次對你施加此技能，也不會回升。",
+      "reason": "自施不翻倍；presumably保留推测，visible以效果概括，不武断指定数值显示方式。最大能量降低后加成随降，换回或提前重施仍不回升；不扩写恢复时点。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4328/variants/skill-version:gww:4328/notes/0",
+          "englishHash": "d210b59c38c58d325e80f554480fc64b75fdfab8ab957d84ea761c33a86bd311",
+          "evidenceHash": "b41f7b04b8dd998786f2e85de55fcb176d75f1fc1fa42d33faa4a4c5fe0203d4"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Changing your maximum energy lower than what it was when this was cast on you, will lower your health bonus accordingly to your new energy, however swapping back to higher energy will not bring it back up and it will remain at the lower amount, even if recast on you at higher energy before its duration ends.",
+      "text": "異常：若將最大能量降至低於此技能施加於你身上時的數值，體力加成會隨新的能量數值降低。但再換回較高能量時，加成不會回升，仍維持較低值；即使原持續時間結束前，在較高能量下再次對你施加此技能，也不會回升。",
+      "reason": "独立异常字段保留施加时能量基准、下降和不能提前恢复的条件；不把能量换回解释为加成恢复。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4328/variants/skill-version:gww:4328/notes/1",
+          "englishHash": "cab059cee839765f92f03c9edd345f883b4fdb6ebd3f199f94c7995a8415be11",
+          "evidenceHash": "b41f7b04b8dd998786f2e85de55fcb176d75f1fc1fa42d33faa4a4c5fe0203d4"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Can be used on any target, not just spirits; can also be cast without a target. If the target is not an enemy spirit, it will destroy the spirit closest to the target. If cast without a target, it will destroy the spirit closest to the caster.",
+      "text": "異常：可對任何目標使用，不限於靈；也可不選目標施放。若目標不是敵方靈，會摧毀離目標最近的靈。不選目標施放時，則摧毀離施放者最近的靈。",
+      "reason": "PvE异常明确写not an enemy spirit，不能改成不是灵或不是盟友灵。两种最近灵分别以目标和施放者为中心，保留与正文的差异。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:6456/notes/1",
+          "englishHash": "2eab1c0f2acdf4d222b4e27825c747231f21dc842dd652120bf4e9386a30cd34",
+          "evidenceHash": "64b5d6cf606cfe2f841024af603abf15301015f61992f507cf923e6262eaddc1"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Using this skill while targeting an ally (including spirits) will stop automatic health regeneration.",
+      "text": "異常：以盟友（包括靈）為目標使用此技能，會停止自動體力再生。",
+      "reason": "包括灵的盟友目标会停止自动体力再生；原句未说明再生所属主体，不擅补施放者或目标。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:6456/notes/2",
+          "englishHash": "5b7efda2798927a29e07d5fd60da1bd91bc118f9ae79bd57214ebf261a63a5f0",
+          "evidenceHash": "64b5d6cf606cfe2f841024af603abf15301015f61992f507cf923e6262eaddc1"
+        }
+      ]
+    },
+    {
+      "source": "bug: If multiple spirits occupy exactly the same spot, using Gaze of Fury on one of them may destroy one of the others instead.",
+      "text": "錯誤：多個靈佔據完全相同的位置時，對其中一個使用 Gaze of Fury，可能會摧毀其他靈之一。",
+      "reason": "多灵完全重合才有误毁其他灵的可能；保留may，不变成必然，也不添加敌我限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:6456/notes/3",
+          "englishHash": "7fc38241f39a84a9cb1e6328c04a623def62118e637519a5372f0ed891b89b19",
+          "evidenceHash": "64b5d6cf606cfe2f841024af603abf15301015f61992f507cf923e6262eaddc1"
+        }
+      ]
+    },
+    {
+      "source": "* Use on spirits that will expire soon.\nCan be used on any target, not just allied spirits; can also be cast without a target. If the target is not an allied spirit, it will destroy the allied spirit closest to the target. If cast without a target, it will destroy the allied spirit closest to the caster.",
+      "text": "* 對存活時間即將結束的靈使用。\n可對任何目標使用，不限於盟友靈；也可不選目標施放。若目標不是盟友靈，會摧毀離目標最近的盟友靈。不選目標施放時，則摧毀離施放者最近的盟友靈。",
+      "reason": "spirits不是烈酒；expire指存活时间到期。PvP最近灵都限盟友灵；任意目标与无目标异常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:207949/notes/0",
+          "englishHash": "2a322aab94c4d6b3b3505915e1a8b4befd6e4782fd0949d99b4638ea50e3416d",
+          "evidenceHash": "0f956b48a27d0a60261977a4547fed42912a91ca35daf1119a1b9d097db28b14"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Can be used on any target, not just allied spirits; can also be cast without a target. If the target is not an allied spirit, it will destroy the allied spirit closest to the target. If cast without a target, it will destroy the allied spirit closest to the caster.",
+      "text": "異常：可對任何目標使用，不限於盟友靈；也可不選目標施放。若目標不是盟友靈，會摧毀離目標最近的盟友靈。不選目標施放時，則摧毀離施放者最近的盟友靈。",
+      "reason": "独立PvP异常保留盟友灵限定及两个最近中心，不借用PvE的enemy spirit条件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6456/variants/skill-version:gww:207949/notes/1",
+          "englishHash": "d3c54d4fc36f658ac9a3efd03a2de4ca56ac06336da32f89bf195459a51ea76b",
+          "evidenceHash": "0f956b48a27d0a60261977a4547fed42912a91ca35daf1119a1b9d097db28b14"
+        }
+      ]
+    },
+    {
+      "source": "* Healing Hands will trigger even if the damage taken is zero.\nContrary to the descriptions, this skill causes health gain and not healing.",
+      "text": "* 即使受到的傷害為零，Healing Hands 仍會觸發。\n與技能說明相反，此技能提供體力獲得效果，而非治療。",
+      "reason": "零伤害仍触发；Notes明确health gain不同于healing，不能用一般恢复混同两种机制。正文原始治疗说法不在此改写。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2939/variants/skill-version:gww:2939/notes/0",
+          "englishHash": "e638a4a3a620d9281719d8dd570631a5569a4676649ac47b48d307ddbf7707f0",
+          "evidenceHash": "ec79dc5167c3e4ea5ff46a9a6be742c778fa0dd412dd9fdb885066a4184f3576"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes health gain and not healing.",
+      "text": "錯誤：與技能說明相反，此技能提供體力獲得效果，而非治療。",
+      "reason": "独立bug字段保留体力获得与治疗的差异，保留来源与正文相反的说明。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2939/variants/skill-version:gww:2939/notes/1",
+          "englishHash": "1fbe2249031d8494c54099d896cb1c6ca329665a0eebac0749f075ea7fcdbb93",
+          "evidenceHash": "ec79dc5167c3e4ea5ff46a9a6be742c778fa0dd412dd9fdb885066a4184f3576"
+        }
+      ]
+    },
+    {
+      "source": "bug: Similarly to \"I Am Unstoppable!\" and Mantra of Signets, the armor provided by this skill is only applied at the end of the armor calculation. As such, it is not counted in the bonus armor cap of +25 and is not reduced by Armor penetration.",
+      "text": "錯誤：與 \"I Am Unstoppable!\" 及 Mantra of Signets 相似，此技能提供的護甲只在護甲計算的最後階段計入。因此，這些護甲不計入 +25 額外護甲上限的計算，也不因護甲穿透而減少。",
+      "reason": "仅额外护甲于计算末尾计入，既不计入+25加成上限也不受护甲穿透削减；不是全部护甲免疫穿透。比较技能保留固定英文身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1583/variants/skill-version:gww:1583/notes/1",
+          "englishHash": "ee31c7db3e18ecee5eeedd12699e05996e1c88c5f07c2598d8329d5461dbf9f0",
+          "evidenceHash": "1dc922c6f136287c6ff163345401126838be308ee51d8e81fe9db3ebcd417b43"
+        }
+      ]
+    },
+    {
+      "source": "* This skill will not prevent the burning from Cautery Signet since the condition is removed before the signets effect takes place.",
+      "text": "* 此技能無法防止 Cautery Signet 造成的著火，因為病症會在紋章效果生效之前移除。",
+      "reason": "病症移除早于纹章效果，所以不能预防后施加的著火；Condition不是逻辑条件，Signet不是图章。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15241/variants/skill-version:gww:15241/notes/0",
+          "englishHash": "94fa4310feb9b001b42f72e5a8008b7998822d4488f06daec1849f617c5fdee1",
+          "evidenceHash": "3bd2b2cc17ff8dc1babc10ae5a2342d26d91eb1cb3ca309775a1519ab791e31e"
+        }
+      ]
+    },
+    {
+      "source": "*This skill ends before the signet's effect takes place. Notably, Signet of Aggression will not cause adrenaline gain.",
+      "text": "*此技能會在紋章效果生效之前結束。尤其是，Signet of Aggression 不會讓你獲得怒氣。",
+      "reason": "圣歌先结束再出现纹章效果；adrenaline是游戏怒气，不是肾上腺素。保留指定纹章收益结论，不添加未经来源说明的触发公式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15242/variants/skill-version:gww:15242/notes/0",
+          "englishHash": "4c7aaf39355bc3b979c4fd697e8a080901c05ec6715b611b665c5521099252db",
+          "evidenceHash": "4878e9cf84bed3325251d9248456a38b91583d5686ba97721edf9eef2427c901"
+        }
+      ]
+    },
+    {
+      "source": "* This enchantment can be kept up by using skills with a short recharge and low energy cost such as Wastrel's Worry and Wastrel's Demise.\n*The skill reapplies itself before new enchantments are applied (from the likes of Magnetic Surge or Ice Spear), so those will cover Lyssa's Aura.",
+      "text": "* 可使用冷卻時間短且能量消耗低的技能，例如 Wastrel's Worry 與 Wastrel's Demise，來維持此加持。\n*此技能會在施加新加持（例如 Magnetic Surge 或 Ice Spear 施加的加持）之前，先重新施加自身，因此那些新加持會覆蓋 Lyssa's Aura。",
+      "reason": "短冷却低耗能维持加持；重新施加先于新加持，因此新加持覆盖Lyssa。cover不是删除，reapply不是申请。专名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1651/variants/skill-version:gww:1651/notes/0",
+          "englishHash": "517ced2c61cea1107cc5a290e941da28799f0299f6eb7b30a722072d11a45f3d",
+          "evidenceHash": "bea05c98442dab41b0e82d6bd170dff754e3ed7225215d170ab71376c5604a10"
+        }
+      ]
+    },
+    {
+      "source": "* Deft Strike is not disabled by Needling Shot, making it the only attack skill that can be used with a bow immediately after Needling Shot disables other bow attack skills.\n\nThe regular description is incorrect in that the target does not have to be hit for the skill to recharge.\nBoth descriptions are incorrect in that only bow attack skills are disabled.",
+      "text": "* Deft Strike 不會被 Needling Shot 停用。因此，在 Needling Shot 停用其他弓箭攻擊技能後，它是唯一仍可立即配合弓使用的攻擊技能。\n\n完整說明有誤：此技能不必命中目標，也能完成冷卻。\n兩種說明都有誤：實際上只有弓箭攻擊技能會被停用。",
+      "reason": "保留Deft Strike例外、弓装备和立即使用三者。全文命中条件及两种说明停用范围各有不同来源错误，分句保留；冷却不是充能或一般恢复。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2228/variants/skill-version:gww:2228/notes/0",
+          "englishHash": "184f0f295eeeb1015da0dab9e3fc057241b7d46f64aa6d57a97fe9de1befcbc9",
+          "evidenceHash": "a4f16a03b69ea97b074bdc9497a3cdd2daece12696c4a8260f025eced9a9a9cd"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The regular description is incorrect in that the target does not have to be hit for the skill to recharge.",
+      "text": "異常：完整說明有誤：此技能不必命中目標，也能完成冷卻。",
+      "reason": "异常只否定冷却所需的命中，不否定来源正文其他门槛；不擅改正文或效果标签的命中条件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2228/variants/skill-version:gww:2228/notes/1",
+          "englishHash": "6cab208a4a458bc7ed2e77be8463a371333408df0144f4720760957c2ee00be8",
+          "evidenceHash": "a4f16a03b69ea97b074bdc9497a3cdd2daece12696c4a8260f025eced9a9a9cd"
+        }
+      ]
+    },
+    {
+      "source": "bug: Both descriptions are incorrect in that only bow attack skills are disabled.",
+      "text": "錯誤：兩種說明都有誤：實際上只有弓箭攻擊技能會被停用。",
+      "reason": "实际被停用的技能范围只限弓箭攻击技能；不是所有攻击技能，也不是所有可持弓使用的技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2228/variants/skill-version:gww:2228/notes/2",
+          "englishHash": "bfc20780ef21cfd76e20689c2824f18c5178c8b773757d323794c515070ff6b6",
+          "evidenceHash": "a4f16a03b69ea97b074bdc9497a3cdd2daece12696c4a8260f025eced9a9a9cd"
+        }
+      ]
+    },
+    {
+      "source": "* If you interrupt with this skill (while target is Dazed for example), the interrupt occurs first, then the bonus damage is applied, even if the target was using a skill.\n* Consider using along with shutdown methods, such as interrupts, to give yourself a window of time in which to hit.",
+      "text": "* 若以此技能打斷目標（例如目標處於暈眩時），會先打斷，再計入額外傷害；即使目標原本正在使用技能也一樣。\n* 可考慮配合打斷等壓制手段，製造能夠命中的時機。",
+      "reason": "打断先于额外伤害，原先正用技能仍能获得伤害。原本一词只属于此Notes时序，不加入正文的伤害条件。Dazed采用固定中文模板的暈眩。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51915/variants/skill-version:gww:51915/notes/0",
+          "englishHash": "17306c745384335c67bd2d43afaebb1c81ea3bce7964ca46a00954789e6cff8d",
+          "evidenceHash": "b4dd8398f9f2b77b712fc9db52fa9b2a001582533f9d91dbd18f5a85f228cf18"
+        }
+      ]
+    },
+    {
+      "source": "*Inform your allies whenever you are about to use this skill. This way, your allies will know when to refrain from using skills.\n*This skill can be used after combat to let allies quickly regain energy.",
+      "text": "* 準備使用此技能時，請先告知盟友，讓他們知道何時應避免使用技能。\n* 此技能可在戰鬥結束後使用，讓盟友快速恢復能量。",
+      "reason": "使用技能会结束再生窗口，故提前告知盟友停用技能；第二项只是战后回能建议，不变成仅限战后使用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15247/variants/skill-version:gww:15247/notes/0",
+          "englishHash": "ca5ee62fb697435836ffc439a1d7ef5bbb6bcf58a9fea40d0efc42836089553b",
+          "evidenceHash": "f9c4c3aec56327303214be049bfbfb625452c0a26c8788dcbff97895a28c93a2"
+        }
+      ]
+    },
+    {
+      "source": "bug: Re-application does not reset the number of uses remaining until the original application would have ended. It appears to count any skill uses against both applications, and the chant will end if the number of uses remaining from the original application reaches 0.",
+      "text": "錯誤：在原先施加的效果本應結束之前，重新施加不會重設剩餘使用次數。每次使用技能，似乎都會同時計入新舊兩次施加的效果；原效果的剩餘使用次數降至 0 時，此聖歌就會結束。",
+      "reason": "重新施加不是申请；本应结束保留假定时间，似乎保留appears。每次使用计入两次施加的计数，不等于获得双倍收益；由原效果剩余次数归零结束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4525/variants/skill-version:gww:4525/notes/1",
+          "englishHash": "541a30873eb681d03de8557b369590a74a32b3fbf16f3bd0c3478b8ae5c8d347",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "* Deep wound covers bleeding.\n* Each of the two attacks inflicts both conditions.",
+      "text": "* 重傷會覆蓋流血。\n* 兩次攻擊各自都會施加這兩種病症。",
+      "reason": "重伤后施加覆盖流血；双重攻击的两次命中各施加两项病症，不是两类攻击各一种病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14603/variants/skill-version:gww:14603/notes/0",
+          "englishHash": "d8e16e8cda4555b8c93e4011b8ea466c8d11215cca7825ab60a4440285bf4f84",
+          "evidenceHash": "c57e698a0a03c09f3c0da2ab8f7a7fd5628076a5d0df4c3fc528563061512462"
+        }
+      ]
+    },
+    {
+      "source": "* Each of Volley's arrows counts as a separate attack.\n* Effects that trigger on attack/hit usually trigger multiple times, although some take effect only once or not at all.[Source claim needs verification] \nVolley also removes Glyphs. Hero AI can use Volley right after a glyph, which removes its effect.",
+      "text": "* Volley 的每支箭矢都算一次獨立攻擊。\n* 在攻擊或命中時觸發的效果通常會觸發多次，但部分效果只會生效一次，或完全不生效。〔來源說法待查證〕 \nVolley 也會移除符號。英雄 AI 可在使用符號後立即使用 Volley，因而移除該符號的效果。",
+      "reason": "每箭独立；usually和部分例外均保留，待查证标记不删。Glyph采用固定模板的符号，不是符文；英雄AI可随即使用并移除其效果，不扩写总会如此。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51925/variants/skill-version:gww:51925/notes/0",
+          "englishHash": "e7215b30d8f7a74581d9bde197b6bd2048c45d875c06088d542c0f0a3890bf87",
+          "evidenceHash": "61e03ce31afd35d42e8792f8b7e5ac73ef0d33635444f776303d0f10cb7bd862"
+        }
+      ]
+    },
+    {
+      "source": "bug: Volley also removes Glyphs. Hero AI can use Volley right after a glyph, which removes its effect.",
+      "text": "錯誤：Volley 也會移除符號。英雄 AI 可在使用符號後立即使用 Volley，因而移除該符號的效果。",
+      "reason": "独立bug字段保留Volley也移除Glyph效果与英雄AI时序；不误作装备符文或雕刻字形。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51925/variants/skill-version:gww:51925/notes/1",
+          "englishHash": "04f4fdd81e5fcb9dd57e629d7bcfad1b09afda20b9c1b64f303a16bb81b843ad",
+          "evidenceHash": "61e03ce31afd35d42e8792f8b7e5ac73ef0d33635444f776303d0f10cb7bd862"
+        }
+      ]
+    },
+    {
+      "source": "-Energy cost",
+      "text": "-能量消耗",
+      "reason": "负号表示能量消耗减少；保留ASCII负号和费用角色，不翻成获得能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15237/variants/skill-version:gww:15237/effects/growth:0:var1/label",
+          "englishHash": "d3c11bf585340a99d169a9d588ed7938139bfbb91722ea4d77d5d49e8c9fa08e",
+          "evidenceHash": "9ff3c6c9576f04ae1f13a70ccf6daadfae9cd3a962abb43eddae9145b12fc1f0"
+        }
+      ]
+    },
+    {
+      "source": "You gain an additional 1 Energy for every 2 points you have in Energy Storage",
+      "text": "你額外獲得 1 點能量，每 2 點能量儲存計算一次",
+      "reason": "额外收益只给本人，按每两点能量储存获得一点能量。保留1至2的来源数字顺序，与本轮前静态正文校订一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4328/variants/skill-version:gww:4328/effects/fixed:4/label",
+          "englishHash": "604141b063baa2e9c3968183b06b0226d0f652613acbc247dca99a3e125045e4",
+          "evidenceHash": "b41f7b04b8dd998786f2e85de55fcb176d75f1fc1fa42d33faa4a4c5fe0203d4"
+        }
+      ]
+    },
+    {
+      "source": "You have +5 armor for each equipped Illusion Magic skill",
+      "text": "你每裝備一個幻術魔法技能，就獲得 +5 護甲",
+      "reason": "施放者每装备一个幻术魔法技能获得+5护甲；装备不是当前施放，不把加成给目标。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1583/variants/skill-version:gww:1583/effects/fixed:2/label",
+          "englishHash": "db6a6328b9e11af707308e0c66bc9ba07f6d107b2ed548af4ab6b7c30be87e45",
+          "evidenceHash": "1dc922c6f136287c6ff163345401126838be308ee51d8e81fe9db3ebcd417b43"
+        }
+      ]
+    },
+    {
+      "source": "For 5…17…20 seconds, the next time each ally within earshot uses a Signet, that ally loses 1 Condition",
+      "text": "在 5…17…20 秒內，音量所及範圍內的每個盟友，下次使用紋章時，該盟友會解除自身 1 項病症",
+      "reason": "每个盟友只在下一次纹章解除自身一项病症。原始◆为来源说明哑元，原样保留，不替换为动态MO占位符。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15241/variants/skill-version:gww:15241/effects/fixed:1/label",
+          "englishHash": "0f199244577aa39292be49d79fea36035b354be7760a9ee4181a9a2927b7f4bd",
+          "evidenceHash": "3bd2b2cc17ff8dc1babc10ae5a2342d26d91eb1cb3ca309775a1519ab791e31e"
+        }
+      ]
+    },
+    {
+      "source": "If Needling Shot strikes a foe below 50% Health, Needling Shot recharges instantly",
+      "text": "若 Needling Shot 命中體力低於 50% 的敵人，Needling Shot 立即完成冷卻",
+      "reason": "按标签原始正文保留命中和严格低于50%及立即冷却；Notes的无需命中异常另列，不混改标签英文事实。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2228/variants/skill-version:gww:2228/effects/fixed:1/label",
+          "englishHash": "f45d6d0af8bafb5da14319df37ec8dd195168be6abf7f2a12b88ba4005dab9f3",
+          "evidenceHash": "a4f16a03b69ea97b074bdc9497a3cdd2daece12696c4a8260f025eced9a9a9cd"
+        }
+      ]
+    },
+    {
+      "source": "Number of skills",
+      "text": "技能使用次數",
+      "reason": "Number of skills在此成长表计数接下来使用技能的次数，不是技能栏里不同技能的数量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4525/variants/skill-version:gww:4525/effects/growth:0:var1/label",
+          "englishHash": "2c2f451205eeb57eb1465914b9951b6fbed354820ba8344daac2409976161c96",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds, the next 1…5…6 skills used by each ally within earshot remove 1 condition from that ally",
+      "text": "在 20 秒內，音量所及範圍內的每個盟友，接下來 1…5…6 次使用技能時，每次都會移除自身 1 項病症",
+      "reason": "每盟友接下来◆次技能使用逐次移除一项病症，恢复旧译丢失的◆与次数角色。持续20秒和每次1项保持，不修改效果scope。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4525/variants/skill-version:gww:4525/effects/fixed:2/label",
+          "englishHash": "c266ba7009f0bd7ec7084cac6b9bcc2c1dc4028927ba0c93cd714d305f03d10d",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "Bleeding and Deep Wound duration",
+      "text": "流血與重傷持續時間",
+      "reason": "此成长轴同时给流血和重伤两病症的持续时间，不是伤害或次数。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14603/variants/skill-version:gww:14603/effects/growth:0:var2/label",
+          "englishHash": "efa20dac2a51e636cbf7389bc3f25a1c1290cd75a40b7932bc6782e1b35ea160",
+          "evidenceHash": "c57e698a0a03c09f3c0da2ab8f7a7fd5628076a5d0df4c3fc528563061512462"
+        }
+      ]
+    },
+    {
+      "source": "Shoot arrows at target foe and up to 3 foes adjacent to your target",
+      "text": "向目標敵人，以及最多 3 個與其緊鄰的敵人射出箭矢",
+      "reason": "主要目标另计，最多三个紧邻敌人；adjacent保持紧邻距离，不扩大到附近或邻近范围。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51925/variants/skill-version:gww:51925/effects/fixed:1/label",
+          "englishHash": "0b35fbf599f224500a494a68cf4404295c38da4e74b0786f491b34d111f72bcc",
+          "evidenceHash": "61e03ce31afd35d42e8792f8b7e5ac73ef0d33635444f776303d0f10cb7bd862"
+        }
+      ]
+    },
+    {
+      "source": "Allies",
+      "text": "盟友",
+      "reason": "目标标签Allies为盟友复数；现有中文准确，保留原值并记录此次逐项审读。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15237/variants/skill-version:gww:15237/target",
+          "englishHash": "177fd547e13732ad1d524e8f9ef63053fedf9a87bef70196aa92ba05e96327e4",
+          "evidenceHash": "9ff3c6c9576f04ae1f13a70ccf6daadfae9cd3a962abb43eddae9145b12fc1f0"
+        }
+      ]
+    }
+  ]
+}

@@ -251,19 +251,6 @@
       ]
     },
     {
-      "source": "* This is one of the few skills that can cause maximum health degeneration on its own.\n* Cracked Armor does not need to be pre-applied to trigger the secondary effect. Degeneration occurs whenever a target suffers from this hex at the same time as Cracked Armor.\n** For example, casting Teinai's Crystals after this skill will inflict all effects from both skills.",
-      "text": "* 這是少數能單獨造成最高程度體力衰減的技能之一。\n* 不必預先施加 Cracked Armor 才能觸發次要效果；只要目標同時帶有此降咒與 Cracked Armor，就會產生衰減。\n** 例如先施放此技能，再施放邸內水晶，兩個技能的全部效果都會生效。",
-      "reason": "區分同時存在與必須預先施加的條件，保留邸內水晶後施也能生效；修正健康退化為體力衰減，不替未證實病症專名另造中文。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:16269/variants/skill-version:gww:16269/notes/0",
-          "englishHash": "b20f8006fdf5620026e80f8896c1a761467e0038e97cd652901198c6f4224713",
-          "evidenceHash": "5c4f2010d3e2a197e7888a237a8dc965ba786777b0b156c105817fde4be437bd"
-        }
-      ]
-    },
-    {
       "source": "* This hex only affects the duration of enchantments and stances used on the target after the hex is applied, previously applied stances and enchantments are not affected, nor will removing the hex restore the original duration of effects already shortened.\n* Faster expiration in this case means a decrease in duration (contrary to Air of Disenchantment).",
       "text": "* 此降咒只會影響施咒後才對目標施加的加持與態勢之持續時間；先前已存在的加持與態勢不受影響。移除此降咒，也不會讓已縮短的效果恢復原本的持續時間。\n* 此處的「更快失效」是指縮短持續時間，與反加持氣息的機制不同。",
       "reason": "修正 hex 誤譯為十六進位；明確限定施咒後新增的加持與態勢，保留解咒不恢復時長，以及與反加持氣息的計時差異。",
@@ -499,8 +486,8 @@
     },
     {
       "source": "Flash Enchantment Spell. (3…13…15 seconds.) Your Dervish enchantments recharge 33% faster. Initial Effect: interrupts all adjacent foes. End Effect: interrupts all adjacent foes. 50% failure chance unless Wind Prayers 5 or higher.",
-      "text": "閃現加持魔法。持續 3…13…15 秒。你的神喚使加持冷卻時間縮短 33%。初始效果：打斷所有緊鄰敵人。結束效果：打斷所有緊鄰敵人。若風之祈禱低於 5，有 50% 機率失敗。",
-      "reason": "修正快閃記憶體與充電誤譯；核對 PvE 與 PvP 共用短文，保留兩次緊鄰打斷、33% 冷卻及風之祈禱低於 5 的失敗條件。 兩版固定頁皆列 Decreased Recharge Time，故明確為冷卻時間縮短 33%，不換算比例。",
+      "text": "閃現加持魔法。持續 3…13…15 秒。你的神喚使加持的冷卻速度提高 33%。初始效果：打斷所有緊鄰敵人。結束效果：打斷所有緊鄰敵人。若風之祈禱低於 5，有 50% 機率失敗。",
+      "reason": "修正快閃記憶體與充電誤譯；核對 PvE 與 PvP 共用短文，保留兩次緊鄰打斷、33% 冷卻及風之祈禱低於 5 的失敗條件。 兩版固定頁皆列 Decreased Recharge Time，故明確為冷卻時間縮短 33%，不換算比例。 第375輪：保留冷卻加快 33% 的來源說法。保留風之祈禱等級門檻。",
       "bindings": [
         {
           "dataset": "skills",

@@ -1,12 +1,11 @@
 {
-  "version": "1.4.10",
-  "reason": "The user explicitly requested merging to main, committing and pushing, publishing a new version and deploying to ZimaBoard on 2026-11-23. This release delivers proofreading pass 9: 199 individually read records with 264 new exact bindings, plus 4 corrected existing records with 8 bindings. All 272 changed Traditional Chinese fields are bound. Cumulative agent coverage is 13433 fields; 120696 field positions remain unreviewed. Agent review does not grant human or in-game approval. Release notes disclose all five strict finding categories, retained source ambiguities and unapproved Friz font distribution license. This exception is limited to 1.4.10 and the exact input fingerprint. Existing fixed English sources and their online-check timestamps are retained; this release does not claim a fresh full online revision check. Source integrity, stale bindings, facts, resources and versions continue to block release.",
-  "fingerprint": "476bf9f255abf6b4ceaec5510f7baa8be937f2cd01d9cca999cbeb8ec71aae6b",
+  "version": "1.5.0",
+  "reason": "The user requested publishing MappingOut 1.5.0 after the full-text proofreading pass. Agent review covers all 133869 fields across the five data packs, with no English baseline gaps. Pass 375 reviewed all 338 remaining numeric flags and revised 67 fields. Each of the 294 current numeric flags is tied to a recorded decision. Human approval, in-game verification, the Latin-word scan and the unapproved Friz Quadrata Std distribution license are disclosed in the release notes. This exception is limited to 1.5.0, the current input fingerprint and the four findings below. Fixed Wiki revisions and their existing check date remain the source evidence. Source, binding, resource and version integrity gates continue to apply.",
+  "fingerprint": "6d8247f32af228033adf6b86a8ecb6920e7cb45e63a18b2d873a2e894e87152b",
   "acceptedFindings": [
-    "12246 Chinese fields still contain untranslated Latin words",
-    "134129 Chinese fields still require review against English Wiki",
-    "2026 English fields still require Wiki source verification",
-    "445 translated fields require numeric/token review",
+    "133869 Chinese fields still require review against English Wiki",
+    "294 translated fields require numeric/token review",
+    "37337 Chinese fields still contain untranslated Latin words",
     "Font distribution not approved: Friz Quadrata Std"
   ]
 }

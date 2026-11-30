@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* If you've completed the quest The Search for a Cure, you must begin (and complete) the Seek out Brother Tosai quest and all follow ups. Until you do, all of the Am Fah in the zone will remain friendly and he won't spawn until you finish the quest chain. If you choose the Refuse to Drink chain, Sun will spawn sooner, during A Monstrous Revelation.",
+      "text": "* 若你已完成「The Search for a Cure」任務，就必須開始並完成「Seek out Brother Tosai」及其全部後續任務。在此之前，區域內所有安費成員都會保持友好；Sun要等你完成整條任務鏈才會出現。若選擇「Refuse to Drink」分支，Sun會較早出現，在「A Monstrous Revelation」期間就會出現。",
+      "reason": "保留完成前置任務後才適用的條件，以及開始並完成全部後續任務的要求。區域內安費維持友好與Sun直到任務鏈結束才出現分開。Refuse to Drink是較早出現的分支例外，不與一般規則合併。Sun是NPC稱呼，不譯成太陽；缺直接中文身份的任務保留英文。安費只讀旅者頁固定身份行。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:e15a4b829608ce9d/npc/notes",
+          "englishHash": "44548545813d893676df91d0980fe03aefd2ce790b3d521b4e102fbe1df8e64e",
+          "evidenceHash": "aab20b99cc9ce4b0148436090646b44c81a5598e62b1ece3ac3dcd7b72397b03"
+        }
+      ]
+    },
+    {
+      "source": "* He does not spawn during Chasing Zenmai, after you speak to Zenmai and entering the Undercity.\n* He will also not spawn during Winds of Change.",
+      "text": "* 在「Chasing Zenmai」任務期間，當你與Zenmai交談並進入地下城之後，他不會出現。\n* 在「Winds of Change」期間，他也不會出現。",
+      "reason": "Chasing Zenmai的限制精確保留在與Zenmai交談並進入地下城之後，不擴為整個任務所有階段。Winds of Change是另一項不出現條件。The Undercity依短模板改為地下城；任務和人物缺直接中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:56640cefc63ebbee/npc/notes",
+          "englishHash": "5b5b7683079a48e00ba6d44f6db699b51cf8e02dc93d86867751e36a13edd2b6",
+          "evidenceHash": "329fdc312b8abebec9af4da751d9582189632c42cd56db33d8e7cc6a923d505b"
+        }
+      ]
+    },
+    {
+      "source": "* If you go near him, he will walk all the way to the south-eastern corner of the Undercity, near Mina Shatter Storm.\n* He will not spawn after speaking to Zenmai in Bukdek Byway and then entering the Undercity with her during Chasing Zenmai.",
+      "text": "* 若你靠近他，他會一路走到地下城的東南角，靠近Mina Shatter Storm的位置。\n* 在「Chasing Zenmai」任務期間，先在巴德克小徑與Zenmai交談，再與她一起進入地下城之後，他不會出現。",
+      "reason": "靠近觸發移動，目的地是地下城東南角、Mina附近，不改成出生點。出現限制保留巴德克小徑對話、再與Zenmai進入地下城的順序。Mina與任務名稱保留英文，不從舊機譯新增專名身份。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:e7effef37d8bb155/npc/notes",
+          "englishHash": "f5116e25e9a4c59046aa9128a97cea27d498b38066e94403894dc830c69718e6",
+          "evidenceHash": "7853f3da5a7c25b944aeecd41514b9d6034130171ee3c18cb6a320bf9ad5194d"
+        }
+      ]
+    },
+    {
+      "source": "* Before you aggro his group, he's clapping and laughing at three female Canthan Peasants, dancing for their Am Fah oppressors.\n* He will not spawn after speaking to Zenmai in Bukdek Byway and then entering the Undercity with her during Chasing Zenmai.",
+      "text": "* 在你引起他所屬敵群的注意前，他正對著三名女性Canthan Peasant鼓掌大笑；她們正在為壓迫她們的安費成員跳舞。\n* 在「Chasing Zenmai」任務期間，先在巴德克小徑與Zenmai交談，再與她一起進入地下城之後，他不會出現。",
+      "reason": "鼓掌大笑者是Mina，跳舞者是三名女性Canthan Peasant；修正舊譯把跳舞主體移給Mina的歧義。安費是壓迫她們的群體。另一項不出現限制保留對話地點、與Zenmai同行及先後順序。Canthan Peasant缺直接中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:16543ae42419b166/npc/notes",
+          "englishHash": "c6419063861dfc7d266c22c4b46ec6f7260001e0bf835db969b2ab28db75b981",
+          "evidenceHash": "c63996fad78513c47c33e311f7b6950f3cc0fb09451fd27566bea79c07276664"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike the other Celestial bosses, his name is spelled the same in the cinematic after talking to Loud Kou.\n* While in the mission and facing Adept Nai, the portal on the far right (southernmost) leads to this boss.",
+      "text": "* 與其他Celestial頭目不同，在與Loud Kou交談後的過場動畫中，他的名字拼寫相同。\n* 在任務中面向Adept Nai時，最右側（最南端）的傳送門通往這名頭目。",
+      "reason": "保留與其他Celestial頭目的比較，以及與Loud Kou交談後才播放的動畫語境。方位以任務中面向Adept Nai為基準，最右側與最南端並列，不按目前UI畫面推測。缺直接中文身份的Celestial、Loud Kou與Adept Nai保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:48dc17dd05e8d13f/npc/notes",
+          "englishHash": "40c33ed4b2f1b7d63d078c84e7a259c474a817389ff58fe3e95f3683c4171863",
+          "evidenceHash": "bcdd5c58ba0bf2076c810d5bd90a2a95c05498ed651587f8b2ec4592b80fa70d"
+        }
+      ]
+    },
+    {
+      "source": "* In the cinematic after talking to Loud Kou, the name is written as \"Tah Mu\".\n* While in the mission and facing Adept Nai, the portal up the right ramp leads to this boss.",
+      "text": "* 在與Loud Kou交談後的過場動畫中，名字寫作「Tah Mu」。\n* 在任務中面向Adept Nai時，右側坡道上方的傳送門通往這名頭目。",
+      "reason": "Tah Mu是固定英文動畫中的拼寫，保留原字，不新增名稱owner或別名。保留與Loud Kou對話後的動畫，以及面向Adept Nai時右側坡道上方的相對方位。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:c1d4c828b8ff381f/npc/notes",
+          "englishHash": "8bd0e128dcc6e3bc3c6b407ad16d61f0213c36532129070b7f1391c1b46815d6",
+          "evidenceHash": "24a87ad28ec8bb65ce3c588d4c2b91b7629d2b00b1940f28fa0704cf6a2fbe7f"
+        }
+      ]
+    },
+    {
+      "source": "* In the cinematic after talking to Loud Kou, the name is written as \"Quon Sang\".\n* While in the mission and facing Adept Nai, the portal up the left ramp leads to this boss.",
+      "text": "* 在與Loud Kou交談後的過場動畫中，名字寫作「Quon Sang」。\n* 在任務中面向Adept Nai時，左側坡道上方的傳送門通往這名頭目。",
+      "reason": "Quon Sang保留動畫英文拼寫，不改成當前頁名或新增別名。傳送門在面向Adept Nai時的左側坡道上方，不交換左右。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:918275df98cc07bd/npc/notes",
+          "englishHash": "1dd345973e2902b8959c1a0638009607f833289ff3692f16a58b95e8ea637368",
+          "evidenceHash": "2081d258da1d44996b73e5c0ef7104f5eb205853f775178c58a52a0bd1f8a8ef"
+        }
+      ]
+    },
+    {
+      "source": "* In the cinematic after talking to Loud Kou, the name is written as \"Kai Jun Don\".\n* While in the mission and facing Adept Nai, the portal on the far left (eastern most) leads to this boss.",
+      "text": "* 在與Loud Kou交談後的過場動畫中，名字寫作「Kai Jun Don」。\n* 在任務中面向Adept Nai時，最左側（最東端）的傳送門通往這名頭目。",
+      "reason": "Kai Jun Don保留動畫英文拼寫，不授予名稱或別名批准。最左側與最東端屬同一傳送門；面向Adept Nai是不可省略的方位基準。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:401db2ce8184bf8c/npc/notes",
+          "englishHash": "82f9690c34443cf6dec14bd98d4e430847501a29af0dbf56de2697fd6a03fd79",
+          "evidenceHash": "769300c9de8cef8f9241d7fc57a7e9df8d34bee2ea43c09de1d39dfa3faa0464"
+        }
+      ]
+    },
+    {
+      "source": "* He will charm a nearby level 15 Elder Crane.\n* Even though he uses a monster skill form of Charm Animal, you can only capture the regular version from him.",
+      "text": "* 他會迷魅附近一隻15級的Elder Crane。\n* 雖然他使用「迷魅動物」的怪物技能版本，你仍只能從他身上捕捉一般版本。",
+      "reason": "level 15是寵物等級，不是關卡。Elder Crane保留完整英文身份，不把Elder誤譯為年老。怪物技能版與可捕捉的一般版分開；中文技能頁只授予迷魅動物名稱，不導入正文效果或數值。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:9c794b4f01c9b38c/npc/notes",
+          "englishHash": "bec2440376b8bd8094ac5b5b54b83773e94e11e1dbd7a8a04f689d1a17016efc",
+          "evidenceHash": "e48b23af844cf4ba10e859fb0e0fdf114be3d305fd75dbe06fb059221d1440c6"
+        }
+      ]
+    },
+    {
+      "source": "*To capture Shroud of Silence, Bound Vizu will need to be killed before the rest of the Afflicted on the center platform as slaying all of them triggers a cutscene and ends the mission.",
+      "text": "* 要捕捉「寂靜遮蔽」，必須在殺光中央平台其餘Afflicted之前擊殺Bound Vizu，因為殺光它們會觸發過場動畫並結束任務。",
+      "reason": "捕捉寂靜遮蔽的擊殺窗口在中央平台其餘Afflicted全數死亡之前；不擴成必須第一個擊殺。殺光它們會觸發動畫並結束任務，保留因果。Afflicted與Bound Vizu缺直接中文身份，保留英文；中文技能頁只支援名稱。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:7949d0259704cde1/npc/notes",
+          "englishHash": "23c6d94a7e514ab23a2e869a1b5b350ea7540ac182a8ed9e67463a454c5e6886",
+          "evidenceHash": "7942a1dec317fc9092e81ef240f1ab6069c9bc3088c7d2da666062062c4e6e2a"
+        }
+      ]
+    },
+    {
+      "source": "* He will only spawn when you get to the location on the map.",
+      "text": "* 只有當你抵達地圖所示位置時，他才會出現。",
+      "reason": "保留到達地圖位置才出現的必要觸發，不擴成固定時間或進區即出現。地圖只指固定來源的地圖，不宣稱當前UI已核驗同一標記。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:1a15516dd32cd0e9/npc/notes",
+          "englishHash": "c957442eb9e95a49c38548eecb2f16ca72aa0b8910ea8b87ba31a278b0658d02",
+          "evidenceHash": "1f6667d6596b6be7cee2a3706946e25cb65a0bd3102f59209166b9a88ccba5d8"
+        }
+      ]
+    },
+    {
+      "source": "* The boss spawns with another Dredge Gardener and can be very hard to kill.\n* Scourge Healing and Scourge Enchantment help to turn the battle in your favor.\n* It is recommended to bring skills that punish and/or remove enchantments or skills like Backfire, Visions of Regret and Spirit Shackles to lower his energy and health fast.\n* This boss is found in an area with lots of patrolling groups of Dredge. Be sure to clear these groups out individually before engaging this boss, as these patrols can quickly stack numbers against you.",
+      "text": "* 這名頭目會與另一名Dredge Gardener一起出現，而且可能很難擊殺。\n* 「災禍治癒」與「災禍加持」有助於讓戰局對你有利。\n* 建議攜帶能懲罰加持、移除加持，或兼具兩者的技能；也可攜帶「魔力反噬」、「懊悔幻想」與「精神束縛」等技能，以迅速降低他的能量與體力。\n* 這名頭目所在區域有大量挖掘者敵群巡邏。與頭目交戰前，務必先逐群清除這些敵群，因為它們可能迅速集結，形成人數優勢來對付你。",
+      "reason": "保留另一名Dredge Gardener同行、可能難殺及兩項技能有助戰局的建議語氣。懲罰加持及／或移除加持包含三種選項，不改成每個技能都同時具有兩效果。三個技能是例子，不各自授予減能減體力的雙重效果或保證。逐群清除巡邏先於接戰；保留巡邏敵群快速集結的危險。挖掘者只讀旅者頁固定身份行。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:b2c5fdb49e968e5e/npc/notes",
+          "englishHash": "ff3bf70dfcecff3759964e02d697b7187cfa9a9532e2d9cf49bc51369c85de26",
+          "evidenceHash": "039c7962248877b96e43220bbe9354db3a5d8224364d398527a49d8152595ddb"
+        }
+      ]
+    }
+  ]
+}

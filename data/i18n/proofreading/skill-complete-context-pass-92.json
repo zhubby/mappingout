@@ -1,0 +1,741 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "You attack 33% faster while under the effects of a shout or chant",
+      "text": "受到戰嚎或聖歌影響期間，你的攻擊速度提高 33%。",
+      "reason": "戰嚎或聖歌是攻速條件；33%不是格擋機率，前句期限與格擋保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1694/variants/skill-version:gww:1694/effects/fixed:2/label",
+          "englishHash": "0c351d2a719dfc30ce5c1cfba15c8bffb05f88bc232703e2b393a394d7a10746",
+          "evidenceHash": "d700fbaf00ced28b909d2377beef0fa733944c35dca2c918add64e2ebb10e433"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1694/variants/skill-version:gww:1694/effects/fixed:2/condition",
+          "englishHash": "0c351d2a719dfc30ce5c1cfba15c8bffb05f88bc232703e2b393a394d7a10746",
+          "evidenceHash": "d700fbaf00ced28b909d2377beef0fa733944c35dca2c918add64e2ebb10e433"
+        }
+      ]
+    },
+    {
+      "source": "You become Diseased for 6 seconds and all nearby foes become Poisoned for 5…17…20 seconds",
+      "text": "你罹患疾病，持續 6 秒；附近所有敵人中毒，持續 5…17…20 秒。",
+      "reason": "自身疾病與附近敵人中毒分開，兩項病症的期限不可互換；Notes暗影步機制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16184/variants/skill-version:gww:16184/effects/growth:0:var2/condition",
+          "englishHash": "1479ec8b9d84ba639e27a3c6590320be6a1f1be81a366724977e002739aa444e",
+          "evidenceHash": "f036afb0ab0e90f4ef5de3bf25cca0404ce1112ae93d22797480186ab2052fbd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16184/variants/skill-version:gww:16184/effects/fixed:2/condition",
+          "englishHash": "1479ec8b9d84ba639e27a3c6590320be6a1f1be81a366724977e002739aa444e",
+          "evidenceHash": "f036afb0ab0e90f4ef5de3bf25cca0404ce1112ae93d22797480186ab2052fbd"
+        }
+      ]
+    },
+    {
+      "source": "You cannot charm an animal that is more than 4 levels above you",
+      "text": "你無法馴服等級比你高超過 4 級的動物。",
+      "reason": "more than 4排除的是高超過4級，不是高4級；Notes已有寵物與可馴服目標限制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1490/variants/skill-version:gww:1490/effects/fixed:0/label",
+          "englishHash": "59cbbd5c26e2edd5b4b56da6d13a5cf2ec772b4d8eb3575ce054fbd1f16d22ab",
+          "evidenceHash": "7cf1ebcd7251e9da12b45cc5687870252fd864a5b9f20c1ab246561a3f3b3db2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1490/variants/skill-version:gww:1490/effects/fixed:0/condition",
+          "englishHash": "59cbbd5c26e2edd5b4b56da6d13a5cf2ec772b4d8eb3575ce054fbd1f16d22ab",
+          "evidenceHash": "7cf1ebcd7251e9da12b45cc5687870252fd864a5b9f20c1ab246561a3f3b3db2"
+        }
+      ]
+    },
+    {
+      "source": "You gain +3 Health regeneration for each condition you are suffering",
+      "text": "你每承受一項病症，便獲得 +3 格體力再生。",
+      "reason": "condition是病症，+3為每項病症的再生格數，不是直接治療點數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1228/variants/skill-version:gww:1228/effects/fixed:1/condition",
+          "englishHash": "bc74d1fc05a7155457cfc57f91f74831872b42c1815b76590423ab4526834d79",
+          "evidenceHash": "35bbec4ba5548318839a9f40adecdd12b32d767fca50ef4652d2fe4604c05da5"
+        }
+      ]
+    },
+    {
+      "source": "You gain 1 Energy plus 30% of the base Energy cost of the skill each time you use Earth Magic",
+      "text": "每次使用地系魔法技能時，你獲得 1 點能量，另加該技能基礎能量消耗的 30%。",
+      "reason": "1點固定回能與30%基礎消耗相加，不是消耗減少或按目前能量計算；Notes捨入保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8196/variants/skill-version:gww:8196/effects/fixed:2/label",
+          "englishHash": "6eda96a25701d73964387cf98e3059b5e49faaa989d303cbc99a1fda368b8d68",
+          "evidenceHash": "14897fef93d1204690fdcb8f2c9f706a9a536631f31e27df3c22208e6d1d821b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8196/variants/skill-version:gww:8196/effects/fixed:1/condition",
+          "englishHash": "6eda96a25701d73964387cf98e3059b5e49faaa989d303cbc99a1fda368b8d68",
+          "evidenceHash": "14897fef93d1204690fdcb8f2c9f706a9a536631f31e27df3c22208e6d1d821b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8196/variants/skill-version:gww:8196/effects/fixed:2/condition",
+          "englishHash": "6eda96a25701d73964387cf98e3059b5e49faaa989d303cbc99a1fda368b8d68",
+          "evidenceHash": "14897fef93d1204690fdcb8f2c9f706a9a536631f31e27df3c22208e6d1d821b"
+        }
+      ]
+    },
+    {
+      "source": "You gain 1 Energy plus 30% of the base Energy cost of the skill each time you use Fire Magic",
+      "text": "每次使用火系魔法技能時，你獲得 1 點能量，另加該技能基礎能量消耗的 30%。",
+      "reason": "回能由使用者獲得且限火系魔法技能；固定1點、基礎消耗比例與Notes捨入分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2774/variants/skill-version:gww:2774/effects/fixed:2/label",
+          "englishHash": "dbb199ea861fec1e4a319de4a88d10f5e03cc27f895399040715fa38eebac510",
+          "evidenceHash": "4a26af1be05b96e95b5c40b8d8fd2831cfae501294e3ff406803b32a0aafcbef"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2774/variants/skill-version:gww:2774/effects/fixed:1/condition",
+          "englishHash": "dbb199ea861fec1e4a319de4a88d10f5e03cc27f895399040715fa38eebac510",
+          "evidenceHash": "4a26af1be05b96e95b5c40b8d8fd2831cfae501294e3ff406803b32a0aafcbef"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2774/variants/skill-version:gww:2774/effects/fixed:2/condition",
+          "englishHash": "dbb199ea861fec1e4a319de4a88d10f5e03cc27f895399040715fa38eebac510",
+          "evidenceHash": "4a26af1be05b96e95b5c40b8d8fd2831cfae501294e3ff406803b32a0aafcbef"
+        }
+      ]
+    },
+    {
+      "source": "You gain 1 Energy plus 30% of the base Energy cost of the skill each time you use Water Magic",
+      "text": "每次使用水系魔法技能時，你獲得 1 點能量，另加該技能基礎能量消耗的 30%。",
+      "reason": "回能由使用者獲得且限水系魔法技能；不是減少30%實際支出，Notes捨入保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11209/variants/skill-version:gww:11209/effects/fixed:2/label",
+          "englishHash": "eb6e5e675c77e9fbe027d2e188462379014115bb771f7728e17a114ce77e6225",
+          "evidenceHash": "2004977cc0f4703b2e338b95c3c1236a3d4632bf3b44168acb4079b674d9a682"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11209/variants/skill-version:gww:11209/effects/fixed:1/condition",
+          "englishHash": "eb6e5e675c77e9fbe027d2e188462379014115bb771f7728e17a114ce77e6225",
+          "evidenceHash": "2004977cc0f4703b2e338b95c3c1236a3d4632bf3b44168acb4079b674d9a682"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11209/variants/skill-version:gww:11209/effects/fixed:2/condition",
+          "englishHash": "eb6e5e675c77e9fbe027d2e188462379014115bb771f7728e17a114ce77e6225",
+          "evidenceHash": "2004977cc0f4703b2e338b95c3c1236a3d4632bf3b44168acb4079b674d9a682"
+        }
+      ]
+    },
+    {
+      "source": "You gain 1 Energy plus 30% of the base Energy cost of the skill whenever you use Air Magic",
+      "text": "每當使用風系魔法技能時，你獲得 1 點能量，另加該技能基礎能量消耗的 30%。",
+      "reason": "回能由使用者獲得且限風系魔法技能；1點與30%相加，Notes捨入保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1740/variants/skill-version:gww:1740/effects/fixed:2/label",
+          "englishHash": "1e56198adbc388b4577c1ea367e6babe98c6b88702fe86eecba5cad6665ba1c4",
+          "evidenceHash": "ed77a2ab0341273e0fec1a408304e70b8beac33ed48af27cebd44080c612f425"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1740/variants/skill-version:gww:1740/effects/fixed:1/condition",
+          "englishHash": "1e56198adbc388b4577c1ea367e6babe98c6b88702fe86eecba5cad6665ba1c4",
+          "evidenceHash": "ed77a2ab0341273e0fec1a408304e70b8beac33ed48af27cebd44080c612f425"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1740/variants/skill-version:gww:1740/effects/fixed:2/condition",
+          "englishHash": "1e56198adbc388b4577c1ea367e6babe98c6b88702fe86eecba5cad6665ba1c4",
+          "evidenceHash": "ed77a2ab0341273e0fec1a408304e70b8beac33ed48af27cebd44080c612f425"
+        }
+      ]
+    },
+    {
+      "source": "You gain 1 Energy plus 50% of the base Energy cost of the skill each time you use magic associated with any of these elements",
+      "text": "每次使用上述任一元素的魔法技能時，你獲得 1 點能量，另加該技能基礎能量消耗的 50%。",
+      "reason": "上述元素承接風火水地，不擴大為所有魔法；固定回能與比例相加，Notes疊加及成本表保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4064/variants/skill-version:gww:4064/effects/fixed:3/label",
+          "englishHash": "c9176468bc8f1cb15a3a5a32207915339225c2a242660a37380d4f56138010aa",
+          "evidenceHash": "5d4460fef08ecd3d3129aa5b2d1700db494d036d786610b82f02e7caae373ea7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4064/variants/skill-version:gww:4064/effects/fixed:2/condition",
+          "englishHash": "c9176468bc8f1cb15a3a5a32207915339225c2a242660a37380d4f56138010aa",
+          "evidenceHash": "5d4460fef08ecd3d3129aa5b2d1700db494d036d786610b82f02e7caae373ea7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4064/variants/skill-version:gww:4064/effects/fixed:3/condition",
+          "englishHash": "c9176468bc8f1cb15a3a5a32207915339225c2a242660a37380d4f56138010aa",
+          "evidenceHash": "5d4460fef08ecd3d3129aa5b2d1700db494d036d786610b82f02e7caae373ea7"
+        }
+      ]
+    },
+    {
+      "source": "You gain 10…56…68 Health and 3…6…7 Energy for each condition suffered by target foe",
+      "text": "目標敵人每承受一項病症，你便獲得 10…56…68 點體力及 3…6…7 點能量。",
+      "reason": "病症計數屬於敵人，兩項資源由使用者獲得；體力獲得不是治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4434/variants/skill-version:gww:4434/effects/growth:0:var1/condition",
+          "englishHash": "ffa85f6c0ed10a71c8c634a916b4800ff0427461b98e7f4b88a8e728b0e25778",
+          "evidenceHash": "1994dbfd1f12279ffbce6bf51824fdbad31853cc5ff69e6af253e1d1492f9744"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4434/variants/skill-version:gww:4434/effects/growth:0:var2/condition",
+          "englishHash": "ffa85f6c0ed10a71c8c634a916b4800ff0427461b98e7f4b88a8e728b0e25778",
+          "evidenceHash": "1994dbfd1f12279ffbce6bf51824fdbad31853cc5ff69e6af253e1d1492f9744"
+        }
+      ]
+    },
+    {
+      "source": "You gain 1…3…3 Energy for each foe within earshot, maximum 8 Energy",
+      "text": "音量所及範圍內每有一名敵人，你便獲得 1…3…3 點能量，總共最多獲得 8 點能量。",
+      "reason": "逐敵計算後套用總上限8；初始效果與結束效果是獨立觸發，不改前後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12845/variants/skill-version:gww:12845/effects/fixed:1/condition",
+          "englishHash": "26650d57dccef922555a5660a6954df574bbf577d5b72d14efcc224af7719b62",
+          "evidenceHash": "954205e2a11b9cad8b7fe9a8957b45be8658ebd21ba9c6f4065aad6664af51fa"
+        }
+      ]
+    },
+    {
+      "source": "You gain 1…3…3 Energy whenever that foe fails to hit in combat",
+      "text": "每當該敵人在戰鬥中未能命中時，你獲得 1…3…3 點能量。",
+      "reason": "fails to hit涵蓋格擋與避開遠程攻擊，不限隨機未命中；回能受益者是施法者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1673/variants/skill-version:gww:1673/effects/growth:0:var1/condition",
+          "englishHash": "9fbd26e9fb82909436903df766e7b129f3298f0f34a7edbd64cf9b3cd5e93363",
+          "evidenceHash": "223bb5a4ac34e0f9de17cd796f163d43d66c75e0bfbff9f9118507ae9a994c9e"
+        }
+      ]
+    },
+    {
+      "source": "You gain 2 strikes of adrenaline for each party member within earshot (maximum 1…7…8 adrenaline)",
+      "text": "音量所及範圍內每有一名隊伍成員，你便獲得 2 格怒氣，總共最多獲得 1…7…8 格怒氣。",
+      "reason": "保留正文隊伍成員與總上限；Notes指出實際計入所有盟友，來源差異不反寫正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/effects/fixed:1/label",
+          "englishHash": "dda8b2fe916fe99933255bbbc0b6739a55475f8f98830bdba0a8a1c717b9592e",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/effects/growth:0:var1/condition",
+          "englishHash": "dda8b2fe916fe99933255bbbc0b6739a55475f8f98830bdba0a8a1c717b9592e",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/effects/fixed:1/condition",
+          "englishHash": "dda8b2fe916fe99933255bbbc0b6739a55475f8f98830bdba0a8a1c717b9592e",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        }
+      ]
+    },
+    {
+      "source": "You gain 3…10…12 Energy if you are within earshot of a spirit",
+      "text": "若你位於靈的音量所及範圍內，便獲得 3…10…12 點能量。",
+      "reason": "PvP是有靈範圍前提的回能，不套用PvE召喚三靈；Notes其他技能比較保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:176113/effects/growth:0:var1/condition",
+          "englishHash": "bb79718f5ac07b7e452514afab8d5bb78a9fc894020b4118f8f665e0df102ed8",
+          "evidenceHash": "1a8ba1e1504ee3fe429691ae0437a66b52a0984ca1d50d9ab52ed73dbd801c09"
+        }
+      ]
+    },
+    {
+      "source": "You gain 4 Energy for every summoned creature you control within earshot (maximum 3…10…12 Energy)",
+      "text": "音量所及範圍內每有一名由你控制的召喚生物，你便獲得 4 點能量，總共最多獲得 3…10…12 點能量。",
+      "reason": "控制權、範圍與總能量上限各自限定；Notes只計靈與不死僕從，不包含所有召喚物的界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5083/variants/skill-version:gww:5083/effects/growth:0:var1/condition",
+          "englishHash": "5bc6d4ac0b8f9a52ccaaadb2aecf154d2995f8f632f6ea210c9f2cde9cfc0fce",
+          "evidenceHash": "e932560e091efbded24ae763cddf5fc175e1c76a1ba6e29dddfe405eeea792dc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5083/variants/skill-version:gww:5083/effects/fixed:1/condition",
+          "englishHash": "5bc6d4ac0b8f9a52ccaaadb2aecf154d2995f8f632f6ea210c9f2cde9cfc0fce",
+          "evidenceHash": "e932560e091efbded24ae763cddf5fc175e1c76a1ba6e29dddfe405eeea792dc"
+        }
+      ]
+    },
+    {
+      "source": "You gain 5…17…20 Energy and all of your Binding Rituals are recharged if a Spirit died in this way",
+      "text": "若有靈以此方式死亡，你獲得 5…17…20 點能量，且你的所有縛靈儀式立即完成回充。",
+      "reason": "有靈因前句死亡才同時觸發回能與儀式回充；不是每死一靈重複回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4214/variants/skill-version:gww:4214/effects/growth:0:var1/condition",
+          "englishHash": "c43e6f4dfcb26e87371f5da5cf4256fde1c0c5f379cf244adfc8db69de47c7b7",
+          "evidenceHash": "c5675d743208152b3f8f4ff84d81b011336abe2b397c9dd99afdf6e787c474c7"
+        }
+      ]
+    },
+    {
+      "source": "You inflict Bleeding for 3…13…15 seconds on target foe and all adjacent foes",
+      "text": "使目標敵人及與其相鄰的所有敵人陷入流血，持續 3…13…15 秒。",
+      "reason": "相鄰以目標為中心，不是使用者；病症期限與目標集合分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1733/variants/skill-version:gww:1733/effects/growth:0:var1/condition",
+          "englishHash": "022b5c5892575086d91779fd9ca271b37e0d5eb7099d44312a20d6228e6c5803",
+          "evidenceHash": "e53ebc71f014e323354918c7444a47b6d65d1433892cdccf30b32416f6dcb79b"
+        }
+      ]
+    },
+    {
+      "source": "You lose 200…80…50 Health and take control of target enemy-controlled spirit",
+      "text": "你失去 200…80…50 點體力，並取得目標敵方控制的靈的控制權。",
+      "reason": "體力損失由使用者承擔；敵方控制的靈不是所有敵對靈，Notes失敗不扣體力保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6409/variants/skill-version:gww:6409/effects/growth:0:varx/condition",
+          "englishHash": "1a0686224f5ab2b7a809e32edbb36e901e78d422f19e97e8950515e2e5a0806c",
+          "evidenceHash": "25e72ac96d5d3e8f4c195bc7d6bb33a69c3c8bf4a179c60a410b56ee76a0444f"
+        }
+      ]
+    },
+    {
+      "source": "You lose all adrenaline and target other ally gains 1…7…8 strikes of adrenaline",
+      "text": "你失去所有怒氣，自身以外的目標盟友獲得 1…7…8 格怒氣。",
+      "reason": "施法者付出全部怒氣，受益者是另一名盟友；不能對自己使用且不是按失去量等額轉移。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51837/variants/skill-version:gww:51837/effects/growth:0:var1/condition",
+          "englishHash": "32552416029fee9b81234e16953903b9b85120118c5074bed6489c775ae58e90",
+          "evidenceHash": "2ae2354a0e96569941998af6c5e76f9192215041e36288781fe8cbd7db0de5d3"
+        }
+      ]
+    },
+    {
+      "source": "You move an additional 15% faster while under the effects of a chant or shout",
+      "text": "受到聖歌或戰嚎影響期間，你的移動速度額外提高 15%。",
+      "reason": "額外加速承接前句15%基礎效果；不把條件加速視為整體僅15%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51910/variants/skill-version:gww:51910/effects/fixed:2/label",
+          "englishHash": "b9764ad6d5ed51dc4196d49e8fc88f250dce292cfe44a1b9391709c4fb9b48bc",
+          "evidenceHash": "d6c61ce2bfc1857ba041b7827e9d7aa2c75516cfd214449f9615a498440749f3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51910/variants/skill-version:gww:51910/effects/fixed:2/condition",
+          "englishHash": "b9764ad6d5ed51dc4196d49e8fc88f250dce292cfe44a1b9391709c4fb9b48bc",
+          "evidenceHash": "d6c61ce2bfc1857ba041b7827e9d7aa2c75516cfd214449f9615a498440749f3"
+        }
+      ]
+    },
+    {
+      "source": "You remove 1 Dervish enchantment and for 1…6…7 seconds you move 25% faster",
+      "text": "移除你身上的 1 項神喚使加持；接下來 1…6…7 秒，你的移動速度提高 25%。",
+      "reason": "移除對象是自身神喚使加持；後句移除成功改為50%與Notes秘法0異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/effects/fixed:1/label",
+          "englishHash": "d1b52325902020e930f5949704bd09ea9acfd4a5c6d328eeeb16cb176af72e7c",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/effects/fixed:2/label",
+          "englishHash": "d1b52325902020e930f5949704bd09ea9acfd4a5c6d328eeeb16cb176af72e7c",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/effects/growth:0:var1/condition",
+          "englishHash": "d1b52325902020e930f5949704bd09ea9acfd4a5c6d328eeeb16cb176af72e7c",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/effects/fixed:1/condition",
+          "englishHash": "d1b52325902020e930f5949704bd09ea9acfd4a5c6d328eeeb16cb176af72e7c",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/effects/fixed:2/condition",
+          "englishHash": "d1b52325902020e930f5949704bd09ea9acfd4a5c6d328eeeb16cb176af72e7c",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        }
+      ]
+    },
+    {
+      "source": "You sacrifice an additional 2% maximum Health per minion healed in this way",
+      "text": "每有一名不死僕從因此受到治療，你便額外犧牲自身最大體力的 2%。",
+      "reason": "犧牲基數是施法者最大體力，按受到治療的僕從逐名計算；Notes涵蓋其他隊伍盟方僕從保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7946/variants/skill-version:gww:7946/effects/fixed:1/label",
+          "englishHash": "bcb9b0db4a36119cb633e41a2f05a11e05e53a849d29aaa421df62a96daab491",
+          "evidenceHash": "b26808f0a21007c918f6a6d8328d7071cebf840343920b020cc5a33257aad97f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7946/variants/skill-version:gww:7946/effects/fixed:1/condition",
+          "englishHash": "bcb9b0db4a36119cb633e41a2f05a11e05e53a849d29aaa421df62a96daab491",
+          "evidenceHash": "b26808f0a21007c918f6a6d8328d7071cebf840343920b020cc5a33257aad97f"
+        }
+      ]
+    },
+    {
+      "source": "You suffer from Weakness for 10 seconds if an enchantment is not removed",
+      "text": "若未移除加持，你陷入虛弱，持續 10 秒。",
+      "reason": "未移除才承受虛弱，承受者是使用者；不與移除成功施加重傷的條件互換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14074/variants/skill-version:gww:14074/effects/fixed:2/condition",
+          "englishHash": "421c868e4453801edbf943bdea1fb31c886f9f8240923ae886b17b728b066490",
+          "evidenceHash": "873288212ada1ded6ccc178a7220ed198bb9379f62fd2a241b55a6e8b44ff212"
+        }
+      ]
+    },
+    {
+      "source": "You teleport to that corpse's location and gain 25…85…100 Health and 5…17…20 Energy",
+      "text": "你傳送到該屍體的位置，並獲得 25…85…100 點體力及 5…17…20 點能量。",
+      "reason": "前句隨機屍體決定目的地，不改為自由選定；體力獲得與能量獲得分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10964/variants/skill-version:gww:10964/effects/growth:0:var1/condition",
+          "englishHash": "b33d79c49a2e90a3d7ade1b0eef12ed0f67cab41730bc3767b5d1854defde824",
+          "evidenceHash": "cad471d1698b4ead0a887d44b48a5bbc01b3d3a7bf42f49074628f930a9491c1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10964/variants/skill-version:gww:10964/effects/growth:0:var2/condition",
+          "englishHash": "b33d79c49a2e90a3d7ade1b0eef12ed0f67cab41730bc3767b5d1854defde824",
+          "evidenceHash": "cad471d1698b4ead0a887d44b48a5bbc01b3d3a7bf42f49074628f930a9491c1"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Bestial Mauling that deals +5…17…20 damage",
+      "text": "你的動物夥伴嘗試以獸性之爪攻擊，造成額外 +5…17…20 點傷害。",
+      "reason": "傷害由寵物攻擊造成且為加值；擊中已倒地敵人才暈眩的條件在後句保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2021/variants/skill-version:gww:2021/effects/growth:0:var1/condition",
+          "englishHash": "7d88c211764d62bc33c2dd022a6302642bdceca538c04be2ff9912682bdfd2af",
+          "evidenceHash": "aec6a45daa01a901cd105e2d3019490caa65b708f71cd979e6edaa2e5651ca2a"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Bestial Pounce that deals +5…17…20 damage",
+      "text": "你的動物夥伴嘗試以野獸突襲攻擊，造成額外 +5…17…20 點傷害。",
+      "reason": "保留嘗試寵物攻擊與額外傷害；後句施放魔法時被擊倒不擴大為任何技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2022/variants/skill-version:gww:2022/effects/growth:0:var1/condition",
+          "englishHash": "58f13e29314e6205c122a31ad65c1acccc23f6e92fe8288483e5f454b81e375b",
+          "evidenceHash": "45d4b764b1df28faa063b6425ede271e6c557e4858e29fe2e2e46479a3ac2cff"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Disrupting Lunge that deals +1…10…12 damage",
+      "text": "你的動物夥伴嘗試以擾亂衝刺攻擊，造成額外 +1…10…12 點傷害。",
+      "reason": "寵物造成加值傷害；後句命中正在使用技能的敵人才中斷及額外停用，Notes下一次攻擊時點保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2507/variants/skill-version:gww:2507/effects/growth:0:var1/condition",
+          "englishHash": "4f43dd6eaf2544592694b8fa5102e169fa17fa5afd91fb1cd0aebeb4e710a8b7",
+          "evidenceHash": "77574bfa12ebc5e79b661e69df653de5d60ae5ed21f97a4641e302dbb31f172b"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Feral Lunge that deals +5…29…35 damage",
+      "text": "你的動物夥伴嘗試以野性衝刺攻擊，造成額外 +5…29…35 點傷害。",
+      "reason": "寵物的額外傷害與後句敵人正在攻擊才流血分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2570/variants/skill-version:gww:2570/effects/growth:0:var1/condition",
+          "englishHash": "f976a59a7d87cc8617b7606f45a5896b78d844af2f4c17b70d6e211b1095be8c",
+          "evidenceHash": "ae5cf36ca7f2f8135ed106b9f5f901b9dedf735edd9466e56abebadceb7de265"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Ferocious Strike that deals +13…25…28 damage",
+      "text": "你的動物夥伴嘗試以兇猛衝擊攻擊，造成額外 +13…25…28 點傷害。",
+      "reason": "傷害由寵物造成；後句命中後怒氣與能量由使用者獲得，Notes固定一格怒氣保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1254/variants/skill-version:gww:1254/effects/growth:0:var1/condition",
+          "englishHash": "189fc0e624c5aef0705b7a06240bd5a52c4c51c38db3179886a3016639561bc9",
+          "evidenceHash": "a1552ab98745c11f6e4392486b41cdc0f0fb16b5249f6004c3a146540bb344b1"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Maiming Strike that deals +5…17…20 damage",
+      "text": "你的動物夥伴嘗試以傷殘之擊攻擊，造成額外 +5…17…20 點傷害。",
+      "reason": "嘗試不保證命中；後句命中才施加殘廢，原文sic標記不帶入譯文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2837/variants/skill-version:gww:2837/effects/growth:0:var1/condition",
+          "englishHash": "e74db5d204da7d17730f3751d023f56749df212d4e227936bf37122da4da5199",
+          "evidenceHash": "a4dbfc2e11e791374cf83e3e780a88f4be6332f5d8115c938aa808386438b4be"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Melandru's Assault that deals +5…17…20 damage",
+      "text": "你的動物夥伴嘗試以梅蘭朵的突擊攻擊，造成額外 +5…17…20 點傷害。",
+      "reason": "PvP初次命中加值與後句目標有加持才對目標及相鄰敵人追加傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:215110/effects/growth:0:var1/condition",
+          "englishHash": "f5ddb32c64496e99b6d80dbbeaa2f11a742c22438a5b1909b6fb1b5f0b4d92e8",
+          "evidenceHash": "bfa7bca230d1ecd1221ea594b198dccda4bc51c09c85fd26cd79aed0cbade68a"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Melandru's Assault that deals +5…17…20 damage to all nearby foes",
+      "text": "你的動物夥伴嘗試以梅蘭朵的突擊攻擊，對附近所有敵人造成額外 +5…17…20 點傷害。",
+      "reason": "PvE附近以目標為中心；Notes指出實際是獨立固定傷害封包，保留正文與機制差異，不套用PvP加持條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:2840/effects/growth:0:var1/condition",
+          "englishHash": "175257bc7af2e4fc7202e2e465acc37d88fcd92bb0f0c13f5465dd2428035ea2",
+          "evidenceHash": "438fb1a0100a4b97293cab90024dbcfa61b0f1f8ed001cdee9a653aea113979a"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Poisonous Bite that Poisons target foe for 5…17…20 seconds",
+      "text": "你的動物夥伴嘗試以毒咬攻擊，使目標敵人中毒，持續 5…17…20 秒。",
+      "reason": "此句只給中毒期限，沒有額外傷害；保留動物夥伴執行攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3036/variants/skill-version:gww:3036/effects/growth:0:var1/condition",
+          "englishHash": "e2ae9fa7abd13cc1005f9a37ee664be09bb8ba4d5822cab7d3f4334cc19e9b3f",
+          "evidenceHash": "a04a84932e5949675c525cf3920d9c71719d60d0795ab7cd00fe2eb19d0a12a3"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Predator's Pounce that deals +5…29…35 damage",
+      "text": "你的動物夥伴嘗試以獵食者突襲攻擊，造成額外 +5…29…35 點傷害。",
+      "reason": "此句傷害由寵物造成；後句命中後體力也由寵物獲得，不改為使用者治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1244/variants/skill-version:gww:1244/effects/growth:0:var1/condition",
+          "englishHash": "17ec3d1eee9b19fbe97a9c8e647c4672280c06891d75556658025061c5fbfb4a",
+          "evidenceHash": "26ab342eaa6be769e28ce6e04c6dd47c9083c0442925d91077561672ed551262"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Savage Pounce that deals +5…17…20 damage",
+      "text": "你的動物夥伴嘗試以野性突襲攻擊，造成額外 +5…17…20 點傷害。",
+      "reason": "保留寵物的嘗試與額外傷害；後句對施放魔法者擊倒分開，不混同野性衝刺。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6507/variants/skill-version:gww:6507/effects/growth:0:var1/condition",
+          "englishHash": "6bde7a45b08c9a96fda1a4829b3190ef6c359e3600520ff1202ba1809d14175a",
+          "evidenceHash": "acf61422cda257bd010f4a527c62a4bdfa163d266ff9e257601304d25554af31"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Scavenger Strike that deals +10…22…25 damage",
+      "text": "你的動物夥伴嘗試以食腐獸之擊攻擊，造成額外 +10…22…25 點傷害。",
+      "reason": "寵物造成加值；後句命中有病症敵人後能量由使用者獲得，條件不擴大。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6509/variants/skill-version:gww:6509/effects/growth:0:var1/condition",
+          "englishHash": "7623cefd1726c37f2ecfc9a66bd68c55c282b37e19140254c9bc3be0ca1c82d7",
+          "evidenceHash": "a7233b35105734b60dbe918234ef506fab8d691931adc883a91af6fb63d58622"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts an Enraged Lunge that applies a Deep Wound to target foe for 5…17…20 seconds and deals +10…42…50 damage",
+      "text": "你的動物夥伴嘗試以暴怒衝刺攻擊，使目標敵人受到重傷，持續 5…17…20 秒，並造成額外 +10…42…50 點傷害。",
+      "reason": "PvE重傷期限與額外傷害兩量分開；不套用PvP逐項冷卻技能加成與60上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:2569/effects/growth:0:var1/condition",
+          "englishHash": "4ad6c749670d61c89f46597c2ffe09afd7a316faf5b0cd54489052b6b42c9b7f",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:2569/effects/growth:0:var2/condition",
+          "englishHash": "4ad6c749670d61c89f46597c2ffe09afd7a316faf5b0cd54489052b6b42c9b7f",
+          "evidenceHash": "6014dc8c65da13aa22baccb3dacb00064c6074000b485352e9c5522f6f47a603"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion will travel with you whenever you have Charm Animal equipped and have at least 8 points in Beast Mastery",
+      "text": "當你裝備迷魅動物，且野獸支配至少達到 8 點時，你的動物夥伴才會與你同行。",
+      "reason": "法典版本同時要求裝備技能與屬性門檻，8點不是動物等級或一般版本規則。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1490/variants/skill-version:gww:227503/effects/fixed:0/label",
+          "englishHash": "84c7358d32b3190b33f07f28119c89f10f323cc5bbf9480b0a5b98b7a70bb910",
+          "evidenceHash": "1fe8de9e193f6f230d09ffa00f66ca0e2ff183e252ddc7212de44a6bd74f1c83"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1490/variants/skill-version:gww:227503/effects/fixed:0/condition",
+          "englishHash": "84c7358d32b3190b33f07f28119c89f10f323cc5bbf9480b0a5b98b7a70bb910",
+          "evidenceHash": "1fe8de9e193f6f230d09ffa00f66ca0e2ff183e252ddc7212de44a6bd74f1c83"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion's next attack is a Pounce that deals +5…17…20 damage",
+      "text": "你的動物夥伴下一次攻擊會使用突襲，造成額外 +5…17…20 點傷害。",
+      "reason": "next attack限定寵物下一次攻擊；後句移動敵人被擊倒分開，不保證攻擊命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3037/variants/skill-version:gww:3037/effects/growth:0:var1/condition",
+          "englishHash": "835c9d56736e15fca5fbbf4c97a7227ae22503e30edaededcd1c899ed1cc07b7",
+          "evidenceHash": "64b53dce91fde3cc18240f62e2000bc08d00a6819db7eb56962e2cfe60ae4388"
+        }
+      ]
+    },
+    {
+      "source": "Your attack skills are disabled for 1 second, and your stances and enchantments are disabled for 10 seconds",
+      "text": "你的攻擊技能被停用 1 秒，姿態與加持被停用 10 秒。",
+      "reason": "停用的是技能，不是移除已生效姿態或加持；兩類停用期限分開，Notes怒氣損失保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13709/variants/skill-version:gww:13709/effects/fixed:1/condition",
+          "englishHash": "a04b07abf569a295c7ce1fe016d7c40113a4b3398e15bdc0b04d3c055948591d",
+          "evidenceHash": "6f09b43c622c00a653742a07d7a8fd5f588961a1c6faa980478f1aa017e94367"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13709/variants/skill-version:gww:13709/effects/fixed:2/condition",
+          "englishHash": "a04b07abf569a295c7ce1fe016d7c40113a4b3398e15bdc0b04d3c055948591d",
+          "evidenceHash": "6f09b43c622c00a653742a07d7a8fd5f588961a1c6faa980478f1aa017e94367"
+        }
+      ]
+    },
+    {
+      "source": "Your next 1…3…3 non-Illusion spells use your Illusion attribute instead of its normal attribute",
+      "text": "你接下來施放的 1…3…3 個非幻術系魔法，改以你的幻術魔法屬性計算，取代各魔法原本的屬性。",
+      "reason": "非Illusion排除幻術魔法所屬魔法，不是排除幻術師職業；Notes失敗機率、無屬性及稱號消耗保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1335/variants/skill-version:gww:1335/effects/growth:0:var1/condition",
+          "englishHash": "f075a8bb49321afc5d7042d244d4a7cb1a28c3138b880dc2df0750980ad66d78",
+          "evidenceHash": "186951243fd0483ffca7d5e571dbc6a17a9d60e17a9cb7fae2838c63b035bc1d"
+        }
+      ]
+    },
+    {
+      "source": "Your next Healing or Protection Prayer spell that targets an ally heals for an additional 20…84…100 Health",
+      "text": "你下一個以盟友為目標的治療祈禱或防護祈禱魔法，額外恢復 20…84…100 點體力。",
+      "reason": "屬性術語沿用中文來源；必須以盟友為目標，Notes無固有治療亦生效與復活無效保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2899/variants/skill-version:gww:2899/effects/growth:0:var2/condition",
+          "englishHash": "824b30989aa66aacc4f482fafcfd941e4bf42a93d874eacfcb51304e58e1f43f",
+          "evidenceHash": "52a42dd7a76f4109d7a5ccc0562d262690f314d2e4d9df258e477c5f269271eb"
+        }
+      ]
+    },
+    {
+      "source": "Your next successful melee hit does +10…66…80 damage and this stance ends",
+      "text": "你下一次成功的近戰命中造成額外 +10…66…80 點傷害，隨後此姿態結束。",
+      "reason": "PvP額外傷害只在下一次成功近戰命中；Notes近戰技能先取消與鐮刀只一個敵人受加值保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4260/variants/skill-version:gww:321771/effects/growth:0:var2/condition",
+          "englishHash": "6c1ecc7b373adfeb74fd12196579f893ec6687da11549f23e27a7c85b5693b40",
+          "evidenceHash": "ade2168e7a1a2abaa75a56d94135396fb9329463e3c937a97af69a435e30bbfb"
+        }
+      ]
+    },
+    {
+      "source": "Your next successful melee hit does +10…74…90 damage and this stance ends",
+      "text": "你下一次成功的近戰命中造成額外 +10…74…90 點傷害，隨後此姿態結束。",
+      "reason": "PvE加值獨立且不是所有近戰攻擊；後句使用技能結束與Notes多目標限制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4260/variants/skill-version:gww:4260/effects/growth:0:var2/condition",
+          "englishHash": "54701bb85e63d970e386b5b5de019bf995cd343ed7de1f8d9aeb47175cacb65f",
+          "evidenceHash": "0e58037f2b34b217cfedfe7798e5f653827589f9970d93a926984f8c057c7338"
+        }
+      ]
+    }
+  ]
+}

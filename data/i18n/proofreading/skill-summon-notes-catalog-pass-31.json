@@ -1,0 +1,735 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* When the Shambling Horror dies, the spawned Jagged Horror will trigger Explosive Growth, Boon of Creation, and Spirit's Gift.\n* Shambling Horrors are good targets for Taste of Death and Feast for the Dead, since it leaves a Jagged Horror when it dies.\n* When combined with Jagged Bones, two Jagged Horrors are produced.\n* The level of the Jagged Horror is determined by the Death Magic rank of the caster when the Shambling Horror was created.\n* Masterless Shambling Horrors do not spawn a Jagged Horror when they die.\n* This skill has a much longer recharge when compared to most animation skills, and thus cannot be relied upon alone to create a full army of minions.\n* The bleeding lasts for 25 seconds.\nThe descriptions do not mention the duration of the bleeding inflicted by the Jagged Horror.",
+      "text": "* Shambling Horror 死亡後產生的 Jagged Horror，會觸發爆發增長、創物者恩賜與生靈天賦。\n* Shambling Horror 適合作為死亡滋味或死亡盛宴的目標，因為死亡後仍會留下 Jagged Horror。\n* 搭配鋸齒骸骨，可產生兩個 Jagged Horror。\n* Jagged Horror 的等級，依最初創造 Shambling Horror 時施法者的死亡魔法等級決定。\n* 無主的 Shambling Horror 死亡時，不會產生 Jagged Horror。\n* 與多數操縱僕從的技能相比，此技能冷卻時間長得多，因此不能單靠它建立完整的僕從軍團。\n* 流血持續 25 秒。\n技能說明未提及 Jagged Horror 造成的流血持續時間。",
+      "reason": "重新審讀並保留原文：兩種實體、觸發技能、死亡替換、創造時死亡魔法等級、無主例外、冷卻限制及流血25秒均與固定來源一致。技能鋸齒骸骨有中文身份，不用它推導實體名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14053/variants/skill-version:gww:14053/notes/0",
+          "englishHash": "6fcedc9c8f5011f389c07c67e9743812e0f03e5c9d2954a988f5ccffb89c5f10",
+          "evidenceHash": "d6cfe09dc5a25c539aa7e1f8cc742482a0168ac31abad3646e6fa56238b2a6c4"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The descriptions do not mention the duration of the bleeding inflicted by the Jagged Horror.",
+      "text": "異常：技能說明未提及 Jagged Horror 造成的流血持續時間。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14053/variants/skill-version:gww:14053/notes/1",
+          "englishHash": "56ee5f3b95cedd14bd2673e681553c83de248c180ccf2767bc1bfd22e88de3fd",
+          "evidenceHash": "d6cfe09dc5a25c539aa7e1f8cc742482a0168ac31abad3646e6fa56238b2a6c4"
+        }
+      ]
+    },
+    {
+      "source": "* When used against Charr, the Ebon Vanguard Assassin can survive long enough to complete up to two attack chains. When used against other foes, the Assassin only has enough time for a single attack chain.\n** All its skills are unblockable\n** His Iron Palm will knock down foes that are hexed or suffering from a condition.\n* You can create multiple Assassins in an area.\n* It is not infused nor does it leave an exploitable corpse.\n* When its summoning period ends, it appears to Shadow Step into nothingness.\n* It will be higher than level 20 if cast under the effects of Signet of Illusions with an Illusion Magic rank 17 or more.\n\nThe Assassin doesn't shadow step; it is spawned directly next to the target.\nThe Assassin is counted as a created creature for Spirit's Gift, Explosive Growth, and Boon of Creation. However, it does not count as a summoned creature and is not affected by Spawning Power. Despite this classification, it is not affected by sulfur.\nThough the Assassin does not count towards the minion cap, summoning one will cause the game to check the players minion control limit, potentially destroying any minions over the limit.\nThe Assassin does not always target the foe targeted by the caster, but instead targets the foe closest to its creation point.\nVery rarely, the assassin may survive indefinitely. This can occur if resurrected by an enemy-created Restoration spirit, as by Reborn Irukandji.",
+      "text": "* 對夏爾使用時，Ebon Vanguard Assassin 的存活時間足以完成最多兩套連擊；對其他敵人使用時，只夠完成一套。\n** 他的所有技能都無法被格擋。\n** 他的鐵掌會擊倒帶有降咒或病症的敵人。\n* 你可以在同一區域創造多名暗殺者。\n* 暗殺者未經灌注魔力，也不會留下可利用的屍體。\n* 召喚時間結束時，暗殺者看起來會以暗影步伐消失。\n* 若在幻術魔法等級至少 17 的幻術紋章效果下施放，暗殺者的等級會超過 20。\n\n暗殺者實際上不會使用暗影步伐，而是直接生成在目標旁。\n對於生靈天賦、爆發增長與創物者恩賜，暗殺者視為被創造的生物。然而，暗殺者不算召喚生物，也不受召喚屬性影響。儘管有上述分類，暗殺者仍不受硫磺影響。\n暗殺者本身不計入不死僕從上限；召喚一名暗殺者時，遊戲仍會檢查玩家的不死僕從控制上限，因而可能摧毀超出上限的不死僕從。\n暗殺者不一定以施法者指定的敵人為目標，而會以距離其生成位置最近的敵人為目標。\n極少數情況下，暗殺者可能無限期存活。若被敵方使用復甦創造的靈復活，例如 Reborn Irukandji 所創造的靈，就可能發生此情況。",
+      "reason": "逐句保留夏爾最多兩套與其他敵人一套連擊、不可格擋、降咒或病症擊倒、可創造多名、屍體與灌注、看似消失及幻術等級條件。異常段另核對直接生成、創造與召喚分類、僕從上限檢查、最近生成位置目標及罕見無限期存活；保留可能性，完整無證專名留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/notes/0",
+          "englishHash": "11a270c16aac2966c25d5629535cf208f0d5fa346ca74b658d9aa0aef941e565",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The Assassin doesn't shadow step; it is spawned directly next to the target.",
+      "text": "異常：暗殺者實際上不會使用暗影步伐，而是直接生成在目標旁。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/notes/1",
+          "englishHash": "02d4c884df30182513449a98e78b50ee5e22a6321ebe3dfebdac8c2aa50cb6e7",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The Assassin is counted as a created creature for Spirit's Gift, Explosive Growth, and Boon of Creation. However, it does not count as a summoned creature and is not affected by Spawning Power. Despite this classification, it is not affected by sulfur.",
+      "text": "異常：對於生靈天賦、爆發增長與創物者恩賜，暗殺者視為被創造的生物。然而，暗殺者不算召喚生物，也不受召喚屬性影響。儘管有上述分類，暗殺者仍不受硫磺影響。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/notes/2",
+          "englishHash": "c85faac904c28f907fb9c398db42cc64aa9cfbf8cba67f9919318a1b4dfe7336",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "bug: Though the Assassin does not count towards the minion cap, summoning one will cause the game to check the players minion control limit, potentially destroying any minions over the limit.",
+      "text": "程式錯誤：暗殺者本身不計入不死僕從上限；召喚一名暗殺者時，遊戲仍會檢查玩家的不死僕從控制上限，因而可能摧毀超出上限的不死僕從。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/notes/3",
+          "englishHash": "4aa29f85febea108ad1fefe6df24d82c04dabd0440f059ec0ee2c643e9c761d7",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The Assassin does not always target the foe targeted by the caster, but instead targets the foe closest to its creation point.",
+      "text": "異常：暗殺者不一定以施法者指定的敵人為目標，而會以距離其生成位置最近的敵人為目標。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/notes/4",
+          "englishHash": "51b55e73fd76cf136a9e9f64ccd9528f4f3e1bf755de18783e6f22b90f28fdc2",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "bug: Very rarely, the assassin may survive indefinitely. This can occur if resurrected by an enemy-created Restoration spirit, as by Reborn Irukandji.",
+      "text": "程式錯誤：極少數情況下，暗殺者可能無限期存活。若被敵方使用復甦創造的靈復活，例如 Reborn Irukandji 所創造的靈，就可能發生此情況。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/notes/5",
+          "englishHash": "81708cabf2190057dedf40ab14ed6441ad3774ce02610ae597a439b95bbabcce",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is a Charr, the Assassin lives for 24…30 seconds",
+      "text": "如果該敵人是夏爾，則暗殺者的存活時間為 24…30 秒",
+      "reason": "重新審讀並保留現有譯文；夏爾24…30秒與非夏爾12…15秒分支、目標敵人及暗殺者存活時間均符合固定條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/effects/growth:0:var2/condition",
+          "englishHash": "904e1947925cded9e117f657d5bd80c05e0772821d13972fd29b6df43bfb79a3",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is not a Charr, the Assassin lives for 12…15 seconds",
+      "text": "如果目標敵人不是夏爾，則暗殺者的存活時間為 12…15 秒",
+      "reason": "重新審讀並保留現有譯文；夏爾24…30秒與非夏爾12…15秒分支、目標敵人及暗殺者存活時間均符合固定條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/effects/growth:0:var3/condition",
+          "englishHash": "07da16155291a8cb53511ea17fb00b8226f90df547a029edf91bed8756fd9f77",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "* When the summon dies, it leaves a non-exploitable corpse. \n* It deals cold damage with attacks, which use less than normal wand or spell range.\n* It will cast hexes on multiple targets.\n* At level 20 (rank 5) it has 15 in Water Magic.\n\nThe description is misleading: you can have one active Asura Summon per player.",
+      "text": "* 召喚物死亡時，會留下一具無法利用的屍體。\n* 攻擊造成冰凍傷害，攻擊射程短於一般魔杖攻擊或法術的射程。\n* 它會對多個目標施放降咒。\n* 召喚物等級為 20（阿蘇拉稱號階級 5）時，水系魔法等級為 15。\n\n技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "冰凍傷害與水系魔法依固定中文身份；分開召喚物等級20、阿蘇拉稱號階級5與水系魔法15。保留不可利用屍體、較短攻擊射程、多目標降咒及每名玩家共存上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58308/variants/skill-version:gww:58308/notes/0",
+          "englishHash": "c6dcc5d20811268286ce1208cc08269b8eefa04016b941ce9191435963bfae4c",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The description is misleading: you can have one active Asura Summon per player.",
+      "text": "異常：技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58308/variants/skill-version:gww:58308/notes/1",
+          "englishHash": "ea385599590797c041dcf1d279102ce46ea43884e862616a7d1588ea4c686f78",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "Summon a level 14…20 Ice Imp that lives for 40…60 seconds and has Ice Spikes",
+      "text": "召喚一個等級 14…20 的冰小惡魔，存活 40…60 秒，並擁有冰之尖刺",
+      "reason": "此時間效果與同版等級效果共用完整召喚條件，逐句核對實體等級、存活秒數與所帶技能；不追加下一句共存上限。名稱依固定中文證據或完整英文回退。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58308/variants/skill-version:gww:58308/effects/growth:0:var2/condition",
+          "englishHash": "5f2481b7b56b5f2cc09883c6020000406bb8c2e9d78b914119be54d139370297",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58308/variants/skill-version:gww:58308/effects/fixed:2/label",
+          "englishHash": "54fdf592b6ebf0168b5cdadf4f75a35c8d015b8a2835166d9919a8dcb11bc876",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58308/variants/skill-version:gww:58308/effects/fixed:2/condition",
+          "englishHash": "54fdf592b6ebf0168b5cdadf4f75a35c8d015b8a2835166d9919a8dcb11bc876",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "* When the summon dies, it leaves a non-exploitable corpse. \n* The summoned Mursaat is not infused against Spectral Agony.\n* It deals lightning damage on normal attacks.\n* It will not cast Enervating Charge on foes suffering from Weakness; at high enough Asura rank, it can maintain that condition on two targets.\n* At level 20 (rank 5) it has 15 in Air Magic.\n\nThe description is misleading: you can have one active Asura Summon per player.",
+      "text": "* 召喚物死亡時，會留下一具無法利用的屍體。\n* 召喚出的馬賽特未經灌注魔力來抵禦 Spectral Agony。\n* 普通攻擊造成閃電傷害。\n* 它不會對帶有虛弱的敵人施放衰弱電擊；阿蘇拉稱號階級足夠高時，它能在兩個目標身上維持虛弱。\n* 召喚物等級為 20（阿蘇拉稱號階級 5）時，風系魔法等級為 15。\n\n技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "區分未經灌注魔力與保證免疫，Spectral Agony缺中文身份留英文。保留普通攻擊閃電傷害、不對虛弱目標施放及高稱號階級維持兩個目標的條件；分開實體、稱號與屬性等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58310/variants/skill-version:gww:58310/notes/0",
+          "englishHash": "69604d319e2626df875aa5cd2b530fcd309378f81c00b920b315b20c9141e4e9",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The description is misleading: you can have one active Asura Summon per player.",
+      "text": "異常：技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58310/variants/skill-version:gww:58310/notes/1",
+          "englishHash": "ea385599590797c041dcf1d279102ce46ea43884e862616a7d1588ea4c686f78",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "Summon a level 14…20 Mursaat that lives for 40…60 seconds and has Enervating Charge",
+      "text": "召喚一個等級 14…20 的馬賽特，存活 40…60 秒，並擁有衰弱電擊",
+      "reason": "此時間效果與同版等級效果共用完整召喚條件，逐句核對實體等級、存活秒數與所帶技能；不追加下一句共存上限。名稱依固定中文證據或完整英文回退。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58310/variants/skill-version:gww:58310/effects/growth:0:var2/condition",
+          "englishHash": "a3be3d04376c55252743da5c6fb57c763190486a634b26c1b70c1bc037752d0c",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active at a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58310/variants/skill-version:gww:58310/effects/fixed:2/label",
+          "englishHash": "127599ac0a28cfb7f7484b637c03031dad775fde7674b4f02b931e74feb1f132",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active at a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58310/variants/skill-version:gww:58310/effects/fixed:2/condition",
+          "englishHash": "127599ac0a28cfb7f7484b637c03031dad775fde7674b4f02b931e74feb1f132",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "* Combat stats at level 20 (rank 5 or above): \n** It will normally do three attacks between Stoning with one cast every 6 seconds. However, it benefits from its staff's chance for half recharge time of spells 20% of the time. On these occasions it will complete its second normal attack at 2.625 seconds before casting Stoning again (see Activation Time and Attack speed). \n** Its normal attacks deal between 16 and 46 earth damage on targets with 60 armor, and can benefit from weapon spells.\n** It has 15 in Earth Magic.\n** It has enough energy to use stoning 10 times during its lifespan, and will use it 9-10 times depending on the staff's recharge effect. As such, using a skill that reduces recharge time, like Ebon Battle Standard of Wisdom, will not have any noticable effect unless combined with a skill that grants energy. \n* When the summon dies, it leaves a non-exploitable corpse. \n* The summoned Naga is not infused against Spectral Agony.\n* Its Stoning works best if one or more members of the party inflict Weakness on targets. However, it will not always cast the spell on weakened foes.\n* It is considered a non-spirit ally.\n\nThe description is misleading: you can have one active Asura Summon per player.",
+      "text": "* 召喚物等級 20 時的戰鬥數據（阿蘇拉稱號階級 5 或以上）：\n** 通常每兩次石箭之間會進行三次普通攻擊，石箭每 6 秒施放一次。但其法杖有 20% 機率使法術冷卻時間減半；觸發時，它會在 2.625 秒完成第二次普通攻擊，隨即再次施放石箭，詳見施展時間與攻擊速度。\n** 普通攻擊對護甲 60 的目標造成 16 至 46 點土系傷害，並可受武裝魔法加成。\n** 地系魔法等級為 15。\n** 存活期間的能量足以施放 10 次石箭；依法杖的冷卻效果，實際會施放 9 至 10 次。因此，除非搭配提供能量的技能，否則使用 Ebon Battle Standard of Wisdom 等縮短冷卻時間的技能，不會產生明顯效果。\n* 召喚物死亡時，會留下一具無法利用的屍體。\n* 召喚出的納迦未經灌注魔力來抵禦 Spectral Agony。\n* 隊伍中若有至少一名成員對目標施加虛弱，便能充分發揮其石箭效果；但它不一定會對帶有虛弱的敵人施放石箭。\n* 它屬於非靈盟友。\n\n技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對階級5或以上、三次攻擊、6秒、20%機率、2.625秒、16至46傷害、護甲60、屬性15及10與9至10次施放。除非搭配供能的必要條件不變；武裝魔法、非靈盟友和阿蘇拉用固定中文。泛稱Naga可譯納迦，完整Naga Shaman仍留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58309/variants/skill-version:gww:58309/notes/0",
+          "englishHash": "5ee59b1dbb7c36192c29039b7edc5b5098335ebdccde98bee7bc142fb04255b2",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The description is misleading: you can have one active Asura Summon per player.",
+      "text": "異常：技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58309/variants/skill-version:gww:58309/notes/1",
+          "englishHash": "ea385599590797c041dcf1d279102ce46ea43884e862616a7d1588ea4c686f78",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "Summon a level 14…20 Naga Shaman that lives for 40…60 seconds and has Stoning",
+      "text": "召喚一個等級 14…20 的 Naga Shaman，存活 40…60 秒，並擁有石箭",
+      "reason": "此時間效果與同版等級效果共用完整召喚條件，逐句核對實體等級、存活秒數與所帶技能；不追加下一句共存上限。名稱依固定中文證據或完整英文回退。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58309/variants/skill-version:gww:58309/effects/growth:0:var2/condition",
+          "englishHash": "642a16f066aa4ab86de2ad13a6d624300a1f841c41ca4f2107472dee843d6e99",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58309/variants/skill-version:gww:58309/effects/fixed:2/label",
+          "englishHash": "54fdf592b6ebf0168b5cdadf4f75a35c8d015b8a2835166d9919a8dcb11bc876",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58309/variants/skill-version:gww:58309/effects/fixed:2/condition",
+          "englishHash": "54fdf592b6ebf0168b5cdadf4f75a35c8d015b8a2835166d9919a8dcb11bc876",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "* When the summon dies, it leaves a non-exploitable corpse. \n* At level 20 (rank 5) it has 15 in Fire Magic.\n* This creature attacks at less than normal range for wands and spells.\nThe description is misleading: you can have one active Asura Summon per player.\nUnlike regular Ruby Djinn, the creature summoned by this skill is fleshy.",
+      "text": "* 召喚物死亡時，會留下一具無法利用的屍體。\n* 召喚物等級為 20（阿蘇拉稱號階級 5）時，火系魔法等級為 15。\n* 此生物的攻擊射程短於一般魔杖攻擊或法術的射程。\n技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。\n與一般的紅寶石巨靈不同，此技能召喚的是有血肉的生物。",
+      "reason": "分開召喚物等級20、阿蘇拉稱號階級5與火系魔法15，保留不可利用屍體、較短攻擊射程與每名玩家共存上限。fleshy依普通分類語義譯有血肉的生物，不冒充官方術語或改變一般紅寶石巨靈的對照。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58311/variants/skill-version:gww:58311/notes/0",
+          "englishHash": "bf840b308039f58c2e19a1b40da4608306e3d3e30a70908529cbc8843fdb4212",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The description is misleading: you can have one active Asura Summon per player.",
+      "text": "異常：技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58311/variants/skill-version:gww:58311/notes/1",
+          "englishHash": "ea385599590797c041dcf1d279102ce46ea43884e862616a7d1588ea4c686f78",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike regular Ruby Djinn, the creature summoned by this skill is fleshy.",
+      "text": "異常：與一般的紅寶石巨靈不同，此技能召喚的是有血肉的生物。",
+      "reason": "逐句核對獨立異常或程式錯誤標記，保留原陳述、可能性和限定；不把生成、分類或每玩家上限混入完整技能說明。復甦是技能名，所創造的靈不改稱靈魂；無證完整專名保留英文。 fleshy按普通分類語義譯有血肉的生物，不授予遊戲內名稱核驗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58311/variants/skill-version:gww:58311/notes/2",
+          "englishHash": "d3973a33562e38bd7185a5b66aef4f918ff6c484a334351afe38d891aadf51ab",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Summon a level 14…20 Ruby Djinn that lives for 40…60 seconds and has Immolate",
+      "text": "召喚一個等級 14…20 的紅寶石巨靈，存活 40…60 秒，並擁有火焰焚身",
+      "reason": "此時間效果與同版等級效果共用完整召喚條件，逐句核對實體等級、存活秒數與所帶技能；不追加下一句共存上限。名稱依固定中文證據或完整英文回退。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58311/variants/skill-version:gww:58311/effects/growth:0:var2/condition",
+          "englishHash": "4b651ad1dcc741a1ac6b66c7425389befd26a1d2af1f20fbc09b9285700f9dc5",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active at a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58311/variants/skill-version:gww:58311/effects/fixed:2/label",
+          "englishHash": "127599ac0a28cfb7f7484b637c03031dad775fde7674b4f02b931e74feb1f132",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Only 1 Asura Summon can be active at a time",
+      "text": "同一時間只能維持 1 個阿蘇拉召喚生物",
+      "reason": "這句限制同時存在的阿蘇拉召喚生物數量，不限制施放次數；不加入只在異常段出現的每名玩家。固定常量1及既有點數單位不變；本輪不授予單位分類語義批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58311/variants/skill-version:gww:58311/effects/fixed:2/condition",
+          "englishHash": "127599ac0a28cfb7f7484b637c03031dad775fde7674b4f02b931e74feb1f132",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ice Imp that lives for 40…60 seconds and has Ice Spikes. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的冰小惡魔，存活 40…60 秒，並擁有冰之尖刺。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:304/description",
+          "englishHash": "1e7297038a86107ff53bd6e3004da556f0bbe14ea3bb2a689e82222cadd66bba",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ice Imp that lives for 40…60 seconds and has Ice Spikes. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的冰小惡魔，存活 40…60 秒，並擁有冰之尖刺。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:304/skill/description",
+          "englishHash": "1e7297038a86107ff53bd6e3004da556f0bbe14ea3bb2a689e82222cadd66bba",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ice Imp (40…60 lifespan) that has Ice Spikes. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的冰小惡魔，存活 40…60 秒，並擁有冰之尖刺。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:304/skill/conciseDescription",
+          "englishHash": "4d9876c81701be0a6ba768d13affa192aa4c44fe93424205e9978f72528876ee",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "The description is misleading: you can have one active Asura Summon per player.",
+      "text": "技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:304/skill/warnings/0/text",
+          "englishHash": "687101e8fc7ea23097805954bdc04b880cc345fc74479f6ddd0a8f769252e9bf",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Mursaat that lives for 40…60 seconds and has Enervating Charge. Only 1 Asura Summon can be active at a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的馬賽特，存活 40…60 秒，並擁有衰弱電擊。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:305/description",
+          "englishHash": "ff27dcb89a2019c2cd3b5f74ab99d7de8e49869b0f969c63bc1565f347ddb43a",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Mursaat that lives for 40…60 seconds and has Enervating Charge. Only 1 Asura Summon can be active at a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的馬賽特，存活 40…60 秒，並擁有衰弱電擊。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:305/skill/description",
+          "englishHash": "ff27dcb89a2019c2cd3b5f74ab99d7de8e49869b0f969c63bc1565f347ddb43a",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Mursaat (40…60 lifespan) that has Enervating Charge. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的馬賽特，存活 40…60 秒，並擁有衰弱電擊。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:305/skill/conciseDescription",
+          "englishHash": "88d9b8698181ada309330262f1597d9b3bcdc15a7c02309bfee58db68275de61",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "The description is misleading: you can have one active Asura Summon per player.",
+      "text": "技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:305/skill/warnings/0/text",
+          "englishHash": "687101e8fc7ea23097805954bdc04b880cc345fc74479f6ddd0a8f769252e9bf",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Naga Shaman that lives for 40…60 seconds and has Stoning. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的 Naga Shaman，存活 40…60 秒，並擁有石箭。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:306/description",
+          "englishHash": "a43b3292412fc5f263059d99bd4f70dcb3a1b6ef27dd409c54ec336eb105e1f3",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Naga Shaman that lives for 40…60 seconds and has Stoning. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的 Naga Shaman，存活 40…60 秒，並擁有石箭。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:306/skill/description",
+          "englishHash": "a43b3292412fc5f263059d99bd4f70dcb3a1b6ef27dd409c54ec336eb105e1f3",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Naga Shaman (40…60 lifespan) that has Stoning. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的 Naga Shaman，存活 40…60 秒，並擁有石箭。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:306/skill/conciseDescription",
+          "englishHash": "03181ed6bd8082892611c92870a87ddf0e62fadaf344da0f5859443d2b2047db",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "The description is misleading: you can have one active Asura Summon per player.",
+      "text": "技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:306/skill/warnings/0/text",
+          "englishHash": "687101e8fc7ea23097805954bdc04b880cc345fc74479f6ddd0a8f769252e9bf",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ruby Djinn that lives for 40…60 seconds and has Immolate. Only 1 Asura Summon can be active at a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的紅寶石巨靈，存活 40…60 秒，並擁有火焰焚身。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:307/description",
+          "englishHash": "b80f2793f8566228b4a0e9743f49f5d2fc0c1195fb2269fa4eada37e34257958",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ruby Djinn that lives for 40…60 seconds and has Immolate. Only 1 Asura Summon can be active at a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的紅寶石巨靈，存活 40…60 秒，並擁有火焰焚身。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:307/skill/description",
+          "englishHash": "b80f2793f8566228b4a0e9743f49f5d2fc0c1195fb2269fa4eada37e34257958",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ruby Djinn (40…60 lifespan) that has Immolate. Only 1 Asura Summon can be active a time.",
+      "text": "咒文魔法。召喚一個等級 14…20 的紅寶石巨靈，存活 40…60 秒，並擁有火焰焚身。同一時間只能維持 1 個阿蘇拉召喚生物。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:307/skill/conciseDescription",
+          "englishHash": "ef48da690d4d5743364e95fa2629859704c981e0e3077420282722ee483926e0",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "The description is misleading: you can have one active Asura Summon per player.",
+      "text": "技能說明具有誤導性：每名玩家同一時間只能維持一個阿蘇拉召喚生物。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:307/skill/warnings/0/text",
+          "englishHash": "687101e8fc7ea23097805954bdc04b880cc345fc74479f6ddd0a8f769252e9bf",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Unlike regular Ruby Djinn, the creature summoned by this skill is fleshy.",
+      "text": "與一般的紅寶石巨靈不同，此技能召喚的是有血肉的生物。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:307/skill/warnings/1/text",
+          "englishHash": "6b7304cfa5f88bab85aa41c4c90db98d8e13af4fd528ddce131632786120b55b",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ebon Vanguard Assassin that has Iron Palm, Fox Fangs, and Nine Tail Strike. This summoned Assassin Shadow Steps to target foe. If that foe is a Charr, the Assassin lives for 24…30 seconds. If target foe is not a Charr, the Assassin lives for 12…15 seconds.",
+      "text": "咒文魔法。召喚一名等級 14…20 的 Ebon Vanguard Assassin，具有鐵掌、狐狸尖牙及九尾狙殺。此暗殺者使用暗影步伐移至目標敵人身邊。若目標敵人是夏爾，暗殺者存活 24…30 秒；若目標敵人不是夏爾，則存活 12…15 秒。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/description",
+          "englishHash": "771afda49804ae4f3ba9e2e3a7a1b29398ddb7de041d752bf00cf230f7e06c6e",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 Ebon Vanguard Assassin that has Iron Palm, Fox Fangs, and Nine Tail Strike. This summoned Assassin Shadow Steps to target foe. If that foe is a Charr, the Assassin lives for 24…30 seconds. If target foe is not a Charr, the Assassin lives for 12…15 seconds.",
+      "text": "咒文魔法。召喚一名等級 14…20 的 Ebon Vanguard Assassin，具有鐵掌、狐狸尖牙及九尾狙殺。此暗殺者使用暗影步伐移至目標敵人身邊。若目標敵人是夏爾，暗殺者存活 24…30 秒；若目標敵人不是夏爾，則存活 12…15 秒。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/skill/description",
+          "englishHash": "771afda49804ae4f3ba9e2e3a7a1b29398ddb7de041d752bf00cf230f7e06c6e",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Summon a level 14…20 assassin that has Iron Palm, Fox Fangs, and Nine Tail Strike; it Shadow Steps to this foe. If this foe is a Charr, the assassin lives for 24…30 seconds. If target foe is not a Charr, the Assassin lives for 12…15 seconds.",
+      "text": "咒文魔法。召喚一名等級 14…20 的暗殺者，具有鐵掌、狐狸尖牙及九尾狙殺；此暗殺者使用暗影步伐移至此敵人身邊。若此敵人是夏爾，暗殺者存活 24…30 秒；若目標敵人不是夏爾，則存活 12…15 秒。",
+      "reason": "逐句重審目錄中的實際舊譯，對齊同一固定英文的召喚等級、所帶技能、存活分支和共存上限；完整專名沿用前輪有證據名稱或英文回退。簡述的秒單位由同頁完整說明佐證。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/skill/conciseDescription",
+          "englishHash": "f91a482df7af49c72de0983c705d2bd4a58cc84b4df3faf4bd8de6c8ba0b3414",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "The Assassin doesn't shadow step; it is spawned directly next to the target.",
+      "text": "暗殺者實際上不會使用暗影步伐，而是直接生成在目標旁。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/skill/warnings/0/text",
+          "englishHash": "7cee8f65bf403aca0cc62d4aa0f22b1a9c0fcf9915cc1534c8ad4110b4e7a683",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "The Assassin is counted as a created creature for Spirit's Gift, Explosive Growth, and Boon of Creation. However, it does not count as a summoned creature and is not affected by Spawning Power. Despite this classification, it is not affected by sulfur.",
+      "text": "對於生靈天賦、爆發增長與創物者恩賜，暗殺者視為被創造的生物。然而，暗殺者不算召喚生物，也不受召喚屬性影響。儘管有上述分類，暗殺者仍不受硫磺影響。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/skill/warnings/1/text",
+          "englishHash": "a0c0204ad249ead82d7eabb8942a89a17fd87e26b2444a376a8f6e70d2db914a",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "Though the Assassin does not count towards the minion cap, summoning one will cause the game to check the players minion control limit, potentially destroying any minions over the limit.",
+      "text": "暗殺者本身不計入不死僕從上限；召喚一名暗殺者時，遊戲仍會檢查玩家的不死僕從控制上限，因而可能摧毀超出上限的不死僕從。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/skill/warnings/2/text",
+          "englishHash": "cee682eb73c102449ec0366abafaa120bc087dba92a582fd1fc618af98051f6a",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "The Assassin does not always target the foe targeted by the caster, but instead targets the foe closest to its creation point.",
+      "text": "暗殺者不一定以施法者指定的敵人為目標，而會以距離其生成位置最近的敵人為目標。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/skill/warnings/3/text",
+          "englishHash": "a1d012c6ffc1060cbd8cbdd1340ddc87f9af6aa88ea0475a91f34a5281c53f2b",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "Very rarely, the assassin may survive indefinitely. This can occur if resurrected by an enemy-created Restoration spirit, as by Reborn Irukandji.",
+      "text": "極少數情況下，暗殺者可能無限期存活。若被敵方使用復甦創造的靈復活，例如 Reborn Irukandji 所創造的靈，就可能發生此情況。",
+      "reason": "逐句核對同頁獨立警示；保留分類、可能性、目標與每名玩家的限定，不改寫為技能正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:328/skill/warnings/4/text",
+          "englishHash": "ccdff004e790b9982d0bddb8597b6bca7d9edabaffb9767084605e076dad1f88",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    }
+  ]
+}

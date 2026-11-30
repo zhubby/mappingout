@@ -1,0 +1,1069 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Send a projectile that strikes target foe for 10…70…85 earth damage and causes Weakness for 5…13…15 seconds if it hits",
+      "text": "發射投射物，命中目標敵人時造成 10…70…85 點土屬性傷害，並使其陷入虛弱，持續 5…13…15 秒。",
+      "reason": "命中同時限定傷害與虛弱；Notes先施加虛弱再計算傷害的時序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14067/variants/skill-version:gww:14067/effects/growth:0:var1/condition",
+          "englishHash": "c761d9c6dc743a7e51e94c182c973bdbafc821e5b100b7d18ccf1c4a751bae7d",
+          "evidenceHash": "75531ab4b9dc8c074132dd2c0ed9b3a765d0b0d9a479969eeb7e80543cd879d8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14067/variants/skill-version:gww:14067/effects/growth:0:var2/condition",
+          "englishHash": "c761d9c6dc743a7e51e94c182c973bdbafc821e5b100b7d18ccf1c4a751bae7d",
+          "evidenceHash": "75531ab4b9dc8c074132dd2c0ed9b3a765d0b0d9a479969eeb7e80543cd879d8"
+        }
+      ]
+    },
+    {
+      "source": "Send out a Disrupting Dagger at target foe that strikes for 10…30…35 earth damage",
+      "text": "向目標敵人發射飛散匕首，造成 10…30…35 點土屬性傷害。",
+      "reason": "沿用既有技能名稱；不把後句中斷或半射程補入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16293/variants/skill-version:gww:16293/effects/growth:0:var1/condition",
+          "englishHash": "ac1cd7383ccaefd07fe15b8774fdeba2225c6a5f4911aca819197ac6fb78f350",
+          "evidenceHash": "c042c0d4f57a613f58c5073836cbb647174c48754621842e252b6b8427bc5836"
+        }
+      ]
+    },
+    {
+      "source": "Send out a Lightning Javelin that strikes for 15…43…50 lightning damage if it hits",
+      "text": "發射閃電標槍，命中時造成 15…43…50 點閃電傷害。",
+      "reason": "命中限定投射物傷害；直線範圍及中斷攻擊的後句與Notes保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1942/variants/skill-version:gww:1942/effects/growth:0:var1/condition",
+          "englishHash": "f9e94cbd46184f150316fb30a39bc1df473fda80332463d24d321278bc95af85",
+          "evidenceHash": "b105a10a571d767f48aefd374fbe7228434ee4725ac4e9e2d3907640fbf4705d"
+        }
+      ]
+    },
+    {
+      "source": "Send out a Lightning Orb that strikes target foe for 10…82…100 lightning damage",
+      "text": "發射閃電球，對目標敵人造成 10…82…100 點閃電傷害。",
+      "reason": "保留目標與傷害主體；25%護甲穿透屬於後句，不併入所選句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1946/variants/skill-version:gww:1946/effects/growth:0:var1/condition",
+          "englishHash": "aff70b3a9edca7b48c5fdebe8d9c5d97f7c4656c354ba5493b760e78fffdbe0a",
+          "evidenceHash": "3eafc8376a317e5f7849195b38100f2192f1d1600dc81743d1a0d6605aaffb22"
+        }
+      ]
+    },
+    {
+      "source": "Send out a ball of fire that strikes target foe and all nearby foes for 7…91…112 fire damage",
+      "text": "發射火球，對目標敵人及附近所有敵人造成 7…91…112 點火焰傷害。",
+      "reason": "附近以目標為中心；Notes施法中目標死亡仍生效的界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2780/variants/skill-version:gww:2780/effects/growth:0:var1/condition",
+          "englishHash": "08485eb3aa18bd78926325423a4770b946bb596ce09764e732d7f9738c1405f8",
+          "evidenceHash": "16cfb02801da15a540b1d77713c3f1c7322dca3ad821820ebe0ff60b4d11aa97"
+        }
+      ]
+    },
+    {
+      "source": "Send out a fast-moving Water Trident, striking target foe and up to 2 adjacent foes for 10…74…90 cold damage if it hits",
+      "text": "發射快速飛行的水之三叉戟，命中時對目標敵人及最多 2 名相鄰敵人造成 10…74…90 點冰凍傷害。",
+      "reason": "目標加最多兩名相鄰敵人，不是總共兩名；擊倒移動敵人的後句保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4235/variants/skill-version:gww:4235/effects/fixed:1/label",
+          "englishHash": "6f407341b3d52b04152d5bc046222e256d02cc1cb9401ac67704ecaec244e6cd",
+          "evidenceHash": "543c294ede0ad9791def720179cf81d0d286798051b212c98643d59449a7d20a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4235/variants/skill-version:gww:4235/effects/growth:0:var1/condition",
+          "englishHash": "6f407341b3d52b04152d5bc046222e256d02cc1cb9401ac67704ecaec244e6cd",
+          "evidenceHash": "543c294ede0ad9791def720179cf81d0d286798051b212c98643d59449a7d20a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4235/variants/skill-version:gww:4235/effects/fixed:1/condition",
+          "englishHash": "6f407341b3d52b04152d5bc046222e256d02cc1cb9401ac67704ecaec244e6cd",
+          "evidenceHash": "543c294ede0ad9791def720179cf81d0d286798051b212c98643d59449a7d20a"
+        }
+      ]
+    },
+    {
+      "source": "Send out a large stone, striking target foe for 45…93…105 earth damage if it hits",
+      "text": "發射巨石，命中目標敵人時造成 45…93…105 點土屬性傷害。",
+      "reason": "土屬性不譯地球；命中限定傷害，後句虛弱擊倒條件保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14394/variants/skill-version:gww:14394/effects/growth:0:var1/condition",
+          "englishHash": "a0e14ad5f88921fdf12c04401e39e780c6e929cf3d8d280603859c3491a02d30",
+          "evidenceHash": "7589d61eaec76d63bf4668b6ff159253c36c4403805761698220d88d7e15e508"
+        }
+      ]
+    },
+    {
+      "source": "Send out a shocking arrow that flies swiftly toward target foe, striking for 5…41…50 lightning damage",
+      "text": "發射帶電的箭矢，迅速飛向目標敵人，造成 5…41…50 點閃電傷害。",
+      "reason": "shocking表示帶電，不是令人震驚；Notes箭矢軌跡與後句碎甲回能量保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/effects/growth:0:var1/condition",
+          "englishHash": "51e619d697663c80700d6cef250b82289341e90e3190083e3e136f922c3367fa",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        }
+      ]
+    },
+    {
+      "source": "Send out an ice shard that strikes target foe for 10…70…85 cold damage if it hits and causing target foe to move 66% slower for 2…5…6 seconds",
+      "text": "發射冰碎片，命中目標敵人時造成 10…70…85 點冰凍傷害，並使其移動速度降低 66%，持續 2…5…6 秒。",
+      "reason": "命中限定傷害與減速；百分比是速度降幅，秒數只限定減速。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16264/variants/skill-version:gww:16264/effects/fixed:2/label",
+          "englishHash": "cfd70199e36bba4dafb3a579e4733e4ffbf5c5b1c53723557ba81090116cd66b",
+          "evidenceHash": "b797695e2d3b8709564adf79ab1f12ae365da2165ae17dab9ef28af98812eabb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16264/variants/skill-version:gww:16264/effects/growth:0:var1/condition",
+          "englishHash": "cfd70199e36bba4dafb3a579e4733e4ffbf5c5b1c53723557ba81090116cd66b",
+          "evidenceHash": "b797695e2d3b8709564adf79ab1f12ae365da2165ae17dab9ef28af98812eabb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16264/variants/skill-version:gww:16264/effects/growth:0:var2/condition",
+          "englishHash": "cfd70199e36bba4dafb3a579e4733e4ffbf5c5b1c53723557ba81090116cd66b",
+          "evidenceHash": "b797695e2d3b8709564adf79ab1f12ae365da2165ae17dab9ef28af98812eabb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16264/variants/skill-version:gww:16264/effects/fixed:2/condition",
+          "englishHash": "cfd70199e36bba4dafb3a579e4733e4ffbf5c5b1c53723557ba81090116cd66b",
+          "evidenceHash": "b797695e2d3b8709564adf79ab1f12ae365da2165ae17dab9ef28af98812eabb"
+        }
+      ]
+    },
+    {
+      "source": "Send out three Dancing Daggers at target foe, each striking for 5…29…35 earth damage if they hit",
+      "text": "向目標敵人發射三把飛舞匕首，每把命中時造成 5…29…35 點土屬性傷害。",
+      "reason": "每把投射物各自判定命中與傷害；三把不譯成三次相同總傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14731/variants/skill-version:gww:14731/effects/growth:0:var1/condition",
+          "englishHash": "efb55731ce3d908b659cb11e0c1bd0d1b51eb0dd0957ec59b9a6c82a7470717a",
+          "evidenceHash": "24cc7b0267719757bc7c61807596f0c8924bed416eea759478b9e430dbc97aa0"
+        }
+      ]
+    },
+    {
+      "source": "Shoot an arrow that has half the normal range, but strikes for +10…34…40 damage",
+      "text": "射出一支射程為正常一半的箭，造成 +10…34…40 點傷害。",
+      "reason": "Point Blank Shot與Zojun同文閉包；半射程與傷害加號保持，Notes高度及弓類型修正保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6521/variants/skill-version:gww:6521/effects/growth:0:var1/condition",
+          "englishHash": "cd86120d03d47c7a1b03f7f8eb3bb8cc16da834ef02dd66a5aaeb32aa6191de3",
+          "evidenceHash": "4497e28e56160bfafc6433001bfa93cacc53205c19d02b43fc69dfe68ffe6def"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6527/variants/skill-version:gww:6527/effects/growth:0:var1/condition",
+          "englishHash": "cd86120d03d47c7a1b03f7f8eb3bb8cc16da834ef02dd66a5aaeb32aa6191de3",
+          "evidenceHash": "768289b32e9872508ac7bf95b0a8dbbdd9acd3fa4d39f7918d36bcac70719d39"
+        }
+      ]
+    },
+    {
+      "source": "Shoot an arrow that moves 3 times faster and cannot be blocked",
+      "text": "射出一支以 3 倍速度飛行且無法被格擋的箭。",
+      "reason": "速度倍率不改為額外增加三倍；不可格擋不等於必定命中，Notes速度及軌跡不受弓類型改變保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3640/variants/skill-version:gww:3640/effects/fixed:0/label",
+          "englishHash": "05cce7e47c99d99dabaad45a5b2d33df469f2466a448baa5bb9e6d9d8331269c",
+          "evidenceHash": "231489b6ca1f833c4ec580d3df6ee3da1802aa42df7f242491b23db17720aa14"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3640/variants/skill-version:gww:3640/effects/fixed:0/condition",
+          "englishHash": "05cce7e47c99d99dabaad45a5b2d33df469f2466a448baa5bb9e6d9d8331269c",
+          "evidenceHash": "231489b6ca1f833c4ec580d3df6ee3da1802aa42df7f242491b23db17720aa14"
+        }
+      ]
+    },
+    {
+      "source": "Shoot arrows at target foe and up to 2 foes near your target",
+      "text": "向目標敵人及其附近最多 2 名敵人射箭。",
+      "reason": "目標之外最多兩名，附近與相鄰分開；後句燃燒期限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4092/variants/skill-version:gww:4092/effects/fixed:1/label",
+          "englishHash": "b86449c9b3c4b0f89a9be8816c7de19c49b23755187c98427c783d99fefa7326",
+          "evidenceHash": "3af1ce967461397a2af5efb1036f4d19e968880a89e9bf458b81b1c85a681a24"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4092/variants/skill-version:gww:4092/effects/fixed:1/condition",
+          "englishHash": "b86449c9b3c4b0f89a9be8816c7de19c49b23755187c98427c783d99fefa7326",
+          "evidenceHash": "3af1ce967461397a2af5efb1036f4d19e968880a89e9bf458b81b1c85a681a24"
+        }
+      ]
+    },
+    {
+      "source": "Shoot arrows at target foe and up to 5 foes adjacent to your target",
+      "text": "向目標敵人及與其相鄰的最多 5 名敵人射箭。",
+      "reason": "目標之外最多五名；不把前句移除準備技能或後句加傷害併入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1728/variants/skill-version:gww:1728/effects/fixed:1/label",
+          "englishHash": "b82f7ac9e24ab3d54fe6e5031128820bff49a00102ab657be36a69553c4c60c4",
+          "evidenceHash": "0c557f325b80509bd517a3952c00ec093405d5393ec0e99246fc011ee2d2d7d5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1728/variants/skill-version:gww:1728/effects/fixed:1/condition",
+          "englishHash": "b82f7ac9e24ab3d54fe6e5031128820bff49a00102ab657be36a69553c4c60c4",
+          "evidenceHash": "0c557f325b80509bd517a3952c00ec093405d5393ec0e99246fc011ee2d2d7d5"
+        }
+      ]
+    },
+    {
+      "source": "Spear of Light deals +15…51…60 damage if it hits an attacking foe",
+      "text": "光之標槍命中正在攻擊的敵人時，造成 +15…51…60 點傷害。",
+      "reason": "攻擊中是敵人的狀態，不是泛稱攻擊敵人；Notes額外傷害獨立段保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13066/variants/skill-version:gww:13066/effects/growth:0:var2/condition",
+          "englishHash": "cf0d0d8a0efdf8477467b6bb06c781381cae5ac5313ddcf703d22a7b4b83dcd3",
+          "evidenceHash": "de4c96543117ae5cdb68d61ff6624357afcdc0ae03c756b7e993232d04b65977"
+        }
+      ]
+    },
+    {
+      "source": "Spear of Light flies toward target foe and deals 26…50…56 holy damage if it hits",
+      "text": "光之標槍飛向目標敵人，命中時造成 26…50…56 點神聖傷害。",
+      "reason": "基礎神聖傷害與後句對攻擊中敵人的額外傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13066/variants/skill-version:gww:13066/effects/growth:0:var1/condition",
+          "englishHash": "5af508a1f7230222a88d542b16243b9982198042960d26e19f1c9cd406897465",
+          "evidenceHash": "de4c96543117ae5cdb68d61ff6624357afcdc0ae03c756b7e993232d04b65977"
+        }
+      ]
+    },
+    {
+      "source": "Spells targeting these foes that are cast by you or your allies take 50% less time to cast",
+      "text": "你或盟友對這些敵人施放的魔法，施法時間縮短 50%。",
+      "reason": "PvE包含你與盟友且限以這些敵人為目標；不套用到所有魔法。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1523/variants/skill-version:gww:1523/effects/fixed:2/label",
+          "englishHash": "7f26160c26963c4b4df2ccf7b1d57837adbd53e94fde7cc547182e75f1d1e7ed",
+          "evidenceHash": "048326f5b85d27f6af50b6d300f05ddc055b1ee13520bcf3280fa9b961ac2243"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1523/variants/skill-version:gww:1523/effects/fixed:2/condition",
+          "englishHash": "7f26160c26963c4b4df2ccf7b1d57837adbd53e94fde7cc547182e75f1d1e7ed",
+          "evidenceHash": "048326f5b85d27f6af50b6d300f05ddc055b1ee13520bcf3280fa9b961ac2243"
+        }
+      ]
+    },
+    {
+      "source": "Spells you cast that target these foes take 50% less time to cast",
+      "text": "你對這些敵人施放的魔法，施法時間縮短 50%。",
+      "reason": "PvP只包含使用者；不沿用PvE盟友受益，不把時間縮短譯成施法速度增加50%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1523/variants/skill-version:gww:253953/effects/fixed:2/label",
+          "englishHash": "ce662e3b15ceac73db0b389b17467fad36979dd3195dbc1aad32fb262d143e0b",
+          "evidenceHash": "a4a2b824fc52c5ccba681ccf122ff30fe7aa9c683fb476b94c5de3f4acd86f6e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1523/variants/skill-version:gww:253953/effects/fixed:2/condition",
+          "englishHash": "ce662e3b15ceac73db0b389b17467fad36979dd3195dbc1aad32fb262d143e0b",
+          "evidenceHash": "a4a2b824fc52c5ccba681ccf122ff30fe7aa9c683fb476b94c5de3f4acd86f6e"
+        }
+      ]
+    },
+    {
+      "source": "Steal up to 100…340…400 Health from target animated undead ally",
+      "text": "從目標不死僕從盟友竊取最多 100…340…400 點體力。",
+      "reason": "animated undead使用不死僕從；上限不是保證獲得量，Notes受剩餘體力限制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16188/variants/skill-version:gww:16188/effects/growth:0:var1/condition",
+          "englishHash": "cd3fa9243392aa0e067ff6d35deebd7a035ea4f5163602d30ce1354931e47a72",
+          "evidenceHash": "36869c292337cadf87c79eadfef2953b489810f206b833dc7ef849c4fa58f576"
+        }
+      ]
+    },
+    {
+      "source": "Strike target foe for 10…50…60 lightning (maximum 135) damage for every recharging binding ritual you have",
+      "text": "你每有一項正在回充的縛靈儀式，就對目標敵人造成 10…50…60 點閃電傷害，總傷害上限為 135 點。",
+      "reason": "回充中儀式數量決定單次傷害；不譯成每次回充觸發，135為總上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5102/variants/skill-version:gww:5102/effects/fixed:1/label",
+          "englishHash": "cc506244ede04d67adb60fde09e1d4c643fd2c1501a3596bead197e9697d990c",
+          "evidenceHash": "b3c1092c1ebd9088ff6f32a7c71f68cd5cf7746812840a13ed8ad9283931cbde"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5102/variants/skill-version:gww:5102/effects/growth:0:var1/condition",
+          "englishHash": "cc506244ede04d67adb60fde09e1d4c643fd2c1501a3596bead197e9697d990c",
+          "evidenceHash": "b3c1092c1ebd9088ff6f32a7c71f68cd5cf7746812840a13ed8ad9283931cbde"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5102/variants/skill-version:gww:5102/effects/fixed:1/condition",
+          "englishHash": "cc506244ede04d67adb60fde09e1d4c643fd2c1501a3596bead197e9697d990c",
+          "evidenceHash": "b3c1092c1ebd9088ff6f32a7c71f68cd5cf7746812840a13ed8ad9283931cbde"
+        }
+      ]
+    },
+    {
+      "source": "Target allied summoned creature's attacks deal 5…29…35 more damage",
+      "text": "目標盟方召喚生物的攻擊額外造成 5…29…35 點傷害。",
+      "reason": "受益者是盟方召喚生物；十秒後摧毀的後句保持，不改為承受額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4347/variants/skill-version:gww:176114/effects/growth:0:var1/condition",
+          "englishHash": "c3c842854ae5803a45637d83f5a34d2fb1dc0d01ecba50699d5ea1a48c4a98ae",
+          "evidenceHash": "199ffec0d21ca8d5a3240f7260c8f0bc1ef0fd7d47ad9a48cb5276eb917ca38d"
+        }
+      ]
+    },
+    {
+      "source": "Target ally moves 25% faster for 1…4…5 seconds for each ally within earshot (maximum of 30 seconds)",
+      "text": "目標盟友的移動速度提高 25%；音量所及範圍內每有一名盟友，便持續 1…4…5 秒，最長 30 秒。",
+      "reason": "每名盟友增加期限，不增加速度；30秒為總期限上限，沿用固定earshot術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14916/variants/skill-version:gww:14916/effects/fixed:1/label",
+          "englishHash": "d448eaacfa067dce3d3f8f4fa7b0e6594429de2c8ee0b231cc4788f546191ac3",
+          "evidenceHash": "08dba0363d5f03c8c766188f5e10ded1e30be8dea826e1c571396fefd7cd07eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14916/variants/skill-version:gww:14916/effects/growth:0:var1/condition",
+          "englishHash": "d448eaacfa067dce3d3f8f4fa7b0e6594429de2c8ee0b231cc4788f546191ac3",
+          "evidenceHash": "08dba0363d5f03c8c766188f5e10ded1e30be8dea826e1c571396fefd7cd07eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14916/variants/skill-version:gww:14916/effects/fixed:1/condition",
+          "englishHash": "d448eaacfa067dce3d3f8f4fa7b0e6594429de2c8ee0b231cc4788f546191ac3",
+          "evidenceHash": "08dba0363d5f03c8c766188f5e10ded1e30be8dea826e1c571396fefd7cd07eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14916/variants/skill-version:gww:14916/effects/fixed:2/condition",
+          "englishHash": "d448eaacfa067dce3d3f8f4fa7b0e6594429de2c8ee0b231cc4788f546191ac3",
+          "evidenceHash": "08dba0363d5f03c8c766188f5e10ded1e30be8dea826e1c571396fefd7cd07eb"
+        }
+      ]
+    },
+    {
+      "source": "Target ally's next 1…4…5 attacks deal 5…33…40 damage to up to 4 adjacent foes",
+      "text": "目標盟友接下來的 1…4…5 次攻擊，造成 5…33…40 點傷害，影響最多 4 名相鄰敵人。",
+      "reason": "PvP正文四名與簡述三名sic差異保留；不自選遊戲實際數量或反寫正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:136074/effects/fixed:3/label",
+          "englishHash": "e77507f9dedfdda9587bd847928baa60f81c3d4b7dcbbb9aabd62a8bc0129674",
+          "evidenceHash": "7cfa2e349acc0a4dbf3d792a63336766bdf6f212ea4a4dfc1e955a9557139f88"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:136074/effects/growth:0:var1/condition",
+          "englishHash": "e77507f9dedfdda9587bd847928baa60f81c3d4b7dcbbb9aabd62a8bc0129674",
+          "evidenceHash": "7cfa2e349acc0a4dbf3d792a63336766bdf6f212ea4a4dfc1e955a9557139f88"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:136074/effects/growth:0:var2/condition",
+          "englishHash": "e77507f9dedfdda9587bd847928baa60f81c3d4b7dcbbb9aabd62a8bc0129674",
+          "evidenceHash": "7cfa2e349acc0a4dbf3d792a63336766bdf6f212ea4a4dfc1e955a9557139f88"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:136074/effects/fixed:3/condition",
+          "englishHash": "e77507f9dedfdda9587bd847928baa60f81c3d4b7dcbbb9aabd62a8bc0129674",
+          "evidenceHash": "7cfa2e349acc0a4dbf3d792a63336766bdf6f212ea4a4dfc1e955a9557139f88"
+        }
+      ]
+    },
+    {
+      "source": "Target ally's next 1…4…5 attacks deal 5…41…50 damage to up to 4 adjacent foes",
+      "text": "目標盟友接下來的 1…4…5 次攻擊，造成 5…41…50 點傷害，影響最多 4 名相鄰敵人。",
+      "reason": "PvE正文四名與簡述三名sic差異保留；Notes不傷害原攻擊目標的界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:4186/effects/fixed:3/label",
+          "englishHash": "8751177afce804c795b61f713e1628f1632dc33565261d38671899a544f503fd",
+          "evidenceHash": "5e3e2c58b88e482c40710e10bf888227089a8bcb7b607301db515f2b056f47a5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:4186/effects/growth:0:var1/condition",
+          "englishHash": "8751177afce804c795b61f713e1628f1632dc33565261d38671899a544f503fd",
+          "evidenceHash": "5e3e2c58b88e482c40710e10bf888227089a8bcb7b607301db515f2b056f47a5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:4186/effects/growth:0:var2/condition",
+          "englishHash": "8751177afce804c795b61f713e1628f1632dc33565261d38671899a544f503fd",
+          "evidenceHash": "5e3e2c58b88e482c40710e10bf888227089a8bcb7b607301db515f2b056f47a5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4186/variants/skill-version:gww:4186/effects/fixed:3/condition",
+          "englishHash": "8751177afce804c795b61f713e1628f1632dc33565261d38671899a544f503fd",
+          "evidenceHash": "5e3e2c58b88e482c40710e10bf888227089a8bcb7b607301db515f2b056f47a5"
+        }
+      ]
+    },
+    {
+      "source": "Target ally's next 3 attacks are reduced by 10…42…50 damage and steal up to 10…42…50 Health",
+      "text": "目標盟友接下來的 3 次攻擊各少造成 10…42…50 點傷害，並各竊取最多 10…42…50 點體力",
+      "reason": "沿用兩個既有owner完整句；少造成傷害不是減少承傷，Notes命中計數與竊取獨立保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8354/variants/skill-version:gww:8354/effects/fixed:3/label",
+          "englishHash": "781703dc759f3345ae34166a9ec250b05cfc3c864b358a47da4d924a0c1e4393",
+          "evidenceHash": "32df4b92435eff002c24e290deed7f4aea8a2b397230f992f1a0904cf9b64afe"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8354/variants/skill-version:gww:8354/effects/fixed:3/condition",
+          "englishHash": "781703dc759f3345ae34166a9ec250b05cfc3c864b358a47da4d924a0c1e4393",
+          "evidenceHash": "32df4b92435eff002c24e290deed7f4aea8a2b397230f992f1a0904cf9b64afe"
+        }
+      ]
+    },
+    {
+      "source": "Target and adjacent foes are struck for 20…68…80 cold damage and move 66% slower for 2…5…6 seconds",
+      "text": "目標敵人及相鄰敵人受到 20…68…80 點冰凍傷害，且移動速度降低 66%，持續 2…5…6 秒。",
+      "reason": "相鄰以目標為中心；期限限定減速，Notes目標施法中死亡仍影響相鄰敵人保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16260/variants/skill-version:gww:16260/effects/fixed:2/label",
+          "englishHash": "dd040ad8f66c34913318b01ed6af88ff6051348bb7e4cdff228b89a6577b6b4d",
+          "evidenceHash": "85bb8070f10c5fb94bfc2032e4e3e056672a8853d72e57bc1c09824a75f911ad"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16260/variants/skill-version:gww:16260/effects/growth:0:var1/condition",
+          "englishHash": "dd040ad8f66c34913318b01ed6af88ff6051348bb7e4cdff228b89a6577b6b4d",
+          "evidenceHash": "85bb8070f10c5fb94bfc2032e4e3e056672a8853d72e57bc1c09824a75f911ad"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16260/variants/skill-version:gww:16260/effects/growth:0:var2/condition",
+          "englishHash": "dd040ad8f66c34913318b01ed6af88ff6051348bb7e4cdff228b89a6577b6b4d",
+          "evidenceHash": "85bb8070f10c5fb94bfc2032e4e3e056672a8853d72e57bc1c09824a75f911ad"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16260/variants/skill-version:gww:16260/effects/fixed:2/condition",
+          "englishHash": "dd040ad8f66c34913318b01ed6af88ff6051348bb7e4cdff228b89a6577b6b4d",
+          "evidenceHash": "85bb8070f10c5fb94bfc2032e4e3e056672a8853d72e57bc1c09824a75f911ad"
+        }
+      ]
+    },
+    {
+      "source": "Target demonic servant of Abaddon takes 100 holy damage and is interrupted",
+      "text": "目標亞霸頓惡魔僕從受到 100 點神聖傷害，並被中斷。",
+      "reason": "目標身份受限制；Notes額外敵人不被中斷及神聖傷害受護甲減免保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10654/variants/skill-version:gww:10654/effects/fixed:0/condition",
+          "englishHash": "c12deaacc84be18e26f1f8196060471905dfb503d5cfc287ef746e3c52821b44",
+          "evidenceHash": "abd9cabc89e318532534514c7c393c2e72c0c16d5c7b750d460aa0485ef0691f"
+        }
+      ]
+    },
+    {
+      "source": "Target fleshy foe becomes Diseased for 10…22…25 seconds, slowly losing Health",
+      "text": "目標血肉之軀敵人罹患疾病，持續 10…22…25 秒，逐漸失去體力。",
+      "reason": "Disease為疾病病症；血肉之軀是目標條件，不把體力衰減補成直接傷害數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13113/variants/skill-version:gww:13113/effects/growth:0:var1/condition",
+          "englishHash": "0c3e718a1f350ba5e15739fd3aaf27d19536bd9590101b9ab8401cc9051ecd73",
+          "evidenceHash": "82945cd2120c56f7acd2a7126b55c27f9050da2c3dc484c57b14a03d5d07474b"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all adjacent foes are struck for 30…40 damage",
+      "text": "目標敵人及所有相鄰敵人受到 30…40 點傷害。",
+      "reason": "相鄰與附近區分；首句不加入後句非頭目暈眩前提，Notes無類型傷害受護甲減免保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58312/variants/skill-version:gww:58312/effects/growth:0:var1/condition",
+          "englishHash": "ea6a07b027f94bebc3a063e30faa9c263b60d7ffc05ce21126ab5ac7646d3bd4",
+          "evidenceHash": "adf10a844bb5bed39c48618e9d151f0ada735ee6075e891ad91ca949eb7306ed"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all adjacent foes are struck for 30…54…60 cold damage",
+      "text": "目標敵人及所有相鄰敵人受到 30…54…60 點冰凍傷害。",
+      "reason": "相鄰與附近區分；後句水系降咒加時及Notes未明示全體受降咒的異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1797/variants/skill-version:gww:1797/effects/growth:0:var1/condition",
+          "englishHash": "e76bf81f983c6c623b842fb43bdcabca9cd6910fb485249fba6ce66176d1a170",
+          "evidenceHash": "d292094f313f147752ae1f6caa023e9d0a47002c6df127b70bcfd48e5b96d3c7"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all adjacent foes are struck for 7…91…112 fire damage and knocked down",
+      "text": "目標敵人及所有相鄰敵人受到 7…91…112 點火焰傷害，並被擊倒。",
+      "reason": "傷害與擊倒作用同一組敵人；Notes一秒延遲與不追蹤移動目標保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5098/variants/skill-version:gww:5098/effects/growth:0:var1/condition",
+          "englishHash": "c166b0069eebe79292208b53485ca902acea2e44794b4545318c1f26fc1fb07b",
+          "evidenceHash": "4d08d7c53212640f95f22a0cf66e74f97543f5a3457fe3e500d6b16627344332"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all adjacent foes attack 50% slower for the next 5…25…30 seconds",
+      "text": "目標敵人及所有相鄰敵人的攻擊速度降低 50%，持續 5…25…30 秒。",
+      "reason": "減緩的是攻擊速度，不是移動速度或50%攻擊失敗率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15408/variants/skill-version:gww:15408/effects/fixed:1/label",
+          "englishHash": "5ec8d2540d2e6de772081cb24e322d28064600e71caa89ab2a37f207b39d9ee2",
+          "evidenceHash": "974573c00d397653825dd0eb7760a515d14aecb667f108b09455677d314701fa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15408/variants/skill-version:gww:15408/effects/growth:0:var1/condition",
+          "englishHash": "5ec8d2540d2e6de772081cb24e322d28064600e71caa89ab2a37f207b39d9ee2",
+          "evidenceHash": "974573c00d397653825dd0eb7760a515d14aecb667f108b09455677d314701fa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15408/variants/skill-version:gww:15408/effects/fixed:1/condition",
+          "englishHash": "5ec8d2540d2e6de772081cb24e322d28064600e71caa89ab2a37f207b39d9ee2",
+          "evidenceHash": "974573c00d397653825dd0eb7760a515d14aecb667f108b09455677d314701fa"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all adjacent foes become Blinded for 3…13…15 seconds",
+      "text": "目標敵人及所有相鄰敵人陷入盲目，持續 3…13…15 秒。",
+      "reason": "Blind使用盲目病症；前句須接副手攻擊的限制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14736/variants/skill-version:gww:14736/effects/growth:0:var1/condition",
+          "englishHash": "a187053badc1dc863fe8f7cf2865d1263f28ca9f050f0d9789e3cb42d538884b",
+          "evidenceHash": "ef18f8dae33c134a53bf5265396b525b02006c13ae544d16db6e0e7edcea3581"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all foes adjacent to your target are Crippled and Bleeding for 5…13…15 seconds",
+      "text": "目標敵人及與其相鄰的所有敵人陷入殘廢與流血，持續 5…13…15 秒。",
+      "reason": "殘廢字形修正；期限同時限定兩病症，後句半射程保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14741/variants/skill-version:gww:14741/effects/growth:0:var1/condition",
+          "englishHash": "36ea48add6b19a0b5a4787f9e5e6ede965031c68e46a7caf60731ff1d6b825ce",
+          "evidenceHash": "60f581006ac3c0bdc5e0c162b4bdae696c5f040270987a0a4158da9a0db7d90c"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all nearby foes are struck for 15…99…120 fire damage and set on fire for 1…3…3 seconds",
+      "text": "目標敵人及附近所有敵人受到 15…99…120 點火焰傷害，並陷入燃燒，持續 1…3…3 秒。",
+      "reason": "附近不是相鄰；期限只限定燃燒，Notes目標施法中死亡不失敗保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12698/variants/skill-version:gww:12698/effects/growth:0:var1/condition",
+          "englishHash": "d2ad7146c79f600c672b72ff10cf91e37997e4b292fe8d64bab559807e0356a6",
+          "evidenceHash": "db3a99bc2d2b346b91ec827f89cdee85552964a93f304a1cb503b4f1be7ebe70"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12698/variants/skill-version:gww:12698/effects/growth:0:var2/condition",
+          "englishHash": "d2ad7146c79f600c672b72ff10cf91e37997e4b292fe8d64bab559807e0356a6",
+          "evidenceHash": "db3a99bc2d2b346b91ec827f89cdee85552964a93f304a1cb503b4f1be7ebe70"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all nearby foes lose 3…7…8 Energy and suffer from Weakness for 1…10…12 seconds",
+      "text": "目標敵人及附近所有敵人失去 3…7…8 點能量，並陷入虛弱，持續 1…10…12 秒。",
+      "reason": "失去能量與病症期限分開；不改為回能量或疾病。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1506/variants/skill-version:gww:1506/effects/growth:0:var1/condition",
+          "englishHash": "8b133d9d31c6857c64b6cef4b093a1d94eaaeafc9e715ffc693a06803e1b9619",
+          "evidenceHash": "96d5d86d22d1234b0cde842a67fc73011f98db405f1fcc668b44c1dfa8162c86"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1506/variants/skill-version:gww:1506/effects/growth:0:var2/condition",
+          "englishHash": "8b133d9d31c6857c64b6cef4b093a1d94eaaeafc9e715ffc693a06803e1b9619",
+          "evidenceHash": "96d5d86d22d1234b0cde842a67fc73011f98db405f1fcc668b44c1dfa8162c86"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all nearby foes suffer from Weakness for 1…13…16 seconds",
+      "text": "目標敵人及附近所有敵人陷入虛弱，持續 1…13…16 秒。",
+      "reason": "PvP期限獨立保持；Weakness是病症，不泛稱受到削弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:148642/effects/growth:0:var1/condition",
+          "englishHash": "2b44bcdbec2ce21ff9bc164d37a5e78318c51d17eb2e3bf4c66af935b52e0189",
+          "evidenceHash": "fe0c51eb95626a5920063e606d10c4cb205b8a285b477f4a5e2aaabf4c1c2fbd"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all nearby foes suffer from Weakness for 5…17…20 seconds",
+      "text": "目標敵人及附近所有敵人陷入虛弱，持續 5…17…20 秒。",
+      "reason": "PvE期限獨立保持；附近與相鄰分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15395/variants/skill-version:gww:15395/effects/growth:0:var1/condition",
+          "englishHash": "a3931e86e6598aafbbabe636bb3bd5c9166ee9d1657e2ddbc8fe5051adc621ad",
+          "evidenceHash": "4b593ca7be9c66990deef1c3d1adb4104752d8e01cdbeff33c8dbafb1eebd69b"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all nearby foes take 10…54…65 lightning damage",
+      "text": "目標敵人及附近所有敵人受到 10…54…65 點閃電傷害。",
+      "reason": "範圍以目標為中心；後句靈範圍或手持物品回能量前提不限制首句傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2819/variants/skill-version:gww:2819/effects/growth:0:var1/condition",
+          "englishHash": "d84d2c050811ca72ee4fae285bf69f893e0c970f6806122a0febb193e89f1f92",
+          "evidenceHash": "9f3ebe5c66c50c9a71b47162922d27e70b2bbea3a3de765642b07d6f5063ea81"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and foes adjacent to target are Weakened for 8…12 seconds",
+      "text": "目標敵人及與其相鄰的敵人陷入虛弱，持續 8…12 秒。",
+      "reason": "Weakened是虛弱病症；adjacent不譯為附近，Notes武器延時保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58327/variants/skill-version:gww:58327/effects/growth:0:var1/condition",
+          "englishHash": "5c874734a21626e01c49d94b3234361909c2efa2706ecc6337dc4fc121974d74",
+          "evidenceHash": "a7b860c466f4d046806190914a668412159f14014ead5e2870558429d352c46a"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and up to two other foes near your target are struck for 10…70…85 lightning damage",
+      "text": "目標敵人及其附近最多另外兩名敵人受到 10…70…85 點閃電傷害。",
+      "reason": "明示目標之外另外兩名；Notes跳躍直線與第三目標可能超出初始範圍保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1795/variants/skill-version:gww:1795/effects/growth:0:var1/condition",
+          "englishHash": "68ba74aaa56bfd68758bc351a0d0b70c31f4c15e60b5f3ca855606cfa204e5db",
+          "evidenceHash": "79a6dcae4d2d540ff7611c0b181e1486bc4adf94b50763b879c2a0c17cad5143"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and up to two other foes near your target are struck for 10…74…90 lightning damage",
+      "text": "目標敵人及其附近最多另外兩名敵人受到 10…74…90 點閃電傷害。",
+      "reason": "獨立版本數值保持；Notes顯示全部候選但只命中三名的異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1936/variants/skill-version:gww:1936/effects/growth:0:var1/condition",
+          "englishHash": "1e2fe85272c099a951ad3350d762c3a36c3e737ff6864b0b1f1f374ab9377533",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is knocked down and becomes Poisoned for 5…17…20 seconds",
+      "text": "目標敵人被擊倒，並中毒 5…17…20 秒。",
+      "reason": "期限只限定中毒，不使擊倒持續同秒數；Notes無法擊倒仍中毒保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16302/variants/skill-version:gww:16302/effects/growth:0:var1/condition",
+          "englishHash": "efbaa4e4541df78b1135046fd39d34615b6efc86699bebe5475fc28c7e3886aa",
+          "evidenceHash": "68dff66be1fcae8bcedcd9cff25fe890735e51a95f5a7c114b2be4dc25c2ca31"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 20…64…75 fire damage and is set on fire for 1…3…3 seconds",
+      "text": "目標敵人受到 20…64…75 點火焰傷害，並陷入燃燒，持續 1…3…3 秒。",
+      "reason": "期限只限定燃燒；不把傷害改為逐秒傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10784/variants/skill-version:gww:10784/effects/growth:0:var1/condition",
+          "englishHash": "912566e934d2f2a33a620bb15b48f4d47c1f172de16f7d24a58bd1106f58272e",
+          "evidenceHash": "9d6f4567d00b2834caac224dff81fb0d414c306686d1e1310497dd18edd225c4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10784/variants/skill-version:gww:10784/effects/growth:0:var2/condition",
+          "englishHash": "912566e934d2f2a33a620bb15b48f4d47c1f172de16f7d24a58bd1106f58272e",
+          "evidenceHash": "9d6f4567d00b2834caac224dff81fb0d414c306686d1e1310497dd18edd225c4"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 25…45…50 lightning damage and suffers from Weakness for 5…17…20 seconds",
+      "text": "目標敵人受到 25…45…50 點閃電傷害，並陷入虛弱，持續 5…17…20 秒。",
+      "reason": "Notes先傷害後施加虛弱保持；不與Ebon Hawk先虛弱的順序互換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1804/variants/skill-version:gww:1804/effects/growth:0:var1/condition",
+          "englishHash": "a44a1c5c75b3cad5ce35bd0f34f78a44988cd702acecda9fd0da5a41f6aef1f1",
+          "evidenceHash": "985d88ee46575c8a6abd8ced72229466368fd13f6dae8d06d2b9abb4a56ebd3f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1804/variants/skill-version:gww:1804/effects/growth:0:var2/condition",
+          "englishHash": "a44a1c5c75b3cad5ce35bd0f34f78a44988cd702acecda9fd0da5a41f6aef1f1",
+          "evidenceHash": "985d88ee46575c8a6abd8ced72229466368fd13f6dae8d06d2b9abb4a56ebd3f"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 25…85…100 earth damage and suffers from a Deep Wound for 5…17…20 seconds",
+      "text": "目標敵人受到 25…85…100 點土屬性傷害，並陷入重傷，持續 5…17…20 秒。",
+      "reason": "土屬性不譯地球；Notes先傷害再重傷及前句雙持攻擊限制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16307/variants/skill-version:gww:16307/effects/growth:0:var1/condition",
+          "englishHash": "715e84fd78731982dc148107071b870cdab52780527d7e57bff03e9008c2e588",
+          "evidenceHash": "fec9a64ef65532c167b38d66fc77efc6a1586987a453ad33d4228cbb792f3c98"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16307/variants/skill-version:gww:16307/effects/growth:0:var2/condition",
+          "englishHash": "715e84fd78731982dc148107071b870cdab52780527d7e57bff03e9008c2e588",
+          "evidenceHash": "fec9a64ef65532c167b38d66fc77efc6a1586987a453ad33d4228cbb792f3c98"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 54…90 piercing damage and begins Bleeding for 5…25 seconds",
+      "text": "目標敵人受到 54…90 點穿刺傷害，並陷入流血，持續 5…25 秒。",
+      "reason": "基礎傷害與後句額外傷害機率分開；期限只限定流血。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65953/variants/skill-version:gww:65953/effects/growth:0:var1/condition",
+          "englishHash": "cdc5146b45a07c6daf27e32684d34a97fb527801ea727355a3777f36a809dd95",
+          "evidenceHash": "1f2c830dcf909c04260ea46458784e7a8e6e9156c7d81f52abdf11ea889e927d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65953/variants/skill-version:gww:65953/effects/growth:0:var3/condition",
+          "englishHash": "cdc5146b45a07c6daf27e32684d34a97fb527801ea727355a3777f36a809dd95",
+          "evidenceHash": "1f2c830dcf909c04260ea46458784e7a8e6e9156c7d81f52abdf11ea889e927d"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 1…2…2 damage for each point of Energy you have (maximum 130 damage)",
+      "text": "你每有一點能量，目標敵人便受到 1…2…2 點傷害，總傷害上限為 130 點。",
+      "reason": "能量屬於施法者；Notes施法完成且扣除代價後計算保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51881/variants/skill-version:gww:51881/effects/growth:0:var1/condition",
+          "englishHash": "e3bd49f218ace79d88d4350532687b1a6e39fa3c474f904ed4d3072d3a0f7c46",
+          "evidenceHash": "01e42127a4b51d08c8d77fe6217bad59fbc26bfd6a21290cfd6969cf50666e66"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51881/variants/skill-version:gww:51881/effects/fixed:1/condition",
+          "englishHash": "e3bd49f218ace79d88d4350532687b1a6e39fa3c474f904ed4d3072d3a0f7c46",
+          "evidenceHash": "01e42127a4b51d08c8d77fe6217bad59fbc26bfd6a21290cfd6969cf50666e66"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 25 holy damage for each enchantment on you (maximum 30…102…120 holy damage)",
+      "text": "你身上每有一項加持，目標敵人便受到 25 點神聖傷害，總神聖傷害上限為 30…102…120 點。",
+      "reason": "加持屬於施法者；每項固定25與成長總上限分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12993/variants/skill-version:gww:12993/effects/growth:0:var1/condition",
+          "englishHash": "fda8153b3fec31db68d3e2abbcd80d2d40af6044dcd9bb0b7c261a7b1347edf5",
+          "evidenceHash": "19638b918bac67c67440212c0dd01e17d87691107bcaa1a7f2a87c48771f8c4a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12993/variants/skill-version:gww:12993/effects/fixed:1/condition",
+          "englishHash": "fda8153b3fec31db68d3e2abbcd80d2d40af6044dcd9bb0b7c261a7b1347edf5",
+          "evidenceHash": "19638b918bac67c67440212c0dd01e17d87691107bcaa1a7f2a87c48771f8c4a"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 5…29…35 damage for each condition on that foe (maximum 130 damage)",
+      "text": "該目標敵人每有一項病症，便受到 5…29…35 點傷害，總傷害上限為 130 點。",
+      "reason": "condition使用病症；PvE與PvP同文，PvP雙持攻擊前句保持；Notes零病症造成0傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51834/variants/skill-version:gww:51834/effects/growth:0:var1/condition",
+          "englishHash": "a92a935fd0d923b0665aff9c8b8013fbb53271afc242c7e618e4da0aa3798ea7",
+          "evidenceHash": "a432e037bca16934e3ab01b5c783c331e645f7dd3ba4caf7368f359301cb9b2b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51834/variants/skill-version:gww:51834/effects/fixed:1/condition",
+          "englishHash": "a92a935fd0d923b0665aff9c8b8013fbb53271afc242c7e618e4da0aa3798ea7",
+          "evidenceHash": "a432e037bca16934e3ab01b5c783c331e645f7dd3ba4caf7368f359301cb9b2b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51834/variants/skill-version:gww:215100/effects/growth:0:var1/condition",
+          "englishHash": "a92a935fd0d923b0665aff9c8b8013fbb53271afc242c7e618e4da0aa3798ea7",
+          "evidenceHash": "fbbb07688935ac184f70be6bf3a556339dcf3af3802f854bd820a68cad134ed2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51834/variants/skill-version:gww:215100/effects/fixed:1/condition",
+          "englishHash": "a92a935fd0d923b0665aff9c8b8013fbb53271afc242c7e618e4da0aa3798ea7",
+          "evidenceHash": "fbbb07688935ac184f70be6bf3a556339dcf3af3802f854bd820a68cad134ed2"
+        }
+      ]
+    },
+    {
+      "source": "Target foe takes 5…41…50 holy damage and +5…9…10 holy damage for each adrenaline skill that foe has",
+      "text": "目標敵人受到 5…41…50 點神聖傷害；該敵人每有一項怒氣技能，再額外受到 +5…9…10 點神聖傷害。",
+      "reason": "只有額外段按敵人的怒氣技能數計算；不把基礎傷害也逐項相乘。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13084/variants/skill-version:gww:13084/effects/growth:0:var1/condition",
+          "englishHash": "3962bc902c73d78444ee07fb1bef13224c3db62bff30ef0c8688688a170250e9",
+          "evidenceHash": "6309eafdcdc9be54e4b8f1f4680144023a7ad145134db092e2063f563581a8b9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13084/variants/skill-version:gww:13084/effects/growth:0:var2/condition",
+          "englishHash": "3962bc902c73d78444ee07fb1bef13224c3db62bff30ef0c8688688a170250e9",
+          "evidenceHash": "6309eafdcdc9be54e4b8f1f4680144023a7ad145134db092e2063f563581a8b9"
+        }
+      ]
+    },
+    {
+      "source": "Target other ally is healed for 100…129…136% of the amount you lost",
+      "text": "為自身以外的目標盟友恢復體力，恢復量為你所失去體力的 100…129…136%。",
+      "reason": "other ally排除自己；以使用者前句失去一半目前體力的實際量為基準，不是金額或最大體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1175/variants/skill-version:gww:1175/effects/growth:0:var1/condition",
+          "englishHash": "ddf306f366fd4b6a445d4306cffb44bd5e6d4d0e71efe826618ab33b14a3f433",
+          "evidenceHash": "2d63f697461c814317934fc53427dc19ae4db6a6fe1e8130bb543fcc2e38964b"
+        }
+      ]
+    },
+    {
+      "source": "Target other ally is healed for 5…41…50% of your current Health (maximum 300 Health)",
+      "text": "為自身以外的目標盟友恢復相當於你目前體力 5…41…50% 的體力，最多 300 點。",
+      "reason": "other ally排除自己；基準是使用者目前體力，300是治療量上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6710/variants/skill-version:gww:6710/effects/growth:0:var1/condition",
+          "englishHash": "c74aaf1141beec35ae51938e1e7535ed42805b7e287b2fa25ff9cb5a3d48b199",
+          "evidenceHash": "a3f54fe1f450177f0768b0e5544ed4d2b09880de685c111161b0e44ac78bc666"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6710/variants/skill-version:gww:6710/effects/fixed:1/condition",
+          "englishHash": "c74aaf1141beec35ae51938e1e7535ed42805b7e287b2fa25ff9cb5a3d48b199",
+          "evidenceHash": "a3f54fe1f450177f0768b0e5544ed4d2b09880de685c111161b0e44ac78bc666"
+        }
+      ]
+    },
+    {
+      "source": "Target party member is returned to life with 20…56…65% Health and 42…80…90% Energy",
+      "text": "目標隊伍成員以 20…56…65% 體力及 42…80…90% 能量復活。",
+      "reason": "party member不是黨員；兩資源比例分開，前句接觸遺體限制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2952/variants/skill-version:gww:2952/effects/growth:0:var1/condition",
+          "englishHash": "6c5497ce2a0bf85aa0f80869b5d932026578ad4e477071479551e5fdad285838",
+          "evidenceHash": "7a75653691483b5a9a718f18f7cb5b84dd11c2f63d84d009a8da60f00ee8d340"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2952/variants/skill-version:gww:2952/effects/growth:0:var2/condition",
+          "englishHash": "6c5497ce2a0bf85aa0f80869b5d932026578ad4e477071479551e5fdad285838",
+          "evidenceHash": "7a75653691483b5a9a718f18f7cb5b84dd11c2f63d84d009a8da60f00ee8d340"
+        }
+      ]
+    },
+    {
+      "source": "Target party member is returned to life with 25% Health and zero Energy",
+      "text": "目標隊伍成員以 25% 體力及零能量復活。",
+      "reason": "party member使用隊伍成員；零能量不是全能量，復活比例不是治療量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1532/variants/skill-version:gww:1532/effects/fixed:0/label",
+          "englishHash": "f027d7ce7127df771e20684a61678d7d0b360aebf2555803efa9a2eca7aacd7e",
+          "evidenceHash": "80bcbf1442420d800244f6a0be1ad715b25c149a1533c72f68167ac42b86d2cf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1532/variants/skill-version:gww:1532/effects/fixed:0/condition",
+          "englishHash": "f027d7ce7127df771e20684a61678d7d0b360aebf2555803efa9a2eca7aacd7e",
+          "evidenceHash": "80bcbf1442420d800244f6a0be1ad715b25c149a1533c72f68167ac42b86d2cf"
+        }
+      ]
+    },
+    {
+      "source": "Target party member is returned to life with 25% Health and zero Energy, and is teleported to your current location",
+      "text": "目標隊伍成員以 25% 體力及零能量復活，並傳送到你目前的位置。",
+      "reason": "傳送目標而非施法者；後句停用目標技能與耗盡使用者能量保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1225/variants/skill-version:gww:1225/effects/fixed:1/label",
+          "englishHash": "3c4ffe60b744f175f828fdb9d25ca0553c57df134df7f047e880d9561435a227",
+          "evidenceHash": "e5f95388b1c9733b029c8aa666e5614de7f545c4b025e122a6532e789dd45158"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1225/variants/skill-version:gww:1225/effects/fixed:1/condition",
+          "englishHash": "3c4ffe60b744f175f828fdb9d25ca0553c57df134df7f047e880d9561435a227",
+          "evidenceHash": "e5f95388b1c9733b029c8aa666e5614de7f545c4b025e122a6532e789dd45158"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe and all foes in the area are struck for 7…91…112 fire damage and set on fire for 1…3…4 seconds",
+      "text": "接觸的目標敵人及區域範圍內所有敵人受到 7…91…112 點火焰傷害，並陷入燃燒，持續 1…3…4 秒。",
+      "reason": "接觸目標與區域敵人均受影響；區域範圍與附近、相鄰分開，後句逐名回能量保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4329/variants/skill-version:gww:4329/effects/growth:0:var1/condition",
+          "englishHash": "8a45d32771a546b87fb1e9edd0d21871cea1d96510c2e693d095ea2b80456402",
+          "evidenceHash": "9a76e709b0b9168ae707212af959c39ee4f4de811c546ff3f3fe75cb7d00ae49"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4329/variants/skill-version:gww:4329/effects/growth:0:var2/condition",
+          "englishHash": "8a45d32771a546b87fb1e9edd0d21871cea1d96510c2e693d095ea2b80456402",
+          "evidenceHash": "9a76e709b0b9168ae707212af959c39ee4f4de811c546ff3f3fe75cb7d00ae49"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe and foes adjacent to your target become Blinded for 3…13…15 seconds",
+      "text": "接觸的目標敵人及與其相鄰的敵人陷入盲目，持續 3…13…15 秒。",
+      "reason": "接觸範圍限定目標；相鄰與附近分開，Notes AI目標條件不反寫正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6522/variants/skill-version:gww:6522/effects/growth:0:var1/condition",
+          "englishHash": "345fa59763624eb3042ec8e613528fc17416ef0619783b325ac16fbd52838ce0",
+          "evidenceHash": "730eed84231e0d4ced05801327a9a04e88f6a46820f7eed7b10996550ce17f84"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe loses 5…53…65 Health and suffers from Weakness for 5…17…20 seconds",
+      "text": "接觸的目標敵人失去 5…53…65 點體力，並陷入虛弱，持續 5…17…20 秒。",
+      "reason": "體力損失不是傷害或竊取；期限只限定虛弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14860/variants/skill-version:gww:14860/effects/growth:0:var1/condition",
+          "englishHash": "680537a2106ea6cd8b510a5e492e935b4995e1397a0df2e1627b4b8ab854d4cd",
+          "evidenceHash": "54e1a22e5d50b7bb6bd5f8adf695525baf13dc3bd65389fbc6a0f96e33a73d68"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14860/variants/skill-version:gww:14860/effects/growth:0:var2/condition",
+          "englishHash": "680537a2106ea6cd8b510a5e492e935b4995e1397a0df2e1627b4b8ab854d4cd",
+          "evidenceHash": "54e1a22e5d50b7bb6bd5f8adf695525baf13dc3bd65389fbc6a0f96e33a73d68"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe suffers 5…41…50 damage, and if that foe is suffering from a hex or condition that foe is knocked down",
+      "text": "接觸的目標敵人受到 5…41…50 點傷害；若該敵人受到降咒或病症影響，便被擊倒。",
+      "reason": "或條件只限定擊倒，不限制基礎傷害；前後句起手攻擊分類保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16310/variants/skill-version:gww:16310/effects/growth:0:var1/condition",
+          "englishHash": "bf80f13a85bd4d9057a9af33d9200a5b67e6a6cfa07ab542b735c1030593169e",
+          "evidenceHash": "af76593c8edd4e525bd24e74c9914d637e2b8fb1bb307346395a8f59738132d7"
+        }
+      ]
+    }
+  ]
+}

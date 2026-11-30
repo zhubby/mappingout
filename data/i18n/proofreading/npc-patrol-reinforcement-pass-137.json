@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* He will be patrolling an area in a clockwise direction, accompanied by Nundak the Archer.",
+      "text": "* 他會在一片區域內沿順時針方向巡邏，並由Nundak the Archer陪同。",
+      "reason": "巡邏方向是順時針，Nundak是同行者。an area沒有指定額外地圖邊界，不推定固定座標或路線。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:f446be3b28f8d771/npc/notes",
+          "englishHash": "8f1402c454c7432172e2b6002001fcfe419892aae063123b48d5c8005ebb2c9a",
+          "evidenceHash": "8d7ec1be4220dc8fd91647028c7de6635f36d17d2524b8a1e10e692e71623cba"
+        }
+      ]
+    },
+    {
+      "source": "* Tembarr can be pulled away from his Warden group.",
+      "text": "* 可以將Tembarr從他的Warden敵群中引開。",
+      "reason": "pull是將頭目引離同群敵人，不是拉動物件。can保留可行性，不添加保證成功或單獨出現的條件。Warden缺直接中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:866390c6fd7a2308/npc/notes",
+          "englishHash": "ec382d0acfe067bfedf254aed0bd98fce370ea2f4fe3778196dbcc2de05726c1",
+          "evidenceHash": "5fab39e3737d3f1fab8d025893d225a654af5aebdb27340f1686376d8e9ea7bf"
+        }
+      ]
+    },
+    {
+      "source": "* This boss will sometimes be killed by surrounding Afflicted.",
+      "text": "* 這名頭目有時會被周圍的Afflicted殺死。",
+      "reason": "被殺者是頭目，周圍Afflicted是攻擊者。sometimes保留偶發性，不改成必然死亡。Afflicted缺直接中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:2dbd6419c053ca6b/npc/notes",
+          "englishHash": "2adf4985533562fc124b89a44ffc5bb5d271e5fb77a3f58ee1d19bca755045bb",
+          "evidenceHash": "e1fb702a528bc90c8d87bc6e5586c4920dbc8856e3bd8c68b4ae22b30a3965f1"
+        }
+      ]
+    },
+    {
+      "source": "* Mohby is not part of any of the parties surrounding it.",
+      "text": "* 莫比 風喙不屬於周圍的任何敵群。",
+      "reason": "parties在此指敵群，不是玩家隊伍或聚會。頁內Mohby簡稱指向本頁莫比 風喙；中文身份只支援備註，不新增名稱owner或別名。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:f75f5e0bf5330095/npc/notes",
+          "englishHash": "7aaf1512766c3dae88e6dd9079be9670f28c7d69af1a270d160eebad578428c9",
+          "evidenceHash": "3261e72147a916b83bdd663181ff5a033105a8a8d115b17b4017e5742a51bb23"
+        }
+      ]
+    },
+    {
+      "source": "* Whyk's group might get in a fight with Jacqui The Reaver's group if the latter survives his fight with Reefclaw Ragebound.",
+      "text": "* 若Jacqui The Reaver在與Reefclaw Ragebound交戰後倖存，Whyk的敵群就可能與Jacqui的敵群交戰。",
+      "reason": "latter指Jacqui，倖存條件是與Reefclaw交戰後仍存活。Whyk與Jacqui敵群交戰只屬可能，不把前輪Jacqui備註的死亡結果補入本頁。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:52ac63470df65525/npc/notes",
+          "englishHash": "904a237a3649dc27fe63239d7cbc3addf5553a125fa4e4c1ec42afc85bff7373",
+          "evidenceHash": "843d07ee41f40977d8b937910baf57587a8b3124fbda5711ac211538b510708d"
+        }
+      ]
+    },
+    {
+      "source": "* Cultist Milthuran sometimes uses a Wicked Blade or a Deadly Cesta instead of his staff. This is usually when he is attacked by melee.\n* If you are attacking him, he will often retreat.",
+      "text": "* Cultist Milthuran有時會改用Wicked Blade或「致命短棒」，而不用他的法杖。這通常發生在他受到近戰攻擊時。\n* 你攻擊他時，他往往會後退。",
+      "reason": "Wicked Blade與致命短棒是法杖的替代武器，不是新增掉落。受到近戰攻擊通常引發換武器；玩家攻擊時往往後退是另一項行為，不改成必然逃跑。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:eb2dcec26474f8f8/npc/notes",
+          "englishHash": "aba449ad0433368b3da1ffdde06c59d19c27c44b2734dae6a10c7016b5cddfab",
+          "evidenceHash": "7c4017b0d1b77e11b9e2b463aaa530424d0e53d9f012738bb1df185d51fd7f7d"
+        }
+      ]
+    },
+    {
+      "source": "* When it spawns (which includes Rockhide and Saltspray Dragons), its group begins to move along the road from The Aurios Mines to Seafarer's Rest.",
+      "text": "* 牠出現時，牠的敵群（包含岩皮之龍和鹽霧之龍）會開始沿道路從奧里歐斯礦坑前往航海者休憩處。",
+      "reason": "spawn是出現，不是產卵。括號限定同群包含兩類龍；移動方向從礦坑前往休憩處，不反轉起終點。不把本頁待核實的水系魔法等級納入備註批准。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:634421c3a07ed891/npc/notes",
+          "englishHash": "109bb2e1eb2db7918032a6e9732cce33fd74b55981eef06a64e8fadb08660eb1",
+          "evidenceHash": "138abe6cc2de2d39ae7cb2079c057e78877328d5557a28fcf154e757cfb119c2"
+        }
+      ]
+    },
+    {
+      "source": "*Delic will only spawn once you get close to her location.\n*There are very few foes to fight if coming via Gyala Hatchery (explorable) when heading North from Leviathan Pits.",
+      "text": "* 只有當你靠近Delic所在的位置時，她才會出現。\n* 從利拜亞森礦場向北前進，經由蓋拉孵化所探索區前往時，需要交戰的敵人很少。",
+      "reason": "only保留接近位置才出現的條件。少量敵人的條件限從利拜亞森礦場向北且經由蓋拉孵化所探索區的路線，不擴為整個區域。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:1e86846c2ebc8d86/npc/notes",
+          "englishHash": "2a0953b8ecc6a74352c5f43046499df11762dd95d3391719c80e0ccf1d1b06f0",
+          "evidenceHash": "ed343e3ce5d6c14e7047f885972329c74a2395d1a50a1c83fe498b1d667dff8f"
+        }
+      ]
+    },
+    {
+      "source": "* Amadis patrols a circuitous route counterclockwise around the central island.\n* He will engage the local wildlife with his mob of outcasts, and he can lose these fights if he lures too many mobs, especially if one of them contains another boss. Although he will not drop loot if he is killed by the wildlife, his elite skill can still be captured.",
+      "text": "* Amadis沿中央島嶼周圍一條迂迴路線，以逆時針方向巡邏。\n* 他會帶著自己的Outcast敵群與當地野生生物交戰；若引來太多敵群，他就可能戰敗，尤其是其中一群包含另一名頭目時。若他被野生生物殺死，雖然不會掉落戰利品，但仍可從他身上捕捉精英技能。",
+      "reason": "逆時針及繞中央島嶼的迂迴路線分開。戰敗可能性以引來太多敵群為條件，含另一頭目的敵群提高風險。野生生物殺死他不掉戰利品，但仍能捕捉精英技能，兩種結果不可混同。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:8e3995aa96bdc27e/npc/notes",
+          "englishHash": "30c2aa869e21b097b4a7cf56dd0d5471deaa48065fa35cd43478fbde461a620b",
+          "evidenceHash": "95f58fc9cf47b401937dd597d347957c4758ff28dcd66105b570bfd1ebf5a9fe"
+        }
+      ]
+    },
+    {
+      "source": "*This boss is located on a small slope somewhat close to a group of Sensali Tengu. They may kill this boss before you can reach it.",
+      "text": "* 這名頭目位於一處小斜坡上，離一群聖沙利天狗不遠。牠們可能在你抵達前就殺死這名頭目。",
+      "reason": "位置是靠近聖沙利天狗的小斜坡。殺死頭目的可能主體是天狗，時間在玩家抵達前；不增加必然死亡或具體座標。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:dc94fdb6dcc256c9/npc/notes",
+          "englishHash": "ae6fa40d089f6e6dece3e3286a26c223ff459f64ae36de5cac62687f7614caaa",
+          "evidenceHash": "9c52993ec123d83259fe6f9b1ecfd912dd51aba6517cacf6d24018fc66d5b012"
+        }
+      ]
+    },
+    {
+      "source": "* Be careful when approaching this boss. The paths of three patrol groups will cross the area where he is.\n* Also, when Yingko is attacked, three other Crimson Skull enemies will appear to defend Yingko.",
+      "text": "* 接近這名頭目時務必小心。三個巡邏敵群的路線會經過他所在的區域。\n* 此外，Yingko受到攻擊時，會有另外三名紅顱敵人出現，保護Yingko。",
+      "reason": "三個巡邏敵群與三名增援敵人的計量單位分開。增援在Yingko受到攻擊時出現，不改成玩家接近便觸發；增援目的是保護Yingko。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:42743cab1b10dded/npc/notes",
+          "englishHash": "ad88a0e6540093fde3b889eae575178706f8dec529aa2244e7ba1563b5c3869e",
+          "evidenceHash": "5b140ae8cf016940a11fc153914017b3a02020209b40d2f4571bb58fcb36c426"
+        }
+      ]
+    },
+    {
+      "source": "* If you have the quest The Captured Son active when you seek Miki the Skull Spirit, the number of Crimson Skulls surrounding her is vastly increased.",
+      "text": "* 尋找Miki the Skull Spirit時，若The Captured Son任務處於進行中，她周圍的紅顱數量會大幅增加。",
+      "reason": "任務需在尋找頭目時處於進行中；增加的是她周圍的紅顱數量。vastly只描述大幅增加，不杜撰倍率或固定數字。任務缺直接中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:6619e963085f144b/npc/notes",
+          "englishHash": "694d1c07e5d8093b2ccd37e25331d89a61316019f046d1a9eebebe8f89656e6e",
+          "evidenceHash": "e0d086673d91aeb695bf2482934bd2846e57d336381099cdee72245ec841bd39"
+        }
+      ]
+    }
+  ]
+}

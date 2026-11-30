@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Fronis Irontoe's Lair",
+      "text": "鐵趾佛朗尼的巢穴",
+      "reason": "旅者歷程有直接地名對照。保留編譯器既有漢字間空白正規化，不以人物譯名拼造地名。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/name",
+          "englishHash": "fa1adb545a851fd3068cd945d0d0da4074278cb70c63bc58f052b2b28a33588a",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        }
+      ]
+    },
+    {
+      "source": "Kilroy Stonekin's Punch-Out Extravaganza!",
+      "text": "Kilroy Stonekin's Punch-Out Extravaganza!",
+      "reason": "缺少完整任務名稱的直接中文對照，保留完整英文。舊中文顯示名稱加入歷史搜尋別名，不授予名稱批准。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/name",
+          "englishHash": "836fc9e49963a723ee6c564d4e7c1c9c49891d9c61937996d6d385cb77fe284c",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "Kilroy Stonekin",
+      "text": "基羅伊石族",
+      "reason": "模板直接對照此人物名稱。七處包含給予者及兩項取得地字段；名稱相同不代表取得地有獨立可見節點。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:311/skill/acquisition/0/areas/0",
+          "englishHash": "c84653526b31b7016a26591615a66be2d3113c7abbae039b7f415f22135838fa",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:25360/givenBy",
+          "englishHash": "c84653526b31b7016a26591615a66be2d3113c7abbae039b7f415f22135838fa",
+          "evidenceHash": "ea530caf0b5e049eae6dc7ef086e2083da726a25a8b281d81175ccef8711a59b"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/givenBy",
+          "englishHash": "c84653526b31b7016a26591615a66be2d3113c7abbae039b7f415f22135838fa",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63192/givenBy",
+          "englishHash": "c84653526b31b7016a26591615a66be2d3113c7abbae039b7f415f22135838fa",
+          "evidenceHash": "d12f06d23cdfaaa74fe8709624f2dea7b04a61ea112d1d172ee62c0bc3185a03"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63346/givenBy",
+          "englishHash": "c84653526b31b7016a26591615a66be2d3113c7abbae039b7f415f22135838fa",
+          "evidenceHash": "dc60ba3196e4f22be6e163251f847ce1190ab112cf3abcbcc736a5d63aa28976"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63665/givenBy",
+          "englishHash": "c84653526b31b7016a26591615a66be2d3113c7abbae039b7f415f22135838fa",
+          "evidenceHash": "65e711751ed78364d8e84c2faf1a9a6d60be5e04c1b21616798fa6fc3ee4da25"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63119/variants/skill-version:gww:63119/acquisition/0/areas/0",
+          "englishHash": "c84653526b31b7016a26591615a66be2d3113c7abbae039b7f415f22135838fa",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        }
+      ]
+    },
+    {
+      "source": "It is only possible to enter this dungeon via dialogue in the required quest.",
+      "text": "只能透過對應任務中的對話進入此地監。",
+      "reason": "保留進入方式的唯一限制及對應任務條件。兩個地監各自核對上下文，不擴為任意NPC對話。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "2ae06c38847f65262e132fe7a815b572a747802124c8813451ec70f92cfb9a30",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:66578/sections/notes-1/blocks/notes-1-1/text",
+          "englishHash": "2ae06c38847f65262e132fe7a815b572a747802124c8813451ec70f92cfb9a30",
+          "evidenceHash": "89e9ae9e21989c593509adbe02e03406a2b5e6644c1b7a91ceed1941286ffa82"
+        }
+      ]
+    },
+    {
+      "source": "500 Deldrimor reputation points are awarded for completing this dungeon for the first time in normal mode, and 250 points are awarded for subsequent completions. 750 Deldrimor reputation points are awarded for completing this dungeon in hard mode for the first time, and 375 points are awarded for subsequent completions.",
+      "text": "首次以普通模式完成此地監可獲得 500 戴爾狄摩聲望點數，之後每次完成可獲得 250 點。首次以困難模式完成此地監可獲得 750 戴爾狄摩聲望點數，之後每次完成可獲得 375 點。",
+      "reason": "保留普通首次500、普通後續250、困難首次750、困難後續375四項對應，不從中文名稱來源推導獎勵機制。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/notes-1/blocks/notes-1-2/text",
+          "englishHash": "10089db8676cd0de899b5b1b0fd2dff60cdca0d4386552645790ce791cc03091",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        }
+      ]
+    },
+    {
+      "source": "There is a total of 56 enemies in this dungeon.",
+      "text": "此地監共有 56 名敵人。",
+      "reason": "保留總數56，不加入排除首領或其他計數條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/notes-1/blocks/notes-1-3/text",
+          "englishHash": "fb58ef6a816a58883b0158bd866da414f0c8016319a6214d7db25f8861d0783d",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        }
+      ]
+    },
+    {
+      "source": "Sometimes Kilroy will run past some enemies. To prevent them from being missed, he sometimes runs back, even when there are no enemies there.",
+      "text": "基羅伊石族有時會跑過敵人。為了避免漏掉敵人，他有時會折返，即使那裡沒有敵人也一樣。",
+      "reason": "Kilroy指同頁人物，沿用直接名稱。保留有時越過、有時折返及無敵人仍折返，不改成必然清怪。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/notes-1/blocks/notes-1-4/text",
+          "englishHash": "b026f16c044ed6045f20a4b5f35f83f0a95da0f8b35835c7d2d5514c7f9592f4",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        }
+      ]
+    },
+    {
+      "source": "Although both bosses have an elite skill, neither can be captured because your character's skill set is replaced by the Dwarven Brawler set.",
+      "text": "雖然兩名首領各有一項精英技能，但你的角色技能欄會被 Dwarven Brawler 技能組取代，因此這兩項精英技能都無法捕捉。",
+      "reason": "neither指精英技能，並非捕捉首領。set指取代角色技能欄的技能組，並非傭兵隊伍；缺證名稱保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/notes-1/blocks/notes-1-5/text",
+          "englishHash": "b35905d967f3bbbe4c96853d0e226438ed9adb462a36e10404c6ac4325ab59d6",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        }
+      ]
+    },
+    {
+      "source": "Completion of this dungeon will fill in page #16 of the Master Dungeon Guide storybook.",
+      "text": "完成此地監會填入 Master Dungeon Guide 故事書的第 16 頁。",
+      "reason": "保留故事書第16頁的完成記錄，不改為書本總頁數；書名缺直接中文證據，保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/notes-1/blocks/notes-1-6/text",
+          "englishHash": "d8f394c4a29355741d5d01da0fe3e55f6e800ccb62f21c87969441eb23102ac0",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        }
+      ]
+    },
+    {
+      "source": "Sometimes the locked chest will spawn inside a wall. Sometimes Kilroy may get stuck behind the locked chest that has spawned in his way, if you lure a Stone Summit near him he will often get free, otherwise you will have to continue without him. The first Enslaved Ettin doesn't refresh the duration of Scroll of Rampager's Insight, but works properly with Scroll of Berserker's Insight.",
+      "text": "上鎖寶箱有時會出現在牆內。基羅伊石族有時會卡在擋路的上鎖寶箱後方；將一名石峰矮人引到他附近，通常能讓他脫困，否則你就必須在沒有他陪同的情況下繼續。第一隻被奴役的雙頭怪不會刷新 Scroll of Rampager's Insight 的持續時間，但 Scroll of Berserker's Insight 在這隻敵人身上可正常生效。",
+      "reason": "分開保留牆內寶箱、人物卡位及第一隻敵人的卷軸差異。引怪通常解卡，不保證成功。兩卷軸完整英文，第一隻不是第一款，不加入持續秒數。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/notes-1/blocks/notes-1-7/text",
+          "englishHash": "e9b30262743f69b560799012a81a366667cfa9a51a146a755f9118459b28d4c4",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        }
+      ]
+    },
+    {
+      "source": "Normal Mode tactics",
+      "text": "普通模式戰術",
+      "reason": "保留普通模式限定及戰術標題；兩入口都綁定。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h4/text",
+          "englishHash": "03526731d63258fea4f203e612b113ac81e894138c95ce6e4ec92b326cd3dbfd",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h4/text",
+          "englishHash": "03526731d63258fea4f203e612b113ac81e894138c95ce6e4ec92b326cd3dbfd",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "Advanced tactics",
+      "text": "進階戰術",
+      "reason": "現譯正確，保留進階戰術標題並建立兩入口綁定。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h5/text",
+          "englishHash": "23d33e93fcca1dfc75330f55151f5c4607cd8dce6a81c2fbfddb3b198b1a2848",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h5/text",
+          "englishHash": "23d33e93fcca1dfc75330f55151f5c4607cd8dce6a81c2fbfddb3b198b1a2848",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "Additional tips",
+      "text": "補充技巧",
+      "reason": "指補充建議，三個實際標題各核對所屬攻略，不把標題當正文。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h6/text",
+          "englishHash": "65aae29b7e60d718aaddf6a267d4bd3b8dcf680d1371e083b9510261698f4d43",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h6/text",
+          "englishHash": "65aae29b7e60d718aaddf6a267d4bd3b8dcf680d1371e083b9510261698f4d43",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:25356/sections/walkthrough-1/blocks/walkthrough-1-h7/text",
+          "englishHash": "65aae29b7e60d718aaddf6a267d4bd3b8dcf680d1371e083b9510261698f4d43",
+          "evidenceHash": "434ba290d8a870d6f9b8ad826161e2b6cf2df1644313bfcd5718beeeaf291e86"
+        }
+      ]
+    },
+    {
+      "source": "Special considerations for Survivor candidates",
+      "text": "挑戰生存者頭銜的特別注意事項",
+      "reason": "Survivor有直接生存者對照。candidates指挑戰頭銜者，不是保證存活；保留特別注意事項範圍。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h7/text",
+          "englishHash": "deb6057520a801d533df57f65e78a12ccaba6369d2aeb3f42e30e4f4b2a0ecff",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h7/text",
+          "englishHash": "deb6057520a801d533df57f65e78a12ccaba6369d2aeb3f42e30e4f4b2a0ecff",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "Maximizing experience gains",
+      "text": "盡量提高經驗值收益",
+      "reason": "保留提高經驗值收益的目標，不加入保證最大值或固定獲益。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h8/text",
+          "englishHash": "3fc2e85a3458d67b5d39a7cfaff7ef0f5aeae4ddeba4e26a774afd47b599850d",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h8/text",
+          "englishHash": "3fc2e85a3458d67b5d39a7cfaff7ef0f5aeae4ddeba4e26a774afd47b599850d",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "For farming Irontoe's Chest",
+      "text": "刷取 Irontoe's Chest",
+      "reason": "farming指重複刷取，修正農業誤譯。最終寶箱為中文頁上下文標籤，未證明唯一專名，保留完整英文寶箱名。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h9/text",
+          "englishHash": "50a95a899b4563ba2905ce3e2e5501014cba1c554ac74f360ec1a185c66e843d",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h9/text",
+          "englishHash": "50a95a899b4563ba2905ce3e2e5501014cba1c554ac74f360ec1a185c66e843d",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "Recommended equipment",
+      "text": "推薦裝備",
+      "reason": "現譯正確，保留建議而非必要裝備條件。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h10/text",
+          "englishHash": "d08caf1c682c7b16e3ee9bba5a025cf9dbe2cca7ff589ba4961d3c68ebfb70b7",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h10/text",
+          "englishHash": "d08caf1c682c7b16e3ee9bba5a025cf9dbe2cca7ff589ba4961d3c68ebfb70b7",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "General tips",
+      "text": "一般技巧",
+      "reason": "七處均指一般建議；六處為heading，一處4631為item，依各自實際結構驗收。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/sections/shared-quest:gww:63349-walkthrough-1/blocks/shared-quest:gww:63349-walkthrough-1-h11/text",
+          "englishHash": "d33ffefafe9b7f49dd04638567838820337fc735cb73514343eb2b04d2c75708",
+          "evidenceHash": "2da7350d386eb7676415a113f3d37beff60ffcf7201c2322e6028f9b88e8a42f"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/walkthrough-1/blocks/walkthrough-1-h11/text",
+          "englishHash": "d33ffefafe9b7f49dd04638567838820337fc735cb73514343eb2b04d2c75708",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67428/sections/shared-quest:gww:70268-walkthrough-1/blocks/shared-quest:gww:70268-walkthrough-1-h4/text",
+          "englishHash": "d33ffefafe9b7f49dd04638567838820337fc735cb73514343eb2b04d2c75708",
+          "evidenceHash": "cc427e107c6553216902aef3ffbcb131316038a2bd4cff6cd40f507f9582d50d"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:4631/sections/walkthrough-1/blocks/walkthrough-1-6-20/text",
+          "englishHash": "d33ffefafe9b7f49dd04638567838820337fc735cb73514343eb2b04d2c75708",
+          "evidenceHash": "2af3c3f351576c1a68741fca2531dadb14f2fcec0e2910e2751b919bfd8e1deb"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:70268/sections/walkthrough-1/blocks/walkthrough-1-h4/text",
+          "englishHash": "d33ffefafe9b7f49dd04638567838820337fc735cb73514343eb2b04d2c75708",
+          "evidenceHash": "397a052df6a5d03d66a1ed38d9329b97d2846c55ea05789854b5691112548dbb"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:2870/sections/walkthrough-1/blocks/walkthrough-1-h21/text",
+          "englishHash": "d33ffefafe9b7f49dd04638567838820337fc735cb73514343eb2b04d2c75708",
+          "evidenceHash": "e32e8a23c4779b924fa328487f4a9f0608d27f492b8cdd49b5d3e61898466b3a"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:275665/sections/walkthrough-1/blocks/walkthrough-1-h5/text",
+          "englishHash": "d33ffefafe9b7f49dd04638567838820337fc735cb73514343eb2b04d2c75708",
+          "evidenceHash": "234e499c5f72872fd4d057cd24e935d374b5755145087075497859954c9827cc"
+        }
+      ]
+    },
+    {
+      "source": "Speak to Kilroy when you are ready to hunt for Fronis Irontoe.",
+      "text": "準備好尋找鐵趾 弗朗尼時，與基羅伊石族交談。",
+      "reason": "保留準備好之後交談的時序。人物使用直接中文對照；人物弗朗尼與地名佛朗尼分開。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/objectives-1/blocks/objectives-1-1/text",
+          "englishHash": "a116026fe08371b2238b5d61322cc9e78496901551a985d9f426666320446681",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "Accompany Kilroy. Find and defeat Fronis Irontoe using nothing but brass knuckles.",
+      "text": "陪同基羅伊石族，尋找鐵趾 弗朗尼，並且只使用 Brass Knuckles 擊敗他。",
+      "reason": "保留陪同、尋找及擊敗目標，僅用Brass Knuckles是限制，不改為使用即可保證成功。物品缺直接中文對照，保留完整英文名稱。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/objectives-1/blocks/objectives-1-2/text",
+          "englishHash": "2894ace3718b1a1276ba665713a066a23edfc38cc151a7382c3e1c8a9837aebe",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        }
+      ]
+    },
+    {
+      "source": "See Kilroy Stonekin for your reward.",
+      "text": "找基羅伊石族領取獎勵。",
+      "reason": "See是前往找NPC領賞，不是參閱文件。四個任務的獨立目標均核對。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "ceb3eb22911c56ff1ea876d6104c312fe18850aa519f29f0258ecaa2c4cc019e",
+          "evidenceHash": "eac53954cedb74c028c3b2f0c595f1a1f71dd752012c3e2c4d6cb73df8302b6b"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63192/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "ceb3eb22911c56ff1ea876d6104c312fe18850aa519f29f0258ecaa2c4cc019e",
+          "evidenceHash": "d12f06d23cdfaaa74fe8709624f2dea7b04a61ea112d1d172ee62c0bc3185a03"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63346/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "ceb3eb22911c56ff1ea876d6104c312fe18850aa519f29f0258ecaa2c4cc019e",
+          "evidenceHash": "dc60ba3196e4f22be6e163251f847ce1190ab112cf3abcbcc736a5d63aa28976"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63665/sections/objectives-1/blocks/objectives-1-3/text",
+          "englishHash": "ceb3eb22911c56ff1ea876d6104c312fe18850aa519f29f0258ecaa2c4cc019e",
+          "evidenceHash": "65e711751ed78364d8e84c2faf1a9a6d60be5e04c1b21616798fa6fc3ee4da25"
+        }
+      ]
+    },
+    {
+      "source": "Fronis Irontoe's Lair map",
+      "text": "鐵趾佛朗尼的巢穴地圖",
+      "reason": "地名使用直接對照及既有空白正規化，map為一般地圖說明。固定圖片授權物件，不宣稱讀取不存在的67141頁面快照或核對全部標記。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:67109/images/image:67141/caption",
+          "englishHash": "72ede100fad09658d8176c6e67647aec6774c8bf943550e2c02ed53621c552ad",
+          "evidenceHash": "c9fc5f1a238194f1d3ad62868c05df1a41cdfd49b4290cb3d7733bca6f595a83"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:63349/images/image:67141/caption",
+          "englishHash": "72ede100fad09658d8176c6e67647aec6774c8bf943550e2c02ed53621c552ad",
+          "evidenceHash": "c9fc5f1a238194f1d3ad62868c05df1a41cdfd49b4290cb3d7733bca6f595a83"
+        }
+      ]
+    }
+  ]
+}

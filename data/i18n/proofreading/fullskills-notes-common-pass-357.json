@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "This skill will resurrect in the presence of Frozen Soil or Curse of Dhuum.\nThe duration of this shout is not extended by Vocal Was Sogolon.",
+      "text": "即使凍土或多姆的詛咒生效，此技能仍能使隊伍成員復活。\n詠唱者索格隆不會延長此呼喊的持續時間。",
+      "reason": "\"By Ural's Hammer!\" 64072/r2632748。保留兩個復活限制的例外及呼喊時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64072/variants/skill-version:gww:64072/notes/0",
+          "englishHash": "d5cbb8b7096a42315962d61f955a2056e1b2ca367d3254e24aa564c0bc262d31",
+          "evidenceHash": "3659fc25db2a32845bfeb69cff163153e23534796d9a0d61f96673cf2a2d83f8"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill will resurrect in the presence of Frozen Soil or Curse of Dhuum.",
+      "text": "錯誤：即使凍土或多姆的詛咒生效，此技能仍能使隊伍成員復活。",
+      "reason": "\"By Ural's Hammer!\" 64072/r2632748。從同頁正文確認復活者為死亡隊伍成員。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64072/variants/skill-version:gww:64072/notes/1",
+          "englishHash": "9fda59661af7965c2de5053d68bc0b1532265496edbc50a5a5625157857019ce",
+          "evidenceHash": "3659fc25db2a32845bfeb69cff163153e23534796d9a0d61f96673cf2a2d83f8"
+        }
+      ]
+    },
+    {
+      "source": "bug: The duration of this shout is not extended by Vocal Was Sogolon.",
+      "text": "錯誤：詠唱者索格隆不會延長此呼喊的持續時間。",
+      "reason": "\"By Ural's Hammer!\" 64072/r2632748。施放呼喊與其持續時間分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64072/variants/skill-version:gww:64072/notes/2",
+          "englishHash": "496117b7ac87414437fbca9bf043e32d7ca94ce2596741fd88ec22ed2d6d633e",
+          "evidenceHash": "3659fc25db2a32845bfeb69cff163153e23534796d9a0d61f96673cf2a2d83f8"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill ignores the effects of skills that provide health bonuses, such as Endure Pain, when calculating 50% of the health; the target's health needs to be 50% of what it would be without the bonus.",
+      "text": "錯誤：此技能以未受忍耐痛苦等體力加成時的上限為基準，計算體力的 50% 門檻。目標當前體力須低於依該上限算出的 50% 門檻。",
+      "reason": "\"Finish Him!\" 58315/r2633672。備註兩次提及 50%。保留門檻基準，低於由同頁正文明示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58315/variants/skill-version:gww:58315/notes/1",
+          "englishHash": "b26c8826686f7ef515de37ce0e97f32d6944e606b11666e52be2670443e7e130",
+          "evidenceHash": "4eebf63d3feef6035c296b0c3556bf2e8fe13cdb6cba269738a34dc4274a17a2"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most shouts, \"I Am the Strongest!\" ends if it's reapplied before it expires, triggering the effects of echoes.",
+      "text": "異常：多數呼喊在更新效果時仍持續生效，但在到期前重施「I Am the Strongest!」會先結束原效果，因而觸發迴響。",
+      "reason": "\"I Am the Strongest!\" 58317/r2732701。重施先結束再觸發，與多數呼喊不同。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58317/variants/skill-version:gww:58317/notes/1",
+          "englishHash": "703f85341fc727d728dbbfd3dad9d747840135f022e4faf1409e7280159333a6",
+          "evidenceHash": "aa957c80a478ab1a33035da938ead1891cae7a6be990a903f751606ffdcf6cf7"
+        }
+      ]
+    },
+    {
+      "source": "bug: Similarly to Illusionary Weaponry and Mantra of Signets, the armor provided by this skill is only applied at the end of the armor calculation. As such, it is not counted in the bonus armor cap of +25 and is not reduced by Armor penetration.",
+      "text": "錯誤：與幻象武器及紋章頌歌類似，此技能提供的護甲會在護甲計算的最後一步加入。因此這項護甲不計入 +25 額外護甲上限，也不會被護甲穿透扣除。",
+      "reason": "\"I Am Unstoppable!\" 58318/r2716553。保留計算階段及兩種護甲機制的例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58318/variants/skill-version:gww:58318/notes/1",
+          "englishHash": "4c9ba272cb8ce5d7533d56c086cc07e7b9d2abd2b3f66dd3f28d3e016bb00fa5",
+          "evidenceHash": "1785d53259b03b6dadeb9b255439bf970d0a04a88d25a25bd29a5fa75703f017"
+        }
+      ]
+    },
+    {
+      "source": "*The duration of the weakness condition will be extended by 33% if using a weapon with a Heavy upgrade, making it possible to maintain weakness at rank 1.",
+      "text": "* 裝備具有 Heavy 強化的武器時，虛弱的持續時間延長 33%，使你在稱號 1 級就能維持虛弱。",
+      "reason": "\"You Are All Weaklings!\" 58327/r2719028。保留武器強化、百分比及稱號等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58327/variants/skill-version:gww:58327/notes/0",
+          "englishHash": "594adf7fefea2dd4b3cbadfbede333277afd5b5f5e73471fa2e0c9725977119e",
+          "evidenceHash": "a7b860c466f4d046806190914a668412159f14014ead5e2870558429d352c46a"
+        }
+      ]
+    },
+    {
+      "source": "*Synergy with touch or attack skills causing knockdown, such as Hammer Bash, Shock or Brawling Headbutt.",
+      "text": "* 可搭配造成擊倒的接觸技能或攻擊技能，例如鎚子重擊、電擊或 Brawling Headbutt。",
+      "reason": "A Touch of Guile 58321/r2674048。分開兩種配合技能類型，保留三個例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58321/variants/skill-version:gww:58321/notes/0",
+          "englishHash": "3b0b72a902f629e0337eef7a9458d8deb9b155d4d05895aa4106205698132d3a",
+          "evidenceHash": "c419243431212b0301a9d87b320e5b127c9294129e43376cba400e60151bd59d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike other skills without an activation time, this skill has the standard aftercast delay of 0.75 second and cannot be used while moving or activating another skill.",
+      "text": "異常：此技能和其他無啟動時間的技能不同，具有標準的 0.75 秒施放後延遲，移動或啟動其他技能時也無法使用。",
+      "reason": "Air of Superiority 58328/r2680287。保留施放後延遲及移動、啟動兩項限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58328/variants/skill-version:gww:58328/notes/1",
+          "englishHash": "0a4d2dad036340a1b7be42e0d105ea096e90f083ef030bf27c7a47ac02bdfab6",
+          "evidenceHash": "afdd7c303b15b1e3261f340cf203f80c300ab00fbf4718ac1bd3bb53f2bf5baa"
+        }
+      ]
+    },
+    {
+      "source": "*Bleeding covers blind.\n*There appears to be no animation for the activation of this skill; however, its triggering animation is similar to Spike Trap or Barbed Trap.\nThis skill deals fire damage that does not ignore armor.",
+      "text": "* 流血覆蓋失明。\n* 部署此技能時看似沒有動畫，但觸發時的動畫類似尖刺陷阱或荊棘陷阱。\n此技能造成的火焰傷害會受護甲減免。",
+      "reason": "Black Powder Mine 64161/r2684371。保持病症次序、動畫階段及傷害類型與護甲關係。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64161/variants/skill-version:gww:64161/notes/0",
+          "englishHash": "eceac3be8e7c0ec97426428cd6a08bf728703954529b53c933cec6b3ef225ea3",
+          "evidenceHash": "aab5486a73bf4620046175b52cc5aa92414966e5ee63f9e8384c048985a0f0ef"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill deals fire damage that does not ignore armor.",
+      "text": "異常：此技能造成的火焰傷害會受護甲減免。",
+      "reason": "Black Powder Mine 64161/r2684371。同時保留火焰傷害與護甲減免。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64161/variants/skill-version:gww:64161/notes/1",
+          "englishHash": "5d85157aedb9262c71ed02b6e859d98b43e59bded71a435fc41a1f40061148db",
+          "evidenceHash": "aab5486a73bf4620046175b52cc5aa92414966e5ee63f9e8384c048985a0f0ef"
+        }
+      ]
+    },
+    {
+      "source": "*This attack will knock down a non-human target even if it is blocked or misses.\n*Using this skill with a scythe does not knock down multiple enemies.\n*Consider using skills that reduce the recharge time (such as Moebius Strike or Flourish).",
+      "text": "* 即使攻擊遭到格擋或沒有命中，也會擊倒非人類目標。\n* 用鐮刀施展此技能也不會擊倒多名敵人。\n* 可搭配減少冷卻時間的技能，例如莫比斯狙殺或洗鍊的戰技。",
+      "reason": "Club of a Thousand Bears 58322/r2732703。保持對象、兩種未命中情形與鐮刀限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58322/variants/skill-version:gww:58322/notes/0",
+          "englishHash": "14ba9d73852eeced85219b7691af4e4a3d1dc4545d24506aeed7214b4d58575c",
+          "evidenceHash": "568316f2c5c942737526a7b436326d0278987da4699baba76389a62499130684"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This attack is not affected by Favourable Winds extra damage even when used wielding a bow, unlike similar flat armor ignoring damage attack skills like Needling Shot or Power Shot.",
+      "text": "異常：即使用弓施展此攻擊，也不會獲得 Favourable Winds 的額外傷害。刺針射擊或強力之箭等同樣造成固定值、無視護甲傷害的攻擊則不同。",
+      "reason": "Deft Strike 63082/r2740687。保留比較例子、弓、固定值和無視護甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63082/variants/skill-version:gww:63082/notes/1",
+          "englishHash": "462bc551440c8e4e187b698105706160ca03c0629b4a8ef084b63909d86b402e",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        }
+      ]
+    },
+    {
+      "source": "* You cannot use this skill without being at least Deldrimor rank 1, because it is awarded along with 1,500 reputation points.\n*If you would like to have the added benefits of Drunken Master without the screen effects of being drunk open the game options menu and on the graphics tab uncheck \"Enable post process effects\".\n*The use of one 1 point alcohol just before you activate the skill is enough to trigger the bonus effects.",
+      "text": "* 至少達到德爾狄摩稱號 1 級才能使用此技能，因為此技能與 1,500 點聲望一同授予。\n* 若想取得 Drunken Master 的額外效果，又想隱藏醉酒畫面特效，請打開遊戲選項，在圖形分頁取消勾選「Enable post process effects」。\n* 在啟動技能前立即使用一份價值 1 點的酒，就足以觸發額外效果。",
+      "reason": "Drunken Master 65948/r2721144。保持聲望和稱號關係、原 UI 選項及使用時機。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65948/variants/skill-version:gww:65948/notes/0",
+          "englishHash": "45077f9bfc7d9181754cf354a00b44888bcec343ae2adf0a10dd4f0101fc9e15",
+          "evidenceHash": "467b87dbfb448a81970d5196798ae1a48ad112a2e5ec700a56a5ab26e1ed22a1"
+        }
+      ]
+    },
+    {
+      "source": "* You and your target will both be healed even if the shadow step fails (e.g. if the target cannot be reached).\n* Target spirits will not be healed.\n* This skill does not cause an aftercast delay.",
+      "text": "* 即使暗影步失敗，例如無法到達目標位置，你和目標仍都會受到治療。\n* 若目標是靈，該靈不會受到治療。\n* 此技能沒有施放後延遲。",
+      "reason": "Ebon Escape 63135/r2645614。保留位移失敗、靈不治療及延遲三種機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63135/variants/skill-version:gww:63135/notes/0",
+          "englishHash": "5b660e5aaa08d52e2d3ba64e7ee1fc3f074a4922b450b12abe50ca7d5ae13d4a",
+          "evidenceHash": "b8de1413577b9e70aa221297d2ec22026e1adb87911b636ebf9972257194123c"
+        }
+      ]
+    },
+    {
+      "source": "* When combined with skills which alter the type of damage dealt to elemental damage, such as Stone Striker, this skill synergizes with Intensity.",
+      "text": "* 若使用石之打擊等技能將傷害轉為元素傷害，此技能可搭配 Intensity。",
+      "reason": "Ebon Vanguard Sniper Support 65953/r2732699。保留轉換條件及兩個搭配技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65953/variants/skill-version:gww:65953/notes/0",
+          "englishHash": "912a68a6d83d3d9515d17cea4de2bcd01565a87af0537c0383887699a103365c",
+          "evidenceHash": "1f2c830dcf909c04260ea46458784e7a8e6e9156c7d81f52abdf11ea889e927d"
+        }
+      ]
+    },
+    {
+      "source": "*If you would like to have the added benefits of Feel No Pain without the screen effects of being drunk open the game options menu and on the graphics tab uncheck \"Enable post process effects\".\n*The use of one 1 point alcohol just before you activate the skill is enough to trigger the bonus effects.",
+      "text": "* 若想取得 Feel No Pain 的額外效果，又想隱藏醉酒畫面特效，請打開遊戲選項，在圖形分頁取消勾選「Enable post process effects」。\n* 在啟動技能前立即使用一份價值 1 點的酒，就足以觸發額外效果。",
+      "reason": "Feel No Pain 58323/r2743684。保留原 UI 選項、酒的點數及時機。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58323/variants/skill-version:gww:58323/notes/0",
+          "englishHash": "32b0486c7fd03090dbd0751ebcdc6ea0189e2f6b5607b45ee8c6f5a31d8bfdab",
+          "evidenceHash": "5f8ad94f906b14ff1159f6d1db05e8d89b03045efa7cb3bbce269e7dc5295087"
+        }
+      ]
+    },
+    {
+      "source": "*Works with all demonic servants of Abaddon, excluding the spirits they summon.",
+      "text": "* 可作用於亞霸頓的所有惡魔僕從。他們召喚的靈例外。",
+      "reason": "Lightbringer Signet 13771/r2706570。保持可用對象和召喚靈例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13771/variants/skill-version:gww:13771/notes/0",
+          "englishHash": "a53cb9307ef5f6ec4db36db6178f16ed2b08689edb499159404e237e3ad0cd2a",
+          "evidenceHash": "865c6f157958be777854f4822b21f12d7f484725b3df4eb6d12050a68b669b3e"
+        }
+      ]
+    },
+    {
+      "source": "*This skill can only target demonic servants of Abaddon. It will fail against other foes, displaying a notice.\n**However, the secondary hits from increased ranks in the title track can affect non-demonic enemies, e.g. Kournan soldiers, provided that the initial target was valid.\n*Quickening Zephyr and Serpent's Quickness decrease the recharge time as well as disabling time of this skill.\nThe holy damage from this skill is reduced by armor.\nThe animation for this skill is the same as a signet.\nThe additional foes are not interrupted.",
+      "text": "* 此技能只能指定亞霸頓的惡魔僕從為目標。對其他敵人使用時會失敗並顯示提示。\n** 若首個目標有效，提高稱號等級所增加的後續命中可以打到非惡魔敵人，例如庫爾納士兵。\n* 活力微風與蛇之敏捷會縮短此技能的冷卻與停用時間。\n此技能造成的神聖傷害會受護甲減免。\n此技能的動畫與紋章相同。\n額外命中的敵人不會被中斷。",
+      "reason": "Lightbringer's Gaze 10654/r2675377。主要目標、受波及者、兩種時間及三項例外皆保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10654/variants/skill-version:gww:10654/notes/0",
+          "englishHash": "cc8968f0e9226718513ed5bbe2dd6d5d8f54a933b16be8415a9b3d89ae506724",
+          "evidenceHash": "abd9cabc89e318532534514c7c393c2e72c0c16d5c7b750d460aa0485ef0691f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The holy damage from this skill is reduced by armor.",
+      "text": "異常：此技能造成的神聖傷害會受護甲減免。",
+      "reason": "Lightbringer's Gaze 10654/r2675377。神聖傷害與護甲的特殊關係。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10654/variants/skill-version:gww:10654/notes/1",
+          "englishHash": "8cb7dc86d646ae51a61c77658b449573950f1d127948af134bd3415a30786cc2",
+          "evidenceHash": "abd9cabc89e318532534514c7c393c2e72c0c16d5c7b750d460aa0485ef0691f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The animation for this skill is the same as a signet.",
+      "text": "異常：此技能的動畫與紋章相同。",
+      "reason": "Lightbringer's Gaze 10654/r2675377。動畫對照不更改技能分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10654/variants/skill-version:gww:10654/notes/2",
+          "englishHash": "5b9d4db1faee53e2446168bbb8777915c6650c0374fac12a790bc93a1039c572",
+          "evidenceHash": "abd9cabc89e318532534514c7c393c2e72c0c16d5c7b750d460aa0485ef0691f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The additional foes are not interrupted.",
+      "text": "異常：額外命中的敵人不會被中斷。",
+      "reason": "Lightbringer's Gaze 10654/r2675377。只有額外目標受此說明限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10654/variants/skill-version:gww:10654/notes/3",
+          "englishHash": "1de54522b9aa4a4fafcc484fd71ae9c0df0cda78b3191bba08454d9c3368bf93",
+          "evidenceHash": "abd9cabc89e318532534514c7c393c2e72c0c16d5c7b750d460aa0485ef0691f"
+        }
+      ]
+    },
+    {
+      "source": "Unlike most enchantments, Mental Block does not show a cloudy white ring around the caster.",
+      "text": "多數加持會在施法者四周顯示白霧環，Mental Block 不會。",
+      "reason": "Mental Block 58301/r2647105。比較對象是加持動畫。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58301/variants/skill-version:gww:58301/notes/0",
+          "englishHash": "5a942e3bd5db408d4b38b857373c6074034b946ea8a1f92f4190d57dfb60634f",
+          "evidenceHash": "efa5436396ef895a806bcb17934250e50f3826c49ed35deff430b258e465be2a"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most enchantments, Mental Block does not show a cloudy white ring around the caster.",
+      "text": "異常：多數加持會在施法者四周顯示白霧環，Mental Block 不會。",
+      "reason": "Mental Block 58301/r2647105。保持動畫例外及異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58301/variants/skill-version:gww:58301/notes/1",
+          "englishHash": "db837c15e2a2c448f9bd2a8e441654ff46bbfbf8250a692573984ac62fa077f8",
+          "evidenceHash": "efa5436396ef895a806bcb17934250e50f3826c49ed35deff430b258e465be2a"
+        }
+      ]
+    },
+    {
+      "source": "* This casting effect stacks multiplicatively with other modifiers, such as Fast Casting, weapon modifiers, or skills such as Holy Haste.",
+      "text": "* 此施法效果會與快速施法、武器強化或神聖速度等其他修正效果相乘疊加。",
+      "reason": "Mindbender 58303/r2680288。保留乘法及三種來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58303/variants/skill-version:gww:58303/notes/0",
+          "englishHash": "18013da79f7861381c581ec39f9bbd9ba4b44c69c9324a68cda37c9d82a70e15",
+          "evidenceHash": "7c05fab9db43abbc8da3838da2f6c98a9b6b7f705691609d9d41fc4b605061fa"
+        }
+      ]
+    },
+    {
+      "source": "* This is one of the few skills that can cause maximum health degeneration on its own, by generating a field around foes diseased by a previous field.\n* Does not affect spirits.",
+      "text": "* 先以此技能產生的場域讓敵人感染疾病，再在這些敵人四周產生另一個場域，便能達到體力衰減上限。少數技能能單靠自身做到這點。\n* 不影響靈。",
+      "reason": "Radiation Field 58306/r2734338。保持前後兩個場域同源、病症及免疫目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58306/variants/skill-version:gww:58306/notes/0",
+          "englishHash": "9cf51bc949a536af24aff08632499c99fb38c2ac2339c4a50fb0747dce5f849d",
+          "evidenceHash": "3e36928ab061e37def19dac0cf5f40fc73bed7fd2ec9e56a93e60733cce78b3c"
+        }
+      ]
+    },
+    {
+      "source": "*When you activate this skill, all Upkeep Enchantments you maintain will be removed.\n*For the first 30 seconds, it's impossible to use Totem of Man as it is recharging.\n*When the blessing ends, you get your original skill bar back and Raven Blessing starts recharging.\n*Since this blessing and all associated skills do not require a weapon to be used, they can be used while carrying bundles.\nAlthough it is classified as a Form, the caster does not change appearance.",
+      "text": "* 啟動此技能時，你維持的所有持續加持都會被移除。\n* 在最初 30 秒內，Totem of Man 仍在冷卻，無法使用。\n* 祝福結束時，原本的技能欄會恢復，Raven Blessing 也會開始冷卻。\n* 此祝福及其全部關聯技能均無需武器，可以在攜帶物品時使用。\n此技能歸類為型態，但施術者的外觀不變。",
+      "reason": "Raven Blessing 58324/r2707357。保留維持成本、首段冷卻、技能欄還原、攜帶物品和外觀。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58324/variants/skill-version:gww:58324/notes/0",
+          "englishHash": "00e6fba04ec516b21be7a0318f5e506f95c1a0e6bcd9b50f204c36a3ebc099cb",
+          "evidenceHash": "bcfa9c774b1d7b603a2caba7354212d1747956a999e105e71eb9ca113e2269ce"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although it is classified as a Form, the caster does not change appearance.",
+      "text": "異常：此技能歸類為型態，但施術者的外觀不變。",
+      "reason": "Raven Blessing 58324/r2707357。保留技能類型和外觀例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58324/variants/skill-version:gww:58324/notes/1",
+          "englishHash": "b5f7d835379ed5c43b3fcbfeb65e967751d8fc2087ed0d484685d10f7fbf0b7e",
+          "evidenceHash": "bcfa9c774b1d7b603a2caba7354212d1747956a999e105e71eb9ca113e2269ce"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill, along with all other skills, recharges when zoning, despite the description text stating it requires a morale boost.",
+      "text": "異常：技能說明寫的是靠士氣提升完成冷卻。切換區域時，此技能也會和其他技能一樣完成冷卻。",
+      "reason": "Resurrection Signet 1501/r2726680。區分說明中的士氣條件和切換區域特例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1501/variants/skill-version:gww:1501/notes/1",
+          "englishHash": "5f4333ee37670771f6af9adc85271cea2044ca224894abf549f2cf2f9f3ac4ba",
+          "evidenceHash": "11438dbe928f353f62e76aa385909a4dc15cd4e79041795824a0e561b582295d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: When used on an invalid target, this skill incorrectly gives the \"Invalid spell target.\" message rather than the generic \"Invalid target.\" message.",
+      "text": "異常：指定無效目標時，此技能會誤顯示「Invalid spell target.」，而非一般的「Invalid target.」。",
+      "reason": "Resurrection Signet 1501/r2726680。保留兩句可識別的英文介面訊息。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1501/variants/skill-version:gww:1501/notes/2",
+          "englishHash": "7bea0b0fddf2f64c18ebb742f2875513851f8c292ed8036e70903dd5479afb33",
+          "evidenceHash": "11438dbe928f353f62e76aa385909a4dc15cd4e79041795824a0e561b582295d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The skill trainers in Lion's Arch, Camp Rankor, Vasburg Armory, and Ascalon Settlement in North Kryta Province do not sell this skill. Tyrian (Prophecies) characters can purchase a Signet of Capture in Lion's Arch from Magi Malaquire.",
+      "text": "異常：獅子拱門、藍口營地、維思柏兵營及北科瑞塔省的阿斯卡隆移民區，其技能訓練師均不出售此技能。泰瑞亞（預言）角色可在獅子拱門向法師瑪拉凱爾購買捕捉紋章。",
+      "reason": "Signet of Capture 1005/r2710463。保留地點層級、職業身分訓練師及角色戰役條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1005/variants/skill-version:gww:1005/notes/1",
+          "englishHash": "66d8283616e9fd3ce1621ad3d8ecd260e8079a834e96cf903b5badfab8e201f2",
+          "evidenceHash": "f2161cd4ca42d9e49e1cc2067bde0a5f633877ec133deb5b2382ab26d040759c"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Signet of Capture's actual range is larger than earshot.",
+      "text": "異常：捕捉紋章的實際範圍比音量所及的範圍大。",
+      "reason": "Signet of Capture 1005/r2710463。原文只比較距離，未給具體數據。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1005/variants/skill-version:gww:1005/notes/2",
+          "englishHash": "2049a0207889040d502fd3ca2a0d54a81f6f0f1d7c9420854900222437eda4ba",
+          "evidenceHash": "f2161cd4ca42d9e49e1cc2067bde0a5f633877ec133deb5b2382ab26d040759c"
+        }
+      ]
+    },
+    {
+      "source": "*Smooth Criminal will only recharge normally if no spell was copied. If a spell was copied, Smooth Criminal is disabled for 20 seconds after the copy effect ends.",
+      "text": "* 只有未複製任何魔法時，Smooth Criminal 才會正常冷卻。若複製了魔法，在複製效果結束後，Smooth Criminal 會停用 20 秒。",
+      "reason": "Smooth Criminal 58307/r2723310。區分正常冷卻與複製結束後的停用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58307/variants/skill-version:gww:58307/notes/0",
+          "englishHash": "a9981567721ebe1f89b78633c3960605f7e9ac52419adb412736cc9df1acaaa4",
+          "evidenceHash": "3a2aaa2649944251fe3172eef06e825d7a11dd9c54879db0022d19a19aa0b135"
+        }
+      ]
+    },
+    {
+      "source": "* When used with a scythe, this skill inflicts blindness to all foes struck by the attack. \nWhen sorting skills by type in the Skills and Attributes Panel, this skill is under its own \"Melee Attack\" category, while all the other melee attacks are in a separate \"Melee Attack\" category.",
+      "text": "* 用鐮刀施展此技能時，所有被攻擊命中的敵人都會失明。\n技能與屬性面板按類型排序時，此技能單獨列在一個「近戰攻擊」分類，其他近戰攻擊另列在同名分類。",
+      "reason": "Sneak Attack 66008/r2667609。保留鐮刀命中條件及兩個同名分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:66008/variants/skill-version:gww:66008/notes/0",
+          "englishHash": "93ae018d828fb462238144ef62734f042eaff2affdfd6a4e6d33859efcf4a551",
+          "evidenceHash": "d517c7af5249d39501bcec6cfba432cab0f5788dea388dc2c45c2334e23b3914"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: When sorting skills by type in the Skills and Attributes Panel, this skill is under its own \"Melee Attack\" category, while all the other melee attacks are in a separate \"Melee Attack\" category.",
+      "text": "異常：技能與屬性面板按類型排序時，此技能單獨列在一個「近戰攻擊」分類，其他近戰攻擊另列在同名分類。",
+      "reason": "Sneak Attack 66008/r2667609。區分兩個同名分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:66008/variants/skill-version:gww:66008/notes/1",
+          "englishHash": "b1f48bf5761ea1dd10127a5458d38b5db2db46cf63228787ae9c8e84a2b30b42",
+          "evidenceHash": "d517c7af5249d39501bcec6cfba432cab0f5788dea388dc2c45c2334e23b3914"
+        }
+      ]
+    },
+    {
+      "source": "* Technobabble interrupt targets casting spells, an inherent effect of applying the Dazed condition.\n* To Daze a boss, cast it on an adjacent foe.\n** This skill will apply Dazed if the target is a boss-like foe, such as the Apocrypha or the Undead Lich. \n\nException: this skill will not daze Murakai, Lady of the Night, a boss-like foe.\n\nTechnobabble's damage respects armor, even though it deals untyped damage.",
+      "text": "* Technobabble 對正在施放魔法的目標造成中斷，因為暈眩本身會造成該效果。\n* 若要使頭目暈眩，請對其相鄰敵人施放。\n** 如果目標是 Apocrypha 或 Undead Lich 等類頭目敵人，直接施放也會造成暈眩。\n\n例外：本技能不會使類頭目敵人夜之女 幕蘭凱暈眩。\n\nTechnobabble 造成未分類傷害，但傷害會受護甲減免。",
+      "reason": "Technobabble 58312/r2680290。保留中斷成因、頭目與類頭目的差異、幕蘭凱例外及兩項傷害屬性。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58312/variants/skill-version:gww:58312/notes/0",
+          "englishHash": "0c4784f5c2495941c47d09cd49f549e26a95323b527c85d2dfcc785287f4cfa9",
+          "evidenceHash": "adf10a844bb5bed39c48618e9d151f0ada735ee6075e891ad91ca949eb7306ed"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Exception: this skill will not daze Murakai, Lady of the Night, a boss-like foe.",
+      "text": "異常：本技能不會使類頭目敵人夜之女 幕蘭凱暈眩。",
+      "reason": "Technobabble 58312/r2680290。保留特例人物及類頭目身分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58312/variants/skill-version:gww:58312/notes/1",
+          "englishHash": "07f2570ce3ab848b84a2b66d8f7e273a6eb70f321b0eda75f0273a6fed6836aa",
+          "evidenceHash": "adf10a844bb5bed39c48618e9d151f0ada735ee6075e891ad91ca949eb7306ed"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Technobabble's damage respects armor, even though it deals untyped damage.",
+      "text": "異常：Technobabble 造成未分類傷害，但傷害會受護甲減免。",
+      "reason": "Technobabble 58312/r2680290。未分類傷害與是否受護甲減免為不同屬性。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58312/variants/skill-version:gww:58312/notes/2",
+          "englishHash": "04c22267b60ba01516fefc113a2fee31764b0aa850923ed9fcf662117d30df67",
+          "evidenceHash": "adf10a844bb5bed39c48618e9d151f0ada735ee6075e891ad91ca949eb7306ed"
+        }
+      ]
+    },
+    {
+      "source": "*This skill is a useful snare against foes with Natural Resistance and Dhuum, as he is also immune to conditions.",
+      "text": "* 此技能可用來減慢具有 Natural Resistance 的敵人，以及也免疫病症的多姆。",
+      "reason": "Tryptophan Signet 65952/r2645619。保留兩種適用對象及多姆免疫。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65952/variants/skill-version:gww:65952/notes/0",
+          "englishHash": "47148ab4fdeea7d9ee40ba6f033770a191c99e90fb58664837e8a6087144fdc0",
+          "evidenceHash": "75e9bff824f389f6f47d3576294c8f4f81983636cf1d499610d98419fe62ac3e"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although it is classified as a Form, the caster does not change appearance.",
+      "text": "異常：此技能歸類為型態，但施術者的外觀不變。",
+      "reason": "Ursan Blessing 58325/r2743607。型態名與外觀例外並存。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58325/variants/skill-version:gww:58325/notes/1",
+          "englishHash": "b5f7d835379ed5c43b3fcbfeb65e967751d8fc2087ed0d484685d10f7fbf0b7e",
+          "evidenceHash": "3b29516407517aea6fecc2fd64de52c898444f8f828abbacb2b001383684c349"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although it is classified as a Form, the caster does not change appearance.",
+      "text": "異常：此技能歸類為型態，但施術者的外觀不變。",
+      "reason": "Volfen Blessing 58326/r2707358。型態名與外觀例外並存。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58326/variants/skill-version:gww:58326/notes/1",
+          "englishHash": "b5f7d835379ed5c43b3fcbfeb65e967751d8fc2087ed0d484685d10f7fbf0b7e",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        }
+      ]
+    },
+    {
+      "source": "*The energy cost of this trap will not be reduced by Expertise.",
+      "text": "* 專精不會降低此陷阱的能量消耗。",
+      "reason": "Weakness Trap 65951/r2645620。保留專精不影響此陷阱的例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65951/variants/skill-version:gww:65951/notes/0",
+          "englishHash": "6cb898c58b2b640a2f5930842b56c14417c56eccd8c2954e6dcb41af166076cd",
+          "evidenceHash": "3f22305ea7b868e7e7806541dbbe4401126fe1536d08d94d2d5e40a8df5048ee"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike nature rituals, Winds affects only foes instead of all creatures in range. It still shares effects common to all rituals, such as having its energy cost reduced by Expertise.",
+      "text": "* 一般自然儀式影響範圍內所有生物，Winds 只影響敵人。仍具有一般儀式的共通特性，例如專精會降低其能量消耗。",
+      "reason": "Winds 63118/r2743523。保留作用範圍比較和專精減耗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63118/variants/skill-version:gww:63118/notes/0",
+          "englishHash": "401f5d3dc0755e851829e86aa16db7d10134e4e11ef5ec8297e4c96c32702d2f",
+          "evidenceHash": "028a38845c14d45b8279dc8a703f3b43cf3e40a66ccbbd0bbaa2e897b3452698"
+        }
+      ]
+    }
+  ]
+}

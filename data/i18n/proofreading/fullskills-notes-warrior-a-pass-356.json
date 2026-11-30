@@ -1,0 +1,696 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Primary PvP-only warriors will be able to use this skill even if it is not unlocked on their account.",
+      "text": "* PvP 專用角色只要以戰士為主職業，即使帳號尚未解鎖，也可以使用此技能。",
+      "reason": "\"Charge!\" 2031/r2725606。PvP 角色與主職業須同時成立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2031/variants/skill-version:gww:2031/notes/0",
+          "englishHash": "077d894ff1b60ff2ceb8cadfac4c88900e2d905d5d3b9444b6cd4ff9d5b674dc",
+          "evidenceHash": "a4255f6a439ef8c6966a47fc13358550e60705c4909b0ffbbbba9f1d47ac61d7"
+        }
+      ]
+    },
+    {
+      "source": "* This skill exactly requires 80 units of adrenaline to be fully charged, so 3 strikes and 5 units.",
+      "text": "* 此技能充滿需要恰好 80 單位怒氣，也就是 3 擊又 5 單位。",
+      "reason": "\"Fear Me!\" 2033/r2732825。分開怒氣單位和擊數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2033/variants/skill-version:gww:2033/notes/0",
+          "englishHash": "e9b06dc3ef9acb322d2b8ce0adf50e5ff7b3c35ee6051dc6049c93ce7201a7c5",
+          "evidenceHash": "63cf604d97d50ae04ebf7f7625b17cbec426c633c2235f0161521219b9643d10"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most skills that increase the rate of adrenaline gain by a multiplier, this doubles all non-multiplier sources of adrenaline, not just the basic 1 strike from making an attack.",
+      "text": "異常：多數以倍率提高怒氣獲取量的技能只加成每次攻擊的基本 1 擊怒氣。此技能還會將任何本身未套用倍率的怒氣來源加倍。",
+      "reason": "\"For Great Justice!\" 14644/r2739322。保留來源倍率的區分及基本一擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14644/variants/skill-version:gww:14644/notes/1",
+          "englishHash": "0dee3663f709eceb81a43db3b0716468e98d708e78930c2b437936a840e537eb",
+          "evidenceHash": "33ffacebf3a611aeaf7d8a1b9c8e8349f0d8113ae38b6ad1592c7e4d935f5caa"
+        }
+      ]
+    },
+    {
+      "source": "*Can be combined with Grapple, Desperation Blow, and Drunken Blow.",
+      "text": "* 可搭配 Grapple、搏命一擊與酣醉打擊。",
+      "reason": "\"I Meant to Do That!\" 51905/r2720219。保留三個搭配技能的身分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51905/variants/skill-version:gww:51905/notes/0",
+          "englishHash": "e3c331607713457e8a816b71c48747a3ed48d7fd4ccf94d38a2bf4f57cb593fc",
+          "evidenceHash": "4e94709e62b0612f826f82af0a9b28a7b6769a8e9d910ff54af7bee14f280a1e"
+        }
+      ]
+    },
+    {
+      "source": "* Some synergy with Bull's Charge.\n* Combines especially well with Grapple, as it provides an easy knock-down, is a non-elite warrior skill with melee range, and \"On Your Knees!\" will also recharge any stance removed by Grapple.",
+      "text": "* 可配合公牛突擊態勢。\n* 與 Grapple 特別搭配。Grapple 是近戰範圍的非精英戰士技能，容易造成擊倒。此呼喊也會讓被 Grapple 移除的態勢立即完成冷卻。",
+      "reason": "\"On Your Knees!\" 14643/r2684551。保留非精英、戰士、近戰及補回態勢冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14643/variants/skill-version:gww:14643/notes/0",
+          "englishHash": "c6308e0ffc6306a2a86cd15f85cde23d125e19ec6d12d2f6982a0efcc1450383",
+          "evidenceHash": "bc62b5ee51ca37faa1ff27514413c2781ab6e4285079e5de22d469dbe1951e3a"
+        }
+      ]
+    },
+    {
+      "source": "* If this skill is used without any dead allies within earshot, no speech bubble appears.\n* This skill works with the corpse of a Flesh Golem, as its corpse is exploitable.\nOnly the dead ally needs to be within earshot. The buff will apply to all party members within compass range.\n\nThis skill works with any dead minion, despite not leaving a corpse. This is unlike \"I Will Avenge You!\".",
+      "text": "* 若使用時音量所及範圍內沒有死亡盟友，不會出現對話泡泡。\n* 鮮血高崙的屍體可利用，因此也符合此技能的要求。\n只要死亡盟友在音量所及範圍內，羅盤範圍內所有隊伍成員都會獲得增益。\n\n任何死亡的僕從都能觸發此技能，即使沒有留下屍體。這點與「我要報仇！」不同。",
+      "reason": "\"Retreat!\" 14883/r2725318。死亡觸發範圍與受益範圍不同，鮮血高崙和無屍體僕從皆照錄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14883/variants/skill-version:gww:14883/notes/0",
+          "englishHash": "c53638874c7b3f04806c3708dfd57bdbaa7c8c93d8398103b6d11ae239a65871",
+          "evidenceHash": "080c3e105f2c2f0cfdf989488f803bf63bbd7cf09e1438eeb2262eaa45f12f24"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Only the dead ally needs to be within earshot. The buff will apply to all party members within compass range.",
+      "text": "異常：只要死亡盟友在音量所及範圍內，羅盤範圍內所有隊伍成員都會獲得增益。",
+      "reason": "\"Retreat!\" 14883/r2725318。觸發需要死亡盟友，受益者是羅盤範圍內隊伍成員。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14883/variants/skill-version:gww:14883/notes/1",
+          "englishHash": "0d8e33eb50589282c5e76403685892af7e6050e5ea6de5ae700d36b4a3d26293",
+          "evidenceHash": "080c3e105f2c2f0cfdf989488f803bf63bbd7cf09e1438eeb2262eaa45f12f24"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill works with any dead minion, despite not leaving a corpse. This is unlike \"I Will Avenge You!\".",
+      "text": "錯誤：任何死亡的僕從都能觸發此技能，即使沒有留下屍體。這點與「我要報仇！」不同。",
+      "reason": "\"Retreat!\" 14883/r2725318。保留無屍體特例和不同呼喊的比較。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14883/variants/skill-version:gww:14883/notes/2",
+          "englishHash": "c171132275ee7fa46355fba268da83e7095ef3ff10573c8fc429006561a93f28",
+          "evidenceHash": "080c3e105f2c2f0cfdf989488f803bf63bbd7cf09e1438eeb2262eaa45f12f24"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The skill descriptions omit that only party members within earshot are affected.",
+      "text": "異常：技能說明省略了作用對象限於音量所及範圍內的隊伍成員。",
+      "reason": "\"Save Yourselves!\" 41143/r2706908。正文未述的隊伍及距離限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41143/variants/skill-version:gww:41143/notes/1",
+          "englishHash": "4e68b7095239efdd4ce3481a023162358111006ff0713cab67506d937a1f5f02",
+          "evidenceHash": "536777c157929ecda50575040b1c8ca204455bee1330e4cc2a3a8ea5e489b2f6"
+        }
+      ]
+    },
+    {
+      "source": "* +60 armor rating is about 65% damage reduction from projectile attacks.",
+      "text": "* +60 護甲約可減少投射物攻擊造成的傷害 65%。",
+      "reason": "\"Shields Up!\" 13467/r2695921。保留護甲數值與近似減傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13467/variants/skill-version:gww:13467/notes/0",
+          "englishHash": "d38ac3a6abae15440fab6fbefd49780a16518063f5a6b3b80f7c7cb0544d875f",
+          "evidenceHash": "587e1a9c6078756b337d4eab8051e32db7cf71ac5d56e680c3cf10d7904065da"
+        }
+      ]
+    },
+    {
+      "source": "* Occasionally, when using this skill, the user will shout, \"Everybody, to the limit!\"",
+      "text": "* 使用此技能時，角色偶爾會喊出「Everybody, to the limit!」。",
+      "reason": "\"To the Limit!\" 14888/r2735175。人物語音缺獨立繁中實錄，保留原台詞。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14888/variants/skill-version:gww:14888/notes/0",
+          "englishHash": "bafd74ac295568e0475706b1a8a39b4767eedf154b18e23d0ca116145f964b0a",
+          "evidenceHash": "d7069bfab7ea21fbab32d1f8f2405b8a343deb73ada64c31d4d3ccf82ae4dc86"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Instead of ending on attacks as stated, it ends after an ally takes armor-respecting damage 10 times.",
+      "text": "異常：盟友累計受到 10 次會受護甲減免的傷害後，效果才會結束。技能說明寫的是攻擊次數。",
+      "reason": "\"Watch Yourself!\" 13477/r2733107。次數按實際承傷事件，附護甲類別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:13477/notes/0",
+          "englishHash": "22ef20177fa09adfbac708bac11b63613e195a5bc932d3026762996166d37ed5",
+          "evidenceHash": "76553c02f40f138032a5c3a695ab8e8e8b5fceb5b8c7d55622af655ec174c64d"
+        }
+      ]
+    },
+    {
+      "source": "Instead of ending on attacks as stated, it ends after an ally takes armor-respecting damage 1…3…3 times.\n*This shout only ends on the ally that takes damage.",
+      "text": "盟友累計受到 1…3…3 次會受護甲減免的傷害後，效果才會結束。技能說明寫的是攻擊次數。\n* 此呼喊只會在受到傷害的盟友身上結束。",
+      "reason": "\"Watch Yourself!\" (PvP) 136097/r2638912。PvP 範圍與各盟友個別結束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:136097/notes/0",
+          "englishHash": "584230a1e8c05136af54c6725c2dc4175f72d2ef376674f2504f193c72abf3e9",
+          "evidenceHash": "47945de961f9ca659f7528c65b29d175a71d5acf8042cd50a1eabaf1e7bd4685"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Instead of ending on attacks as stated, it ends after an ally takes armor-respecting damage 1…3…3 times.",
+      "text": "異常：盟友累計受到 1…3…3 次會受護甲減免的傷害後，效果才會結束。技能說明寫的是攻擊次數。",
+      "reason": "\"Watch Yourself!\" (PvP) 136097/r2638912。保留 PvP 承傷次數及傷害類別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13477/variants/skill-version:gww:136097/notes/1",
+          "englishHash": "fb90baa7edf51c1e1af9e4ef12448edbddc763db2484a1e5c55c7043fff89a8d",
+          "evidenceHash": "47945de961f9ca659f7528c65b29d175a71d5acf8042cd50a1eabaf1e7bd4685"
+        }
+      ]
+    },
+    {
+      "source": "* Weakness covers cripple.\n* In PvE, you can prevent this skill from having an effect on you by having a miniature out.",
+      "text": "* 虛弱覆蓋殘廢。\n* 在 PvE 中，讓迷你寵物跟隨便可避免自己受到此技能影響。",
+      "reason": "\"You're All Alone!\" 4265/r2721604。覆蓋順序與 PvE 迷你寵物特例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4265/variants/skill-version:gww:4265/notes/0",
+          "englishHash": "9021abd4b3a50d6b3c9b301f6db4ac6051763cbf39f6fc9791e5654a5139c9a9",
+          "evidenceHash": "257548f819d47fb614579893653bfef6f9fac662481b96958c929f49b7659ae4"
+        }
+      ]
+    },
+    {
+      "source": "* The Warrior displayed on the skill icon appears to be wearing Canthan armor.",
+      "text": "* 技能圖示中的戰士看起來穿著凱珊護甲。",
+      "reason": "Auspicious Blow 8041/r2738431。圖示觀察保留推測語氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8041/variants/skill-version:gww:8041/notes/0",
+          "englishHash": "6072257057c18ebbe4fa1c957fa84e3a33cb471d5510bc8a1cadbe7391183c4c",
+          "evidenceHash": "b262fcd2057dfc0af16484142aed96575ed2deaeed7e807c66111f966dd5b6da"
+        }
+      ]
+    },
+    {
+      "source": "* The Warrior displayed on the skill icon appears to be wearing Canthan armor.",
+      "text": "* 技能圖示中的戰士看起來穿著凱珊護甲。",
+      "reason": "Auspicious Blow (PvP) 321766/r2738526。PvP 圖示觀察保留推測語氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8041/variants/skill-version:gww:321766/notes/0",
+          "englishHash": "6072257057c18ebbe4fa1c957fa84e3a33cb471d5510bc8a1cadbe7391183c4c",
+          "evidenceHash": "643ca448d46ae0b89664ccfbf0529fb31fc4850afebe0487cc5a7b1b7cebdcc9"
+        }
+      ]
+    },
+    {
+      "source": "* This skill requires exactly 220 units of adrenaline to be fully charged, so 8 strikes and 20 units.",
+      "text": "* 此技能充滿需要恰好 220 單位怒氣，也就是 8 擊又 20 單位。",
+      "reason": "Backbreaker 3960/r2733112。分開充滿所需單位及擊數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3960/variants/skill-version:gww:3960/notes/0",
+          "englishHash": "de9af6512c5d610ac9e0b017743cce20840ee30176b1b9ec79c3bc5a09c494b7",
+          "evidenceHash": "26d98c8b45ec2789c31e5471b3def99d1322aee53cba8e7813d08215515b24fe"
+        }
+      ]
+    },
+    {
+      "source": "*Like Sever Artery, it combines well with Gash.\n*Stances that end on attack skills will not prevent Barbarous Slice from inflicting Bleeding.",
+      "text": "* 和動脈切割一樣，此技能可搭配重斬。\n* 即使態勢會在使用攻擊技能時結束，殘暴切割仍會造成流血。",
+      "reason": "Barbarous Slice 14872/r2733219。保留搭配技能和流血成立時序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14872/variants/skill-version:gww:14872/notes/0",
+          "englishHash": "2ddf91b90475abcc5073bc107c02a0a7fa65ed11de1fc92f79be16b726fab882",
+          "evidenceHash": "f2946663546271e0a2c6d38e81ed2abf9062ed2eed3e1719eeae5135212e7695"
+        }
+      ]
+    },
+    {
+      "source": "*Can be used to fuel skills that will drain all adrenaline anyway, such as Decapitate or Final Thrust.\n*Synergizes well with Warrior's Endurance (in PvE) and an energy-only skill bar.\n*If reapplied before it expires (for example with Dwarven Stability), adrenaline is still lost, since applying a stance always ends the previous one.",
+      "text": "* 此技能可為破壞砍擊、終結刺擊等本來就會耗盡怒氣的技能補充怒氣。\n* 在 PvE 中，可搭配戰士忍耐態勢和只消耗能量的技能欄。\n* 若在到期前重新施加，例如搭配 Dwarven Stability，仍會失去怒氣。施展新的態勢總會結束先前的態勢。",
+      "reason": "Burst of Aggression 16021/r2733026。區分搭配、重施加和怒氣失去條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16021/variants/skill-version:gww:16021/notes/0",
+          "englishHash": "3e44034a654586df4faad19bb6e52848a9ce4dd5a2dfa114cac7cac5966534bd",
+          "evidenceHash": "b18ce07ee9294695c8894658ae8332b60f0ff71f97d516efd37aae773c0fd55c"
+        }
+      ]
+    },
+    {
+      "source": "*Melee attack skills will cancel the stance before it would apply bonus damage.\n* If attacking multiple enemies using a scythe, only one enemy (which will not be the target) takes the bonus damage from this skill.",
+      "text": "* 近戰攻擊技能會在此態勢附加傷害前取消它。\n* 用鐮刀攻擊多名敵人時，只有一名非目標敵人受到此技能的額外傷害。",
+      "reason": "Charging Strike 4260/r2738445。保留取消先於傷害及鐮刀非目標特例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4260/variants/skill-version:gww:4260/notes/0",
+          "englishHash": "eb4a4f14c2b1892991855c2cded62620807e8eea778d2e96feda5dc8088d4e2f",
+          "evidenceHash": "0e58037f2b34b217cfedfe7798e5f653827589f9970d93a926984f8c057c7338"
+        }
+      ]
+    },
+    {
+      "source": "*Melee attack skills will cancel the stance before it would apply bonus damage.\n* If attacking multiple enemies using a scythe, only one enemy (which will not be the target) takes the bonus damage from this skill.",
+      "text": "* 近戰攻擊技能會在此態勢附加傷害前取消它。\n* 用鐮刀攻擊多名敵人時，只有一名非目標敵人受到此技能的額外傷害。",
+      "reason": "Charging Strike (PvP) 321771/r2738929。PvP 固定頁具有相同特例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4260/variants/skill-version:gww:321771/notes/0",
+          "englishHash": "eb4a4f14c2b1892991855c2cded62620807e8eea778d2e96feda5dc8088d4e2f",
+          "evidenceHash": "ade2168e7a1a2abaa75a56d94135396fb9329463e3c937a97af69a435e30bbfb"
+        }
+      ]
+    },
+    {
+      "source": "* This attack exactly requires 80 units of adrenaline to be fully charged, so 3 strikes and 5 units.\n* The damage dealt to adjacent targets does not trigger on-hit effects.\n* The damage to adjacent targets is armor-ignoring physical damage: it benefits from Winnowing and triggers Mark of Pain and Barbs.\n* Damages target foe and foes adjacent to target foe.\nContrary to the descriptions, damage is dealt to an additional 2…3…3 foes.",
+      "text": "* 此攻擊充滿需要恰好 80 單位怒氣，也就是 3 擊又 5 單位。\n* 對相鄰目標造成的傷害不會觸發命中效果。\n* 對相鄰目標造成的是無視護甲的物理傷害，會受吹拂之風加成，並觸發痛苦印記與荊棘。\n* 傷害作用於目標敵人及與其相鄰的敵人。\n實際還會對 2…3…3 名額外敵人造成傷害，與技能說明有差異。",
+      "reason": "Cleave 4050/r2733878。保留三個怒氣數、相鄰範圍、傷害類型、觸發和額外人數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4050/variants/skill-version:gww:4050/notes/0",
+          "englishHash": "92553d217de4de935aead1ad61e2e274a72743a85c51f32bd08a134289d58cfd",
+          "evidenceHash": "eb748179efacf012f3cb9423f50cf3a4d69428422832969cf369089f5df26855"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, damage is dealt to an additional 2…3…3 foes.",
+      "text": "錯誤：實際還會對 2…3…3 名額外敵人造成傷害，與技能說明有差異。",
+      "reason": "Cleave 4050/r2733878。額外敵人數有別於主要目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4050/variants/skill-version:gww:4050/notes/1",
+          "englishHash": "5a8b667bc24c0bd27ff5082ef34ea27432fc3c453e89e09d2bc8291ef0fcb07a",
+          "evidenceHash": "eb748179efacf012f3cb9423f50cf3a4d69428422832969cf369089f5df26855"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only non-elite, non-PvE-only, adrenal skill that causes a knock down without causing the user to lose all adrenaline.",
+      "text": "* 在非精英且不限 PvE 的怒氣技能中，只有此技能能造成擊倒而不使施術者失去全部怒氣。",
+      "reason": "Counter Blow 6726/r2734840。原文三項分類限定和保留怒氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6726/variants/skill-version:gww:6726/notes/0",
+          "englishHash": "43757077829d0b867498d5b7d790bd22d5cbbb101a98ee9f6c72ce6aee234af2",
+          "evidenceHash": "0951fc501d5b6a7d71fd20de3dd8136dc17ec09742b2aa44392b9008d0489143"
+        }
+      ]
+    },
+    {
+      "source": "*You actually gain the energy bonus for each attacking foe you hit. This applies when you are using a scythe.\n* If used against a target that is in the middle of casting a spell while they are under the effect of Daze, or if Dwarven Battle Stance is in effect, the interrupt will land before Counterattack activates. Making it possible to activate the energy gain effect if the enemy was set to an \"attacking\" state.",
+      "text": "* 每命中一名正在攻擊的敵人，你就會獲得一次能量加成。使用鐮刀時也適用。\n* 若目標在暈眩下正在施放魔法，或矮人戰鬥態勢生效，中斷會先於反擊判定。若敵人當時被置於「攻擊中」狀態，能量獲取效果便可能生效。",
+      "reason": "Counterattack 13521/r2734841。保留每名命中者及攻擊狀態的判定時序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13521/variants/skill-version:gww:13521/notes/0",
+          "englishHash": "84f20ad549b78fc504919d232cac57a89b9e58b896f2146453615cf7e5cda277",
+          "evidenceHash": "0fedf3b22e9fd01e373079c8e8f487f7f2893c6bc4b7b3386bc1f877659b3fe8"
+        }
+      ]
+    },
+    {
+      "source": "* This skill exactly requires 130 units of adrenaline to be fully charged, so 5 strikes and 5 units.\n*Bleeding covers cripple.\n*Synergy with Knee Cutter.",
+      "text": "* 此技能充滿需要恰好 130 單位怒氣，也就是 5 擊又 5 單位。\n* 流血覆蓋殘廢。\n* 可搭配 Knee Cutter。",
+      "reason": "Crippling Slash 4264/r2738481。保留怒氣、病症覆蓋順序及搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4264/variants/skill-version:gww:4264/notes/0",
+          "englishHash": "af7acb21853ff78e43057c2aecf1c22e5cacdafa7b362d05d36618ffc5d3e19c",
+          "evidenceHash": "6ed643002d6888e8e3ba392d554e47f24f2b0de49f553cdb4c8fa0a5a09c278a"
+        }
+      ]
+    },
+    {
+      "source": "* In PvE, one may consider using an Axe Grip of the Assassin to increase the chance for a critical hit.",
+      "text": "* 在 PvE 中，可用 Axe Grip of the Assassin 提高暴擊機率。",
+      "reason": "Critical Chop 7825/r2733212。保留物品完整名稱與適用模式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7825/variants/skill-version:gww:7825/notes/0",
+          "englishHash": "74508b2c48a08fea84d0f2ece9d562791c5dd67ff7448c7e43a19755c5a80a5e",
+          "evidenceHash": "2c9005dc59ea6b451bc1ed7f1316a900f6d4caf79da6ea1d4be3f49d7000bb5c"
+        }
+      ]
+    },
+    {
+      "source": "* Crude Swing is a single attack that can hit multiple foes.\n* The foes hit by this skill are those adjacent to the user, not the target.\n** This attack will fail to attack kiting opponents, including the target, if they have moved away by the time the attack would have connected.",
+      "text": "* 此技能只發動一次攻擊，可命中多名敵人。\n* 受擊敵人與使用者相鄰。\n** 敵人若在攻擊原本應命中的時刻已經跑開，就不會受擊，目標也一樣。",
+      "reason": "Crude Swing 13068/r2733110。一次攻擊、多名敵人、以使用者為中心和走位時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13068/variants/skill-version:gww:13068/notes/0",
+          "englishHash": "e841ecc2e0daa2c0edaf59db9cf99abc5cd08444939357601b675ea42b2e026b",
+          "evidenceHash": "ea1b7741fffed32023b6dcbb2d1e51cee48f04e2a5ad2886117fb28e5f05a053"
+        }
+      ]
+    },
+    {
+      "source": "* Nearly universally used by Hammer Warriors to apply Deep Wound.",
+      "text": "* 使用鎚的戰士幾乎都會用此技能施加重傷。",
+      "reason": "Crushing Blow 6696/r2733109。保留普遍用法和病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6696/variants/skill-version:gww:6696/notes/0",
+          "englishHash": "78bdc2295ea151728d815ca6e56051be171cd891a00ed0dad8d392e7534c766b",
+          "evidenceHash": "d5edfe01fac30ab2fd77023dfa8694a5138279800b4fcbb6ccb63590d713d00e"
+        }
+      ]
+    },
+    {
+      "source": "* Cyclone Axe is a single attack that can hit multiple foes; the foes hit by this skill are those adjacent to the user, not the target.\n** This attack will fail to hit kiting opponents, including the target, if they have moved away by the time the attack would have connected.",
+      "text": "* 此技能只發動一次攻擊，可命中與使用者相鄰的多名敵人。\n** 敵人若在攻擊原本應命中的時刻已經跑開，就不會受擊，目標也一樣。",
+      "reason": "Cyclone Axe 5227/r2734848。使用者中心、單次攻擊與走位時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5227/variants/skill-version:gww:5227/notes/0",
+          "englishHash": "1af0fd17cedd73fb20646d7a448b6f48abbaa14cc8a142c7767887a70a87ad88",
+          "evidenceHash": "639de6d5b72d1c5614cd74a70f2c1ae4a7dc3bf78dd802588d2ac568b0988a00"
+        }
+      ]
+    },
+    {
+      "source": "*The amount of energy loss can be lowered by energy hiding.\n*The energy gain of skills such as Zealous Anthem, Weapon of Renewal and Critical Eye occurs before the energy loss.\n*Even with the benefit of the auto-critical ignored, this skill has the highest damage increase of any axe attack.\nThe concise description fails to mention that the attack is unblockable",
+      "text": "* 暫時移走能量可減少損失。\n* 熱望聖歌、Weapon of Renewal 和致命之眼等技能的能量獲取先於能量損失。\n* 即使撇開必定暴擊的優勢，此技能也是所有斧術攻擊中傷害加成最高的。\n簡述漏了此攻擊無法被格擋。",
+      "reason": "Decapitate 4256/r2738488。保留能量處理時序、攻擊類型、最高加成及不可格擋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4256/variants/skill-version:gww:4256/notes/0",
+          "englishHash": "35a37c748eb71be5ba35ac62b08e443e4a9cf1bac9ea19f4111b27c31f1459e0",
+          "evidenceHash": "0ea479329a87f69f5075ea4f7c0973e91bd56db4b2d5768d18e947ad0ca2fe49"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The concise description fails to mention that the attack is unblockable",
+      "text": "異常：簡述漏了此攻擊無法被格擋。",
+      "reason": "Decapitate 4256/r2738488。不可格擋屬簡述省略。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4256/variants/skill-version:gww:4256/notes/1",
+          "englishHash": "d62512c8f1ec2ce3bf79dc326b855b06408e43bb8bfbd7b0d3bbaafef8bbe6eb",
+          "evidenceHash": "0ea479329a87f69f5075ea4f7c0973e91bd56db4b2d5768d18e947ad0ca2fe49"
+        }
+      ]
+    },
+    {
+      "source": "* The health and armor rating increase in addition to the stackable damage reduction make this a popular choice for use in tank builds.\n* Defy Pain sometimes causes strange clipping issues with trimmed capes.",
+      "text": "* 體力與護甲提升，加上可疊加的減傷，使此技能常用於承受傷害的配裝。\n* 使用此技能時，部分裁短的披風有時會出現穿模。",
+      "reason": "Defy Pain 4072/r2733091。保留減傷可疊加及披風顯示異常。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4072/variants/skill-version:gww:4072/notes/0",
+          "englishHash": "16e1cf563e1d70025f2c40f596ce565183f6ceb6d6c61d2cd45f7dab51843585",
+          "evidenceHash": "89b607d95f48157f9694d5922df3253f83dbe1d234a127eac7235c5d4956877e"
+        }
+      ]
+    },
+    {
+      "source": "* Consider using with Steady Stance or Balanced Stance to bypass the knock down penalty.\n* This skill will only knock you down if it hits.\n* Contrary to Grapple, Stonefist Insignia does not prolong the time you are knocked down.\n* If this attack hits multiple targets by using a scythe, the conditions are applied separately. You are also knocked down separately for each hit, which matters if preventing knock downs.",
+      "text": "* 可搭配堅定態勢或平衡態勢，避免自己被擊倒。\n* 只有命中時，此技能才會擊倒你。\n* 石拳徽記不會延長此技能使你倒地的時間，這點與 Grapple 不同。\n* 用鐮刀命中多名目標時，對每個目標分別施加病症。每次命中也會各自使你被擊倒一次，防止擊倒時須留意。",
+      "reason": "Desperation Blow 16234/r2733042。命中門檻、多目標個別施加和擊倒防免。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16234/variants/skill-version:gww:16234/notes/0",
+          "englishHash": "1b4db9f7cb68c11a99d8672928ab712af41013c718a31e873a487d1b64e05ad6",
+          "evidenceHash": "66c8477edf2fd144c5eae9c3ad1b1c347ee7d8a8519215e73ebb9e8cddcb50b1"
+        }
+      ]
+    },
+    {
+      "source": "* This skill requires exactly 160 units of adrenaline to be fully charged, so 6 strikes and 10 units.\n* Combine with Heavy Blow to keep your target knocked down.",
+      "text": "* 此技能充滿需要恰好 160 單位怒氣，也就是 6 擊又 10 單位。\n* 搭配沉重一鎚可讓目標持續倒地。",
+      "reason": "Devastating Hammer 3949/r2686524。保留怒氣與連續擊倒搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3949/variants/skill-version:gww:3949/notes/0",
+          "englishHash": "b4f71d77425281e2e3f008d043950694ed33c3a3f27ad4a7a54000edc6615771",
+          "evidenceHash": "2064f798291078d6780f64a971c53e1e572826c9e50686462ea5b19a5b248166"
+        }
+      ]
+    },
+    {
+      "source": "*The short duration of this skill makes it unsuitable for tanking and surviving pressure during longer periods of time; however, it can be effective for surviving spikes due to its short recharge time.\n*Heroes use this skill in combat below 80% health.",
+      "text": "* 此技能持續時間短，不適合長時間承受傷害或壓力。冷卻也短，可用於撐過集中爆發。\n* 英雄會在戰鬥中體力低於 80% 時使用此技能。",
+      "reason": "Disciplined Stance 6702/r2695931。保留短窗、短冷卻和英雄施放條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6702/variants/skill-version:gww:6702/notes/0",
+          "englishHash": "5c382fd67db1dc461345ee024dfb6c9c96f16bc9a3ffe0ea89aba323d7db536f",
+          "evidenceHash": "3785632860cd0982f0114f4be86b93d609e3c5ef5a445f921430469ca026ce3c"
+        }
+      ]
+    },
+    {
+      "source": "* This skill requires exactly 120 units of adrenaline to be fully charged, so 4 strikes and 20 units.",
+      "text": "* 此技能充滿需要恰好 120 單位怒氣，也就是 4 擊又 20 單位。",
+      "reason": "Dismember 5228/r2691026。分開怒氣單位和擊數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5228/variants/skill-version:gww:5228/notes/0",
+          "englishHash": "0eebc343ab1c22e3052e88ad358e53e2b9a9f19032c677c67b9b2c0ddbd39a78",
+          "evidenceHash": "294c23842dea40ec588188b1244dee6595de7685fba773824691752941129b7a"
+        }
+      ]
+    },
+    {
+      "source": "* Combined with a +33% attack speed boost as well as an adrenaline boost, this skill alone can interrupt foes more frequently than almost any other skill; only Psychic Distraction is an exception.",
+      "text": "* 搭配 +33% 攻速加成和怒氣加成，只靠此技能就能比幾乎任何其他技能更頻繁地中斷敵人，心靈錯亂是唯一例外。",
+      "reason": "Disrupting Chop 5231/r2740944。攻速百分比、怒氣前提及例外技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5231/variants/skill-version:gww:5231/notes/0",
+          "englishHash": "13e9b2a6346bfe1ad3ae9e9bf62954eb12faeea8ee94f94bb0d31dbecd807a6a",
+          "evidenceHash": "a85b46759bcf0600f31790294553c9222406f8e60dc1f2e3540c5d3b12bcbe26"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The concise description is incorrect: the adjacent foes are interrupted but not attacked. Notably, you won't gain adrenaline from them, and Illusionary Weaponry will not damage them (unless wielding a scythe).",
+      "text": "異常：簡述有誤。相鄰敵人會被中斷，但不會受到攻擊。你不會從他們身上獲得怒氣。幻象武器也不會對他們造成傷害，使用鐮刀時除外。",
+      "reason": "Distracting Blow 15209/r2703447。區分中斷和攻擊，保留鐮刀例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15209/variants/skill-version:gww:15209/notes/1",
+          "englishHash": "c6814b3352b95099fe07a39dbc87d2872177349227b3412042fe19d5f673959d",
+          "evidenceHash": "7069f57df0072d7ea101c38555bc110c37d65db1eabff90a4f4f62d39b9f1c4f"
+        }
+      ]
+    },
+    {
+      "source": "Unlike Distracting Blow, Distracting Strike deals a damage packet of zero rather than no damage.\n* The interrupted skill will be disabled for 30 seconds if its recharge is less than that amount. If its normal recharge is longer than 30 seconds, there is no additional disabling effect.\n* Unlike Distracting Blow, Order of Pain as well as Soul Taker will increase the damage dealt, and Barbs will trigger.",
+      "text": "虛晃打擊不會產生傷害事件。Distracting Strike 會產生數值為零的傷害事件。\n* 被中斷的技能會停用 30 秒，前提是正常冷卻時間較短。正常冷卻若長於 30 秒，便沒有額外停用。\n* 與虛晃打擊相比，痛苦命令與 Soul Taker 會增加此技能的傷害，荊棘也會觸發。",
+      "reason": "Distracting Strike 51907/r2726448。零傷害事件與不產生事件須區分，停用比較及技能觸發照錄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51907/variants/skill-version:gww:51907/notes/0",
+          "englishHash": "59091cccdda9b97fcef39d3ec876bb5727049710d98a7833197456159244ce3d",
+          "evidenceHash": "98487438f576e02c5a5f521a88b98c65bcc11fae4fec836702b2c71c62638f37"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike Distracting Blow, Distracting Strike deals a damage packet of zero rather than no damage.",
+      "text": "異常：虛晃打擊不會產生傷害事件。Distracting Strike 會產生數值為零的傷害事件。",
+      "reason": "Distracting Strike 51907/r2726448。原文區分零傷害與無傷害事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51907/variants/skill-version:gww:51907/notes/1",
+          "englishHash": "26ba10a7602f7161266af782ebbc3b4f8dedc35a3773e48e07382e0892cafee9",
+          "evidenceHash": "98487438f576e02c5a5f521a88b98c65bcc11fae4fec836702b2c71c62638f37"
+        }
+      ]
+    },
+    {
+      "source": "Even though it has no activation time, this signet (similar to Signet of Suffering) cannot be used while knocked down or performing an action.",
+      "text": "即使沒有啟動時間，被擊倒或正在執行動作時也無法使用此紋章。苦難紋章同樣受此限制。",
+      "reason": "Dolyak Signet 5864/r2733114。保留無啟動時間與兩項限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5864/variants/skill-version:gww:5864/notes/0",
+          "englishHash": "9f4afeed057d2a890db694d6a180f08c3b2713a037edb342881f6ad4c8da52db",
+          "evidenceHash": "6e3837968e89324307267373f6875a38abf62c8d36b012c83cc9960420f0ddf1"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Even though it has no activation time, this signet (similar to Signet of Suffering) cannot be used while knocked down or performing an action.",
+      "text": "異常：即使沒有啟動時間，被擊倒或正在執行動作時也無法使用此紋章。苦難紋章同樣受此限制。",
+      "reason": "Dolyak Signet 5864/r2733114。保留異常標記及同類例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5864/variants/skill-version:gww:5864/notes/1",
+          "englishHash": "08447aca830f7c2613ceb96031b2e3e1de297ba71a06ee3833011e186cc9c65c",
+          "evidenceHash": "6e3837968e89324307267373f6875a38abf62c8d36b012c83cc9960420f0ddf1"
+        }
+      ]
+    },
+    {
+      "source": "* This skill can fully refill its own adrenaline cost:\n** at rank 6 or higher, with any effect that doubles adrenaline gain (i.e. Furious Sword Hilt or the skill \"For Great Justice!\" in PvE);\n** at rank 14 or higher, with any effect that grants at least one extra strike of adrenaline (e.g. Dark Fury);\n** at rank 17 or higher, by its own effect alone.",
+      "text": "* 此技能可補滿自身消耗的怒氣。\n** 等級達 6，並具有使怒氣獲取量加倍的效果，例如 Furious Sword Hilt，或 PvE 中的「For Great Justice!」。\n** 等級達 14，並有至少再給一擊怒氣的效果，例如暗黑憤怒。\n** 等級達 17 時，單靠此技能的效果即可補滿。",
+      "reason": "Dragon Slash 4247/r2739609。分別保留三組門檻和必要條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4247/variants/skill-version:gww:4247/notes/0",
+          "englishHash": "061f8f7c2432a51168054fdc473d0227c87678d1d212cc6a02ecdae73944ff43",
+          "evidenceHash": "df8993ab2abb471f19e329ebb10ee0d1cab778c9037781539beccc09f5d54aa4"
+        }
+      ]
+    },
+    {
+      "source": "* Could be combined with \"I Meant to Do That!\".\n* Consider using with Steady Stance or Balanced Stance to bypass the knock down penalty.\n* This skill will only knock you down if it hits.\n* Contrary to Grapple, Stonefist Insignia does not prolong the time you are knocked down.\n* If this attack hits multiple targets by using a scythe, the conditions are applied separately. You are also knocked down separately for each hit, which matters if preventing knock downs.",
+      "text": "* 可搭配「I Meant to Do That!」。\n* 可搭配堅定態勢或平衡態勢，避免自己被擊倒。\n* 只有命中時，此技能才會擊倒你。\n* 石拳徽記不會延長此技能使你倒地的時間，這點與 Grapple 不同。\n* 用鐮刀命中多名目標時，對每個目標分別施加病症。每次命中也會各自使你被擊倒一次，防止擊倒時須留意。",
+      "reason": "Drunken Blow 16235/r2733022。保留配合技能、命中門檻及多目標獨立判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16235/variants/skill-version:gww:16235/notes/0",
+          "englishHash": "5e11265970725b70ea8ccfd73a5bcc616d3358e566d3c397da806d6bbf912675",
+          "evidenceHash": "59a6fee86ab26fd9397b2f14f178688c0e35ddd776e0a944d5df4c6f50beac64"
+        }
+      ]
+    },
+    {
+      "source": "* Only the target foe is hit with the attack; this skill must hit for the knockdown to take effect.\n* Target foe and all foes adjacent to target foe are knocked down.",
+      "text": "* 攻擊只命中目標敵人，且必須命中才會造成擊倒。\n* 擊倒目標敵人和所有與其相鄰的敵人。",
+      "reason": "Earth Shaker 4069/r2724977。命中範圍與擊倒範圍分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4069/variants/skill-version:gww:4069/notes/0",
+          "englishHash": "7a49e6670d87d32d93cde8ef4a76ea8530dbfbe592c2fd4f29b692398ed18e8a",
+          "evidenceHash": "898991a2e95a5aa9e2aaaaeb450ef04b42734101f4d71ad691b0aab1c6806b85"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is best used when very low on health.\n* The health gained is temporary; your health can drop below zero when this ends. However, if that happens, you won't always die. For example, if you have positive health regeneration, your health bar will show 1 health while you recover the negative health caused from this skill ending. But if you have health degeneration or take any damage, you will die. Healing may also be fatal if it does not bring your health above zero.",
+      "text": "* 此技能最適合在體力極低時使用。\n* 取得的額外體力是暫時的，技能結束時體力可降至零以下。此時，如果你的體力再生為正，體力條會顯示 1 點，直到補回技能結束造成的負體力。若你受到體力衰減或任何傷害，就會死亡。若治療量不足以將體力回復到零以上，治療也可能致命。",
+      "reason": "Endure Pain 10303/r2733106。保留負體力、1 點顯示和可致命的三種情況。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10303/variants/skill-version:gww:10303/notes/0",
+          "englishHash": "577fc4bb89aaf9e1581edf15237ed1e68f1693f22f7f71d6792274a105bbce1e",
+          "evidenceHash": "b5f228abfe0f9ca550fb7af3daffd6a81d24777ed724c3db55d110cfcd83d62f"
+        }
+      ]
+    },
+    {
+      "source": "*This stance ends before your next successful hit, so attack skills affected by stances such as Standing Slash or Barbarous Slice will not consider you in a stance if they hit.",
+      "text": "* 此態勢會在你下次命中前結束。因此，態勢之斬或殘暴切割等受態勢影響的攻擊技能命中時，會判定你當時已無此態勢。",
+      "reason": "Enraging Charge 16020/r2733218。態勢消失先於命中判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16020/variants/skill-version:gww:16020/notes/0",
+          "englishHash": "5103f58ff4b3d71fdbe3919cb689c3a9fdb7c9ac9332c755c9c84300ed984ef7",
+          "evidenceHash": "7d6d409810622a74297a43055645d3a8c0606e72e1d711ffc77fbf5f8fc0e8d8"
+        }
+      ]
+    },
+    {
+      "source": "* With a high enough attribute rank in Strength, also consider Body Blow, which costs less adrenaline and can inflict Deep Wound.",
+      "text": "* 若力量等級夠高，也可考慮 Body Blow，所需怒氣較少，且可造成重傷。",
+      "reason": "Executioner's Strike 5232/r2738491。保留力量前提、消耗比較與病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5232/variants/skill-version:gww:5232/notes/0",
+          "englishHash": "cc5fc78aaf2f453087dd5bfcd035b0845d8f080cc775ddabdc436bc46afae4f9",
+          "evidenceHash": "8dbb210d38487d42e7cd425c5078834852b9a915a5f134c0a245b210a9780f23"
+        }
+      ]
+    },
+    {
+      "source": "* This skill requires exactly 140 units of adrenaline to be fully charged, so 5 strikes and 15 units.",
+      "text": "* 此技能充滿需要恰好 140 單位怒氣，也就是 5 擊又 15 單位。",
+      "reason": "Fierce Blow 14639/r2733160。分開怒氣單位和擊數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14639/variants/skill-version:gww:14639/notes/0",
+          "englishHash": "4d850d5c682b93644d2ca673c428ffeacd42cb83de265b6b5315a7895e1a8b37",
+          "evidenceHash": "c4605d9f0d8bda9c3437c1cd3977b2765c5a6d63b0c853507e5f7ff10296c8d4"
+        }
+      ]
+    },
+    {
+      "source": "* You lose all adrenaline after you hit (you won't get one adrenaline from the hit).\n* You lose all adrenaline even if the attack misses.\n* The conditional only doubles the additional damage this skill adds (it does not double base damage or buffs).",
+      "text": "* 命中後失去所有怒氣，也無法從這次命中獲得一擊怒氣。\n* 即使未命中，也會失去所有怒氣。\n* 條件成立時，只加倍此技能附加的額外傷害，基礎傷害與其他增益照常計算。",
+      "reason": "Final Thrust 2026/r2742354。兩種結算結果與加倍作用範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2026/variants/skill-version:gww:2026/notes/0",
+          "englishHash": "93116e19532f2a44d253e32c9d084e3342e9e6da218f3e2c8c9704160365a15d",
+          "evidenceHash": "7fdcc85cb8d6dffa05d95b7d426f5b9591f9679f969aa408d687b12a3364b0b7"
+        }
+      ]
+    },
+    {
+      "source": "* Consider using a cancel stance, especially ones with energy costs and/or low recharges, such as Dash.\n* Commonly used by hammer warriors. The self-snare is mitigated when used against knocked down targets.\n* Commonly used in PvE, where foes rarely kite.\n** A perfect of the Warrior weapon upgrade can increase the duration from 1 to 6 seconds, making it a viable option for any martial profession, even without a cancel stance.",
+      "text": "* 可用其他態勢取消此態勢，尤其適合使用消耗能量、冷卻較短或同時具有兩者的態勢，例如急衝。\n* 使用鎚的戰士常用此技能。對已倒地的目標使用，可減輕自身移動變慢的影響。\n* PvE 敵人很少跑位，因而常用此技能。\n** 滿數值的「of the Warrior」武器強化可將持續時間從 1 秒延長至 6 秒，即使沒有取消用態勢，其他武器職業也可使用。",
+      "reason": "Flail 5281/r2738494。保留取消方式、追擊條件與滿值強化。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5281/variants/skill-version:gww:5281/notes/0",
+          "englishHash": "73eb674775fb831f0e93f71591acddebfadfe6282def72cd9a8b5c3ac4d7827d",
+          "evidenceHash": "fc840900b25123bdb195b38a1dfeaa9e393e8cd6634f54f8a7c9a51f72f358e9"
+        }
+      ]
+    }
+  ]
+}

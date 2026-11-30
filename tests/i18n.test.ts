@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖 worker 投影、语言偏好、备份与资料验证器。
- * [OUTPUT]: 验证异步缓存、来源映射、错误翻译、阶段进度和 v3 语言独立性。
+ * [OUTPUT]: 驗證異步快取、地圖雙語取得搜尋、固定英文來源、入口身份及v3語言獨立性。
  * [POS]: 国际化回归；不授予资料审校状态。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -52,6 +52,28 @@ describe('language preference and labels',()=>{
  });
 });
 describe('localized data projections',()=>{
+ it.each(['zh-TW','en'] as const)('searches both languages of catalog acquisition fields after %s worker cloning',locale=>{
+  const acquisition=(prefix:string)=>[{method:'trainer',title:prefix+'Trainer',text:prefix+'Acquisition',areas:[prefix+'Area']}];
+  const original={records:[
+   {id:'skill:fixture',kind:'skill',name:'Fixture',description:'BodyOnly',details:[],locations:[],skill:{acquisition:acquisition('Pve'),pvp:{acquisition:acquisition('Pvp')}}},
+   {id:'skill:unrelated',kind:'skill',name:'Other',description:'OtherBody',details:[],locations:[]},
+  ]} as unknown as Catalog;
+  const content=bundle(original,'catalog'),before=JSON.stringify(original);
+  for(const field of contentFields(original,'catalog')){
+   content.packs.en.fields[field.key]=field.source;
+   content.packs['zh-TW'].fields[field.key]='繁中'+field.source;
+  }
+  content.packs['zh-TW'].legacyAliases={'records/skill:fixture/skill/acquisition/0/text':['OldAcquisition','舊取得說明']};
+  const projected=projectContent(content,locale),data=structuredClone(projected);
+  const found=(text:string)=>query(data,readFilters('?kind=skill&q='+encodeURIComponent(text)),emptyPersonal()).map(e=>e.id);
+  for(const prefix of ['Pve','Pvp'])for(const field of ['Trainer','Acquisition','Area'])for(const token of [prefix+field,'繁中'+prefix+field])expect(found(token),token).toEqual(['skill:fixture']);
+  for(const token of ['OldAcquisition','舊取得說明'])expect(found(token)).toEqual(['skill:fixture']);
+  expect(data.records[0].searchAliases).not.toContain('BodyOnly');
+  expect(data.records[0].searchAliases).not.toContain('繁中BodyOnly');
+  expect(found('UnknownAcquisition')).toEqual([]);
+  expect(projectContent(content,locale)).toBe(projected);
+  expect(JSON.stringify(original)).toBe(before);
+ });
  it('resolves a relative Vite base from the application directory',()=>{
   expect(resolveContentBaseUrl('./','https://atlas.test/mappingout/quests?quest=1')).toBe('https://atlas.test/mappingout/');
  });
@@ -118,12 +140,29 @@ describe('localized data projections',()=>{
  it('retains archived English gaps as unverified and labels them in Traditional Chinese',()=>{
   const english=JSON.parse(fs.readFileSync('public/data/i18n/en/catalog.json','utf8'));
   const chinese=JSON.parse(fs.readFileSync('public/data/i18n/zh-TW/catalog.json','utf8'));
-  const gaps=Object.entries(english.fields).filter(([,text])=>(text as string).includes('<unk>'));
-  expect(gaps).toHaveLength(6);
-  for(const [key]of gaps){
-   expect(english.unverifiedFields).toContain(key);
-   expect(chinese.unverifiedFields).toContain(key);
-   expect(chinese.fields[key]).toContain('〔原始資料缺字〕');
+  const baseline=JSON.parse(fs.readFileSync('data/i18n/baseline/catalog.json','utf8'));
+  const archivedKeys=[
+   'records/skill:1:160/locations/loc:9e3c777ecea939d9/note',
+   'records/skill:2:217/locations/loc:51f92d66bae614b2/note',
+   'records/skill:3:134/locations/loc:4d315e910cdb2c6d/note',
+   'records/boss:4:fcc20e749a612a20/locations/loc:9e3c777ecea939d9/note',
+   'records/boss:2:e6c3aea83e9afd7e/locations/loc:51f92d66bae614b2/note',
+   'records/boss:4:41f449c7963eaf22/locations/loc:4d315e910cdb2c6d/note',
+  ];
+  for(const key of archivedKeys){
+   const source=baseline.fields[key];
+   if(source){
+    expect(english.fields[key]).toBe(source.text);
+    expect(english.fields[key]).not.toContain('<unk>');
+    expect(english.unverifiedFields).not.toContain(key);
+    expect(chinese.unverifiedFields).not.toContain(key);
+    expect(chinese.fields[key]).not.toContain('〔原始資料缺字〕');
+   }else{
+    expect(english.fields[key]).toContain('<unk>');
+    expect(english.unverifiedFields).toContain(key);
+    expect(chinese.unverifiedFields).toContain(key);
+    expect(chinese.fields[key]).toContain('〔原始資料缺字〕');
+   }
    expect(chinese.fields[key]).not.toContain('<unk>');
   }
  });
@@ -147,7 +186,7 @@ describe('localized data projections',()=>{
      const facts=(q:any)=>[q.id,q.chapter,q.campaign,q.mode,q.kind,q.allowedOrigins,q.profession,q.references,q.images.map((i:any)=>[i.id,i.file,i.sha256]),JSON.parse(JSON.stringify(q.requirement,(key,value)=>key==='text'?undefined:value))];
      expect(localized.quests.map(facts)).toEqual(original.quests.map(facts));
     }else{
-     const facts=(s:any)=>[s.id,s.legacyEntryIds,s.variants.map((v:any)=>[v.id,v.gameIds,v.modes,v.profession,v.campaigns,v.resources,v.effects.map((e:any)=>[e.id,e.axis,e.axisKind,e.values,e.metric,e.unit,e.scope,e.conditional,e.uncertain]),v.acquisition.map((a:any)=>[a.questId,a.zoneIds]),v.reference,v.image])];
+     const facts=(s:any)=>[s.id,s.legacyEntryIds,s.variants.map((v:any)=>[v.id,v.gameIds,v.modes,v.profession,v.campaigns,v.resources,v.effects.map((e:any)=>[e.id,e.axis,e.axisKind,e.values,e.metric,e.unit,e.scope,e.conditional,e.uncertain]),v.acquisition.map((a:any)=>[a.questLinks,a.questId,a.zoneIds,a.reference]),v.reference,v.image])];
      expect(localized.skills.map(facts)).toEqual(original.skills.map(facts));
     }
    }

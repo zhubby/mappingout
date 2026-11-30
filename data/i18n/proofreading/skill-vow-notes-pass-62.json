@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Self-renewing enchantments (e.g. Lyssa's Aura, Vow of Revolution or Critical Defenses) do not renew this enchantment when they are renewed.\n* Vow of Piety triggers Soul Barbs with each reapplication.\n\n\nWhen a character is enchanted with Vow of Piety and at least one Air Magic, Earth Magic, Fire Magic or Water Magic enchantment (e.g. Windborne Speed), and loses all enchantments (e.g. due to the effects of Gaze of Contempt, Release Enchantments or Second Wind, but not Rend Enchantments nor Strip Enchantment that remove a certain number of enchantments), Vow of Piety will still be reapplied. This does not occur for Energy Storage, dervish nor monk enchantments. Video.",
+      "text": "* 會自行續期的加持（例如 Lyssa's Aura、Vow of Revolution 或 Critical Defenses）在續期時，不會使此加持續期。\n* Vow of Piety 每次重新施加時，都會觸發 Soul Barbs。\n\n當角色身上同時有 Vow of Piety 和至少一個屬於風系魔法、地系魔法、火系魔法或水系魔法的加持（例如 Windborne Speed）時，若失去全部加持（例如因 Gaze of Contempt、Release Enchantments 或 Second Wind 的效果，但不包括只移除特定數量加持的 Rend Enchantments 或 Strip Enchantment），Vow of Piety 仍會重新施加。此現象不會發生於能量儲存屬性的加持、神喚使的加持或僧侶的加持。影片。",
+      "reason": "依 Vow of Piety r2733232 完整重審兩個條列與異常段。self-renewing/renewed 用續期，reapplication/reapplied 用重新施加，保留其他加持與本加持、每次觸發 Soul Barbs 的主體。完整保留 Vow of Piety 與四系任一加持同時存在、至少一個、全部失去、三個全移除例子、兩個定量移除反例及仍會重施。Dervish 依 Fandom r25388 與 r32924 改為神喚使；聖言者由 Paragon r25387/r32923 支持，不能沿用。能量儲存屬性與僧侶排除、Video 影片標籤及全部英文技能專名保持；不授予遊戲內核驗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14396/variants/skill-version:gww:14396/notes/0",
+          "englishHash": "3e4399c0807874d8459172b7ed2f57df8dd21c21c47ae7a54820b2643e09ddb4",
+          "evidenceHash": "891e43b25f5aff521ee18c18945731cdc4219cfb48ca075c7ab416ff2a917a22"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: When a character is enchanted with Vow of Piety and at least one Air Magic, Earth Magic, Fire Magic or Water Magic enchantment (e.g. Windborne Speed), and loses all enchantments (e.g. due to the effects of Gaze of Contempt, Release Enchantments or Second Wind, but not Rend Enchantments nor Strip Enchantment that remove a certain number of enchantments), Vow of Piety will still be reapplied. This does not occur for Energy Storage, dervish nor monk enchantments. Video.",
+      "text": "異常：當角色身上同時有 Vow of Piety 和至少一個屬於風系魔法、地系魔法、火系魔法或水系魔法的加持（例如 Windborne Speed）時，若失去全部加持（例如因 Gaze of Contempt、Release Enchantments 或 Second Wind 的效果，但不包括只移除特定數量加持的 Rend Enchantments 或 Strip Enchantment），Vow of Piety 仍會重新施加。此現象不會發生於能量儲存屬性的加持、神喚使的加持或僧侶的加持。影片。",
+      "reason": "依同一 Vow of Piety r2733232 Anomaly 全文重審獨立警示，不只替換職業詞。與完整 Notes 的異常段逐字一致；保留異常前綴、同時存在與四系任一至少一個、全部失去、三個例子、兩個定量移除反例及仍會重新施加。Energy Storage、Dervish、Monk 排除完整保留；Dervish 依 Fandom r25388/r32924 改為神喚使，與 Paragon 的聖言者 r25387/r32923 分開。所有英文技能專名與影片標籤保持；不增列施放成本、冷卻或遊戲內已證實狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14396/variants/skill-version:gww:14396/notes/1",
+          "englishHash": "fdf8db6834f6ca570d6cf523413b02306e1f4b4c256e8b03288151ab0c3ade23",
+          "evidenceHash": "891e43b25f5aff521ee18c18945731cdc4219cfb48ca075c7ab416ff2a917a22"
+        }
+      ]
+    }
+  ]
+}

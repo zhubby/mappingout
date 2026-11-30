@@ -1,7 +1,7 @@
 /**
- * [INPUT]: 依赖固定技能页面、页面分类、成长模板与备注编译。
- * [OUTPUT]: 提供可学习技能判定、备注证据及逐等级成长表。
- * [POS]: 全技能纯事实边界；备注与成长共用受限算术。
+ * [INPUT]: 依赖固定技能页、成长模板、相邻脚注与备注编译。
+ * [OUTPUT]: 提供可学习判定、备注证据和脚注配对后的成长轴。
+ * [POS]: 成长模板与脚注使用同一去注释文本；备注与成长共用受限算术。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
 import {plainText,templates} from './wikitext.mjs';
@@ -48,14 +48,28 @@ function arithmetic(source) {
  return value;
 }
 
+function progressionAxis(source,item,end) {
+ const raw=item.fields.attribute||item.fields['title track']||'No Attribute';
+ const marker=/^\s*(\[\[[^\]|#\r\n]+\]\])\s*(<sup>([1-9]\d*)<\/sup>|\*)\s*$/i.exec(raw);
+ if(!item.fields.attribute||!marker||end<0)return plainText(raw);
+ const note=/^(?:[ \t]*\r?\n)+[ \t]*:[ \t]*''([^\r\n]*)/.exec(source.slice(end))?.[1]||'';
+ const numbered=/^<sup>([1-9]\d*)<\/sup>(.*)$/i.exec(note),starred=/^\*([^*\r\n]+)\*''[ \t]*$/.exec(note);
+ const matched=marker[2]==='*'?starred&&plainText(starred[1]):numbered?.[1]===marker[3]&&plainText(numbered[2]);
+ return plainText(matched?marker[1]:raw);
+}
+
 export function compileGrowth(page,definitions) {
- const rows=[];
- for(const [index,item]of templates(page.wikitext).filter(t=>/^skill progression/i.test(t.name)).entries()){
+ const rows=[],source=page.wikitext.replace(/<!--[\s\S]*?-->/g,'');let cursor=0,growthIndex=0;
+ for(const item of templates(source)){
+  const start=source.indexOf(item.raw,cursor),end=start<0?-1:start+item.raw.length;
+  if(end>=0)cursor=end;
+  if(!/^skill progression/i.test(item.name))continue;
+  const index=growthIndex++;
   const definition=definitions[item.name.toLowerCase()];
   if(!definition)throw Error(`Missing progression template: ${item.name}`);
-  const fields=item.fields,variables=Object.keys(fields).filter(key=>/^var(?:\d+|f|x) name$/.test(key)).map(key=>key.slice(0,-5));
+  const fields=item.fields,axis=progressionAxis(source,item,end),variables=Object.keys(fields).filter(key=>/^var(?:\d+|f|x) name$/.test(key)).map(key=>key.slice(0,-5));
   for(const variable of variables){
-   const row={id:`growth:${index}:${variable}`,label:plainText(fields[`${variable} name`]),axis:plainText(fields.attribute||fields['title track']||'No Attribute'),axisKind:fields['title track']?'title':'attribute',values:{},anchors:Object.fromEntries(Object.entries(fields).filter(([key])=>key.startsWith(variable+' at')).map(([key,value])=>[key.slice(variable.length+3),Number(value)])),template:item.name};
+   const row={id:`growth:${index}:${variable}`,label:plainText(fields[`${variable} name`]),axis,axisKind:fields['title track']?'title':'attribute',values:{},anchors:Object.fromEntries(Object.entries(fields).filter(([key])=>key.startsWith(variable+' at')).map(([key,value])=>[key.slice(variable.length+3),Number(value)])),template:item.name};
    for(const column of definition.matchAll(/<div class="attr">\s*(\d+)\s*<\/div>([\s\S]*?)(?=<div class="attr">|$)/g)){
     const rank=Number(column[1]);
     const cell=[...column[2].matchAll(/<div class="var">([\s\S]*?)<\/div>/g)].map(m=>m[1]).find(raw=>new RegExp(`\\{\\{\\{\\s*${variable}(?:\\s+at|\\s+factor|${rank}\\s*[|}])`,'i').test(raw));

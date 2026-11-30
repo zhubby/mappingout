@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Spell. Deals 10…82…100 lightning damage. 25% armor penetration.",
+      "text": "咒文魔法。造成 10…82…100 點閃電傷害。具有 25% 護甲穿透。",
+      "reason": "Lightning Hammer (PvP) 302376/r2629650。PvP 版保留傷害種類與穿透率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:302376/conciseDescription",
+          "englishHash": "f49f04161a55411ee8f9bf7504ac6ba90efdd56651d675ff8520526af0c85dc2",
+          "evidenceHash": "61b9f62d29c8fe33cfc34c0c8acf5b8e3604a0c8f76eddead0dd461fcd6e8dca"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Projectile: deals 10…82…100 lightning damage. 25% armor penetration.",
+      "text": "咒文魔法。發射投射物，造成 10…82…100 點閃電傷害。具有 25% 護甲穿透。",
+      "reason": "Lightning Orb 1946/r2738710。保留投射物形式及護甲穿透。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1946/variants/skill-version:gww:1946/conciseDescription",
+          "englishHash": "9bf5fcf9d3023edb21ab5aaad70c5cdeb659f8c35f89c8beee0f2a8d8ce4b5e8",
+          "evidenceHash": "3eafc8376a317e5f7849195b38100f2192f1d1600dc81743d1a0d6605aaffb22"
+        }
+      ]
+    },
+    {
+      "source": "Skill. You are healed for 50…98…110 and gain 0…2…3 strikes of adrenaline. Disables your signets (12 seconds).",
+      "text": "技能。恢復 50…98…110 點體力，並獲得 0…2…3 格怒氣。你的紋章會停用 12 秒。",
+      "reason": "Lion's Comfort 15783/r2684220。區分治療、怒氣和紋章停用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15783/variants/skill-version:gww:15783/conciseDescription",
+          "englishHash": "0207ea84f2a2d6484528c6cdb7ec028645a10c5cfd8fb12589c9bccfa5e1d102",
+          "evidenceHash": "8d8cde3420992c480515c91f115e8ff5f39b41a1d83861bf8d58c674b17f5b2a"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. You gain 2…14…17 Health whenever target ally hits a foe.",
+      "text": "加持魔法。每當目標盟友命中敵人時，你獲得 2…14…17 點體力。",
+      "reason": "Live Vicariously 2949/r2695800。盟友觸發，施法者獲得體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2949/variants/skill-version:gww:2949/conciseDescription",
+          "englishHash": "50f634f90048da5e3dc6a611062e645e540d225e14d5d8b2a72ed45de7ddf86a",
+          "evidenceHash": "33aac4882e10b83a4b21ee6894bdbd34b5352f189325b49eee973c994a8164f6"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…22…25 cold damage and interrupts spells each second (10 seconds). Hits foes adjacent to target's initial location.",
+      "text": "咒文魔法。每秒造成 10…22…25 點冰冷傷害並中斷魔法施放，持續 10 秒。命中與目標初始位置相鄰的敵人。",
+      "reason": "Maelstrom 10799/r2738746。傷害與中斷逐秒生效，作用點固定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10799/variants/skill-version:gww:10799/conciseDescription",
+          "englishHash": "3d60bd39e5f595581374a26942b3695b4409e3fe33a45e00b17a6baf5df152ff",
+          "evidenceHash": "3bd88420d0154449ad7bf77cf46d9237d89af141bdab4d69e7f147be2c0cebc1"
+        }
+      ]
+    },
+    {
+      "source": "Pet Attack. Deals +5…17…20 damage. Inflicts Crippled condition (3…13…15 seconds) on hit.",
+      "text": "寵物攻擊。額外造成 +5…17…20 點傷害。命中時使目標殘廢 3…13…15 秒。",
+      "reason": "Maiming Strike 2837/r2733132。殘廢由命中觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2837/variants/skill-version:gww:2837/conciseDescription",
+          "englishHash": "bd699f1035b2178623888691eaca0c927ea839c8a20ec8f6eb6e4188792f69bb",
+          "evidenceHash": "a4dbfc2e11e791374cf83e3e780a88f4be6332f5d8115c938aa808386438b4be"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. If target foe has a condition, this attack deals +10…26…30 damage and is a critical hit.",
+      "text": "近身攻擊技能。若目標敵人有病症，此攻擊額外造成 +10…26…30 點傷害並必定造成致命一擊。",
+      "reason": "Malicious Strike 14601/r2733258。同一病症前提決定兩種效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14601/variants/skill-version:gww:14601/conciseDescription",
+          "englishHash": "e871c1ed9549a92c88272a3659ce09d7985eefbada61eb7ce9f6dd8e1d3eb5f7",
+          "evidenceHash": "d04a65252ee3b074f074d5ba2c55ace007c730a6077100de98166d398f26f946"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Inflicts Crippled condition (5…17…20 seconds). This skill counts as an off-hand attack.",
+      "text": "技能。使目標殘廢 5…17…20 秒。此技能視為副手攻擊。",
+      "reason": "Mantis Touch 16313/r2738342。保留殘廢時間與連段類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16313/variants/skill-version:gww:16313/conciseDescription",
+          "englishHash": "ae92ebeabec02f4d3474e3ff957942cba94208632bd84f5b439bd75120a4f65e",
+          "evidenceHash": "56ecfee4fff51b2f34629d66ede579fb5503b3b8e194f4ce08f2f048ed67625a"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5…21…25 seconds.) Signets you successfully activate while in this stance recharge 10…34…40% faster.",
+      "text": "態勢。持續 5…21…25 秒，你在此態勢下成功啟動的紋章，冷卻速度提高 10…34…40%。",
+      "reason": "Mantra of Inscriptions 1654/r2732810。只有成功啟動且處於態勢中的紋章受益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1654/variants/skill-version:gww:1654/conciseDescription",
+          "englishHash": "a484a0e11ff45c192af8b346297a740875042d6d3f490d3eb32cca2cef078772",
+          "evidenceHash": "162de041195b5f5da99adb405336fdb5d0994adbb188c2230f5d94c533cb8281"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5…21…25 seconds.) Illusion hexes you cast last 10…34…40% longer.",
+      "text": "態勢。持續 5…21…25 秒，你施放的幻術降咒持續時間延長 10…34…40%。",
+      "reason": "Mantra of Persistence 1659/r2732774。延長效果限自身施放的幻術降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1659/variants/skill-version:gww:1659/conciseDescription",
+          "englishHash": "e131574a2aa34190aeeaca046fcf8f8626f3d193e8ddddc21e8ddddbb8316831",
+          "evidenceHash": "28bf42ce20cc961fb5770b3856dac0a29534fdda4ae42e47fd6e463b0e02ebce"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (30…78…90 seconds.) Prevents interrupts against you. Prevention cost: lose 10…5…4 Energy or Mantra of Resolve ends.",
+      "text": "態勢。持續 30…78…90 秒，防止你被中斷。每次防止中斷時，你失去 10…5…4 點能量。無法支付時，此態勢結束。",
+      "reason": "Mantra of Resolve 1662/r2695835。保留主要版時限及按次支付。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1662/variants/skill-version:gww:1662/conciseDescription",
+          "englishHash": "e1afae45cc8fe1355f6f6ec411c727553759fd2908d872f08b9b268f80325983",
+          "evidenceHash": "6dac75828e4f488a9e484a1328f091aef68c77853453a1414a7e0274fc819f4f"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5 seconds.) Prevents interrupts against you. Prevention cost: lose 10…5…4 Energy or Mantra of Resolve ends.",
+      "text": "態勢。持續 5 秒，防止你被中斷。每次防止中斷時，你失去 10…5…4 點能量。無法支付時，此態勢結束。",
+      "reason": "Mantra of Resolve (PvP) 223517/r2629677。PvP 版固定為 5 秒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1662/variants/skill-version:gww:223517/conciseDescription",
+          "englishHash": "d7174a69c99e993224275fd61a2200daa2b2941f24646ba9d4bb910114482363",
+          "evidenceHash": "26696425c6e3329535c292494e1a3ddcb190fb2784d6adac462d9879cafffa2b"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (10…34…40 seconds.) You have +3 armor for each signet. You gain 5…49…60 health each time you use a signet.",
+      "text": "態勢。持續 10…34…40 秒，你每裝備一個紋章，護甲就提高 +3。每次使用紋章時，你獲得 5…49…60 點體力。",
+      "reason": "Mantra of Signets 1663/r2721414。完整說明區分裝備與使用紋章。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1663/variants/skill-version:gww:1663/conciseDescription",
+          "englishHash": "a9995ef7a3d941ab324759ffccede5c669643f2417f9e4f87d190d77f191c12e",
+          "evidenceHash": "22ef2d24b93d21429c92fff197b381b80420e6a395a1e9eaa4cdbc9a97c5872d"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (10…34…40 seconds.) You have +3 armor for each signet. You gain 5…49…60 health each time you use a signet.",
+      "text": "態勢。持續 10…34…40 秒，你每裝備一個紋章，護甲就提高 +3。每次使用紋章時，你獲得 5…49…60 點體力。",
+      "reason": "Mantra of Signets (PvP) 253949/r2734659。PvP 固定說明亦區分裝備與使用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1663/variants/skill-version:gww:253949/conciseDescription",
+          "englishHash": "a9995ef7a3d941ab324759ffccede5c669643f2417f9e4f87d190d77f191c12e",
+          "evidenceHash": "0b906846e5c1187dca58813bcffa7e8b8864a71679148fb0dac01e37feef59e8"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (30 seconds.) Deals 10…34…40 damage to adjacent foes whenever target foe takes physical damage.",
+      "text": "降咒魔法。持續 30 秒。每當目標敵人受到物理傷害，對其相鄰敵人造成 10…34…40 點傷害。",
+      "reason": "Mark of Pain 4192/r2721267。受物理傷害的是指定目標，附加傷害施於相鄰敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4192/variants/skill-version:gww:4192/conciseDescription",
+          "englishHash": "b40b412007354d3696d4e53fab9d4c08407b74dd9425d9717d8fff21d97fdf5c",
+          "evidenceHash": "de987ec60b6f1c58050c3da575b12c14ba546bb4645a44f454828744ce50e370"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Also hexes foes near your target (10…30…35 seconds). Inflicts Burning condition (1…3…4 seconds) when these foes take fire damage.",
+      "text": "降咒魔法。也對目標附近的敵人施加降咒，持續 10…30…35 秒。這些敵人受到火焰傷害時，會燃燒 1…3…4 秒。",
+      "reason": "Mark of Rodgort 10394/r2695680。火焰傷害觸發燃燒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10394/variants/skill-version:gww:10394/conciseDescription",
+          "englishHash": "8c322800fa145d6c258df11909ea741daf7cf1b6bc43cd7c50460d8fd838007d",
+          "evidenceHash": "1034dca35677cbe1dcfcdd2d2f05bb3797f113f543f226d9bd8f729ee9235c6d"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (10…34…40 seconds.) You have +2 Death Magic and Soul Reaping. Sacrifice 5…3…3% Health when you cast a spell.",
+      "text": "加持魔法。持續 10…34…40 秒，你的死亡魔法與靈魂吸取屬性都提高 +2。施放魔法時，犧牲 5…3…3% 體力。",
+      "reason": "Masochism 51861/r2732870。屬性加值和每次施法代價分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51861/variants/skill-version:gww:51861/conciseDescription",
+          "englishHash": "a60fd0e2ec303e709b0af1f786d6e718f713209b86581278df7843c6016c4ac8",
+          "evidenceHash": "1defb786a4ce4fb841954e496490ba1e94005da00fe5d358e5b08e90e12a7cf3"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (20 seconds.) Lose all adrenaline. Gain 1…3…4 Energy whenever an enchantment on you ends.",
+      "text": "加持魔法。持續 20 秒。失去所有怒氣。每當你身上的一項加持結束，獲得 1…3…4 點能量。",
+      "reason": "Meditation 12855/r2726552。保留怒氣損失與加持結束所得能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12855/variants/skill-version:gww:12855/conciseDescription",
+          "englishHash": "ad7cc7ce66612fe313103e93d67bde6a56bc3dc28ac9f99435b53170378f2cf4",
+          "evidenceHash": "211a842d378cc661d162eac0ac7139191600d32d2c4df5b15d58ce659052b24d"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Also hexes foes in the area of target (5…25…30 seconds). These foes attack 50% slower.",
+      "text": "降咒魔法。也對目標周圍區域內的敵人施加降咒，持續 5…25…30 秒。這些敵人的攻擊速度降低 50%。",
+      "reason": "Meekness 15402/r2726490。範圍為區域內，減速限攻速。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15402/variants/skill-version:gww:15402/conciseDescription",
+          "englishHash": "ca243bdff318e843a71512d3349df22ef8cb5b91a87ca1a775cf1eeadf0f1559",
+          "evidenceHash": "d18477f4a0bfbe0da51786cbc4650404f0eee56bd96bc849e1cd8d7f5320b03f"
+        }
+      ]
+    },
+    {
+      "source": "Pet Attack. Deals +5…17…20 damage to nearby foes.",
+      "text": "寵物攻擊。對附近的敵人額外造成 +5…17…20 點傷害。",
+      "reason": "Melandru's Assault 2840/r2733135。主版本的攻擊效果為附近範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:2840/conciseDescription",
+          "englishHash": "25a33874585d6f6bda4e154562438965b4a954b19693b572997d9816b9325145",
+          "evidenceHash": "438fb1a0100a4b97293cab90024dbcfa61b0f1f8ed001cdee9a653aea113979a"
+        }
+      ]
+    },
+    {
+      "source": "Pet Attack. Deals +5…17…20 damage. Deals +5…29…35 more damage to target and foes adjacent to target if this foe is enchanted.",
+      "text": "寵物攻擊。額外造成 +5…17…20 點傷害。若目標敵人受到加持，再對目標及其相鄰敵人額外造成 +5…29…35 點傷害。",
+      "reason": "Melandru's Assault (PvP) 215110/r2733308。PvP 版保留目標加持觸發與相鄰範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:215110/conciseDescription",
+          "englishHash": "95734fe5ea2509d97a21cf3207d3f7301ede8836ec7050a419771c0910ec18d4",
+          "evidenceHash": "bfa7bca230d1ecd1221ea594b198dccda4bc51c09c85fd26cd79aed0cbade68a"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes a condition. Removal effect: heals for 5…57…70 for each remaining condition.",
+      "text": "咒文魔法。移除一項病症。成功移除時，每剩一項病症，就為目標盟友恢復 5…57…70 點體力。",
+      "reason": "Mend Ailment 1221/r2723175。治療按剩餘病症計算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1221/variants/skill-version:gww:1221/conciseDescription",
+          "englishHash": "a820a10b05222ae68a9318adad0e56cf8a5a9daec70749a0fe0b11651dbd5652",
+          "evidenceHash": "f8448384ed1f3f15a75e49fe93e003dbacfa46a18db81f1a21a821e0fd722bc5"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes one condition. Removal effect: heals for 5…57…70. Cannot self-target.",
+      "text": "咒文魔法。移除一項病症。成功移除時，恢復 5…57…70 點體力。無法以自己為目標。",
+      "reason": "Mend Condition 13877/r2683544。成功移除觸發固定治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13877/variants/skill-version:gww:13877/conciseDescription",
+          "englishHash": "38d31e8099814a6fdbb7fede00ffc19d3a1934898f52e7c3671d740ef5678f6d",
+          "evidenceHash": "3134783d5832e5b8cea458310f251fbe7cc48827e5a35657dfb4f0f413e0fc21"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. +1…3…4 Health regeneration.",
+      "text": "加持魔法。提供 +1…3…4 體力再生。",
+      "reason": "Mending 1202/r2733089。數列修飾體力再生。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1202/variants/skill-version:gww:1202/conciseDescription",
+          "englishHash": "155cb877120175e30e9dd7f849fb63a5ed0fd7e30abe08eea1b2433c59ed4c15",
+          "evidenceHash": "ddbf79449fbabf47700cb6f7972d0513d42e5c94e11b48dbc7e91610464ff327"
+        }
+      ]
+    },
+    {
+      "source": "Echo. (15 seconds.) Target ally has +2…3…3 Health regeneration. Renewal: whenever a chant or shout ends on that ally. Cannot target spirits.",
+      "text": "回響。持續 15 秒，目標盟友獲得 +2…3…3 體力再生。該盟友身上的聖歌或戰嚎結束時，效果更新。無法以精魂為目標。",
+      "reason": "Mending Refrain 15244/r2733250。保留再生、更新及精魂限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15244/variants/skill-version:gww:15244/conciseDescription",
+          "englishHash": "80c9b8cafee07a1047486cc240186a84d28edb8d377dd119cbc4dc55f28a73ca",
+          "evidenceHash": "42022f8bf2302558b7b562d6d0328f9ec8e639e9bdefcd5ce6dff243865edcd1"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. (15…51…60 seconds.) You have +15 armor and +30 maximum Energy.",
+      "text": "物品魔法。持續 15…51…60 秒，你的護甲提高 +15，能量上限提高 +30。",
+      "reason": "Mighty Was Vorizun 1040/r2724764。區分護甲和能量上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1040/variants/skill-version:gww:1040/conciseDescription",
+          "englishHash": "e8b34cd6f49ef0207da2f29d9026b5ec84bc2ff5e226f2e8a34cccfeec79cab4",
+          "evidenceHash": "1558ec086100ca49bfce2f16492c8589d3422fa278bc8fc8b22a80dbcb4a53d5"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (10…30…35 seconds.) You enter any stance used by target foe.",
+      "text": "降咒魔法。持續 10…30…35 秒，目標敵人每次採取態勢時，你也會進入同一態勢。",
+      "reason": "Mirrored Stance 14762/r2684000。保留目標所用態勢與自身跟隨效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14762/variants/skill-version:gww:14762/conciseDescription",
+          "englishHash": "488e06b12f8d15765edd719c74ee81f9cc2dd5a66ad91e25ba84f37a9e2b0524",
+          "evidenceHash": "2880522561e6939bf057b8fddc2e6ed73ba7907da5b710c6190072aebdde6797"
+        }
+      ]
+    },
+    {
+      "source": "Nature Ritual. Creates a level 1…8…10 spirit (30…150…180 second lifespan). Creatures in range have 10% slower movement: also negates speed boosts. Does not affect spirits.",
+      "text": "自然儀式。創造一個 1…8…10 級精魂，存活 30…150…180 秒。範圍內生物的移動速度降低 10%，移動速度加成也會失效。對精魂無效。",
+      "reason": "Muddy Terrain 6584/r2731266。保留減速、抵銷加速與排除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6584/variants/skill-version:gww:6584/conciseDescription",
+          "englishHash": "f3669f076dfff8cd6c554df50b39e8ae2ce0d641e7a579ebe63c6bf2e2ac334f",
+          "evidenceHash": "5a2dcf1fd7a23e00edc9aab08c811b62daccbfa0c210c2e5c216ea5c90d32054"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 22…94…112 damage.",
+      "text": "咒文魔法。造成 22…94…112 點傷害。",
+      "reason": "Obsidian Flame 14383/r2717091。依主版本簡述保留傷害數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14383/variants/skill-version:gww:14383/conciseDescription",
+          "englishHash": "f163fa645a131586b2234ce9976a014b11896dcfeaa0c9624988a20009313ebe",
+          "evidenceHash": "95a9c013a3acc75ef51656a4e1ad5be7c2d07ec59ceb9c2bec911cb409df2a0c"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 22…78…92 damage.",
+      "text": "咒文魔法。造成 22…78…92 點傷害。",
+      "reason": "Obsidian Flame (PvP) 294245/r2629756。依 PvP 簡述保留獨立數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14383/variants/skill-version:gww:294245/conciseDescription",
+          "englishHash": "1e1c9557c3c8d729b314af15ee51f2855965e53965993bf235857693a5631574",
+          "evidenceHash": "ff79ed461bd894bf84893164de2b63602082a39b0345010afde022373cf7ec52"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Heals for 30…70…80.",
+      "text": "咒文魔法。恢復 30…70…80 點體力。",
+      "reason": "Orison of Healing 1204/r2738568。保留治療數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1204/variants/skill-version:gww:1204/conciseDescription",
+          "englishHash": "e49a03588bf99c3caab5d10dc5aa296c982c6a844caa791da8232201a9871225",
+          "evidenceHash": "1eb997c47f4aa2d108b88eafcb3ee4f61bbd93d7abaa4c7299bf0c89fbe3853f"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (4…7…8 seconds.) Target foe cannot attack. Ends if this foe takes damage.",
+      "text": "降咒魔法。持續 4…7…8 秒，目標敵人無法攻擊。該敵人受到傷害時，效果結束。",
+      "reason": "Pacifism 13863/r2720139。保留無法攻擊與受傷終止。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13863/variants/skill-version:gww:13863/conciseDescription",
+          "englishHash": "16c31becfacb6ea495383d338cc395c387f31d4db97c2831fdad9428bb420f24",
+          "evidenceHash": "62b22985db8a80bf4485861af1568738dc9a6eced9943abf4557ce698fa7ef27"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Creates a level 1…10…12 spirit (30…126…150 second lifespan). Its attacks deal 5…25…30 damage.",
+      "text": "縛靈儀式。創造一個 1…10…12 級精魂，存活 30…126…150 秒。精魂的攻擊造成 5…25…30 點傷害。",
+      "reason": "Pain 6338/r2719804。保留主要版等級、壽命與攻擊傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6338/variants/skill-version:gww:6338/conciseDescription",
+          "englishHash": "b4dfc150c1105412d09295053981cbbf0ea07a05b08a817dc2e41a157fded648",
+          "evidenceHash": "7b5c2a9102568bf3d262ea0a2580a10bbe92f81d49ed133c30cd74a4b44fb779"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Creates a level 1…7…8 spirit (30…126…150 second lifespan). Its attacks deal 5…25…30 damage.",
+      "text": "縛靈儀式。創造一個 1…7…8 級精魂，存活 30…126…150 秒。精魂的攻擊造成 5…25…30 點傷害。",
+      "reason": "Pain (PvP) 207533/r2731222。保留 PvP 版等級數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6338/variants/skill-version:gww:207533/conciseDescription",
+          "englishHash": "c96c2acbf858b867b4d63633e64dcbe607a2729fb8a818e564877659dd3cb4ec",
+          "evidenceHash": "32712d8a21ac5fbaae5778ad85e842e5388d0d91916855a5ae4f1d50fc857a03"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (2 seconds.) End effect: heals for 30…102…120. No effect if ends early.",
+      "text": "加持魔法。持續 2 秒。結束時，恢復 30…102…120 點體力。若提早結束，則無效果。",
+      "reason": "Patient Spirit 51886/r2686579。區分正常結束和提早結束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51886/variants/skill-version:gww:51886/conciseDescription",
+          "englishHash": "7e570ea919b4d9407081c96ed0391351e9381b293f90311cd7422c2b6defa198",
+          "evidenceHash": "47756c4c460e1bf1a897041284f7f0c41fb62a74ec3e1f39f6b386679c47fa00"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Deals +5…21…25 damage. 10% armor penetration.",
+      "text": "弓術技能。額外造成 +5…21…25 點傷害。具有 10% 護甲穿透。",
+      "reason": "Penetrating Attack 2229/r2733121。區分主版本的加值傷害和穿透率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:2229/conciseDescription",
+          "englishHash": "b0df26d67f6a51f7006bfbc877579611299c127558d61a8539739e6457560583",
+          "evidenceHash": "76547afdb26ac3af5cac5dfab33c3a95c5b338f659198501411b81a9b980e850"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Deals +5…13…15 damage. 10% armor penetration.",
+      "text": "弓術技能。額外造成 +5…13…15 點傷害。具有 10% 護甲穿透。",
+      "reason": "Penetrating Attack (PvP) 136090/r2738463。PvP 版保留獨立傷害數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2229/variants/skill-version:gww:136090/conciseDescription",
+          "englishHash": "63792081fe473f1c51b6232a5285d326f3562459d04090bc4f03757bfc647fdb",
+          "evidenceHash": "8f8869487014b5ebbefb626b1a6608f440fed8d2dbe9ac8f29ec465de5f02429"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (5…10…11 seconds.) 50% chance to block enchanted foes.",
+      "text": "加持魔法。持續 5…10…11 秒，目標盟友有 50% 機率格擋受到加持的敵人發動的攻擊。",
+      "reason": "Pensive Guardian 13053/r2686582。完整說明確認受加持的是敵方攻擊者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13053/variants/skill-version:gww:13053/conciseDescription",
+          "englishHash": "565e053b65cb8b37bf7b93f1b26d91a2d29789f77f41ebe9f4a18e55cf16e403",
+          "evidenceHash": "6ab1ea2462f2c50cf93fb78ff10fe22f1829f5b5ff5fa661d787b173df2af100"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (5…17…20 seconds.) Your interrupted spells recharge instantly.",
+      "text": "加持魔法。持續 5…17…20 秒，你被中斷的魔法會立即完成冷卻。",
+      "reason": "Persistence of Memory 1517/r2720368。立即冷卻限遭中斷的魔法。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1517/variants/skill-version:gww:1517/conciseDescription",
+          "englishHash": "251695cd9b8def7d2d591716b11da11cd9b7df2b57071916722eadf88adf0356",
+          "evidenceHash": "7337ac801753c9a377fab922193032252bb4ba605d42c474c26e1a281a1d643a"
+        }
+      ]
+    },
+    {
+      "source": "Nature Ritual. Creates a level 1…8…10 spirit (30…150…180 second lifespan). When any creature in range dies, conditions on this creature spread to any creature in the area with a condition. Spirits are not affected.",
+      "text": "自然儀式。創造一個 1…8…10 級精魂，存活 30…150…180 秒。範圍內有生物死亡時，牠身上的病症會擴散給區域內已有病症的生物。對精魂無效。",
+      "reason": "Pestilence 6587/r2731268。區分死亡觸發範圍及病症擴散對象。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6587/variants/skill-version:gww:6587/conciseDescription",
+          "englishHash": "eb7804ccf246708fc6a1ac279e8b707f62ce14346b508ea007d8aac02097cec9",
+          "evidenceHash": "3b87e9e37e98968e9718abadb09aaf8f57d67034927ec8e890213540e0fd97ed"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (30…78…90 seconds.) You have +40 armor against physical damage. You have -24…14…12 armor against elemental damage.",
+      "text": "態勢。持續 30…78…90 秒，你對物理傷害的護甲提高 +40，對元素傷害的護甲承受 -24…14…12 修正。",
+      "reason": "Physical Resistance 1664/r2683782。兩組護甲值依傷害種類分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1664/variants/skill-version:gww:1664/conciseDescription",
+          "englishHash": "8c5ecdeee897b6d5d225ed621df11438ba0f28ca7426dd7a80f845e062e2b878",
+          "evidenceHash": "5cf938d9628319eb384505e97f66d5889480443b3d4722c36248ea2d009adb7c"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Inflicts Crippled condition (3…13…15 seconds).",
+      "text": "弓術技能。使目標殘廢 3…13…15 秒。",
+      "reason": "Pin Down 2238/r2703802。保留殘廢時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2238/variants/skill-version:gww:2238/conciseDescription",
+          "englishHash": "3df7aa699122aa441d3a7cc2d309db25f0d570c6815b3cea49937d331ed520e9",
+          "evidenceHash": "f7847a78ab302826f66393d183f01a7ecd58f4da9f894024859096769f68a403"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +10…18…20 damage. Removes 1 of your Dervish enchantments. Removal Effect: this skill recharges 75% faster and adjacent foes take 15…35…40 damage.",
+      "text": "近身攻擊技能。額外造成 +10…18…20 點傷害。移除你身上的 1 項神喚使加持。成功移除時，此技能的冷卻速度提高 75%，相鄰敵人受到 15…35…40 點傷害。",
+      "reason": "Pious Assault 12253/r2733230。成功移除才觸發冷卻與範圍傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12253/variants/skill-version:gww:12253/conciseDescription",
+          "englishHash": "e1586b1a63e03d12c30e9c227555810611ebdecf85ce59153d8c347c244a9fa7",
+          "evidenceHash": "564596ababf5e82c2eb15910f60463c32f734d01c0645a3d14010e56eef0ecfb"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Removes 1 of your Dervish enchantments. Removal effect: this skill recharges 75% faster and adjacent foes take 15…35…40 damage.",
+      "text": "近身攻擊技能。移除你身上的 1 項神喚使加持。成功移除時，此技能的冷卻速度提高 75%，相鄰敵人受到 15…35…40 點傷害。",
+      "reason": "Pious Assault (PvP) 274799/r2731183。PvP 版保留成功移除才觸發的兩種效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12253/variants/skill-version:gww:274799/conciseDescription",
+          "englishHash": "29777aacfe9ca21a2aa762b6ab999af776f63902a01a2696e30057a36ecb6c89",
+          "evidenceHash": "0ee8c345dca4abb29a7b785e263e5816060440662b777ca08eade0dc0541e583"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5…17…20 seconds.) Prevents interrupts. Prevention cost: you lose one Dervish enchantment or Pious Concentration ends.",
+      "text": "態勢。持續 5…17…20 秒，防止中斷。每次防止中斷時，你失去一項神喚使加持。若無加持可失去，此態勢結束。",
+      "reason": "Pious Concentration 1390/r2684196。以神喚使加持支付每次防中斷效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1390/variants/skill-version:gww:1390/conciseDescription",
+          "englishHash": "f9d0de70fb948e7d76b76b6661e2543096dc7388315de592736b5984768c63d2",
+          "evidenceHash": "bc1559442e4796c46d368007359a2bd3fab3baf8c355678ca08ec03618c78d64"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (1…6…7 seconds.) Lose 1 Dervish enchantment and move 25% faster. Removal Effect: Run 50% faster instead.",
+      "text": "態勢。持續 1…6…7 秒，失去 1 項神喚使加持，移動速度提高 25%。成功移除加持時，改為提高 50%。",
+      "reason": "Pious Haste 12825/r2657522。區分基礎移速和移除成功後的替代速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/conciseDescription",
+          "englishHash": "b61258ab60f5ec7c67c00fb8d7128c18312c91d52f152fd7074541b18eca15a6",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Transfer 1…3…3 conditions and [its/their] remaining durations from yourself to target foe and all adjacent foes.",
+      "text": "咒文魔法。將你身上的 1…3…3 項病症及其剩餘持續時間轉移給目標敵人及其所有相鄰敵人。",
+      "reason": "Plague Sending 15403/r2695851。轉移同時保留病症和其餘時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15403/variants/skill-version:gww:15403/conciseDescription",
+          "englishHash": "185973c6e5e25946d0a17c7b857a814e2b168108d7879e889d88a39bdb097634",
+          "evidenceHash": "ccbbeeb80b970bae32da27a5f6ef784c8e4d39c736e5eae78664afe07465b7bf"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. Transfers 1…3…3 conditions from yourself to target foe.",
+      "text": "觸碰技能。將自身的 1…3…3 項病症轉移給目標敵人。",
+      "reason": "Plague Touch 7051/r2721709。核對病症數與轉移方向。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7051/variants/skill-version:gww:7051/conciseDescription",
+          "englishHash": "b4ff42fa27b14a6aaeca0dac84e4a5645eef83e720e37f8d7b9827370c6e2779",
+          "evidenceHash": "df191806e91e310a28f8c8adfe23aaf5dfc2d113e3e557337b87ee074024b6ed"
+        }
+      ]
+    },
+    {
+      "source": "Pet Attack. Inflicts Poisoned condition (5…17…20 seconds).",
+      "text": "寵物攻擊。使目標中毒 5…17…20 秒。",
+      "reason": "Poisonous Bite 3036/r2683478。保留中毒時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3036/variants/skill-version:gww:3036/conciseDescription",
+          "englishHash": "cbacb3413fd7a21730c0b1e1693da54ff888d254fc2f704ba769785ba8f657c1",
+          "evidenceHash": "a04a84932e5949675c525cf3920d9c71719d60d0795ab7cd00fe2eb19d0a12a3"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +10…34…40 damage.",
+      "text": "近身攻擊技能。額外造成 +10…34…40 點傷害。",
+      "reason": "Power Attack 12410/r2733092。保留加值傷害數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12410/variants/skill-version:gww:12410/conciseDescription",
+          "englishHash": "29dc95a1f24c065762fec7a9fea59db952abd213d68a8f06cabfee638048bcb3",
+          "evidenceHash": "6c9bdc15d47941bbdeb6066e80d1123e0b000b760beb71f4a742e6feb3e91ea4"
+        }
+      ]
+    }
+  ]
+}

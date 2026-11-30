@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Spell. All spirits you control Shadow Step to your location, and gain 60…100 Health.",
+      "text": "咒文魔法。你操控的所有靈以暗影步伐移至你的位置，並獲得 60…100 點體力。",
+      "reason": "由你操控的靈是位移及獲得體力的共同主體。採用固定中文的暗影步伐與靈，不譯成烈酒，不改成治療。保留所有與固定範圍值；羅盤範圍另留原有備註。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41156/variants/skill-version:gww:41156/description",
+          "englishHash": "b1073d0bbb2cb4b894f3193699ce852654e4f2634600c8ab48bec6b253368798",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:365/description",
+          "englishHash": "b1073d0bbb2cb4b894f3193699ce852654e4f2634600c8ab48bec6b253368798",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:366/description",
+          "englishHash": "b1073d0bbb2cb4b894f3193699ce852654e4f2634600c8ab48bec6b253368798",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:365/skill/description",
+          "englishHash": "b1073d0bbb2cb4b894f3193699ce852654e4f2634600c8ab48bec6b253368798",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:366/skill/description",
+          "englishHash": "b1073d0bbb2cb4b894f3193699ce852654e4f2634600c8ab48bec6b253368798",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Spirits you control Shadow Step to your location and gain 60…100 Health.",
+      "text": "咒文魔法。你操控的靈以暗影步伐移至你的位置，並獲得 60…100 點體力。",
+      "reason": "簡述沒有正文的All，不額外補入所有。修正烈酒及位移動詞，保留靈獲得體力的主體與數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41156/variants/skill-version:gww:41156/conciseDescription",
+          "englishHash": "b449e3653efbb0432236ce2e706133bf4ab21f4bd14c04f7a139f5a14f07b15e",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:365/skill/conciseDescription",
+          "englishHash": "b449e3653efbb0432236ce2e706133bf4ab21f4bd14c04f7a139f5a14f07b15e",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:366/skill/conciseDescription",
+          "englishHash": "b449e3653efbb0432236ce2e706133bf4ab21f4bd14c04f7a139f5a14f07b15e",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. All spirits you control Shadow Step to your location, and gain [[MO:growth:0:var1]] Health.",
+      "text": "咒文魔法。你操控的所有靈以暗影步伐移至你的位置，並獲得 [[MO:growth:0:var1]] 點體力。",
+      "reason": "實際正文模板與完整說明同步。保留唯一動態效果身份、出現次序和獲得體力的主體，不改效果分類或數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41156/variants/skill-version:gww:41156/descriptionTemplate",
+          "englishHash": "1bb5723d7500915b60b0c8dcff50f21d38c478ff88e30ffe6682112db33cae58",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Also hexes foes near your target (10…18…20 seconds). Spirits do 8…18…20 more damage against these foes.",
+      "text": "降咒魔法。也會使目標附近的敵人受到降咒（10…18…20 秒）。靈對這些敵人額外造成 8…18…20 點傷害。",
+      "reason": "修正烈酒及破碎語序，保留Also、附近、時間與額外傷害範圍。英文簡述本身把傷害歸於靈；此處保留來源說法，由同頁獨立程式錯誤備註指出實際傷害來自降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3150/variants/skill-version:gww:3150/conciseDescription",
+          "englishHash": "0f006ec20421071224ea8a87f8ddb71eceae7b99dad1b4df13ebfee30ad2a214",
+          "evidenceHash": "a5330c6a35777755ba7464d9303f84fa377319db84c593cad8be4fd5fdb45aac"
+        }
+      ]
+    },
+    {
+      "source": "* Synergizes with Anguish. \nThe concise description incorrectly states that spirits do more damage; it is the hex causing the damage and spirits that do not deal damage with its attacks (i.e. Bloodsong, Vampirism, and Wanderlust) do not technically deal more damage. Spirits that deal damage without attacking (e.g. Destruction) don't get their damage increased by Painful Bond.",
+      "text": "* 可與苦惱搭配發揮效果。\n簡述錯誤地宣稱是靈造成更多傷害；實際造成傷害的是降咒。由 Bloodsong、瀝血與流浪創造且攻擊本身不造成傷害的靈，嚴格來說並未造成更多傷害。不透過攻擊造成傷害的靈（例如毀滅創造的靈），不會因苦痛連結而提高其傷害。",
+      "reason": "完整備註保留搭配技能及來源錯誤。區分不以攻擊造成傷害和攻擊本身不造成傷害兩類靈；前者無額外傷害，後者本身沒有更多傷害，不推論其攻擊不能觸發降咒。Bloodsong缺現代完整身份而保留英文；其他技能用固定英中對照鏈。補讀三技能固定英文的Create與完整靈身份；明確寫出由技能創造的靈，不用技能名充當完整實體中文名，也不改為召喚分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3150/variants/skill-version:gww:3150/notes/0",
+          "englishHash": "514aa39dcc95b4282cd74cc093bd4bc63d19daa747944c1e3faa69fe5aaadae1",
+          "evidenceHash": "a5330c6a35777755ba7464d9303f84fa377319db84c593cad8be4fd5fdb45aac"
+        }
+      ]
+    },
+    {
+      "source": "bug: The concise description incorrectly states that spirits do more damage; it is the hex causing the damage and spirits that do not deal damage with its attacks (i.e. Bloodsong, Vampirism, and Wanderlust) do not technically deal more damage. Spirits that deal damage without attacking (e.g. Destruction) don't get their damage increased by Painful Bond.",
+      "text": "程式錯誤：簡述錯誤地宣稱是靈造成更多傷害；實際造成傷害的是降咒。由 Bloodsong、瀝血與流浪創造且攻擊本身不造成傷害的靈，嚴格來說並未造成更多傷害。不透過攻擊造成傷害的靈（例如毀滅創造的靈），不會因苦痛連結而提高其傷害。",
+      "reason": "獨立bug欄位完整翻譯，不以合併備註覆蓋。保留簡述錯誤、降咒傷害主體和兩種靈的差異。Vampirism施放技能有瀝血直接對照，不用它推導靈或攻擊技能中文名。補證各技能創造靈的關係；括號只指技能所創造的靈，不虛構實體中文名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3150/variants/skill-version:gww:3150/notes/1",
+          "englishHash": "c7c78e0d7897a28878cb5d9b6a9d0ee2a2308a367255fcce43f89062f487c708",
+          "evidenceHash": "a5330c6a35777755ba7464d9303f84fa377319db84c593cad8be4fd5fdb45aac"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Contrary to the description, the healing from this skill is gained through life stealing rather than a heal. Therefore, the heal is unaffected by hexes that reduce healing such as Lingering Curse or Defile Flesh, and the spirit will not take damage from healer-punishing hexes such as Scourge Healing or Soul Bind.",
+      "text": "異常：與說明不同，此技能帶來的體力恢復來自體力竊取，而非治療。因此，這種體力恢復不受強力詛咒或肉體敗壞等降低治療量的降咒影響；該靈也不會受到災禍治癒或靈魂束縛等懲罰治療者的降咒所造成的傷害。",
+      "reason": "保留anomaly身份和與說明不同的限定。用體力恢復區別竊取與治療；減少治療量的降咒和懲罰治療者的降咒分開，不把後者傷害主體改成施法者。主正文與另一段施法者恢復量備註保持獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/notes/1",
+          "englishHash": "fc0b4b144671fc364a8e753997b281f8323810820718dfa68b67755b65ee8dc2",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "bug: The Spirit of Vampirism's attack skill is a monster skill independent of the Sunspear rank. Unlike the progression of other Sunspear skills after the May 17, 2012 update, Vampirism's life stealing continues to follow the progression prior to that update (i.e. maximum effectiveness is reached at Sunspear rank 10 instead of 5) even though the descriptions display 20 life stealing from rank 5 to 9.",
+      "text": "程式錯誤：Spirit of Vampirism 的攻擊技能是獨立於日戟稱號階級的怪物技能。與其他日戟技能在 2012 年 5 月 17 日更新後的成長方式不同，瀝血的體力竊取仍沿用該次更新前的成長方式（即日戟稱號階級達到 10 而非 5 時，才達到最大效果），儘管說明在階級 5 至 9 時都顯示體力竊取為 20。",
+      "reason": "保留怪物技能的獨立身份及舊成長曲線兩項並列事實，不擴寫成數值固定或完全不受階級影響。保留2012年5月17日、最大效果10而非5、階級5至9顯示20的差異。完整實體名缺中文身份而保留英文；不改既有成長數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/notes/3",
+          "englishHash": "e51f5e754742efa136e66a97264637fd14cab455c9565a21206b6b374b139f68",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Summon Spirits",
+      "text": "靈力召喚",
+      "reason": "固定繁體頁PVE技能效果以及取得方法17181/r37721直接將Summon Spirits對照為靈力召喚。只採用名稱身份，不採用該舊頁的數值。逐項核對技能、版本及同源目錄名稱；不從技能名稱推導靈的完整中文名。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:365/name",
+          "englishHash": "a1f6ae9ee95315cc4bd11932490e8d140ab7586d9e6c90784e974a1292172a4c",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:366/name",
+          "englishHash": "a1f6ae9ee95315cc4bd11932490e8d140ab7586d9e6c90784e974a1292172a4c",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:365/skill/title",
+          "englishHash": "a1f6ae9ee95315cc4bd11932490e8d140ab7586d9e6c90784e974a1292172a4c",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:366/skill/title",
+          "englishHash": "a1f6ae9ee95315cc4bd11932490e8d140ab7586d9e6c90784e974a1292172a4c",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41156/name",
+          "englishHash": "a1f6ae9ee95315cc4bd11932490e8d140ab7586d9e6c90784e974a1292172a4c",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41156/variants/skill-version:gww:41156/name",
+          "englishHash": "a1f6ae9ee95315cc4bd11932490e8d140ab7586d9e6c90784e974a1292172a4c",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        }
+      ]
+    },
+    {
+      "source": "Vampirism",
+      "text": "瀝血",
+      "reason": "固定繁體頁PVE技能效果以及取得方法17181/r37721直接將Vampirism對照為瀝血。只採用名稱身份，不採用該舊頁的數值。逐項核對技能、版本及同源目錄名稱；不從技能名稱推導靈的完整中文名。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:378/name",
+          "englishHash": "0618f90bfcfc7683770b6b4669b864aa387d79f2faf84845883e0eef7e8fcee9",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:378/skill/title",
+          "englishHash": "0618f90bfcfc7683770b6b4669b864aa387d79f2faf84845883e0eef7e8fcee9",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/name",
+          "englishHash": "0618f90bfcfc7683770b6b4669b864aa387d79f2faf84845883e0eef7e8fcee9",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/name",
+          "englishHash": "0618f90bfcfc7683770b6b4669b864aa387d79f2faf84845883e0eef7e8fcee9",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    }
+  ]
+}

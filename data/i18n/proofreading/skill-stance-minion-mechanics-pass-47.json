@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Stance duration increase %",
+      "text": "態勢持續時間增加 %",
+      "reason": "現譯正確。Stance沿用直接類型證據的態勢；增加的是持續時間百分比，百分號保留，不能當成固定秒數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63422/variants/skill-version:gww:63422/effects/growth:0:var2/label",
+          "englishHash": "544d315bb359f72b1802b9d2e671d9d89ad791461a0d3c83c47ca8e89e29b40d",
+          "evidenceHash": "95dc7faf1ad029753e2bb911f18874f2f5522c844592b2e23092480ccb45db57"
+        }
+      ]
+    },
+    {
+      "source": "For 24…30 seconds, your stances last 55…100% longer",
+      "text": "在 24…30 秒內，你的態勢持續時間延長 55…100%。",
+      "reason": "兩項效果共用同一完整條件。24至30秒是加持有效時間，55至100%是態勢持續時間的延長比例，不是延長後只剩原時間的該比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63422/variants/skill-version:gww:63422/effects/growth:0:var1/condition",
+          "englishHash": "f60e2863d2e51fc5f5f0f718a33a02faaeb718cccf9f6584ed5b0ddaa0cc82d9",
+          "evidenceHash": "95dc7faf1ad029753e2bb911f18874f2f5522c844592b2e23092480ccb45db57"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63422/variants/skill-version:gww:63422/effects/growth:0:var2/condition",
+          "englishHash": "f60e2863d2e51fc5f5f0f718a33a02faaeb718cccf9f6584ed5b0ddaa0cc82d9",
+          "evidenceHash": "95dc7faf1ad029753e2bb911f18874f2f5522c844592b2e23092480ccb45db57"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: If recast before the duration ends, Dwarven Stability will end before being reapplied, triggering Meditation and other relevant skills.",
+      "text": "異常：若在持續時間結束前再次施放，Dwarven Stability 會先結束，再重新施加，因此會觸發冥想及其他相應技能。",
+      "reason": "recast指再次施放，不是重鑄。保留持續時間未結束、先結束後重新施加及觸發時序；Dwarven Stability缺直接名稱證據保留英文，冥想有直接對照。異常不授予遊戲內驗證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63422/variants/skill-version:gww:63422/notes/1",
+          "englishHash": "5674fe99f1776510fe87f545ba0c3f66674a77bbd84dd33700c92fdfe4c10b49",
+          "evidenceHash": "95dc7faf1ad029753e2bb911f18874f2f5522c844592b2e23092480ccb45db57"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. Target touched foe takes 15…63…75 damage, their stance ends, and they are knocked down.",
+      "text": "精英技能。接觸範圍內的目標敵人受到 15…63…75 點傷害，其態勢結束，並被擊倒。",
+      "reason": "三效果作用於同一接觸範圍目標，不是目標所接觸的另一名敵人。保留15、63、75三個成長值及態勢類型；不新增命中條件、無視護甲或原文未明寫的效果先後。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:209/description",
+          "englishHash": "02ac41b0fc4f751c004993342d4709794dc682172df9a0d9f879251e4a001a2a",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:209/skill/description",
+          "englishHash": "02ac41b0fc4f751c004993342d4709794dc682172df9a0d9f879251e4a001a2a",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4252/variants/skill-version:gww:4252/description",
+          "englishHash": "02ac41b0fc4f751c004993342d4709794dc682172df9a0d9f879251e4a001a2a",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        }
+      ]
+    },
+    {
+      "source": "Elite Touch Skill. Target touched foe takes 15…63…75 damage, their stance ends, and they are knocked down.",
+      "text": "精英觸碰技能。接觸範圍內的目標敵人受到 15…63…75 點傷害，其態勢結束，並被擊倒。",
+      "reason": "簡述明寫Touch Skill，採現行觸碰技能分類，不譯觸控。保留同一目標的三效果和15、63、75，不拿完整說明或模板的DOM授予簡述閱讀。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:209/skill/conciseDescription",
+          "englishHash": "57f4546d460b0dddf0ea33440801420d8f98fe6d24ae7d314eb8ff7c4c045787",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4252/variants/skill-version:gww:4252/conciseDescription",
+          "englishHash": "57f4546d460b0dddf0ea33440801420d8f98fe6d24ae7d314eb8ff7c4c045787",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. Target touched foe takes [[MO:growth:0:var2]] damage, their stance ends, and they are knocked down.",
+      "text": "精英技能。接觸範圍內的目標敵人受到 [[MO:growth:0:var2]] 點傷害，其態勢結束，並被擊倒。",
+      "reason": "模板逐句與完整說明核對。只保留一次growth:0:var2原始占位符及傷害單位，不改效果身份、重複次數或固定條件，也不在模板中加入靜態三個值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4252/variants/skill-version:gww:4252/descriptionTemplate",
+          "englishHash": "c8ebac8c590d531049cc3a6fab9291ff23b5cfb98cd61f77095131d1bef0b016",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        }
+      ]
+    },
+    {
+      "source": "Target touched foe takes 15…63…75 damage, their stance ends, and they are knocked down",
+      "text": "接觸範圍內的目標敵人受到 15…63…75 點傷害，其態勢結束，並被擊倒。",
+      "reason": "獨立效果條件保留三個數值與三個效果的共同目標。姿態校正為態勢，不把態勢結束擴寫為移除加持、降咒或其他技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4252/variants/skill-version:gww:4252/effects/growth:0:var2/condition",
+          "englishHash": "bde335708272a96089eda9fba0dd0f1aa9e12820bbb20e582b29d8ad6599d3f9",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        }
+      ]
+    },
+    {
+      "source": "This skill has no aftercast delay.",
+      "text": "本技能沒有技能後搖。",
+      "reason": "aftercast delay沿用第46輪區分的技能後搖，不是施放時間、冷卻時間或網路延遲。普通字段未含anomaly前綴，不自行新增來源類型；四處同文各自綁定。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:209/skill/warnings/0/text",
+          "englishHash": "b31ff98d484d21df214952c5eabceb89c1686d18e7eff63535d95a81f8da7171",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:311/skill/warnings/0/text",
+          "englishHash": "b31ff98d484d21df214952c5eabceb89c1686d18e7eff63535d95a81f8da7171",
+          "evidenceHash": "952b89c5af536061a5266b51edf4ef928d9051f0a0c6d5bb0a35e271a1b54c07"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:314/skill/warnings/1/text",
+          "englishHash": "b31ff98d484d21df214952c5eabceb89c1686d18e7eff63535d95a81f8da7171",
+          "evidenceHash": "95dc7faf1ad029753e2bb911f18874f2f5522c844592b2e23092480ccb45db57"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4252/variants/skill-version:gww:4252/notes/0",
+          "englishHash": "b31ff98d484d21df214952c5eabceb89c1686d18e7eff63535d95a81f8da7171",
+          "evidenceHash": "04bed0859cea71541f59f2de282d84bf50306cbf1ab24e80359df8a4ab7e9f67"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target hostile animated undead has a master, its bond to its master is broken, making it hostile to all other creatures. If it had no master, you become its master and heal it for 60…76…80. (50% failure chance with Death Magic 4 or less.)",
+      "text": "咒文魔法。若目標敵對不死僕從有主人，便解除它與主人的連結，使它對所有其他生物敵對。若它原本沒有主人，你便成為它的主人，並為它恢復 60…76…80 點體力。（死亡魔法為 4 或更低時，有 50% 失敗機率。）",
+      "reason": "固定英文將animated undead連至Minion，採既有不死僕從概念，不譯動畫生物。兩分支取決於施放前是否有主人，不是同一次施放先解除再自動接管；保留所有其他生物、恢復體力對象與60、76、80。死亡魔法4或以下有50%失敗，不擴大為等級更高時必定成功。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/description",
+          "englishHash": "754b310ec155d7d57a8835393fdf2650f39a893bb327f72f98827adfee40e35c",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Make target undead servant masterless. If it is already masterless, you become its master and heal it for 60…76…80. 50% failure chance unless Death Magic 5 or more.",
+      "text": "咒文魔法。使目標不死僕從失去主人。若它原本已無主人，你便成為它的主人，並為它恢復 60…76…80 點體力。死亡魔法未達 5 時，有 50% 失敗機率。",
+      "reason": "already masterless限制接管與治療分支，避免同次施放自動接管的錯義。unless 5 or more等價於未達5，與完整說明的4或以下一致；保留簡述未寫hostile與all other creatures的省略，不移入其他字段。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/conciseDescription",
+          "englishHash": "7890ed8845a74098fb92452a5cb4b89d54f8341fee88c1a5199de057bfe59f7f",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target hostile animated undead has a master, its bond to its master is broken, making it hostile to all other creatures. If it had no master, you become its master and heal it for [[MO:growth:0:var1]] . (50% failure chance with Death Magic 4 or less.)",
+      "text": "咒文魔法。若目標敵對不死僕從有主人，便解除它與主人的連結，使它對所有其他生物敵對。若它原本沒有主人，你便成為它的主人，並為它恢復 [[MO:growth:0:var1]] 點體力。（死亡魔法為 4 或更低時，有 50% 失敗機率。）",
+      "reason": "模板依同一施放前狀態分支，治療主體是該不死僕從。逐字保留一次growth:0:var1占位符、固定50%與門檻4；不把治療量寫成施法者自療或最大體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/descriptionTemplate",
+          "englishHash": "8a13e870d769368cffda20029bbaf833b2891547378db21ada414497208bdc8f",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "(50% failure chance with Death Magic 4 or less.)",
+      "text": "（死亡魔法為 4 或更低時，有 50% 失敗機率。）",
+      "reason": "完整括號句是條件失敗率，不是50%與死亡魔法4並列數字。十二個label或condition同文字段分屬三個技能與固定修訂；逐項核門檻，不把顯示字段當成執行遊戲失敗判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16189/variants/skill-version:gww:16189/effects/fixed:1/label",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "0036d2dcc1fabd477ca32806ad0241188e529fbe28fe8f71aa5ffa09db1da4fc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16189/variants/skill-version:gww:16189/effects/fixed:2/label",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "0036d2dcc1fabd477ca32806ad0241188e529fbe28fe8f71aa5ffa09db1da4fc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/effects/fixed:1/label",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/effects/fixed:2/label",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/variants/skill-version:gww:16193/effects/fixed:2/label",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/variants/skill-version:gww:16193/effects/fixed:3/label",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16189/variants/skill-version:gww:16189/effects/fixed:1/condition",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "0036d2dcc1fabd477ca32806ad0241188e529fbe28fe8f71aa5ffa09db1da4fc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16189/variants/skill-version:gww:16189/effects/fixed:2/condition",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "0036d2dcc1fabd477ca32806ad0241188e529fbe28fe8f71aa5ffa09db1da4fc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/effects/fixed:1/condition",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/effects/fixed:2/condition",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/variants/skill-version:gww:16193/effects/fixed:2/condition",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/variants/skill-version:gww:16193/effects/fixed:3/condition",
+          "englishHash": "97ed872362d46e8a2c0a4b7aa95858cf2712851d401ad86646dd9078e103f4f5",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        }
+      ]
+    },
+    {
+      "source": "If it had no master, you become its master and heal it for 60…76…80",
+      "text": "若它原本沒有主人，你便成為它的主人，並為它恢復 60…76…80 點體力。",
+      "reason": "原本無主才接管並治療；恢復的是目標不死僕從的體力，不是將體力設為60至80。條件字段保留三個原值，不從其他分支補入有主人時的敵對變化。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/effects/growth:0:var1/condition",
+          "englishHash": "a70d15c2c14bc60b1f3e2d221033120cf06e315598ec94b07ce9783aa3468f5f",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "bug: When casting Verata's Gaze on a masterless minion that was in a well, the effects of that well will persist even after the minion leaves, until the well expires.",
+      "text": "錯誤：對曾位於湧泉魔法範圍內的無主不死僕從施放芙瑞達的凝視後，即使它離開該範圍，該湧泉魔法的效果仍會持續，直到湧泉魔法結束。",
+      "reason": "well在固定中文種類對照為湧泉魔法，不是井或結界。保留無主、曾在範圍內、離開後仍有效以及至原湧泉魔法結束的期限；bug保留錯誤類型，不授予永久效果或遊戲內核實。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/notes/1",
+          "englishHash": "436e7fb4a8731c00282dbfcc69c1069e284da142a01db3224c6544e82cd809ba",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "bug: When used on a Bone Horror immediately after it was created via Malign Intervention, the Bone Horror becomes stuck and will not move until you engage an enemy.",
+      "text": "錯誤：若對剛由惡性感染產生的 Bone Horror 立即使用本技能，該 Bone Horror 會卡住，直到你與敵人交戰才會移動。",
+      "reason": "保留惡性感染剛產生Bone Horror後立即使用本技能的限定及直到施放者交戰的終點。不能改成所有不死僕從、移動速度低或永久卡住。Bone Horror缺直接名稱證據保留英文，不截取操縱恐懼骸骨的技能名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/notes/2",
+          "englishHash": "f6279f3e453b862827391c1fed0d5c28ec755b55ea6318e11812280b01145d73",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "bug: If this is cast on a minion, it will still follow its original owner, not the new owner. If the minion is turned hostile and then has this skill used on it as it is being summoned, it will follow the user of this skill, however if too slow it will follow its original owner again.",
+      "text": "錯誤：對不死僕從施放本技能後，它仍會跟隨原主人，而非新主人。若先使不死僕從轉為敵對，再於它被召喚的過程中對其使用本技能，它便會跟隨本技能的使用者；但若施放時機太晚，它又會跟隨原主人。",
+      "reason": "逐句保留來源的特殊施放時序，不替來源修成另一個召喚機制。跟隨行為與控制權分開，too slow指使用技能太晚，不是僕從移速低。原主人、新主人及本技能使用者的身份各自保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/notes/3",
+          "englishHash": "2dff2da2993c36cb4b6faed905222a0e5315ed69349d9205a12fdc2f0ce33746",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    },
+    {
+      "source": "*Useful with stances that have a longer recharge time than duration. For example:\n**Dash or Pious Haste as a speed boost\n**Dark Escape, Dwarven Battle Stance, and Lightning Reflexes become more suitable for PvE.\n*If you would like to have the added benefits of Dwarven Stability without the screen effects of being drunk open the game options menu and on the graphics tab uncheck \"Enable post process effects\".\n*The use of one 1 point alcohol just before you activate the skill is enough to trigger the bonus effects.\n\nIf recast before the duration ends, Dwarven Stability will end before being reapplied, triggering Meditation and other relevant skills.\nThis skill has no aftercast delay.",
+      "text": "* 適合搭配冷卻時間長於持續時間的態勢，例如：\n** 用急衝或神性迅速加速。\n** 讓黑暗逃脫、矮人戰鬥態勢與閃電迴避更適合 PvE。\n* 若想取得 Dwarven Stability 的額外效果，又不想看醉酒畫面，可開啟遊戲選項，在圖形頁籤取消勾選「Enable post process effects」。\n* 啟動技能前立刻喝一份提供 1 點酒醉值的酒，就足以觸發額外效果。\n\n若在持續時間結束前再次施放，Dwarven Stability 會先結束，再重新施加，因此會觸發冥想及其他相應技能。\n本技能沒有技能後搖。",
+      "reason": "整段重審舊owner。保留冷卻長於持續時間的態勢搭配、兩類加速與防禦例子、關閉後處理只隱去醉酒畫面，以及啟動前一份1點酒醉值已足夠。專名逐項使用直接對照，Dwarven Stability與外部遊戲選項原文保留英文。重施先結束後重新施加，最後一句改為技能後搖；不僅替換尾句後沿用舊批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63422/variants/skill-version:gww:63422/notes/0",
+          "englishHash": "a0b9cf491f0ed35ffc46e37544120bdf6b7429f0e92dd712ecdbb62c8efdd06a",
+          "evidenceHash": "95dc7faf1ad029753e2bb911f18874f2f5522c844592b2e23092480ccb45db57"
+        }
+      ]
+    },
+    {
+      "source": "* Although it only allows you to disconnect one minion or to take control of one, its quick recharge and low energy cost is good for taking small groups of minions or taking masterless undead.\n* Good synergy with Malign Intervention.\n* Although it is possible to take control of a minion, it is not possible to take control of effects on that minion. For example, Death Nova will damage the enemies of whoever cast it and not the present controller of the minion. Similarly, Dwayna's Sorrow will heal the party of the caster. The exception to this is Jagged Bones, which will create a minion under the control of whoever controls the minion when it dies.\nWhen casting Verata's Gaze on a masterless minion that was in a well, the effects of that well will persist even after the minion leaves, until the well expires.\nWhen used on a Bone Horror immediately after it was created via Malign Intervention, the Bone Horror becomes stuck and will not move until you engage an enemy.\nIf this is cast on a minion, it will still follow its original owner, not the new owner. If the minion is turned hostile and then has this skill used on it as it is being summoned, it will follow the user of this skill, however if too slow it will follow its original owner again.\nThis skill has no aftercast delay.",
+      "text": "* 雖然每次只能解除一隻不死僕從與主人的連結，或取得一隻不死僕從的控制權，但冷卻時間短、能量消耗低，適合奪取小群不死僕從或收編無主的不死生物。\n* 可與惡性感染良好搭配。\n* 雖然可以取得不死僕從的控制權，卻不能一併取得其身上效果的控制權。例如，死亡新星仍會傷害該魔法施放者的敵人，而非以不死僕從目前的控制者為準；薇娜的憂傷同樣會治療該技能施放者的隊伍。鋸齒骸骨則是例外：它會產生一隻新的不死僕從，由原不死僕從死亡當下的控制者掌控。\n對曾位於湧泉魔法範圍內的無主不死僕從施放芙瑞達的凝視後，即使它離開該範圍，該湧泉魔法的效果仍會持續，直到湧泉魔法結束。\n若對剛由惡性感染產生的 Bone Horror 立即使用本技能，該 Bone Horror 會卡住，直到你與敵人交戰才會移動。\n對不死僕從施放本技能後，它仍會跟隨原主人，而非新主人。若先使不死僕從轉為敵對，再於它被召喚的過程中對其使用本技能，它便會跟隨本技能的使用者；但若施放時機太晚，它又會跟隨原主人。\n本技能沒有技能後搖。",
+      "reason": "整段重審舊owner。一次解除或接管一隻，快速冷卻與低耗能才適合逐步處理小群，不能變成一次全收。死亡新星及薇娜的憂傷按各自施放者作用；鋸齒骸骨按死亡當下控制者產生新僕從。後三句分別保留湧泉期限、剛產生後立即使用至交戰才移動、原主人與使用者的跟隨時序。來源扁平長備註未帶bug/anomaly前綴，不自行添加；獨立字段保留類型。修正井及後搖概念，直接專名有證據，Bone Horror保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16190/variants/skill-version:gww:16190/notes/0",
+          "englishHash": "575cf97ba59a44a35d9673713b5bee10141c01a1938fc356a6ec26e497cabc9c",
+          "evidenceHash": "3c3b33c08d6d7ea373d65b45bd190a39deed57e6cfa93d4e406af608744dd1fb"
+        }
+      ]
+    }
+  ]
+}

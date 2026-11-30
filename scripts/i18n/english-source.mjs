@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定英文事实、字段路径、备注依赖证据与审校记录。
- * [OUTPUT]: 提供英文来源、数量签名与译文审校校验。
+ * [OUTPUT]: 提供版本独立英文、旧武器披露、日期与数量签名、审校校验。
  * [POS]: 双语基线的证据边界；草稿不作为来源。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -18,6 +18,8 @@ const labels = new Map(Object.entries({
   '任务奖励来源。此技能通过完成任务学习；旧版将任务联系人收录在 Boss 类别，不能据此使用捕获纹章。':'Quest reward. Learn this skill by completing a quest. Its legacy placement in the boss category does not make it capturable with a Signet of Capture.',
   '此条为随机属性装备外观，没有一套固定需求与词缀；旧版列出的数字不能视为掉落保证。':'This weapon appearance has variable stats. The legacy requirements and modifiers are not guaranteed drops.',
   '旧版类型或需求记录有误 / 不完整；以下以当前 Wiki 为准，旧数字保留在折叠资料中。':'The legacy type or requirement was incorrect or incomplete. The Wiki stats below take precedence; legacy figures are preserved in the source disclosure.',
+  '旧记录的类型或需求与固定 Wiki 不同或未列完整；以下列出固定 Wiki 资料，旧记录保留在来源披露中。':'The legacy type or requirement differs from the pinned Wiki record or is incomplete. Pinned Wiki stats are listed below; the legacy record is preserved in the source disclosure.',
+  '旧记录的类型或需求尚未完整核对；以下列出固定 Wiki 资料，未知项目不代表旧记录有误。':'The legacy type or requirement has not been fully verified. Pinned Wiki stats are listed below; unknown values do not mean the legacy record is incorrect.',
   '版本表（英文）：':'Variants:',
   '旧标记未能与此来源的实际位置逐点对应，暂不显示。请以详情中的获取地点和条件为准。':'This legacy marker has not been matched to the acquisition location and is hidden. Consult the acquisition locations and conditions in the details.',
   '旧任务联系人位置尚未核对，暂不绘制地图标记。请以任务详情中列出的接取人与接取地点为准。':'The legacy quest-giver location is unverified and its marker is hidden. Consult the quest details for the giver and location.',
@@ -77,11 +79,15 @@ export function englishSource(data, dataset, field, manual = {}) {
         if(path[2]==='description')return result('The identity of this legacy entry has not been established. The cited page documents the investigation, not a confirmed NPC or item identity.','application-text');
       }
       if(leaf==='name'&&row.wiki?.identityStatus!=='unresolved')return result(row.englishName,'wiki-title');
-      if(leaf==='attribute'&&row.skill)return result(row.skill.attribute,'wiki-text',[row.skill.reference]);
+      if(leaf==='attribute'&&row.skill&&path.length===3)return result(row.skill.attribute,'wiki-text',[row.skill.reference]);
       if(leaf==='description'&&path.length===3){
         if(row.skill)return result(row.skill.description);
         if(row.item?.acquisitionText)return result(row.item.acquisitionText);
-        if(row.npc)return result(`${professions[row.npc.profession]}${row.npc.boss?' boss':' NPC'} · ${row.npc.areas.join(' / ')}`, 'wiki-facts');
+        if(row.npc){
+          const profession=row.npc.profession?professions[row.npc.profession]:'';
+          const label=profession?`${profession} ${row.npc.boss?'boss':'NPC'}`:row.npc.boss?'Boss':'NPC';
+          return result(`${label} · ${row.npc.areas.join(' / ')}`, 'wiki-facts');
+        }
         if(row.area)return result(`${row.area.type} · ${row.area.title}${row.area.region?' · '+row.area.region:''}`, 'wiki-facts');
         if(row.collector)return result(`Collector · ${row.collector.location} · Exchange ${row.collector.amount} ${row.collector.material}`, 'wiki-facts');
         if(row.pet)return result(`Charmable animal · ${row.pet.species}`, 'wiki-facts');
@@ -151,11 +157,23 @@ export function englishSource(data, dataset, field, manual = {}) {
   return undefined;
 }
 
-// Compare quantities in context. Preserve signs, units, ranges and multiplicity.
-// Different word order is reported for review, never declared a mistranslation.
+const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const monthNames = months.join('|');
+const monthFirstDate = new RegExp('\\b(' + monthNames + ') (\\d{1,2})(?:st|nd|rd|th)?,? (\\d{4})\\b', 'gi');
+const dayFirstDate = new RegExp('\\b(\\d{1,2})(?:st|nd|rd|th)? (' + monthNames + ') (\\d{4})\\b', 'gi');
+const monthNumber = name => months.findIndex(month => month.toLowerCase() === name.toLowerCase()) + 1;
+const dateSignature = (year,month,day) => [year,String(month).padStart(2,'0'),day.padStart(2,'0')].join('-');
+
+// 比对日期、数值顺序、正负号、单位及重复次数。
 export function numericSignature(text) {
-  const normalized=text.replaceAll('−','-').replaceAll('–','-').replaceAll('…','...').replace(/(?<=\d),(?=\d{3}(?:\D|$))/g,'');
-  return [...normalized.matchAll(/[+-]?\d+(?:\.\d+)?(?:\s*(?:\.\.\.|-)\s*[+-]?\d+(?:\.\d+)?)*(?:\s*%)?/g)].map(match=>match[0].replaceAll(' ',''));
+  const normalized=text
+    .replace(monthFirstDate,(_date,month,day,year)=>dateSignature(year,monthNumber(month),day))
+    .replace(dayFirstDate,(_date,day,month,year)=>dateSignature(year,monthNumber(month),day))
+    .replace(/(\d{4})[ \t]*年[ \t]*(\d{1,2})[ \t]*月[ \t]*(\d{1,2})[ \t]*日/g,(_date,year,month,day)=>dateSignature(year,month,day))
+    .replace(/\blevel-(?=\d)/gi,'level ')
+    .replaceAll('−','-').replaceAll('–','-').replaceAll('…','...').replace(/(?<=\d),(?=\d{3}(?:\D|$))/g,'');
+  return [...normalized.matchAll(/(?:[+-][^\S\r\n]*)?\d+(?:\.\d+)?(?:\s*(?:\.\.\.|-)\s*(?:[+-][^\S\r\n]*)?\d+(?:\.\d+)?)*(?:\s*%)?/g)]
+    .map(match=>match[0].replace(/\s/g,''));
 }
 export function numericIssues(english,chinese) {
   const issues=[];

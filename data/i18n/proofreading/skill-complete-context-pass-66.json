@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "For 4…9…10 seconds, all allies within earshot gain 5…13…15 Health per second while moving and move 33% faster",
+      "text": "持續 4…9…10 秒，音量所及範圍內的所有盟友在移動時每秒獲得 5…13…15 點體力，且移動速度提高 33%。",
+      "reason": "每秒獲得體力只在移動時觸發；33%屬移動速度，不屬體力獲得。命中後結束是相鄰獨立句，本句不併入。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:14943/effects/fixed:2/label",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "7708f9b77051417e1222331ffb981032306a73b634bc64391cd29b7488b5952d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:207662/effects/fixed:2/label",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "f06c51b8037b304f31d3062efac87469ccfcdfba322714759871417cde73b1dc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:14943/effects/growth:0:var1/condition",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "7708f9b77051417e1222331ffb981032306a73b634bc64391cd29b7488b5952d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:14943/effects/growth:0:var2/condition",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "7708f9b77051417e1222331ffb981032306a73b634bc64391cd29b7488b5952d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:14943/effects/fixed:2/condition",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "7708f9b77051417e1222331ffb981032306a73b634bc64391cd29b7488b5952d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:207662/effects/growth:0:var1/condition",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "f06c51b8037b304f31d3062efac87469ccfcdfba322714759871417cde73b1dc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:207662/effects/growth:0:var2/condition",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "f06c51b8037b304f31d3062efac87469ccfcdfba322714759871417cde73b1dc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14943/variants/skill-version:gww:207662/effects/fixed:2/condition",
+          "englishHash": "a4aee2527f9212748f55b28bf3e3311e2584dc04e3e519a0dd43a2e21bbe809d",
+          "evidenceHash": "f06c51b8037b304f31d3062efac87469ccfcdfba322714759871417cde73b1dc"
+        }
+      ]
+    },
+    {
+      "source": "For 4…9…10 seconds, all allies within earshot move 33% faster, and gain 5…13…15 Health while moving",
+      "text": "持續 4…9…10 秒，音量所及範圍內的所有盟友移動速度提高 33%，並在移動時獲得 5…13…15 點體力。",
+      "reason": "移速與移動時獲得體力分開；本段正文沒有per-second，不把Fall Back的文字或PvE Notes加進PvP整句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:2616/effects/fixed:2/label",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "e3e166f2cef4bdb9e3097f86b213552dd3e7e7228221fe7ab9d764425c1b621d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:136087/effects/fixed:2/label",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "c246792fa50529fec3945f2720ee5e2550f334dd3428e05e5b2b7223bd58323b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:2616/effects/growth:0:var1/condition",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "e3e166f2cef4bdb9e3097f86b213552dd3e7e7228221fe7ab9d764425c1b621d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:2616/effects/growth:0:var2/condition",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "e3e166f2cef4bdb9e3097f86b213552dd3e7e7228221fe7ab9d764425c1b621d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:2616/effects/fixed:2/condition",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "e3e166f2cef4bdb9e3097f86b213552dd3e7e7228221fe7ab9d764425c1b621d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:136087/effects/growth:0:var1/condition",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "c246792fa50529fec3945f2720ee5e2550f334dd3428e05e5b2b7223bd58323b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:136087/effects/growth:0:var2/condition",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "c246792fa50529fec3945f2720ee5e2550f334dd3428e05e5b2b7223bd58323b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2616/variants/skill-version:gww:136087/effects/fixed:2/condition",
+          "englishHash": "7ca765b70a933c0f933652f8d7f4dfc2690ff6a333f62e6979dad23926a95660",
+          "evidenceHash": "c246792fa50529fec3945f2720ee5e2550f334dd3428e05e5b2b7223bd58323b"
+        }
+      ]
+    },
+    {
+      "source": "For 4 seconds and 1 second for each rank of Critical Strikes, you attack 33% faster and gain +15…25 armor",
+      "text": "持續 4 秒，另按致命攻擊等級每級增加 1 秒；期間你的攻擊速度提高 33%，並獲得 +15…25 點護甲。",
+      "reason": "4秒是基礎時間，致命攻擊每級另加1秒；不是每級各有4秒。護甲按Sunspear階級，未將其改按致命攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41120/variants/skill-version:gww:41120/effects/fixed:4/label",
+          "englishHash": "d2fd6592c9fd968955131d6b03dcbac65e44535acc726c4d289f830c63b98c79",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41120/variants/skill-version:gww:41120/effects/growth:0:var1/condition",
+          "englishHash": "d2fd6592c9fd968955131d6b03dcbac65e44535acc726c4d289f830c63b98c79",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41120/variants/skill-version:gww:41120/effects/fixed:2/condition",
+          "englishHash": "d2fd6592c9fd968955131d6b03dcbac65e44535acc726c4d289f830c63b98c79",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41120/variants/skill-version:gww:41120/effects/fixed:3/condition",
+          "englishHash": "d2fd6592c9fd968955131d6b03dcbac65e44535acc726c4d289f830c63b98c79",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41120/variants/skill-version:gww:41120/effects/fixed:4/condition",
+          "englishHash": "d2fd6592c9fd968955131d6b03dcbac65e44535acc726c4d289f830c63b98c79",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        }
+      ]
+    },
+    {
+      "source": "For 15 seconds, your next 1…4…5 spells recharge 25% faster and projectiles from the affected spells move 200% faster",
+      "text": "持續 15 秒，你接下來的 1…4…5 個法術回充速度提高 25%，且這些法術的投射物移動速度提高 200%。",
+      "reason": "25%限定回充速度，200%限定受影響法術的投射物速度；不改成施法速度或傷害。15秒與次數上限分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51875/variants/skill-version:gww:51875/effects/fixed:2/label",
+          "englishHash": "3657b902d699dcf90b0d26170faf723ce3148fe027b7fce602bea4bf672238df",
+          "evidenceHash": "477161b4c9b5544bd1e1b5d53354e079eaa9a3101b1fe51fa10fcb6608e19cc1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51875/variants/skill-version:gww:51875/effects/fixed:3/label",
+          "englishHash": "3657b902d699dcf90b0d26170faf723ce3148fe027b7fce602bea4bf672238df",
+          "evidenceHash": "477161b4c9b5544bd1e1b5d53354e079eaa9a3101b1fe51fa10fcb6608e19cc1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51875/variants/skill-version:gww:51875/effects/growth:0:var1/condition",
+          "englishHash": "3657b902d699dcf90b0d26170faf723ce3148fe027b7fce602bea4bf672238df",
+          "evidenceHash": "477161b4c9b5544bd1e1b5d53354e079eaa9a3101b1fe51fa10fcb6608e19cc1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51875/variants/skill-version:gww:51875/effects/fixed:1/condition",
+          "englishHash": "3657b902d699dcf90b0d26170faf723ce3148fe027b7fce602bea4bf672238df",
+          "evidenceHash": "477161b4c9b5544bd1e1b5d53354e079eaa9a3101b1fe51fa10fcb6608e19cc1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51875/variants/skill-version:gww:51875/effects/fixed:2/condition",
+          "englishHash": "3657b902d699dcf90b0d26170faf723ce3148fe027b7fce602bea4bf672238df",
+          "evidenceHash": "477161b4c9b5544bd1e1b5d53354e079eaa9a3101b1fe51fa10fcb6608e19cc1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51875/variants/skill-version:gww:51875/effects/fixed:3/condition",
+          "englishHash": "3657b902d699dcf90b0d26170faf723ce3148fe027b7fce602bea4bf672238df",
+          "evidenceHash": "477161b4c9b5544bd1e1b5d53354e079eaa9a3101b1fe51fa10fcb6608e19cc1"
+        }
+      ]
+    },
+    {
+      "source": "For 10…38…45 seconds, you take 33% less damage from foes under the effects of Water Magic hexes",
+      "text": "持續 10…38…45 秒，你承受來自受水系魔法降咒影響敵人的傷害減少 33%。",
+      "reason": "水系魔法降咒作用於傷害來源敵人，不作用於受保護的你；減傷是33%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:4231/effects/fixed:6/label",
+          "englishHash": "ba00c234ae4d9e6d72eb9c5f8eb951468d6594b154a8f0a34836561efb91c213",
+          "evidenceHash": "ac978a7709d07a508a7fe1cbf23ab97e6505ef09ef6788687952f67e8f490822"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:293542/effects/fixed:6/label",
+          "englishHash": "ba00c234ae4d9e6d72eb9c5f8eb951468d6594b154a8f0a34836561efb91c213",
+          "evidenceHash": "602cd5b31c610f8cf6f5a0f9d98c2e30b430bf26b6f7b0c845fb80b73f8cb8dc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:4231/effects/growth:0:var1/condition",
+          "englishHash": "ba00c234ae4d9e6d72eb9c5f8eb951468d6594b154a8f0a34836561efb91c213",
+          "evidenceHash": "ac978a7709d07a508a7fe1cbf23ab97e6505ef09ef6788687952f67e8f490822"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:4231/effects/fixed:6/condition",
+          "englishHash": "ba00c234ae4d9e6d72eb9c5f8eb951468d6594b154a8f0a34836561efb91c213",
+          "evidenceHash": "ac978a7709d07a508a7fe1cbf23ab97e6505ef09ef6788687952f67e8f490822"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:293542/effects/growth:0:var1/condition",
+          "englishHash": "ba00c234ae4d9e6d72eb9c5f8eb951468d6594b154a8f0a34836561efb91c213",
+          "evidenceHash": "602cd5b31c610f8cf6f5a0f9d98c2e30b430bf26b6f7b0c845fb80b73f8cb8dc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:293542/effects/fixed:6/condition",
+          "englishHash": "ba00c234ae4d9e6d72eb9c5f8eb951468d6594b154a8f0a34836561efb91c213",
+          "evidenceHash": "602cd5b31c610f8cf6f5a0f9d98c2e30b430bf26b6f7b0c845fb80b73f8cb8dc"
+        }
+      ]
+    },
+    {
+      "source": "For 1…5…6 seconds, while wielding a shield, you have a 75% chance to block incoming attacks, and damage is reduced by 2 for each rank of Strength (maximum 15 damage reduction)",
+      "text": "持續 1…5…6 秒，裝備盾牌時，你有 75% 機率格擋攻擊，且力量每有一級便減少 2 點所受傷害（減傷上限為 15 點）。",
+      "reason": "裝備盾牌同時限定格擋與減傷；每級力量減少2點，15點為每次減傷上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13937/variants/skill-version:gww:13937/effects/fixed:1/label",
+          "englishHash": "708e8ba4de342f5c6fb0784338a6817a6c4bbcc96355bb4f3c1fb802d3af60be",
+          "evidenceHash": "c4e137bf373ec85a0f0ee7e5bcea56a2c1de8defb26aa2d3bfb5bec62d059174"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13937/variants/skill-version:gww:13937/effects/fixed:2/label",
+          "englishHash": "708e8ba4de342f5c6fb0784338a6817a6c4bbcc96355bb4f3c1fb802d3af60be",
+          "evidenceHash": "c4e137bf373ec85a0f0ee7e5bcea56a2c1de8defb26aa2d3bfb5bec62d059174"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13937/variants/skill-version:gww:13937/effects/growth:0:var1/condition",
+          "englishHash": "708e8ba4de342f5c6fb0784338a6817a6c4bbcc96355bb4f3c1fb802d3af60be",
+          "evidenceHash": "c4e137bf373ec85a0f0ee7e5bcea56a2c1de8defb26aa2d3bfb5bec62d059174"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13937/variants/skill-version:gww:13937/effects/fixed:1/condition",
+          "englishHash": "708e8ba4de342f5c6fb0784338a6817a6c4bbcc96355bb4f3c1fb802d3af60be",
+          "evidenceHash": "c4e137bf373ec85a0f0ee7e5bcea56a2c1de8defb26aa2d3bfb5bec62d059174"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13937/variants/skill-version:gww:13937/effects/fixed:2/condition",
+          "englishHash": "708e8ba4de342f5c6fb0784338a6817a6c4bbcc96355bb4f3c1fb802d3af60be",
+          "evidenceHash": "c4e137bf373ec85a0f0ee7e5bcea56a2c1de8defb26aa2d3bfb5bec62d059174"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13937/variants/skill-version:gww:13937/effects/fixed:3/condition",
+          "englishHash": "708e8ba4de342f5c6fb0784338a6817a6c4bbcc96355bb4f3c1fb802d3af60be",
+          "evidenceHash": "c4e137bf373ec85a0f0ee7e5bcea56a2c1de8defb26aa2d3bfb5bec62d059174"
+        }
+      ]
+    },
+    {
+      "source": "For 5…37…45 seconds, your Binding Rituals cost 15 less Energy (minimum 5) and recharge instantly",
+      "text": "持續 5…37…45 秒，你的縛靈儀式能量消耗減少 15 點（最低為 5 點），並立即完成回充。",
+      "reason": "15點是能量減量，5點是本技能減量後的最低費用；瞬間回充不等同瞬間施放或獲得能量。其他技能的返能不受此下限描述。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/effects/fixed:2/label",
+          "englishHash": "6981065db1d28ddeceee08ca81afb515e88e39e0089abf17e3a8040c19231d1f",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/effects/fixed:3/label",
+          "englishHash": "6981065db1d28ddeceee08ca81afb515e88e39e0089abf17e3a8040c19231d1f",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/effects/growth:0:var2/condition",
+          "englishHash": "6981065db1d28ddeceee08ca81afb515e88e39e0089abf17e3a8040c19231d1f",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/effects/fixed:2/condition",
+          "englishHash": "6981065db1d28ddeceee08ca81afb515e88e39e0089abf17e3a8040c19231d1f",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/effects/fixed:3/condition",
+          "englishHash": "6981065db1d28ddeceee08ca81afb515e88e39e0089abf17e3a8040c19231d1f",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        }
+      ]
+    },
+    {
+      "source": "For 5…37…45 seconds, your Binding Rituals cost 15 less Energy (minimum 5) and recharge 25…45…50% faster",
+      "text": "持續 5…37…45 秒，你的縛靈儀式能量消耗減少 15 點（最低為 5 點），且回充速度提高 25…45…50%。",
+      "reason": "PvP回充為25…45…50%加速，不能套用PvE瞬間回充。15點減量及最低5點保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/fixed:3/label",
+          "englishHash": "f55befbdc04a83b4999e5412c9b8e04cd3ed55d67c3130b3ec4837c224a5ed8d",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/fixed:4/label",
+          "englishHash": "f55befbdc04a83b4999e5412c9b8e04cd3ed55d67c3130b3ec4837c224a5ed8d",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/growth:0:var2/condition",
+          "englishHash": "f55befbdc04a83b4999e5412c9b8e04cd3ed55d67c3130b3ec4837c224a5ed8d",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/growth:0:var3/condition",
+          "englishHash": "f55befbdc04a83b4999e5412c9b8e04cd3ed55d67c3130b3ec4837c224a5ed8d",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/fixed:3/condition",
+          "englishHash": "f55befbdc04a83b4999e5412c9b8e04cd3ed55d67c3130b3ec4837c224a5ed8d",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/fixed:4/condition",
+          "englishHash": "f55befbdc04a83b4999e5412c9b8e04cd3ed55d67c3130b3ec4837c224a5ed8d",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        }
+      ]
+    },
+    {
+      "source": "For 5 seconds and 3 seconds longer for every rank of Soul Reaping, your Necromancer spells cost -1…5…6 Energy to cast but you suffer from Bleeding for 10 seconds each time you cast a Necromancer spell",
+      "text": "持續 5 秒，另按靈魂吸取等級每級增加 3 秒；期間你的死靈法師法術能量消耗調整 -1…5…6 點，但每次施放死靈法師法術時，你會流血 10 秒。",
+      "reason": "5秒基礎時間另加靈魂吸取每級3秒；-1…5…6是能量消耗減量而非負費用。10秒流血每次施放觸發，對象為自己。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1742/variants/skill-version:gww:1742/effects/growth:0:var1/condition",
+          "englishHash": "d267162d9b2954116fb0140f1e87df98f9d78448ced711687afdba88ed0bad68",
+          "evidenceHash": "3e0a00ff89a39bd6fc03ce1df7f29fa011b391433a41c5176bce3da42d5aba1b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1742/variants/skill-version:gww:1742/effects/fixed:2/condition",
+          "englishHash": "d267162d9b2954116fb0140f1e87df98f9d78448ced711687afdba88ed0bad68",
+          "evidenceHash": "3e0a00ff89a39bd6fc03ce1df7f29fa011b391433a41c5176bce3da42d5aba1b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1742/variants/skill-version:gww:1742/effects/fixed:3/condition",
+          "englishHash": "d267162d9b2954116fb0140f1e87df98f9d78448ced711687afdba88ed0bad68",
+          "evidenceHash": "3e0a00ff89a39bd6fc03ce1df7f29fa011b391433a41c5176bce3da42d5aba1b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1742/variants/skill-version:gww:1742/effects/fixed:4/condition",
+          "englishHash": "d267162d9b2954116fb0140f1e87df98f9d78448ced711687afdba88ed0bad68",
+          "evidenceHash": "3e0a00ff89a39bd6fc03ce1df7f29fa011b391433a41c5176bce3da42d5aba1b"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you cast an elemental spell, all non-spirit allies in earshot are healed for 50…210…250% of the Energy cost of the spell",
+      "text": "每當你施放元素法術時，音量所及範圍內的所有非靈盟友恢復相當於該法術能量消耗 50…210…250% 的體力。",
+      "reason": "治療對象是音量所及範圍內的非靈盟友；百分比乘以元素法術能量消耗。PvP相鄰80%體力門檻保持獨立，不由此句授予審讀。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:4231/effects/growth:0:var2/condition",
+          "englishHash": "65446a66558e992625ca829850970363952a746325db00a05ece152c1038fc04",
+          "evidenceHash": "ac978a7709d07a508a7fe1cbf23ab97e6505ef09ef6788687952f67e8f490822"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:293542/effects/growth:0:var2/condition",
+          "englishHash": "65446a66558e992625ca829850970363952a746325db00a05ece152c1038fc04",
+          "evidenceHash": "602cd5b31c610f8cf6f5a0f9d98c2e30b430bf26b6f7b0c845fb80b73f8cb8dc"
+        }
+      ]
+    },
+    {
+      "source": "For 5…13…15 seconds, non-spirit allies in this area have +1…3…3 health regeneration, +12…22…24 armor, and an additional +12…22…24 armor against elemental damage",
+      "text": "持續 5…13…15 秒，此區域內的非靈盟友獲得 +1…3…3 格體力再生及 +12…22…24 護甲，另獲得對抗元素傷害的 +12…22…24 護甲",
+      "reason": "採用四個既有owner的同一句；體力再生是格數，基礎護甲與抗元素額外護甲為兩層，不把額外項當總量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:4234/effects/growth:0:var1/condition",
+          "englishHash": "6dab293bfa4dd566be4e82b7776df4c6fa80ccacfa28174bebc1b7bb846a71a1",
+          "evidenceHash": "e013608bc37bcf632f8f0485c1fa514780e6966180f0ddcf1c9a7b3e87860535"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:4234/effects/growth:0:var2/condition",
+          "englishHash": "6dab293bfa4dd566be4e82b7776df4c6fa80ccacfa28174bebc1b7bb846a71a1",
+          "evidenceHash": "e013608bc37bcf632f8f0485c1fa514780e6966180f0ddcf1c9a7b3e87860535"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:293522/effects/growth:0:var1/condition",
+          "englishHash": "6dab293bfa4dd566be4e82b7776df4c6fa80ccacfa28174bebc1b7bb846a71a1",
+          "evidenceHash": "2ace09638978b72101b9f442f98908b5f32be83ecf32e3532c7aaff96e4cd5b3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:293522/effects/growth:0:var2/condition",
+          "englishHash": "6dab293bfa4dd566be4e82b7776df4c6fa80ccacfa28174bebc1b7bb846a71a1",
+          "evidenceHash": "2ace09638978b72101b9f442f98908b5f32be83ecf32e3532c7aaff96e4cd5b3"
+        }
+      ]
+    }
+  ]
+}

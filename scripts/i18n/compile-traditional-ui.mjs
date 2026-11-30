@@ -1,5 +1,5 @@
 /**
- * [INPUT]: 依赖界面键、编辑用词、旧查询、中文术语及最终资料包。
+ * [INPUT]: 依赖界面键、编辑用词、历史属性查询、中文术语及最终资料包。
  * [OUTPUT]: 生成繁体界面及兼容旧查询的静态别名，保留新旧效果名称。
  * [POS]: 维护期字形和术语编译；运行时不依赖 OpenCC。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -26,7 +26,7 @@ for(const dataset of ['catalog','skills']){
     contentAliases.set(name,names);
   }
 }
-save('src/i18n/attribute-aliases.json',Object.fromEntries(labels.map(([zh,en])=>[en,[...new Set([zh,traditional(zh),editorial.terms[en]??terms[en]?.text??traditional(zh),...contentAliases.get(en)??[]])]])));
+save('src/i18n/attribute-aliases.json',Object.fromEntries(labels.map(([zh,en])=>[en,[...new Set([zh,traditional(zh),editorial.terms[en]??terms[en]?.text??traditional(zh),...editorial.attributeAliases?.[en]??[],...contentAliases.get(en)??[]])]])));
 // Query syntax and old shared URLs retain their original identities.
 const query=fs.readFileSync(projectPath('src/features/skills/query.ts'),'utf8');
 const maps={};

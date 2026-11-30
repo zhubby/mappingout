@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* \"Create\" includes spawning minions, Asura summons, and Ebon Vanguard Assassin.\n* Synergy with skills that can create multiple summoned creatures, since this skill triggers when each creature is created.\n** This skill will trigger simultaneously for each creature created when using Animate Bone Minions, Aura of the Lich, or Signet of Spirits.\n** Using Animate Shambling Horror will trigger this skill two times eventually: once when the Shambling Horror is animated, and then once again when it dies and a Jagged Horror is spawned.\n** Jagged Horrors created via Jagged Bones will trigger this skill.",
+      "text": "* 「創造」包括生成不死僕從、阿蘇拉召喚物和 Ebon Vanguard Assassin。\n* 可搭配能創造多個召喚生物的技能，因為每創造一個生物都會觸發此技能。\n** 使用操縱骸骨爪牙、巫妖靈氣或縛靈紋章時，每個同時創造的生物都會各自觸發此技能。\n** 使用操縱爬行骸骨，最終會先後觸發此技能兩次：召喚出 Shambling Horror 時一次；牠死亡並生成 Jagged Horror 時再一次。\n** 透過鋸齒骸骨創造的 Jagged Horror 也會觸發此技能。",
+      "reason": "create指創造召喚生物，不是動畫或小兵。保留每個生物各觸發、同時多召喚逐個觸發，以及Shambling Horror死亡後生成Jagged Horror的第二次觸發。缺少固定中文身份的召喚物保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5094/variants/skill-version:gww:5094/notes/0",
+          "englishHash": "5435d17021fbd28621f4893d64aafdda07a20abd12f8b94ad62f371332a9b64a",
+          "evidenceHash": "e77a685e422044289877ce61e012c92f386b3ba06feec09a8756443f1d1048ec"
+        }
+      ]
+    },
+    {
+      "source": "* After reaching the first allegiance rank, Kurzick/Luxon Supporter, level 20 characters may learn this skill from a Kurzick Bureaucrat or Luxon Scavenger for 3,000 faction.\n* The skill icon for the Kurzick version is on top, and the icon for the Luxon version is on the bottom.\n* Bonus damage (i.e. from Conjure spells, Glass Arrows and certain weapon spells) is not reduced.\n* Even with the large damage reduction per arrow at rank 1, Triple Shot will still do more damage than Dual Shot under normal circumstances.\nThe base attack damage from this skill is 50...35% less damage rather than the 40...25% stated.",
+      "text": "* 20級角色達到庫茲柯或勒克森效忠稱號第1階「支持者」後，可向 Kurzick Bureaucrat 或 Luxon Scavenger 支付3,000點陣營值學習此技能。\n* 上方是庫茲柯版本的技能圖示，下方是勒克森版本的圖示。\n* 額外傷害（例如武器附加傷害的 Conjure 咒文、玻璃箭及某些武裝魔法提供的傷害）不會減少。\n* 即使第1階時每支箭的傷害大幅減少，Triple Shot 在一般情況下造成的傷害仍高於雙重箭。\n來源錯誤註記：此技能的基本攻擊傷害實際減少50...35%，而非說明所述的40...25%。",
+      "reason": "分開20級、效忠第1階及3,000陣營值條件。額外傷害不受減少；錯誤註記的50...35%是減少比例，不是剩餘傷害。中文身份行為三重箭，現投影另名；本輪不改中央名稱，正文保留Triple Shot及未核對NPC英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41144/variants/skill-version:gww:41144/notes/0",
+          "englishHash": "a2d9bbaa3dfe5d19b999acbfd905bd3e21122c266cdb7660a2b6aeaaa38f1023",
+          "evidenceHash": "0c4e135b7be69a280d08562cb910d3e3663ef10d2d9687657632f0b2b64ae9be"
+        }
+      ]
+    },
+    {
+      "source": "* At rank 14 in Critical Strikes and using Critical Eye, the energy loss can be negated (or alternatively at rank 13 with a zealous weapon).\n* The enchantment removal happens before you successfully hit with an attack, which can negate enchantments that react with attacks such as Reversal of Damage or Judge's Intervention.\n* Although Frostmaw the Kinslayer uses this skill, Dark Apostasy cannot be captured from it because it is not a boss.",
+      "text": "* 致命攻擊達第14階並使用致命之眼時，可抵銷此技能的能量損失；另一種方法是致命攻擊達第13階並使用熱望（zealous）武器。\n* 移除加持發生在攻擊成功命中之前，因此可使傷害反轉或審判干涉等會對攻擊產生反應的加持失效。\n* 雖然凍擊 弒族者會使用此技能，但牠不是頭目，因此無法從牠身上捕捉 Dark Apostasy。",
+      "reason": "保留14階搭配致命之眼與13階搭配zealous武器兩條抵銷途徑。移除加持先於成功命中；凍擊 弒族者非頭目，不能捕捉。中文表格只支持NPC身份，不引入其他技能機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4402/variants/skill-version:gww:4402/notes/0",
+          "englishHash": "57f520c068592375715719ce177b7a1d6d189256ba506e87a032e146bbc3a83d",
+          "evidenceHash": "45cd2fdcf37caeb8df29e4020bd75ffdaff86c8cba2b6fe7b987b1a14117a435"
+        }
+      ]
+    },
+    {
+      "source": "* Attacks made under Choking Gas will interrupt foes regardless of whether the arrows hit or not, e.g. if the ranger is blind or the foe blocks.\n* Practiced Stance can be used to lengthen the skill's short duration, which is, unlike most preparations, shorter than its recharge time.\n* The concise description does not state that this preparation works only with a bow.",
+      "text": "* 在 Choking Gas 效果下發動的攻擊，無論箭矢是否命中，都會中斷敵人；例如遊俠目盲或敵人格擋時也一樣。\n* 可用熟練態勢延長此技能的短暫持續時間。此技能與多數準備技能不同，持續時間短於冷卻時間。\n* 簡短說明未指出此準備技能只對弓有效。",
+      "reason": "即使箭矢因目盲或格擋未命中仍中斷，不能補成功命中條件。preparation為準備技能，recharge為冷卻時間。保留簡述漏掉弓限定的來源註記。 首句指Choking Gas，不是Vile Miasma；缺少本輪中文名稱身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6534/variants/skill-version:gww:6534/notes/0",
+          "englishHash": "3ff2333710cce5224c1d06f54016da88ef04ace150b567333097b9cc2581eade",
+          "evidenceHash": "90a7704d5cfd3e430f300fd2e9a1fd4b49d5f51363191f3cd6252bddb43ce734"
+        }
+      ]
+    },
+    {
+      "source": "* Aura of the Lich does not target a corpse, and is unaffected by equipping a Bloodstained Insignia.\n* This skill is the only way to raise a minion without any corpses being available. Malign Intervention creates a masterless minion when the foe dies.\n* The +1 Death Magic buff activates after any minions are summoned.\n* The skill indeed exploits all corpses in range regardless of how many minions the caster's allowed to control, in this case the extra minions will die immediately.\n** This will often replenish the caster's energy provided they have points in Soul Reaping.",
+      "text": "* 巫妖靈氣不指定屍體為目標，因此不受裝備 Bloodstained Insignia 影響。\n* 這是唯一能在沒有任何屍體時召喚不死僕從的方法。惡性感染則是在敵人死亡時創造一個無主僕從。\n* 死亡魔法+1的增益會在所有不死僕從召喚完畢後才生效。\n* 此技能確實會利用範圍內的所有屍體，不論施法者能控制多少個不死僕從；在這種情況下，超出上限的僕從會立即死亡。\n** 若施法者有分配屬性點數至靈魂吸取，這通常會補充其能量。",
+      "reason": "不指定屍體與沒有屍體仍可召喚分開。惡性感染產生無主僕從；+1死亡魔法在召喚後生效。利用所有屍體不受控制上限限制，但多餘僕從即死；回能以靈魂吸取有點數為條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4128/variants/skill-version:gww:4128/notes/0",
+          "englishHash": "79429dc622f114f6c3bf936530746aa04ab64148de4146865ebe18ed5f74565c",
+          "evidenceHash": "2cc6f7787d63afbd4ee47be78cd872740243643e530dc522f4aa78e1e7d884b7"
+        }
+      ]
+    },
+    {
+      "source": "* Best used by a support character, especially Ritualists, as their Spawning Power increases duration of weapon spells, and they have many skills that positively interact with weapon spells.\n** Non-Ritualist players can use of the Ritualist suffixes to increase the duration by up to 20%, i.e. another 4 seconds.\n* If used with a scythe or attack skills that can hit multiple foes (such as Barrage or Whirlwind Attack), add Earthbind for long-lasting shutdown of multiple enemies; including foes otherwise immune to knock down.\n* While the skill mentions it only works on weapons, pets will get the effects as well.",
+      "text": "* 最適合由支援角色使用，尤其是祭祀者；其召喚屬性能延長武裝魔法的持續時間，且有許多技能可與武裝魔法搭配。\n** 非祭祀者玩家可使用 of the Ritualist 字尾，將持續時間最多延長20%，也就是多4秒。\n* 若配合鐮刀或可命中多個敵人的攻擊技能（例如齊射或 Whirlwind Attack），再加入地縛，便可長時間壓制多個敵人，包括原本免疫擊倒的敵人。\n* 雖然技能說明提到只對武器生效，寵物也能獲得效果。",
+      "reason": "Spawning Power是召喚屬性，不是一般召喚動作。字尾延長上限20%=4秒。保留多目標攻擊加地縛的建議與原本免疫擊倒者例外，以及寵物也有效。缺證字尾與Whirlwind Attack保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59251/variants/skill-version:gww:59251/notes/0",
+          "englishHash": "a7c148a91cff412de5d25626ba203109f07067591135ba21239f5d6367a23c3d",
+          "evidenceHash": "861c0c686dca73db231776e93b1d6f9b9ece315c27b422c0f9009df4c7d747f4"
+        }
+      ]
+    },
+    {
+      "source": "* Bleeding will be applied first when using a skill; this means it will trigger the conditional effects of skills such as Oppressive Gaze, Vile Miasma, and Necrosis.\n* Works well with Angorodon's Gaze and Ulcerous Lungs.\n* Has no duration (this is one of the few skills that last indefinitely without an upkeep).\nEven though it has no activation time, this signet (similar to Dolyak Signet) cannot be used while knocked down or performing an action.\nAfter being resurrected, if the player uses the skill in the middle of the stand up animation they will not begin bleeding.",
+      "text": "* 使用技能時會先施加流血，因此可觸發沉重的凝視、惡劣毒氣及 Necrosis 等技能的條件效果。\n* 適合與 Angorodon's Gaze 及肺臟腐蝕搭配。\n* 此待觸發效果沒有持續時間限制；這是少數無須維持能量便可無限期保留的技能之一。\n即使此紋章沒有啟動時間，仍與石犛牛紋章相同，無法在被擊倒或執行其他動作時使用。\n來源異常註記：玩家復活後，若在起身動作的中途使用此技能，就不會開始流血。",
+      "reason": "先流血再觸發技能條件。無限期是待觸發效果，不把六秒流血譯成永久。零啟動時間不等於被擊倒或動作中可用。保留復活起身途中使用而不流血的來源異常；未核對技能名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4319/variants/skill-version:gww:4319/notes/0",
+          "englishHash": "0e6bc3df421dcbb86c87eb216bd4aacf243568c3f7c7e5a90e436b6604598f72",
+          "evidenceHash": "bf2873e7ee453d566176a360aa63f243bac63d5bb859b0092147d02f485dcc68"
+        }
+      ]
+    },
+    {
+      "source": "* Bloodsong and Vampirism will not benefit from the increased damage (they steal health), but they will still attack faster.\n* The effect is applied on skill activation on spirits within range. It is not applied to spirits summoned and/or brought within earshot after skill activation.\n* The additional damage from this skill happens before Anguish's damage-doubling property comes into effect.",
+      "text": "* Bloodsong 和瀝血不會獲得傷害加成，因為它們偷取生命；但攻擊速度仍會提高。\n* 效果會在啟動此技能的當下，套用至範圍內的靈。啟動後才召喚的靈，或之後才移入音量範圍內的靈，都不會獲得效果。\n* 此技能的額外傷害會先加入，之後才套用苦惱的傷害加倍效果。",
+      "reason": "偷取生命不受直接加傷，但仍加攻速。on skill activation指本技能啟動當下，不是靈施放技能時；之後召喚或移入不追補。加傷先於苦惱翻倍。Vampirism沿用第33輪固定名稱瀝血，Bloodsong保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4347/variants/skill-version:gww:4347/notes/0",
+          "englishHash": "2e1c654d60bae7187d15564d2df41ff2f0b1168ad71d102ff5909b6ae0d646ea",
+          "evidenceHash": "ac945e4780676914217c7115c8ffc2e02dd6bd64139423d52169a44de5c98e79"
+        }
+      ]
+    },
+    {
+      "source": "* Bone Minions are useful with skill combinations that rely on the minions dying, such as Jagged Bones, Death Nova or cause them to die, such as Putrid Flesh or Feast for the Dead. It is generally useful with builds that rely on Soul Reaping for energy management.\n* This spell will trigger Explosive Growth, Boon of Creation, and Spirit's Gift twice.",
+      "text": "* Bone Minion 適合搭配依靠不死僕從死亡的技能組合，例如鋸齒骸骨或死亡新星；也適合搭配會使僕從死亡的技能，例如惡臭肉體或死亡盛宴。對依靠靈魂吸取維持能量的配技通常也有用。\n* 此咒文會讓爆發增長、創物者恩賜及生靈天賦各觸發兩次。",
+      "reason": "分開依靠死亡觸發與主動使僕從死亡的技能；靈魂吸取提供能量。三個召喚觸發技能各兩次。Bone Minion實體缺少固定中文身份，保留英文，不把技能名直接當生物名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14059/variants/skill-version:gww:14059/notes/0",
+          "englishHash": "bf1e14aa1fdfdd715aa5e235e4bf5cd1db7e4dc26b369ca96106586939ce1223",
+          "evidenceHash": "d248e2c96df8040520e0216b88e2db291b0d09ba032cbb390f337ab1744c4273"
+        }
+      ]
+    },
+    {
+      "source": "* Both the full and concise descriptions fail to note that the target is also blinded.\n* Normal mode foe AI will use this skill on any target, including a target that is not knocked down; they will not wait to use this skill on a knocked down target even if they have a skill that can cause knock down (e.g. Grawl). Hero and hard mode foe AI will only use this skill on a knocked down target.",
+      "text": "* 完整說明與簡短說明都未指出，目標本身也會目盲。\n* 普通模式敵人的AI會對任何目標使用此技能，包括未被擊倒的目標；即使擁有可造成擊倒的技能（例如 Grawl），也不會等到目標被擊倒才使用。英雄與困難模式敵人的AI則只會對被擊倒的目標使用此技能。",
+      "reason": "目標本身也會目盲是說明漏述。普通敵AI不等待擊倒，與英雄及困難敵AI只對倒地目標使用分開。Grawl沒有在本輪閱讀中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8042/variants/skill-version:gww:8042/notes/0",
+          "englishHash": "eaefd172272b28f51fe7d74ddeda769ef0dfad64884b1944f1a1b7e81e272cdc",
+          "evidenceHash": "b38847656c3a227015dc9446c477559881dfe0a6957c98d2c92d3ea59249cd52"
+        }
+      ]
+    },
+    {
+      "source": "* Burning is applied before the effect of the spell, thus the glyph combines well with skills that require a condition (e.g. Virulence or Vile Miasma) or burning (e.g. Glowing Gaze or Searing Flames).\n* This skill only burns the targeted foe, even if the spell has an area of effect (e.g. Fireball); it does not have any effect on point blank area-of-effect spells (e.g. Inferno). \n* When used with projectile spells, the burning takes effect after activation, but before the projectile starts to move; the target will burn even if the projectile misses.",
+      "text": "* 燃燒會在咒文效果之前施加，因此此符號適合搭配以病症為條件的技能（例如惡毒或惡劣毒氣），或以燃燒為條件的技能（例如灼熱凝視或爆裂火焰）。\n* 即使咒文有範圍效果（例如火球），此技能也只會使指定的敵人燃燒；對以自身為中心的範圍咒文（例如地獄火）則完全無效。\n* 配合投射物咒文使用時，燃燒會在咒文啟動完成後、投射物開始移動前生效；即使投射物失手，目標仍會燃燒。",
+      "reason": "先燃燒再咒文效果，condition指病症。只燒指定敵人，不隨範圍咒文擴散；自身中心範圍咒文無效。投射物移動前已燃燒，失手仍有效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51870/variants/skill-version:gww:51870/notes/0",
+          "englishHash": "445b51316b8e32ab311ebbd865c75091ef6cb9658d4fbd79c25e8ed3455a57b8",
+          "evidenceHash": "428d7b69ed27ec58d8410a7640d10e1a407ceb714498306430f4763631ec767e"
+        }
+      ]
+    },
+    {
+      "source": "* Can be chained repeatedly to remove crippled.\n* When Illusion of Haste is reapplied while you are still enchanted with Illusion of Haste, the enchantment \"ends\", cripple is applied, and then the enchantment is reapplied. Therefore it triggers Vow of Piety and Contagion. The cripple duration is reduced to just 1 second if using both a \"Swift as the Wind\" inscription and Rune of Restoration.",
+      "text": "* 可反覆接續施放，以移除殘廢。\n* 身上仍有迅速幻象加持時重新施放迅速幻象，原有加持會先「結束」，接著施加殘廢，再重新施加加持。因此會觸發虔誠誓言與病症蔓延。若同時使用 \"Swift as the Wind\" 銘文和 Rune of Restoration，殘廢持續時間會縮短至僅1秒。",
+      "reason": "舊加持結束、施加殘廢、重施的順序會觸發兩項技能，不等於單純刷新。1秒縮短須同時裝備銘文與符文。第62輪虔誠誓言舊owner不變，未核對裝備名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1574/variants/skill-version:gww:1574/notes/0",
+          "englishHash": "f919a349698f80c4255e888139077559a8969d6090a4c139b2610c992212bf4a",
+          "evidenceHash": "b73dd705e3ab51bebcca3819d24e6fd0336dc7e3912459e3beb30101eb079529"
+        }
+      ]
+    },
+    {
+      "source": "* Can be combined with \"I Meant to Do That!\".\n* If you are wearing Stonefist Insignia, you will be knocked down an additional second as well. This has been confirmed to be intentional.\n* The self-inflicted knock down occurs before stance removal, thus you can use anti-knockdown stances.\nThis skill has no aftercast delay, though this can only be observed if the self knockdown is prevented.",
+      "text": "* 可與 \"I Meant to Do That!\" 搭配。\n* 若裝備石拳徽記，你自己也會額外被擊倒1秒。此效果已確認為設計本意。\n* 自我擊倒發生在移除態勢之前，因此可使用防止擊倒的態勢。\n此技能沒有施放後延遲，但只有在防止自我擊倒時才觀察得到。",
+      "reason": "石拳徽記也延長自身擊倒。自我擊倒先於移除態勢，可藉抗倒態勢防止；無施放後延遲不等於無啟動時間。已確認是英文來源的陳述，不授予本輪遊戲實證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51903/variants/skill-version:gww:51903/notes/0",
+          "englishHash": "a13e8a2a55d694985f00c8b8d4e6f40f006466a1ff324fe2ac7c53963a5850c0",
+          "evidenceHash": "393414b75257b71af78975ade07571f0c9375d4d0a3329f3c00bdc7e73094d00"
+        }
+      ]
+    },
+    {
+      "source": "* Can be used to cast hard resurrection spells such as Resurrection Chant quickly and with no threat of disruption.\n* Combine with Assassin's Promise or Air of Superiority to bypass the extended recharge time.\nDespite the descriptions saying that the next spell casts instantly, a better description would be very quickly, as the activation time of the spell cast through it is a 1/4 second and there's still a slight chance it might be interrupted.",
+      "text": "* 來源攻略建議指出，可用來快速施放復活聖歌等可重複使用的復活咒文，且沒有被中斷的風險；但來源另有下方的異常註記。\n* 可搭配暗殺者誓言或 優越之習，避開延長的冷卻時間。\n來源異常註記：儘管技能說明稱下一個咒文會立即施放，較準確的說法是「非常快」。透過此技能施放的咒文，啟動時間實際為1/4秒，仍有極小機會被中斷。",
+      "reason": "同一來源攻略稱無中斷風險，異常註記卻列1/4秒與極小中斷機會；明示兩者而不保證免中斷。hard resurrection為可重複使用的復活咒文。Air of Superiority中央term取到連結文字隨機效果列表，故拒用該名稱並保留英文，後續做完整影響修正。 第155輪以固定中文圖示身份優越之習取代英文回退，保留完整攻略與異常註記的中斷風險差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8313/variants/skill-version:gww:8313/notes/0",
+          "englishHash": "5937464458eca0870a6451a5b0475bdac6b61b69cfe72b3b9074745924aa7175",
+          "evidenceHash": "bea6db747ee617aa5ec70c1805f6ce92f0c6e77cbca3082f21cedf8701da97d1"
+        }
+      ]
+    },
+    {
+      "source": "* Can permanently keep a group of foes on the ground in PvE if using at least 19 in Fast Casting (reachable via Heroic Refrain) under Quickening Zephyr, assuming the user manages to succesfully interrupt the first skill the mob uses every time they recover from the knockdown.\n* The knockdown will not occur if the interruption is prevented.",
+      "text": "* 在PvE中，若快速施法至少第19階（可藉 Heroic Refrain 達成），並處於活力微風效果下，且使用者每次都能在敵群從擊倒中起身後，成功中斷其使用的第一個技能，便可讓一群敵人持續倒地。\n* 若中斷被阻止，就不會發生擊倒。",
+      "reason": "永久壓制以PvE、快速施法至少19、活力微風及每次起身後成功中斷首技能共同成立為條件，不能省略成一般保證。中斷被阻止則無擊倒。Heroic Refrain缺少本輪中文身份而保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:1499/notes/0",
+          "englishHash": "7f28433fb49ced768721d788bde4e0db9b48b35457099be3325c98d9d91b4d4a",
+          "evidenceHash": "afb68bb103fbc4b9149201b171436e5c6ac848ef461032aa587fcb227cb69eec"
+        }
+      ]
+    },
+    {
+      "source": "* Combine with Bloodsong or Vampirism to gain additional life stealing without damage reduction.\n* Can be used to make up for Wanderlust's health loss.\n* The effect is applied on skill activation on spirits within range. It is not applied to spirits summoned and/or brought within earshot after skill activation.\n* Heroes use this skill inefficiently in builds with multiple spirits, activating it before they have summoned all spirits available to them.",
+      "text": "* 可搭配 Bloodsong 或瀝血，取得額外偷取生命效果，且不受傷害減少影響。\n* 可用來彌補流浪造成的體力損失。\n* 效果會在啟動此技能的當下，套用至範圍內的靈。啟動後才召喚的靈，或之後才移入音量範圍內的靈，都不會獲得效果。\n* 在使用多個靈的配技中，英雄對此技能的運用效率不佳，會在尚未召喚出所有可用的靈之前便啟動。",
+      "reason": "偷取生命與直接傷害減少分開，並可補償流浪的體力損失。範圍判定是本技能啟動當下，不對後召喚或移入追補。保留英雄尚未召齊便使用的AI缺點。Vampirism使用瀝血，Bloodsong保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51869/variants/skill-version:gww:51869/notes/0",
+          "englishHash": "da648571cc0c0bedb848d28ff4e07b4c824f0fd2d765efb3b1176fc6c73648b7",
+          "evidenceHash": "d50f6bbd565770a7563653e788d9fabc8ce4ae344194838a482ffb764170cac2"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with Artificer's Insignia.\n* This skill, Ether Feast, and Drain Enchantment are the only Mesmer skills that heal the user.\nSimilarly to Illusionary Weaponry and \"I Am Unstoppable!\", the armor provided by this skill is only applied at the end of the armor calculation. As such, it is not counted in the bonus armor cap of +25 and is not reduced by Armor penetration.\nContrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "* 適合與 Artificer's Insignia 搭配。\n* 此技能、精神饗宴及加持吸收，是僅有能治療使用者的幻術師技能。\n與幻象武器及 \"I Am Unstoppable!\" 相同，此技能提供的護甲只在護甲計算的最後階段加入。因此不計入+25點額外護甲上限，也不會被防禦穿透削減。\n與技能說明不同，此技能造成的是治療，而非體力獲得。",
+      "reason": "護甲在計算末尾加入，不計+25額外上限且不受防禦穿透削減。來源明確區別治療與體力獲得，不能翻成不增加生命值。只治療使用者的幻術師技能列舉保持，缺證裝備與戰嚎名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1663/variants/skill-version:gww:1663/notes/0",
+          "englishHash": "92f8b82274efaabd48c8a8cd34760f261b2efbc7d0d020f99e7eec27299d8410",
+          "evidenceHash": "22ef2d24b93d21429c92fff197b381b80420e6a395a1e9eaa4cdbc9a97c5872d"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with Deny Hexes.\n* Combined with the Elementalist Elite, Glyph of Renewal, this enchantment can be kept up permanently as an effective form of energy management.\n\n;Hero AI\n* Heroes do not use this very effectively, often casting it at inappropriate times (at the end of a battle or outside of a battle completely) and not bothering to use it when it's recharged and running low on energy.",
+      "text": "* 適合與降咒否決搭配。\n* 與元素使精英技能再生符號搭配時，可永久維持此加持，作為有效的能量運用方式。\n\n;英雄AI\n* 英雄對此技能的運用效率不佳，常在不適當的時機施放，例如戰鬥結束時或完全沒有戰鬥時；反而在冷卻完成且能量偏低時不使用。",
+      "reason": "再生符號為元素使精英，與此加持搭配可永久維持。保留Notes內英雄AI小節，區分戰鬥末或非戰鬥亂用，以及冷卻完成且低能量卻不用。energy management用能量運用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2903/variants/skill-version:gww:2903/notes/0",
+          "englishHash": "9f2ba4388d1211089a3f3e44d08fea8cd077a15ca07cb81af467e736c63014c9",
+          "evidenceHash": "fd28452112428d45f2d0b7eb3bb9d81a40fdfec98f192b639e2f310d45bc4197"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with Ether Phantom, Overload, Phantom Pain, Shrinking Armor, Wastrel's Demise, and Web of Disruption.\n* Be careful if you are partied with several other Mesmers. On one hand, you have a good chance of being able to use this skill on any target, at any time. On the other hand, you may remove a well-planned hex placed by an ally who won't appreciate your undoing of their hex.",
+      "text": "* 適合與幽靈氣息、超載、痛苦幻影、Shrinking Armor、瓦斯崔之死及瓦解之網搭配。\n* 與其他幾名幻術師組隊時須留意：一方面，你很有機會隨時對任何目標使用此技能；另一方面，你也可能移除盟友精心施加的降咒，而對方不會樂見其降咒被你解除。",
+      "reason": "以PvP獨立頁固定Notes為準，父skill:gww:1504與variant:gww:253950分開。保留多人幻術師配合的可用性與移除盟友降咒的代價；Shrinking Armor缺少固定中文身份而保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1504/variants/skill-version:gww:253950/notes/0",
+          "englishHash": "0965a8aa2efeda24960865ed6ee45d6a1720b1eec772fad909b4b439d8527db3",
+          "evidenceHash": "d19a3aeb760fb2f3408ace3da39f7129e183e4cc189575107b06d4695ddf80f4"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with Nightmare Weapon to cause a large life stealing spike on your target.\n* The amount of Life stealing isn't affected by the damage you would have dealt.\n** This skill can be used to attack efficiently with a scythe even with no investment in Scythe Mastery.\n\nIf a ranged weapon is swapped for a scythe after the attack was made and before the projectile hit, Grenth's Aura will count this projectile hit as a scythe hit.",
+      "text": "* 適合與夢魘武裝搭配，對目標造成大量偷取生命的集中爆發。\n* 偷取生命的數量不受你原本會造成的傷害影響。\n** 因此，即使沒有投資鐮刀精通，也可用此技能有效地以鐮刀攻擊。\n\n若在遠程攻擊發出後、投射物命中前，將遠程武器換成鐮刀，Grenth's Aura 便會將這次投射物命中視為鐮刀命中。",
+      "reason": "偷取生命量不依原本傷害，因此無鐮刀精通也有效。遠程攻擊發出後、命中前換鐮刀是完整時間窗口，不是發射前換武器。Grenth's Aura無中央固定中文名，保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51909/variants/skill-version:gww:51909/notes/0",
+          "englishHash": "bfa94a02580ebe08fa24750dd4fc89649a7e4c65cec8280437c7b52669b177c4",
+          "evidenceHash": "0b270e9dfbd420cb387d23da3376cba1e53870d4aa4b7031950b5814d14b57fc"
+        }
+      ]
+    }
+  ]
+}

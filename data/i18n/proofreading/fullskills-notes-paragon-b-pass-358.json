@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "*Unlike regular upkeeping, heroes use this on recharge, allowing it to trigger itself.",
+      "text": "* 英雄一冷卻完成就會使用此技能，行為有別於一般維持技能。因此，此技能可觸發自身。",
+      "reason": "Chorus of Restoration 15236/r2684134。保留英雄施放時機與自身觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15236/variants/skill-version:gww:15236/notes/0",
+          "englishHash": "f187b4bf2e7aed22379a1293c5659841cc5e70dec2808abc7fb6a563e21e3b1e",
+          "evidenceHash": "1b0828cc015b289f22754bc767b1608b5503bf20f981867b429023aadf4fc2a9"
+        }
+      ]
+    },
+    {
+      "source": "*This chant triggers and ends the next time an attack skill successfully hits.",
+      "text": "* 下次攻擊技能成功命中時，此聖歌會觸發並結束。",
+      "reason": "Crippling Anthem 4468/r2738755。按成功命中判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4468/variants/skill-version:gww:4468/notes/0",
+          "englishHash": "e27ea108cbb021154635ff2bee1cc58ca8170f343d303c468d509e423b42495a",
+          "evidenceHash": "a90c692a2b314097e434e68bb2845df83eb8b289ac13127f7ff70c359ba06e85"
+        }
+      ]
+    },
+    {
+      "source": "*This attack will also interrupt if you are under the effect of a skill that will cause a condition on the next attack, such as Anthem of Flame, but not Apply Poison.",
+      "text": "* 若你受火焰聖歌等效果影響，而該效果會讓下一次攻擊施加病症，此攻擊也會中斷目標。塗毒例外。",
+      "reason": "Disrupting Throw 15252/r2684135。保留前置病症效果以及塗毒例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15252/variants/skill-version:gww:15252/notes/0",
+          "englishHash": "1ec832f5cb857e7db495133eb162077315b7f3aeda239dd556be14f933d9a1f5",
+          "evidenceHash": "ad60be4459cf2e6490942948b3735fdd41253e918ca3777d9ae09830dbf56806"
+        }
+      ]
+    },
+    {
+      "source": "* Only the shouts/chants you activate after activating Enduring Harmony are affected.\n* Shouts/chants that you activate while under Enduring Harmony continue to have the extended duration if Enduring Harmony ends.",
+      "text": "* 只有啟動 Enduring Harmony 後再啟動的呼喊和聖歌，才會延長。\n* 在 Enduring Harmony 生效期間啟動的呼喊和聖歌，即使 Enduring Harmony 結束，仍保有延長後的持續時間。",
+      "reason": "Enduring Harmony 15230/r2684136。區分啟動時序和延長保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15230/variants/skill-version:gww:15230/notes/0",
+          "englishHash": "845526da9d6afbaa5407b25977571bf98706bd8b51afe0ea8cac3e87fca19fb8",
+          "evidenceHash": "b4374d75d8961c734b79482369b28b237894dfce2459bdfa677b1e3c6541ed69"
+        }
+      ]
+    },
+    {
+      "source": "*Consider using \"Dodge This!\", \"Go for the Eyes!\" and \"The Power Is Yours!\" to trigger this echo's effect as they are all cheap spammable shouts with typically low durations.",
+      "text": "* 可用「Dodge This!」、「攻擊要害！」和「The Power Is Yours!」觸發此迴響。這些呼喊消耗少，可頻繁使用，持續時間通常也很短。",
+      "reason": "Energizing Finale 15238/r2740742。保留三個技能例子以及三項特性。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15238/variants/skill-version:gww:15238/notes/0",
+          "englishHash": "fa15c706a3ef6c301a219304d4475b3c1c044fcfb22b3ee0b8b927913de2ea43",
+          "evidenceHash": "bd8a4ac7549f0edb7743e293b01529cb27fcd5584d3b67ed9fe141b95d09feaa"
+        }
+      ]
+    },
+    {
+      "source": "*Good synergy with \"Dodge This!\", \"Don't Trip!\", \"Go for the Eyes!\" and \"The Power Is Yours!\".\nContrary to the concise description, this skill causes healing and not health gain.",
+      "text": "* 可搭配「Dodge This!」、「Don't Trip!」、「攻擊要害！」和「The Power Is Yours!」。\n簡述寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Finale of Restoration 15239/r2724695。保留四個搭配並區分結算事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15239/variants/skill-version:gww:15239/notes/0",
+          "englishHash": "dac40cdefd0dccc2301427c14989b12bad3077117558a811054a74811eb39bb8",
+          "evidenceHash": "be623a1aaa58e111fcc648e66348522cfc7eb20689873e5ff1f4f328c96ce0cf"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the concise description, this skill causes healing and not health gain.",
+      "text": "錯誤：簡述寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Finale of Restoration 15239/r2724695。區分治療與直接增加體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15239/variants/skill-version:gww:15239/notes/1",
+          "englishHash": "e772a4a11e7755fd581804e369f4eca19570892af60dd5fda0fc7e22893d5485",
+          "evidenceHash": "be623a1aaa58e111fcc648e66348522cfc7eb20689873e5ff1f4f328c96ce0cf"
+        }
+      ]
+    },
+    {
+      "source": "*Good synergy with \"Go for the Eyes!\" (PvP) and \"The Power Is Yours!\".\nContrary to the concise description, this skill causes healing and not health gain.",
+      "text": "* 可搭配「攻擊要害！」（PvP）與「The Power Is Yours!」。\n簡述寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Finale of Restoration (PvP) 221974/r2726480。保留 PvP 搭配與治療事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15239/variants/skill-version:gww:221974/notes/0",
+          "englishHash": "4753d6d7888b4635fd98497a0099a9e4dc3509e4ec6c4829a35f3c408a00c4f8",
+          "evidenceHash": "a3586e6d2df6e413c5901414109c9487da83374c45a98f14dcd820686fc36d1a"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the concise description, this skill causes healing and not health gain.",
+      "text": "錯誤：簡述寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Finale of Restoration (PvP) 221974/r2726480。PvP 固定頁單獨綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15239/variants/skill-version:gww:221974/notes/1",
+          "englishHash": "e772a4a11e7755fd581804e369f4eca19570892af60dd5fda0fc7e22893d5485",
+          "evidenceHash": "a3586e6d2df6e413c5901414109c9487da83374c45a98f14dcd820686fc36d1a"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most skills that increase the rate of adrenaline gain by a multiplier, this increases all non-multiplier sources of adrenaline, not just the basic 1 strike from making an attack.",
+      "text": "異常：多數以倍率提高怒氣獲取量的技能只加成每次攻擊的基本 1 擊怒氣。此技能還會增加任何本身未套用倍率的怒氣來源。",
+      "reason": "Focused Anger 4510/r2739323。保持基本一擊和倍率來源判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4510/variants/skill-version:gww:4510/notes/1",
+          "englishHash": "bd6c1f1995e77d6556dc37440b6c8f7f6adc0329ddde37e90f6d156d15b372ac",
+          "evidenceHash": "4c2f28b50407ed143f39ae14553435b535b57009afb9d21bac5c9c753f115bfe"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill doesn't have punctuation in its name like other shouts, even though the character still shouts it with the punctuation.",
+      "text": "異常：此技能的名稱不像其他呼喊那樣帶標點，但角色仍會喊出帶有標點語氣的名稱。",
+      "reason": "Godspeed 15218/r2661943。名字標點與語音表現分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15218/variants/skill-version:gww:15218/notes/1",
+          "englishHash": "6f7348c161e584978caa7ced2cf347ccfa925b96c6d215887745c5a3c0669265",
+          "evidenceHash": "b26a83a39c0a71f5c54813e36668d1df64de8d895398db7bd48f7f41d0791f25"
+        }
+      ]
+    },
+    {
+      "source": "Unlike the descriptions of other Echo skills, this skill's descriptions do not mention that it cannot target spirits.",
+      "text": "其他迴響的說明會列出目標限制。此技能的說明省略了無法指定靈為目標。",
+      "reason": "Hasty Refrain 51845/r2738949。保留靈目標限制與描述省略。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51845/variants/skill-version:gww:51845/notes/0",
+          "englishHash": "07f9149acdb8d0d5c27e91db0f15a1f4cab27f28f076f884fc2aa27da07691d9",
+          "evidenceHash": "caad5e515eaaeebb4c2dae8c5c2967846cafe00e778639cf2a639c36b9c71869"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike the descriptions of other Echo skills, this skill's descriptions do not mention that it cannot target spirits.",
+      "text": "異常：其他迴響的說明會列出目標限制。此技能的說明省略了無法指定靈為目標。",
+      "reason": "Hasty Refrain 51845/r2738949。保持異常標籤和靈目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51845/variants/skill-version:gww:51845/notes/1",
+          "englishHash": "c4a0a032671ebc6810c346d50f209284322b34d854904c307deb93af8eb494ef",
+          "evidenceHash": "caad5e515eaaeebb4c2dae8c5c2967846cafe00e778639cf2a639c36b9c71869"
+        }
+      ]
+    },
+    {
+      "source": "*Malign Intervention's effect of summoning a masterless minion can be used to trigger this attack's bonus effects.\nIf the summoned creature Holy Spear is used on turns allied while the projectile is mid-flight, the extra AoE effect will still trigger but the attack will not register on the minion.",
+      "text": "* 惡性感染召喚出的無主僕從，可以用來觸發此攻擊的額外效果。\n若作為 Holy Spear 目標的召喚生物在投射物飛行期間變成盟友，額外的範圍效果仍會觸發，但僕從身上不會登記這次攻擊。",
+      "reason": "Holy Spear 51831/r2733291。區分無主召喚、飛行中陣營切換及兩種結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51831/variants/skill-version:gww:51831/notes/0",
+          "englishHash": "4595ca55d2d7fd870f709db3bdc44a723dccc0d776d3c7014b26ba86f7615205",
+          "evidenceHash": "e53f5a7f931dfdf0109dfe931d4659f7071b5ba9f507a016529c61ab2775bbc4"
+        }
+      ]
+    },
+    {
+      "source": "bug: If the summoned creature Holy Spear is used on turns allied while the projectile is mid-flight, the extra AoE effect will still trigger but the attack will not register on the minion.",
+      "text": "錯誤：若作為 Holy Spear 目標的召喚生物在投射物飛行期間變成盟友，額外的範圍效果仍會觸發，但僕從身上不會登記這次攻擊。",
+      "reason": "Holy Spear 51831/r2733291。保留飛行時點及範圍與單體結果差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51831/variants/skill-version:gww:51831/notes/1",
+          "englishHash": "340d07767bfb1041c22b1aeac5848dea43d8e3a015fb4b78e0c5b8170066a012",
+          "evidenceHash": "e53f5a7f931dfdf0109dfe931d4659f7071b5ba9f507a016529c61ab2775bbc4"
+        }
+      ]
+    },
+    {
+      "source": "Unlike most skills with zero activation time, this skill cannot be activated in the middle of another action and has a slight aftercast delay.",
+      "text": "多數沒有啟動時間的技能可在其他動作中啟動。此技能無法如此使用，而且施放後有短暫延遲。",
+      "reason": "Inspirational Speech 51837/r2731340。區分啟動時間和施放後延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51837/variants/skill-version:gww:51837/notes/0",
+          "englishHash": "368e89f3dc8c57a2c21de7a3e365d8fd91bd9d381df839b50e899db4563b6e77",
+          "evidenceHash": "2ae2354a0e96569941998af6c5e76f9192215041e36288781fe8cbd7db0de5d3"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike most skills with zero activation time, this skill cannot be activated in the middle of another action and has a slight aftercast delay.",
+      "text": "異常：多數沒有啟動時間的技能可在其他動作中啟動。此技能無法如此使用，而且施放後有短暫延遲。",
+      "reason": "Inspirational Speech 51837/r2731340。保留異常標記及兩項限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51837/variants/skill-version:gww:51837/notes/1",
+          "englishHash": "3a8bca12eaec29820e6016e8db44ecd8af12ab3071829780710baf2fa27d951f",
+          "evidenceHash": "2ae2354a0e96569941998af6c5e76f9192215041e36288781fe8cbd7db0de5d3"
+        }
+      ]
+    },
+    {
+      "source": "*The maximum healing limit refers to the total amount of healing through the skill, not just the bonus.\n*When a miniature is present, it counts as an ally and the user will gain additional healing.\n*With 0 Leadership, 11 allies are needed to get the maximum of 140 health. At 12 Leadership, only 5 allies are needed.\nContrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "* 治療上限指此技能的總治療量，包含額外治療。\n* 迷你寵物在場時會算作盟友，因此使用者會獲得額外治療。\n* 領導為 0 時，需要 11 名盟友才能達到 140 點體力的治療上限。領導為 12 時，只需 5 名盟友。\n技能說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Leader's Comfort 13482/r2733251。總量上限、寵物計數、兩組屬性和治療事件都保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13482/variants/skill-version:gww:13482/notes/0",
+          "englishHash": "5f900b27821d76b9a7fd66b7d8850811d8389896871761e4712d313374860a21",
+          "evidenceHash": "fb09bbb8ce1446c2c3d640e6e5cb5157a1b7ba59c4ce65ff16d7b7a7e56f09d2"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "錯誤：技能說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Leader's Comfort 13482/r2733251。區分兩種體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13482/variants/skill-version:gww:13482/notes/1",
+          "englishHash": "adbeb593320f391d99b68958a1fcb04ced2e4525c94a4a210a25f17e800e96f2",
+          "evidenceHash": "fb09bbb8ce1446c2c3d640e6e5cb5157a1b7ba59c4ce65ff16d7b7a7e56f09d2"
+        }
+      ]
+    },
+    {
+      "source": "*Synergy with Barbed Spear.",
+      "text": "* 可搭配荊棘之矛。",
+      "reason": "Maiming Spear 51842/r2684166。保留搭配技能唯一身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51842/variants/skill-version:gww:51842/notes/0",
+          "englishHash": "37681b4fb313342a91eb430c08bebc54842d9c8a6677b18201f2635da846effa",
+          "evidenceHash": "e603de49be77fa20c392c2d2f7af28365a1e95d6bb587c9f4cea99099f51f20f"
+        }
+      ]
+    },
+    {
+      "source": "*Since this is an attack skill, the damage connects at half the listed activation time.",
+      "text": "* 此技能屬於攻擊技能，傷害會在所列啟動時間過半時命中。",
+      "reason": "Mighty Throw 15255/r2738228。半程為傷害命中時點。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15255/variants/skill-version:gww:15255/notes/0",
+          "englishHash": "95cbe3662f735c7148ebaac31f09540209bb2aed8a0d3e814e14a9330499e84d",
+          "evidenceHash": "8451bfacd9d9a97efc66d9ee947b882825d51c3e8c83fdb4528a8ea1dcc2dbdb"
+        }
+      ]
+    },
+    {
+      "source": "*Since this is an attack skill, the damage connects at half the listed activation time.",
+      "text": "* 此技能屬於攻擊技能，傷害會在所列啟動時間過半時命中。",
+      "reason": "Mighty Throw (PvP) 321204/r2738950。PvP 固定頁相同，分別綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:321204/variants/skill-version:gww:321204/notes/0",
+          "englishHash": "95cbe3662f735c7148ebaac31f09540209bb2aed8a0d3e814e14a9330499e84d",
+          "evidenceHash": "ab3c31f671326493cea121491e8d33438edbe188e89a3ae9313a4fb9827c6a5e"
+        }
+      ]
+    },
+    {
+      "source": "*This skill has no activation animation or sound.",
+      "text": "* 此技能沒有啟動動畫或音效。",
+      "reason": "Natural Temper 15232/r2738656。分別保留視覺和聲音。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15232/variants/skill-version:gww:15232/notes/0",
+          "englishHash": "383636f4b3b434367b221f782e17dc1b126e0f900be6d30cd2280f1d0831d51c",
+          "evidenceHash": "a32778363bb32b5ce040a086403355c9d93854fa86a335c79c805a24e69a9296"
+        }
+      ]
+    },
+    {
+      "source": "*Good synergy with \"Dodge This!\", \"Go for the Eyes!\" and \"The Power Is Yours!\".\n*When using shouts or chants that end when using an attack skill, Purifying Finale will remove a condition :\n** After the next attack if \"Find Their Weakness!\", Anthem of Envy or Anthem of Flame ends. \n** Before the next attack if \"Go for the Eyes!\", Anthem of Weariness or Anthem of Disruption ends.",
+      "text": "* 可搭配「Dodge This!」、「攻擊要害！」和「The Power Is Yours!」。\n* 使用會在施展攻擊技能時結束的呼喊或聖歌，Purifying Finale 會移除一項病症。\n** 「找出弱點！」、妒忌聖歌或火焰聖歌結束時，在下一次攻擊後移除。\n** 「攻擊要害！」、Anthem of Weariness 或 Anthem of Disruption 結束時，在下一次攻擊前移除。",
+      "reason": "Purifying Finale 15245/r2721043。保留各三個技能分組及移除先後。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15245/variants/skill-version:gww:15245/notes/0",
+          "englishHash": "28c8e94ab83c1c3c46d012bb6bad8fc66ed9b3806297a81e3703f44a3fa08083",
+          "evidenceHash": "230ca3a947b20bac86d04e89476a26264890bd7ea341c68eb38b7699b690e2c9"
+        }
+      ]
+    },
+    {
+      "source": "*If profession is not a factor, Antidote Signet is a better skill.\n*Synergies with Cautery Signet.",
+      "text": "* 若職業不受限制，解毒紋章是更好的選擇。\n* 可搭配淨潔紋章。",
+      "reason": "Remedy Signet 15263/r2645488。保留職業前提與比較和搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15263/variants/skill-version:gww:15263/notes/0",
+          "englishHash": "c4d41a6e3fa6dc4dbdda9e43811faf9d2176acc37f14c365462df404968dfd73",
+          "evidenceHash": "77aa110d4b9b0d1fcf9047dbbbe6255f2574d379d29179aed54e3097237d3a81"
+        }
+      ]
+    },
+    {
+      "source": "* Is useful between battles to build and maintain adrenaline and start the next battle with all adrenaline skills charged.\n** \"I Am the Strongest\" is good for this due to its incredibly long duration. \n* Has synergy with the Warrior Shout \"For Great Justice!\".",
+      "text": "* 可在戰鬥間累積並維持怒氣，讓所有怒氣技能在下次開戰時已充滿。\n** 「I Am the Strongest」持續時間很長，適合此用途。\n* 可搭配戰士呼喊「For Great Justice!」。",
+      "reason": "Signet of Aggression 15264/r2692345。保留戰鬥間時點、長效呼喊和另一戰士呼喊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15264/variants/skill-version:gww:15264/notes/0",
+          "englishHash": "cc2edccff4f034f6cd1d30f316448303b9a0f01a89ead38c838f0a7c78116d78",
+          "evidenceHash": "6cc8a1cbb84c7288ba7871c07c7c8a7d8c24bfc6e7a99c79045de38162178343"
+        }
+      ]
+    },
+    {
+      "source": "* Party members within earshot counts any living party members, including the user; it does not include dead ones.",
+      "text": "* 音量所及範圍內的隊伍成員只計入存活者，包含使用者本人。",
+      "reason": "Signet of Return 13944/r2738922。保留存活狀態、隊伍、範圍與自己。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13944/variants/skill-version:gww:13944/notes/0",
+          "englishHash": "befbe07eb4d838ca6b99cb2150023500662f69a09250b36ddcfb5cfcfa07ac3b",
+          "evidenceHash": "86820e50e74fa4f96ad3179471d2bb30220be527d240c176f9804efc73f86533"
+        }
+      ]
+    },
+    {
+      "source": "* Party members within earshot only counts living party members, including the user.",
+      "text": "* 音量所及範圍內的隊伍成員只計入存活者，包含使用者本人。",
+      "reason": "Signet of Return (PvP) 207556/r2738952。PvP 原文的計數限制逐欄綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13944/variants/skill-version:gww:207556/notes/0",
+          "englishHash": "b692593da909565461f70a9ce5623af8feac95fb564942e04a01f8cac400de52",
+          "evidenceHash": "866879649cea8fccfcd9923744c90206a61130c05607fab9d941791ecc0dd87d"
+        }
+      ]
+    },
+    {
+      "source": "bug: If you use a skill or combination of skills and effects that grant +46 or more armor rating, Soldier's Fury's armor penalty does not function. See also armor calculation.",
+      "text": "錯誤：如果單一技能，或多個技能及效果合計提供 +46 以上的護甲，Soldier's Fury 的護甲懲罰便不會生效。另見護甲計算。",
+      "reason": "Soldier's Fury 4511/r2706293。保留護甲數值、含門檻及懲罰。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4511/variants/skill-version:gww:4511/notes/2",
+          "englishHash": "960d65e711921c844aa49068b5c6e908d0f9501c5d8251c8dc3e120e35f8be62",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        }
+      ]
+    },
+    {
+      "source": "*After reaching the first allegiance rank, Kurzick/Luxon Supporter, level 20 characters may learn this skill from a Kurzick Bureaucrat or Luxon Scavenger for 3,000 faction.\n*The skill icon for the Kurzick version is on top, and the icon for the Luxon version is on the bottom.\n*Anthem of Weariness, Anthem of Flame, and \"Find Their Weakness!\" will trigger before Spear of Fury.\nWhen sorting skills by campaign, this is listed under Core although it's a Factions skill.",
+      "text": "* 達到第一級陣營稱號 Kurzick Supporter 或 Luxon Supporter 後，20 級角色可向庫茲柯理事或 Luxon Scavenger 花費 3,000 點陣營聲望學習此技能。\n* 庫茲柯版的技能圖示在上，勒克森版在下。\n* Anthem of Weariness、火焰聖歌與「找出弱點！」會先於 Spear of Fury 觸發。\n按戰役排序時，此技能會列在核心分類，雖然它屬於《盟與敵》。",
+      "reason": "Spear of Fury 41157/r2732692。保留稱號級別、角色等級、陣營代價和來源人員及顯示、觸發順序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41157/variants/skill-version:gww:41157/notes/0",
+          "englishHash": "63e9ff6dc3825f368817c935352c30e7ab1be2fbb746b339eff168f60a380eff",
+          "evidenceHash": "8da2b46c9c3bee012d52f440fd0dd4a11deab9583ec3cf3149fb70cf0fa15ccc"
+        }
+      ]
+    },
+    {
+      "source": "bug: When sorting skills by campaign, this is listed under Core although it's a Factions skill.",
+      "text": "錯誤：按戰役排序時，此技能會列在核心分類，雖然它屬於《盟與敵》。",
+      "reason": "Spear of Fury 41157/r2732692。保留介面與戰役來源差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41157/variants/skill-version:gww:41157/notes/1",
+          "englishHash": "0cd4831d711b8d8a6972440640f4af564df19b030b10640191b5968b0eda320f",
+          "evidenceHash": "8da2b46c9c3bee012d52f440fd0dd4a11deab9583ec3cf3149fb70cf0fa15ccc"
+        }
+      ]
+    },
+    {
+      "source": "* Works well if you get blinded.\n* Consider using this attack while behind an object to remove a condition.",
+      "text": "* 在你失明時特別有用。\n* 可在物體後方使用此攻擊，以移除一項病症。",
+      "reason": "Spear of Redemption 51824/r2733293。保留失明與遮擋可利用條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51824/variants/skill-version:gww:51824/notes/0",
+          "englishHash": "0a9000d301d5a309c577cdb85067946c7aca77cbdc50f7bc528d4d42f5431c93",
+          "evidenceHash": "17f495eed581fb251e2f56838b618e9b499ec02007f07219c906a58f57ac8102"
+        }
+      ]
+    },
+    {
+      "source": "Contrary to what the concise description suggests, this is not a melee attack, but a spear attack with touch range. Skills such as Strength of Honor will not trigger. \"Can't Touch This!\" will protect against this skill.\n*The AI will use this skill as a normal attack skill, regardless of the Daze effect or melee range requirement.",
+      "text": "簡述所指分類有誤。這是接觸範圍的矛術攻擊，榮耀之力等近戰效果不會觸發。「Can't Touch This!」可抵禦此技能。\n* AI 會像使用一般攻擊技能一樣使用此技能，不考慮暈眩效果或近距離要求。",
+      "reason": "Spear Swipe 51826/r2733292。保留矛術分類、接觸範圍、兩種互動與 AI 行為。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51826/variants/skill-version:gww:51826/notes/0",
+          "englishHash": "de9b58ef1273cacb1c90e772c4a4676a6029c6610955a483d3aeba7a1f59bf5a",
+          "evidenceHash": "f780ebdef25001111c56ba9ee34818e4ab9d614ad17645ead103868f9a2a5e9f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Contrary to what the concise description suggests, this is not a melee attack, but a spear attack with touch range. Skills such as Strength of Honor will not trigger. \"Can't Touch This!\" will protect against this skill.",
+      "text": "異常：簡述所指分類有誤。這是接觸範圍的矛術攻擊，榮耀之力等近戰效果不會觸發。「Can't Touch This!」可抵禦此技能。",
+      "reason": "Spear Swipe 51826/r2733292。保留技能類型、距離和影響。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51826/variants/skill-version:gww:51826/notes/1",
+          "englishHash": "51e849a397d40b75f39b4d392b87561730462dff8e811ed41515d02c06449139",
+          "evidenceHash": "f780ebdef25001111c56ba9ee34818e4ab9d614ad17645ead103868f9a2a5e9f"
+        }
+      ]
+    },
+    {
+      "source": "* The daze will trigger if this skill is used in conjunction with condition-applying skills such as Anthem of Weariness or Apply Poison.",
+      "text": "* 搭配 Anthem of Weariness 或塗毒等會施加病症的技能時，此技能會觸發暈眩。",
+      "reason": "Stunning Strike 4536/r2733256。保留相容病症來源和暈眩結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4536/variants/skill-version:gww:4536/notes/0",
+          "englishHash": "e7fb51a945b26bf86e8125bddb8a5eeceed19150b7e981f6132db793ae7c00a0",
+          "evidenceHash": "ce0f7fc453cdaa2776394506a42a95f2d1a2795765cdfb5ee70014e42f1da6e9"
+        }
+      ]
+    },
+    {
+      "source": "*Since this is an attack skill, the activation time is actually 0.5 seconds.",
+      "text": "* 此技能屬於攻擊技能，實際啟動時間是 0.5 秒。",
+      "reason": "Unblockable Throw 15259/r2738954。保留分類及實際時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15259/variants/skill-version:gww:15259/notes/0",
+          "englishHash": "1297e0bd851166d000151f7e76618b9463f8ed5a7540ce13170285ae091fcb49",
+          "evidenceHash": "1486f9c9feeac5d62f197c3ea768dfb98304368411c39af35b462608295264e4"
+        }
+      ]
+    },
+    {
+      "source": "* In PvE, one may consider using an Spear Grip of the Assassin to increase the chance for critical hits.",
+      "text": "* 在 PvE 中，可使用 Spear Grip of the Assassin 來提高暴擊機率。",
+      "reason": "Vicious Attack 2628/r2733255。保留模式、武器強化和效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2628/variants/skill-version:gww:2628/notes/0",
+          "englishHash": "08adad8b1e08805cd8883e92d30f86bde0ec1e15b9d77a2990431d7599d1942e",
+          "evidenceHash": "30b1e756820469b235df53ac0e38021acdc6636582f4c31c1dcea29433470cb0"
+        }
+      ]
+    },
+    {
+      "source": "*Weakness is applied when this attack hits the target.",
+      "text": "* 此攻擊命中目標時會施加虛弱。",
+      "reason": "Wearying Spear 15260/r2733248。病症取決於命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15260/variants/skill-version:gww:15260/notes/0",
+          "englishHash": "c4fdc26fc0cebc5860210a98009c9b5b5242bcdc31fd537dc91ed1854ec6bf8c",
+          "evidenceHash": "d0ab904ba18135319f166dd0b690f7b49edd324126eea225e34d0ff84ecc88a6"
+        }
+      ]
+    },
+    {
+      "source": "* Wastrel's Collapse has a similar drawback, but instead disables non-dagger attack skills.",
+      "text": "* 偷襲也有類似副作用，但停用的是非匕首攻擊技能。",
+      "reason": "Wild Throw 15262/r2743329。比較懲罰作用於非匕首。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15262/variants/skill-version:gww:15262/notes/0",
+          "englishHash": "1fb327dc4c37f7fd26ae929f9597fce51ffe9a4ad001ae4ed55a434415983eb8",
+          "evidenceHash": "7f4c85e6539ff71c2a93f8937a024987b8f90b9cb80e1c61b9321baa07076545"
+        }
+      ]
+    },
+    {
+      "source": "*This chant is triggered the next time an attack skill is successfully activated.",
+      "text": "* 下次成功啟動攻擊技能時，此聖歌會觸發。",
+      "reason": "Zealous Anthem 15248/r2731345。保留成功啟動時點。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15248/variants/skill-version:gww:15248/notes/0",
+          "englishHash": "38b0b5c24518cc0a096be8d7ce4d141c3cc98a089a7c508d0f9bd0160d0f442a",
+          "evidenceHash": "4edc328567a92a4c51691ecf46992560e17a5a6ffcb4d3d7cb531be2fbc89249"
+        }
+      ]
+    }
+  ]
+}

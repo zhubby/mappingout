@@ -1,0 +1,930 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Glyph. For 15 seconds, your next 1 spell cannot be interrupted and ignores the effects of being Dazed.",
+      "text": "符號。在接下來的 15 秒內，你最先施放的 1 個魔法無法被打斷，也不受暈眩影響。",
+      "reason": "Glyph of Concentration 16251/r2732915。下一個魔法同時享有防止打斷與忽略暈眩兩項效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16251/variants/skill-version:gww:16251/description",
+          "englishHash": "c99a919fe6a78b3d45e39723402c9f4b9f8e9933f4f5a037fa189f590ebe6caa",
+          "evidenceHash": "25baa748982f46d33daba42d80bbbf6018bcc9813a1bda5ab806d4f0c8c7a6d8"
+        }
+      ]
+    },
+    {
+      "source": "Glyph. For 15 seconds, your next 1 spell cannot be interrupted and ignores the effects of being Dazed.",
+      "text": "符號。在接下來的 15 秒內，你最先施放的 1 個魔法無法被打斷，也不受暈眩影響。",
+      "reason": "Glyph of Concentration 16251/r2732915。下一個魔法同時享有防止打斷與忽略暈眩兩項效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16251/variants/skill-version:gww:16251/descriptionTemplate",
+          "englishHash": "c99a919fe6a78b3d45e39723402c9f4b9f8e9933f4f5a037fa189f590ebe6caa",
+          "evidenceHash": "25baa748982f46d33daba42d80bbbf6018bcc9813a1bda5ab806d4f0c8c7a6d8"
+        }
+      ]
+    },
+    {
+      "source": "Glyph. (15 seconds.) Your next 1 spell cannot be interrupted and is unaffected by the Dazed condition.",
+      "text": "符號。在接下來的 15 秒內，你最先施放的 1 個魔法無法被打斷，也不受暈眩影響。",
+      "reason": "Glyph of Concentration 16251/r2732915。下一個魔法同時享有防止打斷與忽略暈眩兩項效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16251/variants/skill-version:gww:16251/conciseDescription",
+          "englishHash": "600d0474edb26d03c5488d65b7c097e2341799a6de503c2df0c6ca8a7f96c6ec",
+          "evidenceHash": "25baa748982f46d33daba42d80bbbf6018bcc9813a1bda5ab806d4f0c8c7a6d8"
+        }
+      ]
+    },
+    {
+      "source": "Elite Signet. All of your signets except Keystone Signet are recharged. For 20 seconds, the next 0…5…6 times you use a signet that targets a foe, all other foes adjacent to your target take 15…51…60 damage and are interrupted.",
+      "text": "精英紋章。讓你除楔石紋章以外的所有紋章立即完成冷卻。接下來 20 秒內，你以敵人為目標使用紋章的前 0…5…6 次，每次都會打斷與該目標相鄰的所有其他敵人，並使其受到 15…51…60 點傷害。",
+      "reason": "Keystone Signet 1653/r2664408。初始冷卻排除楔石紋章。後續效果要求紋章以敵人為目標，傷害及打斷落在目標相鄰的其他敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1653/variants/skill-version:gww:1653/description",
+          "englishHash": "dac3957196ae9500cfd04c3a0d137a21ce580337ddc78c448d8368d5521de2bb",
+          "evidenceHash": "91ac38f0f8d50ea4d13576e7ca70e9d2ea4313e5a8afbbe02a7054c0763a7d0f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Signet. All of your signets except Keystone Signet are recharged. For 20 seconds, the next [[MO:growth:0:var1]] times you use a signet that targets a foe, all other foes adjacent to your target take [[MO:growth:0:var2]] damage and are interrupted.",
+      "text": "精英紋章。讓你除楔石紋章以外的所有紋章立即完成冷卻。接下來 20 秒內，你以敵人為目標使用紋章的前 [[MO:growth:0:var1]] 次，每次都會打斷與該目標相鄰的所有其他敵人，並使其受到 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "Keystone Signet 1653/r2664408。初始冷卻排除楔石紋章。後續效果要求紋章以敵人為目標，傷害及打斷落在目標相鄰的其他敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1653/variants/skill-version:gww:1653/descriptionTemplate",
+          "englishHash": "4bf94250b5a9a40daaaba9fd4acd3daa34e052e8e721ff2fe41a84cde3872e90",
+          "evidenceHash": "91ac38f0f8d50ea4d13576e7ca70e9d2ea4313e5a8afbbe02a7054c0763a7d0f"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Send out a Lightning Javelin that strikes for 15…43…50 lightning damage if it hits. Lightning Javelin interrupts attacking foes. This spell has 25% armor penetration and strikes all foes between you and your target.",
+      "text": "咒文魔法。投出閃電標槍，若命中便造成 15…43…50 點閃電傷害。閃電標槍會打斷正在攻擊的敵人。此魔法具有 25% 護甲穿透，並命中你與目標之間的所有敵人。",
+      "reason": "Lightning Javelin 1942/r2738951。打斷的對象是正在攻擊的敵人。保留命中傷害、護甲穿透及原文的線形範圍。閃電標槍依 6175/r23420。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1942/variants/skill-version:gww:1942/description",
+          "englishHash": "ec611268036ad1c90fd4ab2ae9a26d8ba4dbc63d4f966b5573816365d0962241",
+          "evidenceHash": "b105a10a571d767f48aefd374fbe7228434ee4725ac4e9e2d3907640fbf4705d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Send out a Lightning Javelin that strikes for [[MO:growth:0:var1]] lightning damage if it hits. Lightning Javelin interrupts attacking foes. This spell has 25% armor penetration and strikes all foes between you and your target.",
+      "text": "咒文魔法。投出閃電標槍，若命中便造成 [[MO:growth:0:var1]] 點閃電傷害。閃電標槍會打斷正在攻擊的敵人。此魔法具有 25% 護甲穿透，並命中你與目標之間的所有敵人。",
+      "reason": "Lightning Javelin 1942/r2738951。打斷的對象是正在攻擊的敵人。保留命中傷害、護甲穿透及原文的線形範圍。閃電標槍依 6175/r23420。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1942/variants/skill-version:gww:1942/descriptionTemplate",
+          "englishHash": "9aa4a2238c18947912cb58b328c470cdc7e6cbaf1c68bb5ba081a9c3cb8250c5",
+          "evidenceHash": "b105a10a571d767f48aefd374fbe7228434ee4725ac4e9e2d3907640fbf4705d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Projectile: Deals 15…43…50 lightning damage. Interrupts if your target is attacking. 25% armor penetration. Strikes all foes between you and your target.",
+      "text": "咒文魔法。投射物：造成 15…43…50 點閃電傷害。若目標正在攻擊，便打斷目標。具有 25% 護甲穿透，並命中你與目標之間的所有敵人。",
+      "reason": "Lightning Javelin 1942/r2738951。打斷的對象是正在攻擊的敵人。保留命中傷害、護甲穿透及原文的線形範圍。閃電標槍依 6175/r23420。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1942/variants/skill-version:gww:1942/conciseDescription",
+          "englishHash": "2776ffc6d9cbe2a56fe015f5a8490d88a7a19fc5e860b0617b3ed095556a58a3",
+          "evidenceHash": "b105a10a571d767f48aefd374fbe7228434ee4725ac4e9e2d3907640fbf4705d"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. This attack interrupts an action if it hits. If you are enchanted, any skill you interrupt is disabled for additional 1…8…10 seconds. This attack does 50% normal damage.",
+      "text": "鐮刀攻擊技能。若命中，便打斷目標正在進行的動作。若你受到加持影響，被你打斷的技能會額外停用 1…8…10 秒。此攻擊造成通常傷害的 50%。",
+      "reason": "Lyssa's Assault 13460/r2684185。命中觸發打斷。受到加持時，被打斷的技能才額外停用。保留正常傷害的 50%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13460/variants/skill-version:gww:13460/description",
+          "englishHash": "31d42a08b65eb1cd75bb978c259d7fcfdacd5fd2019631993421516da3e3ff2f",
+          "evidenceHash": "e0d7da50335b975c318ba63ec6a7f082ed958b9f4614eb6f36890deb7e1bfec5"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. This attack interrupts an action if it hits. If you are enchanted, any skill you interrupt is disabled for additional [[MO:growth:0:var1]] seconds. This attack does 50% normal damage.",
+      "text": "鐮刀攻擊技能。若命中，便打斷目標正在進行的動作。若你受到加持影響，被你打斷的技能會額外停用 [[MO:growth:0:var1]] 秒。此攻擊造成通常傷害的 50%。",
+      "reason": "Lyssa's Assault 13460/r2684185。命中觸發打斷。受到加持時，被打斷的技能才額外停用。保留正常傷害的 50%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13460/variants/skill-version:gww:13460/descriptionTemplate",
+          "englishHash": "9d5b422bed1791e539c7e0176a6d83f832cf0c461b796ad7cfd6e2d774854a2c",
+          "evidenceHash": "e0d7da50335b975c318ba63ec6a7f082ed958b9f4614eb6f36890deb7e1bfec5"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. Interrupts an action. If you are enchanted, the interrupted skill is disabled for an additional 1…8…10 seconds. This attack does 50% of normal damage.",
+      "text": "鐮刀攻擊技能。打斷一個動作。若你受到加持影響，被打斷的技能會額外停用 1…8…10 秒。此攻擊造成通常傷害的 50%。",
+      "reason": "Lyssa's Assault 13460/r2684185。命中觸發打斷。受到加持時，被打斷的技能才額外停用。保留正常傷害的 50%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13460/variants/skill-version:gww:13460/conciseDescription",
+          "englishHash": "6c03befc3520c19255c59a64dd776d42e3eadfd9dae54bc8bae22839f1c48ab8",
+          "evidenceHash": "e0d7da50335b975c318ba63ec6a7f082ed958b9f4614eb6f36890deb7e1bfec5"
+        }
+      ]
+    },
+    {
+      "source": "Stance. For 1…31…38 seconds, the next time you would be interrupted, you are not interrupted.",
+      "text": "態勢。持續 1…31…38 秒，防止你下一次被打斷。",
+      "reason": "Mantra of Concentration 1650/r2667371。保護只作用於期限內下一次原本會發生的打斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1650/variants/skill-version:gww:1650/description",
+          "englishHash": "0ef226d3b8e560697217fafbd666c8f97ec694b1a1476c3e2770f93901f296a4",
+          "evidenceHash": "4246a2584628f017c0bf21dc87f3c51594c4fac2ae9e1d26dc1c9b6903aed10f"
+        }
+      ]
+    },
+    {
+      "source": "Stance. For [[MO:growth:0:var1]] seconds, the next time you would be interrupted, you are not interrupted.",
+      "text": "態勢。持續 [[MO:growth:0:var1]] 秒，防止你下一次被打斷。",
+      "reason": "Mantra of Concentration 1650/r2667371。保護只作用於期限內下一次原本會發生的打斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1650/variants/skill-version:gww:1650/descriptionTemplate",
+          "englishHash": "9897515368dbdf1f9209ac34726027552638384a7d46ee538cf75ffa53d6ed40",
+          "evidenceHash": "4246a2584628f017c0bf21dc87f3c51594c4fac2ae9e1d26dc1c9b6903aed10f"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (1…31…38 seconds.) The next time you would be interrupted, you are not interrupted.",
+      "text": "態勢。持續 1…31…38 秒，防止你下一次被打斷。",
+      "reason": "Mantra of Concentration 1650/r2667371。保護只作用於期限內下一次原本會發生的打斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1650/variants/skill-version:gww:1650/conciseDescription",
+          "englishHash": "a3351b094f5fbaa855ce862d783a22bab2207c0ae6470f5b47c515a2c82983b6",
+          "evidenceHash": "4246a2584628f017c0bf21dc87f3c51594c4fac2ae9e1d26dc1c9b6903aed10f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 1…8…10 seconds, target foe and all nearby foes are hexed with Panic. When a foe hexed with Panic successfully uses a skill, all other nearby foes are interrupted.",
+      "text": "精英降咒魔法。對目標敵人及其附近所有敵人施加恐慌，持續 1…8…10 秒。每當受恐慌影響的敵人成功使用技能時，便打斷該敵人附近的所有其他敵人。",
+      "reason": "Panic 1494/r2695691。成功使用技能的敵人是後續打斷範圍的中心。恐慌名稱依 3623/r28080。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1494/variants/skill-version:gww:1494/description",
+          "englishHash": "670409731e539885d3dfe765ceb82e79751a1b9797a0bc55cef8baebd61ad8be",
+          "evidenceHash": "0f9acab4c87f8084020a053571cb872013c31591fbefaeb99a60b63d46bb1f94"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, target foe and all nearby foes are hexed with Panic. When a foe hexed with Panic successfully uses a skill, all other nearby foes are interrupted.",
+      "text": "精英降咒魔法。對目標敵人及其附近所有敵人施加恐慌，持續 [[MO:growth:0:var1]] 秒。每當受恐慌影響的敵人成功使用技能時，便打斷該敵人附近的所有其他敵人。",
+      "reason": "Panic 1494/r2695691。成功使用技能的敵人是後續打斷範圍的中心。恐慌名稱依 3623/r28080。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1494/variants/skill-version:gww:1494/descriptionTemplate",
+          "englishHash": "b0c4f54e8d7d3ed35775a7953ef15f11fa3c9fc5ae9c7db993a08306524667fe",
+          "evidenceHash": "0f9acab4c87f8084020a053571cb872013c31591fbefaeb99a60b63d46bb1f94"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Also hexes foes near your target (1…8…10 seconds). Interrupts all other nearby foes whenever a hexed foe successfully activates a skill.",
+      "text": "精英降咒魔法。對目標及其附近的敵人施加降咒，持續 1…8…10 秒。每當受降咒影響的敵人成功啟動技能時，便打斷該敵人附近的所有其他敵人。",
+      "reason": "Panic 1494/r2695691。成功使用技能的敵人是後續打斷範圍的中心。恐慌名稱依 3623/r28080。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1494/variants/skill-version:gww:1494/conciseDescription",
+          "englishHash": "6d90f2d41d9a1f3e56a82d89e749b8f3b47fb3593d972ba41b9811caba03d0df",
+          "evidenceHash": "0f9acab4c87f8084020a053571cb872013c31591fbefaeb99a60b63d46bb1f94"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. If target foe is casting a spell or chant, that skill and all skills of the same attribute are disabled for 1…10…12 seconds and that skill is interrupted.",
+      "text": "精英咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並停用該技能及同屬性的所有技能，持續 1…10…12 秒。",
+      "reason": "Power Block 1493/r2666055。目標正在施放魔法或聖歌時才觸發。只有該技能被打斷，停用另及同屬性技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1493/variants/skill-version:gww:1493/description",
+          "englishHash": "e636c7bfac6138607cc5756f5c62a5546d91c18b96299832fb3c59cba76f9849",
+          "evidenceHash": "43420089a8b85c53f522f1a6c504913c2f288c078524fc0a1f15b2e0389d1f0d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. If target foe is casting a spell or chant, that skill and all skills of the same attribute are disabled for [[MO:growth:0:var1]] seconds and that skill is interrupted.",
+      "text": "精英咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並停用該技能及同屬性的所有技能，持續 [[MO:growth:0:var1]] 秒。",
+      "reason": "Power Block 1493/r2666055。目標正在施放魔法或聖歌時才觸發。只有該技能被打斷，停用另及同屬性技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1493/variants/skill-version:gww:1493/descriptionTemplate",
+          "englishHash": "98c03ac7cb19048f0a76a1751f8c24b18e7ff872dc2dc1e971fc79eb1bff584d",
+          "evidenceHash": "43420089a8b85c53f522f1a6c504913c2f288c078524fc0a1f15b2e0389d1f0d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. If target foe is casting a spell or chant, that skill and all skills of the same attribute are disabled (1…10…12 seconds) and that skill is interrupted.",
+      "text": "精英咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並停用該技能及同屬性的所有技能，持續 1…10…12 秒。",
+      "reason": "Power Block 1493/r2666055。目標正在施放魔法或聖歌時才觸發。只有該技能被打斷，停用另及同屬性技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1493/variants/skill-version:gww:1493/conciseDescription",
+          "englishHash": "ec3a436452c3ede449d88e0789673c6a1aac20ffea02e23205e42b0d4053fdf3",
+          "evidenceHash": "43420089a8b85c53f522f1a6c504913c2f288c078524fc0a1f15b2e0389d1f0d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and you gain 1…25…31 Energy.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，你獲得 1…25…31 點能量。",
+      "reason": "Power Drain 1666/r2683765。能量由施法者獲得。保留魔法或聖歌的觸發條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1666/variants/skill-version:gww:1666/description",
+          "englishHash": "b03f17e4486972a1b95e67ecda486353965b8ec4d5374d7785b161c57cf18af5",
+          "evidenceHash": "1abbeb99f6cbd710592acb1cdd1e9291d8339e1354b6b32f9f448c3be32cedf9"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and you gain [[MO:growth:0:var1]] Energy.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，你獲得 [[MO:growth:0:var1]] 點能量。",
+      "reason": "Power Drain 1666/r2683765。能量由施法者獲得。保留魔法或聖歌的觸發條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1666/variants/skill-version:gww:1666/descriptionTemplate",
+          "englishHash": "34deb1505e144744c610d69b55d79b181c56569bd2244edd9f61775ea94ad84d",
+          "evidenceHash": "1abbeb99f6cbd710592acb1cdd1e9291d8339e1354b6b32f9f448c3be32cedf9"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Interrupts a spell or chant. Interruption effect: you gain 1…25…31 Energy.",
+      "text": "咒文魔法。打斷魔法或聖歌。打斷效果：你獲得 1…25…31 點能量。",
+      "reason": "Power Drain 1666/r2683765。能量由施法者獲得。保留魔法或聖歌的觸發條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1666/variants/skill-version:gww:1666/conciseDescription",
+          "englishHash": "75ca51e7592932c2b102c524dfcb613346831a58a9d7eb5bb15fc1d7b13b9cbf",
+          "evidenceHash": "1abbeb99f6cbd710592acb1cdd1e9291d8339e1354b6b32f9f448c3be32cedf9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. If target foe is casting a spell or chant, that skill is interrupted and for 4…9…10 seconds, that foe has -2 Energy degeneration.",
+      "text": "精英降咒魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並使該敵人在接下來的 4…9…10 秒內受到 −2 能量衰減。",
+      "reason": "Power Flux 1492/r2731200。−2 表示能量衰減速率。持續時間只修飾衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1492/variants/skill-version:gww:1492/description",
+          "englishHash": "6ef752453a5fd3d66648a8733e107eab3bc5fd9a9b71b762cea5bf4cc8e0380d",
+          "evidenceHash": "9e37a4ff8fac1bfc7bbdf0a20598a3910e229e8979258017dcb8b1723572edda"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. If target foe is casting a spell or chant, that skill is interrupted and for [[MO:growth:0:var1]] seconds, that foe has -2 Energy degeneration.",
+      "text": "精英降咒魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並使該敵人在接下來的 [[MO:growth:0:var1]] 秒內受到 −2 能量衰減。",
+      "reason": "Power Flux 1492/r2731200。−2 表示能量衰減速率。持續時間只修飾衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1492/variants/skill-version:gww:1492/descriptionTemplate",
+          "englishHash": "369a8aca7ecc5cbfdf7e6178e1105676ca796940eff716cedaefd1eb524a3054",
+          "evidenceHash": "9e37a4ff8fac1bfc7bbdf0a20598a3910e229e8979258017dcb8b1723572edda"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Interrupts a spell or chant. Interruption effect: -2 Energy degeneration (4…9…10 seconds).",
+      "text": "精英降咒魔法。打斷魔法或聖歌。打斷效果：造成 −2 能量衰減，持續 4…9…10 秒。",
+      "reason": "Power Flux 1492/r2731200。−2 表示能量衰減速率。持續時間只修飾衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1492/variants/skill-version:gww:1492/conciseDescription",
+          "englishHash": "6daa99a398bc6d1ea9fe47591a2d3db3d8486ea9d4cfc2710036b5b5af3ceec7",
+          "evidenceHash": "9e37a4ff8fac1bfc7bbdf0a20598a3910e229e8979258017dcb8b1723572edda"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and target foe loses 3…14…17 Energy.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，該敵人失去 3…14…17 點能量。",
+      "reason": "Power Leak 1497/r2727769。能量由目標敵人失去。保留固定成長範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1497/variants/skill-version:gww:1497/description",
+          "englishHash": "290f740b3e51dfec9b6df4cea02b69f6fa2c1e44464d3ecd769adff17d0ed57a",
+          "evidenceHash": "bc448ecfacdf777ff1b1cfe786255a9af840e79a951b21cac797cc48c4fe706b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and target foe loses [[MO:growth:0:var1]] Energy.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，該敵人失去 [[MO:growth:0:var1]] 點能量。",
+      "reason": "Power Leak 1497/r2727769。能量由目標敵人失去。保留固定成長範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1497/variants/skill-version:gww:1497/descriptionTemplate",
+          "englishHash": "f0be68618964fc868e218266318501cfd1cb93f41522aa35d27b9ebd8584636a",
+          "evidenceHash": "bc448ecfacdf777ff1b1cfe786255a9af840e79a951b21cac797cc48c4fe706b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Interrupts a spell or chant. Interruption effect: causes 3…14…17 Energy loss.",
+      "text": "咒文魔法。打斷魔法或聖歌。打斷效果：使目標敵人失去 3…14…17 點能量。",
+      "reason": "Power Leak 1497/r2727769。能量由目標敵人失去。保留固定成長範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1497/variants/skill-version:gww:1497/conciseDescription",
+          "englishHash": "1f60fb75ee1cff464fd4130180fe56d02c4e1976e44dbfab0e30e02e6a5da02a",
+          "evidenceHash": "bc448ecfacdf777ff1b1cfe786255a9af840e79a951b21cac797cc48c4fe706b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and disabled for an additional 5…11…13 seconds.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並將其額外停用 5…11…13 秒。",
+      "reason": "Power Lock 51848/r2733278。停用的是被打斷的技能。額外停用時間按固定成長值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51848/variants/skill-version:gww:51848/description",
+          "englishHash": "e0f8f77a5a15bba76818021169b26843599428b1bdb9a087d1e5283d999b332d",
+          "evidenceHash": "b09171167eb060095aff34b05c47670b286f8dbce3a7af99ddc19e1ac1aa8cd1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and disabled for an additional [[MO:growth:0:var1]] seconds.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並將其額外停用 [[MO:growth:0:var1]] 秒。",
+      "reason": "Power Lock 51848/r2733278。停用的是被打斷的技能。額外停用時間按固定成長值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51848/variants/skill-version:gww:51848/descriptionTemplate",
+          "englishHash": "df110f395ae050778205061d3d7a25d906bc5c1b589c2a62fd660f0d72e8a1ed",
+          "evidenceHash": "b09171167eb060095aff34b05c47670b286f8dbce3a7af99ddc19e1ac1aa8cd1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Interrupts a spell or chant. Interruption effect: interrupted spell or chant is disabled for +5…11…13 seconds.",
+      "text": "咒文魔法。打斷魔法或聖歌。打斷效果：被打斷的技能停用時間 +5…11…13 秒。",
+      "reason": "Power Lock 51848/r2733278。停用的是被打斷的技能。額外停用時間按固定成長值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51848/variants/skill-version:gww:51848/conciseDescription",
+          "englishHash": "07741009898fcc337f58b5b83925b6fa974327757a588a65d1fa1bb53409ee85",
+          "evidenceHash": "b09171167eb060095aff34b05c47670b286f8dbce3a7af99ddc19e1ac1aa8cd1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and target foe gains 10…6…5 Energy.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，該敵人獲得 10…6…5 點能量。",
+      "reason": "Power Return 1524/r2683803。能量由目標敵人獲得。保留隨屬性提高而下降的數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1524/variants/skill-version:gww:1524/description",
+          "englishHash": "fa69c294be522b5f09f4c79fe1a7e3666050754b0a1d644b0c71bf6109f3be47",
+          "evidenceHash": "6938bfebb8eaaf80eba946aecb2872ef19e403e203b76020e576151618842706"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or chant, that skill is interrupted and target foe gains [[MO:growth:0:var1]] Energy.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，該敵人獲得 [[MO:growth:0:var1]] 點能量。",
+      "reason": "Power Return 1524/r2683803。能量由目標敵人獲得。保留隨屬性提高而下降的數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1524/variants/skill-version:gww:1524/descriptionTemplate",
+          "englishHash": "b903fc1c6c46fe42508e04f8141d9b43350ba2ca49f774342bfcacc8c3b49703",
+          "evidenceHash": "6938bfebb8eaaf80eba946aecb2872ef19e403e203b76020e576151618842706"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Interrupts a spell or chant. Interruption effect: target foe gains 10…6…5 Energy.",
+      "text": "咒文魔法。打斷魔法或聖歌。打斷效果：目標敵人獲得 10…6…5 點能量。",
+      "reason": "Power Return 1524/r2683803。能量由目標敵人獲得。保留隨屬性提高而下降的數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1524/variants/skill-version:gww:1524/conciseDescription",
+          "englishHash": "5d0859265a2912d53f8f0637bd5164fa283f044024f5a24f88f2c465cbdcdc39",
+          "evidenceHash": "6938bfebb8eaaf80eba946aecb2872ef19e403e203b76020e576151618842706"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or a chant, that skill is interrupted and target foe takes 30…102…120 damage.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並使該敵人受到 30…102…120 點傷害。",
+      "reason": "Power Spike 1496/r2718859。傷害的對象是被打斷的目標敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1496/variants/skill-version:gww:1496/description",
+          "englishHash": "9b4f756208c1a0fa937711407de821aad1e3ed42975632bac20a41b2ffa01967",
+          "evidenceHash": "24a6ddf7141754f1c96019502f7e40cf49bd7eae7bb3aa21727d4162993430c6"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is casting a spell or a chant, that skill is interrupted and target foe takes [[MO:growth:0:var1]] damage.",
+      "text": "咒文魔法。若目標敵人正在施放魔法或聖歌，便打斷該技能，並使該敵人受到 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "Power Spike 1496/r2718859。傷害的對象是被打斷的目標敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1496/variants/skill-version:gww:1496/descriptionTemplate",
+          "englishHash": "c4f6b1453745b7a63f666f100c6b02c3c1520a8e6f5fc18b4454a1d9142232b6",
+          "evidenceHash": "24a6ddf7141754f1c96019502f7e40cf49bd7eae7bb3aa21727d4162993430c6"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Interrupts a spell or chant. Interruption effect: deals 30…102…120 damage.",
+      "text": "咒文魔法。打斷魔法或聖歌。打斷效果：造成 30…102…120 點傷害。",
+      "reason": "Power Spike 1496/r2718859。傷害的對象是被打斷的目標敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1496/variants/skill-version:gww:1496/conciseDescription",
+          "englishHash": "2a56ce640d3683d40d8fa0d33824433cdc43c31143f6d6dd45d02183ef0d2dd2",
+          "evidenceHash": "24a6ddf7141754f1c96019502f7e40cf49bd7eae7bb3aa21727d4162993430c6"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. All of your other skills are disabled for 8 seconds. If target foe is using a skill, that skill is interrupted and disabled for an additional 5…11…12 seconds.",
+      "text": "精英咒文魔法。你的所有其他技能停用 8 秒。若目標敵人正在使用技能，便打斷該技能，並將其額外停用 5…11…12 秒。",
+      "reason": "Psychic Distraction 1500/r2733190。施法者其他技能的固定停用與目標技能的額外停用分開表達。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1500/variants/skill-version:gww:1500/description",
+          "englishHash": "cf4f58a64d12ed11a5277738c15ecd536f6eab410eeaa5d654488f239ca602c9",
+          "evidenceHash": "4e9ff2f346c126c442bae17c601cca49154774fbc549e88c2aaa16c0211e183d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. All of your other skills are disabled for 8 seconds. If target foe is using a skill, that skill is interrupted and disabled for an additional [[MO:growth:0:var1]] seconds.",
+      "text": "精英咒文魔法。你的所有其他技能停用 8 秒。若目標敵人正在使用技能，便打斷該技能，並將其額外停用 [[MO:growth:0:var1]] 秒。",
+      "reason": "Psychic Distraction 1500/r2733190。施法者其他技能的固定停用與目標技能的額外停用分開表達。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1500/variants/skill-version:gww:1500/descriptionTemplate",
+          "englishHash": "e4a5e49154e137b5b57a23c8431f84e8c150f5720ca3028928d11206b8a781aa",
+          "evidenceHash": "4e9ff2f346c126c442bae17c601cca49154774fbc549e88c2aaa16c0211e183d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupts a skill. Interruption effect: disables interrupted skill (+5…11…12 seconds). Your other skills are disabled (8 seconds).",
+      "text": "精英咒文魔法。打斷一個技能。打斷效果：被打斷的技能停用時間 +5…11…12 秒。你的其他技能停用 8 秒。",
+      "reason": "Psychic Distraction 1500/r2733190。施法者其他技能的固定停用與目標技能的額外停用分開表達。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1500/variants/skill-version:gww:1500/conciseDescription",
+          "englishHash": "b6d4cf5ab803e1b2b726ba589e0ed570f6960caeb39aa4388983ddffbd8afadd",
+          "evidenceHash": "4e9ff2f346c126c442bae17c601cca49154774fbc549e88c2aaa16c0211e183d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupt the target foe's action. If that action was a skill, that foe and nearby foes are knocked down for 2…4…4 seconds. (50% failure chance with Fast Casting 4 or less.)",
+      "text": "精英咒文魔法。打斷目標敵人正在進行的動作。若該動作是使用技能，便擊倒該敵人及其附近敵人，持續 2…4…4 秒。有 50% 機率失敗，條件是快速施法等級為 4 或以下。",
+      "reason": "Psychic Instability 1499/r2736364。依 PvE 修訂保留動作與技能的條件差別、附近範圍、擊倒時長及快速施法門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:1499/description",
+          "englishHash": "fc0a94eb5c45bf421dc6ab7aacadeeacfcff079f66b436d11c0e836bc3bc5e57",
+          "evidenceHash": "afb68bb103fbc4b9149201b171436e5c6ac848ef461032aa587fcb227cb69eec"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupt the target foe's action. If that action was a skill, that foe and nearby foes are knocked down for [[MO:growth:0:var1]] seconds. (50% failure chance with Fast Casting 4 or less.)",
+      "text": "精英咒文魔法。打斷目標敵人正在進行的動作。若該動作是使用技能，便擊倒該敵人及其附近敵人，持續 [[MO:growth:0:var1]] 秒。有 50% 機率失敗，條件是快速施法等級為 4 或以下。",
+      "reason": "Psychic Instability 1499/r2736364。依 PvE 修訂保留動作與技能的條件差別、附近範圍、擊倒時長及快速施法門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:1499/descriptionTemplate",
+          "englishHash": "4869b7fad551db711706771023b40b92ed1431f291b10b2320a0bcc705e534b2",
+          "evidenceHash": "afb68bb103fbc4b9149201b171436e5c6ac848ef461032aa587fcb227cb69eec"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupts an action. Interruption effect: if the action is a skill, cause knockdown for 2…4…4 seconds on target foe and all nearby foes. 50% failure chance unless Fast Casting 5 or higher.",
+      "text": "精英咒文魔法。打斷一個動作。若打斷的是技能，便擊倒目標敵人及其附近所有敵人，持續 2…4…4 秒。有 50% 機率失敗，條件是快速施法等級未達 5。",
+      "reason": "Psychic Instability 1499/r2736364。依 PvE 修訂保留動作與技能的條件差別、附近範圍、擊倒時長及快速施法門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:1499/conciseDescription",
+          "englishHash": "59185e3591ba5173735dd6399147057e162e9da04033a596e0a6f5e5fb4b6f6f",
+          "evidenceHash": "afb68bb103fbc4b9149201b171436e5c6ac848ef461032aa587fcb227cb69eec"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupts the target foe's action. If that action is a skill, that foe and all adjacent foes are knocked down for 2…3…3 seconds. (50% failure chance with Fast Casting 4 or less.)",
+      "text": "精英咒文魔法。打斷目標敵人正在進行的動作。若該動作是使用技能，便擊倒該敵人及其所有相鄰敵人，持續 2…3…3 秒。有 50% 機率失敗，條件是快速施法等級為 4 或以下。",
+      "reason": "Psychic Instability (PvP) 253946/r2731206。依 PvP 修訂保留相鄰範圍與該版本的擊倒時長。快速施法依 512/r4908。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:253946/description",
+          "englishHash": "3fbe1dce50286f828020a04c4ba83d34eddb0955b0a88b46208eada5318273df",
+          "evidenceHash": "7f1e7007a4c93c377fb535da31834c5c1c19743bf380d380030440c4e756447f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupts the target foe's action. If that action is a skill, that foe and all adjacent foes are knocked down for [[MO:growth:0:var1]] seconds. (50% failure chance with Fast Casting 4 or less.)",
+      "text": "精英咒文魔法。打斷目標敵人正在進行的動作。若該動作是使用技能，便擊倒該敵人及其所有相鄰敵人，持續 [[MO:growth:0:var1]] 秒。有 50% 機率失敗，條件是快速施法等級為 4 或以下。",
+      "reason": "Psychic Instability (PvP) 253946/r2731206。依 PvP 修訂保留相鄰範圍與該版本的擊倒時長。快速施法依 512/r4908。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:253946/descriptionTemplate",
+          "englishHash": "e5cdfb8e0dbfb1f078c9878a9125113f0ab29d6ab2aba523bb6d9b57899b13b6",
+          "evidenceHash": "7f1e7007a4c93c377fb535da31834c5c1c19743bf380d380030440c4e756447f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupts an action. Interruption effect: if the action is a skill, causes knockdown for 2…3…3 seconds on target foe and all adjacent foes. 50% failure chance unless Fast Casting 5 or higher.",
+      "text": "精英咒文魔法。打斷一個動作。若打斷的是技能，便擊倒目標敵人及其相鄰所有敵人，持續 2…3…3 秒。有 50% 機率失敗，條件是快速施法等級未達 5。",
+      "reason": "Psychic Instability (PvP) 253946/r2731206。依 PvP 修訂保留相鄰範圍與該版本的擊倒時長。快速施法依 512/r4908。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:253946/conciseDescription",
+          "englishHash": "731132e8ad8c8446a92a0ea7d15bc53fbb3c4f587e1dbc3088852cf6226e5f66",
+          "evidenceHash": "7f1e7007a4c93c377fb535da31834c5c1c19743bf380d380030440c4e756447f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. If target foe is using a skill, that foe and other foes in the area are interrupted and you steal 0…4…5 Energy from all foes in the area.",
+      "text": "精英咒文魔法。若目標敵人正在使用技能，便打斷該敵人及區域內的其他敵人，並從區域內每名敵人身上竊取 0…4…5 點能量。",
+      "reason": "Tease 1672/r2738391。區域打斷及逐名敵人的能量竊取均依固定 PvE 正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:1672/description",
+          "englishHash": "a8512cb14284bfa6a85c2facf8553a30dc036d059104d68820f73a937c19c4e5",
+          "evidenceHash": "77ccf86bf383e9d16dc2011669927d0a58efeff76782102bbb6afc7a7c4a78ca"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. If target foe is using a skill, that foe and other foes in the area are interrupted and you steal [[MO:growth:0:var1]] Energy from all foes in the area.",
+      "text": "精英咒文魔法。若目標敵人正在使用技能，便打斷該敵人及區域內的其他敵人，並從區域內每名敵人身上竊取 [[MO:growth:0:var1]] 點能量。",
+      "reason": "Tease 1672/r2738391。區域打斷及逐名敵人的能量竊取均依固定 PvE 正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:1672/descriptionTemplate",
+          "englishHash": "1a0e8cac9cdac24442c65fd0a72f3e4ac5760f5357411991ead24dfe5296f1cc",
+          "evidenceHash": "77ccf86bf383e9d16dc2011669927d0a58efeff76782102bbb6afc7a7c4a78ca"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupts a skill. Interruption effect: also interrupts other foes in the area, and you steal 0…4…5 Energy from all foes in the area.",
+      "text": "精英咒文魔法。打斷一個技能。打斷效果：也打斷區域內的其他敵人，並從區域內每名敵人身上竊取 0…4…5 點能量。",
+      "reason": "Tease 1672/r2738391。區域打斷及逐名敵人的能量竊取均依固定 PvE 正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:1672/conciseDescription",
+          "englishHash": "6a480efe66b0edaf6f3e03821a3c2b124ffa1636e46cec85fac13822a1415bff",
+          "evidenceHash": "77ccf86bf383e9d16dc2011669927d0a58efeff76782102bbb6afc7a7c4a78ca"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. If target foe is using a skill, that foe and other foes in the area are interrupted and you steal 0…4…5 Energy from all foes in the area.",
+      "text": "精英咒文魔法。若目標敵人正在使用技能，便打斷該敵人及區域內的其他敵人，並從區域內每名敵人身上竊取 0…4…5 點能量。",
+      "reason": "Tease (PvP) 321749/r2739065。PvP 固定修訂獨立綁定。保留技能使用條件、區域打斷及逐名敵人的能量竊取。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:321749/description",
+          "englishHash": "a8512cb14284bfa6a85c2facf8553a30dc036d059104d68820f73a937c19c4e5",
+          "evidenceHash": "528e28319a2b064fd913d6ff1e1c709263060e4ff6b67061303d4a8f2bd5dd7d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. If target foe is using a skill, that foe and other foes in the area are interrupted and you steal [[MO:growth:0:var1]] Energy from all foes in the area.",
+      "text": "精英咒文魔法。若目標敵人正在使用技能，便打斷該敵人及區域內的其他敵人，並從區域內每名敵人身上竊取 [[MO:growth:0:var1]] 點能量。",
+      "reason": "Tease (PvP) 321749/r2739065。PvP 固定修訂獨立綁定。保留技能使用條件、區域打斷及逐名敵人的能量竊取。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:321749/descriptionTemplate",
+          "englishHash": "1a0e8cac9cdac24442c65fd0a72f3e4ac5760f5357411991ead24dfe5296f1cc",
+          "evidenceHash": "528e28319a2b064fd913d6ff1e1c709263060e4ff6b67061303d4a8f2bd5dd7d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Interrupts a skill. Interruption effect: also interrupts other foes in the area, and you steal 0…4…5 Energy from all foes in the area.",
+      "text": "精英咒文魔法。打斷一個技能。打斷效果：也打斷區域內的其他敵人，並從區域內每名敵人身上竊取 0…4…5 點能量。",
+      "reason": "Tease (PvP) 321749/r2739065。PvP 固定修訂獨立綁定。保留技能使用條件、區域打斷及逐名敵人的能量竊取。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:321749/conciseDescription",
+          "englishHash": "6a480efe66b0edaf6f3e03821a3c2b124ffa1636e46cec85fac13822a1415bff",
+          "evidenceHash": "528e28319a2b064fd913d6ff1e1c709263060e4ff6b67061303d4a8f2bd5dd7d"
+        }
+      ]
+    },
+    {
+      "source": "Chant. For 10 seconds, the next skill used by each ally within earshot cannot be interrupted.",
+      "text": "聖歌。在接下來的 10 秒內，音量所及範圍內每名盟友各自使用的下一個技能都無法被打斷。",
+      "reason": "Song of Concentration 15220/r2723140。保護分別對音量所及範圍內每名盟友的下一個技能生效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15220/variants/skill-version:gww:15220/description",
+          "englishHash": "78f2a06975e4672ddeed5048609e00b5e63bc81216261a856ae102cb04e4e56f",
+          "evidenceHash": "b97d265a2d1de8d421dd567410e2c76a7d3f46a0a5a4bfa2e5b3da8e019d38cf"
+        }
+      ]
+    },
+    {
+      "source": "Chant. For 10 seconds, the next skill used by each ally within earshot cannot be interrupted.",
+      "text": "聖歌。在接下來的 10 秒內，音量所及範圍內每名盟友各自使用的下一個技能都無法被打斷。",
+      "reason": "Song of Concentration 15220/r2723140。保護分別對音量所及範圍內每名盟友的下一個技能生效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15220/variants/skill-version:gww:15220/descriptionTemplate",
+          "englishHash": "78f2a06975e4672ddeed5048609e00b5e63bc81216261a856ae102cb04e4e56f",
+          "evidenceHash": "b97d265a2d1de8d421dd567410e2c76a7d3f46a0a5a4bfa2e5b3da8e019d38cf"
+        }
+      ]
+    },
+    {
+      "source": "Chant. (10 seconds.) Allies in earshot are uninterruptible with their next skill.",
+      "text": "聖歌。在接下來的 10 秒內，音量所及範圍內每名盟友各自使用的下一個技能都無法被打斷。",
+      "reason": "Song of Concentration 15220/r2723140。保護分別對音量所及範圍內每名盟友的下一個技能生效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15220/variants/skill-version:gww:15220/conciseDescription",
+          "englishHash": "7d7f56ef8ca211eebdbfabd41e6b30224be4743856dc3a2665523cbb3cc0c1aa",
+          "evidenceHash": "b97d265a2d1de8d421dd567410e2c76a7d3f46a0a5a4bfa2e5b3da8e019d38cf"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For 3…12…14 seconds, target ally has a Wailing Weapon. Whenever the Wailing Weapon strikes an attacking foe, that foe is interrupted.",
+      "text": "武裝魔法。使目標盟友獲得哭號武裝，持續 3…12…14 秒。每當哭號武裝擊中正在攻擊的敵人時，便打斷該敵人。",
+      "reason": "Wailing Weapon 4193/r2720393。受影響的是正在攻擊且被武裝命中的敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4193/variants/skill-version:gww:4193/description",
+          "englishHash": "31858dc2ebf2607387c8b72f43333895ad774c2c3d8734e6676fa1069ca3fe8d",
+          "evidenceHash": "6ce2ee5b5fd96de3fe32d93bddd9af98e1707df8fb6f83f35988881689ae3029"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For [[MO:growth:0:var1]] seconds, target ally has a Wailing Weapon. Whenever the Wailing Weapon strikes an attacking foe, that foe is interrupted.",
+      "text": "武裝魔法。使目標盟友獲得哭號武裝，持續 [[MO:growth:0:var1]] 秒。每當哭號武裝擊中正在攻擊的敵人時，便打斷該敵人。",
+      "reason": "Wailing Weapon 4193/r2720393。受影響的是正在攻擊且被武裝命中的敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4193/variants/skill-version:gww:4193/descriptionTemplate",
+          "englishHash": "3d19a721d7039dc4cfddb80e6f23243e80f93bee9360acdcce368b04011e99e7",
+          "evidenceHash": "6ce2ee5b5fd96de3fe32d93bddd9af98e1707df8fb6f83f35988881689ae3029"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. (3…12…14 seconds.) Attacks interrupt attacking foes.",
+      "text": "武裝魔法。持續 3…12…14 秒，攻擊會打斷正在攻擊的敵人。",
+      "reason": "Wailing Weapon 4193/r2720393。受影響的是正在攻擊且被武裝命中的敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4193/variants/skill-version:gww:4193/conciseDescription",
+          "englishHash": "5c9a7a72f7c84bbb461fef2960a94bca1a07158f3f4ced7171f96fb35c3b2990",
+          "evidenceHash": "6ce2ee5b5fd96de3fe32d93bddd9af98e1707df8fb6f83f35988881689ae3029"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 4 seconds, the next time target foe attacks, that attack is interrupted and all nearby foes take 30…94…110 damage.",
+      "text": "降咒魔法。在接下來的 4 秒內，目標敵人下一次攻擊時，該次攻擊會被打斷，附近所有敵人受到 30…94…110 點傷害。",
+      "reason": "Wandering Eye 51843/r2686634。固定 PvE 成長值只修飾打斷後的範圍傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51843/variants/skill-version:gww:51843/description",
+          "englishHash": "2f8908fad5d75242d1d8699c63c47b74eeccea7b6284177f703cff1a24c9c895",
+          "evidenceHash": "f18b4772bbc6dc3c1267563e9a2f53d4ee577baabefb142a0e0d15ec82ffaee4"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 4 seconds, the next time target foe attacks, that attack is interrupted and all nearby foes take [[MO:growth:0:var1]] damage.",
+      "text": "降咒魔法。在接下來的 4 秒內，目標敵人下一次攻擊時，該次攻擊會被打斷，附近所有敵人受到 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "Wandering Eye 51843/r2686634。固定 PvE 成長值只修飾打斷後的範圍傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51843/variants/skill-version:gww:51843/descriptionTemplate",
+          "englishHash": "a03f848c976dd57023ff1b01bd570abb1e15105f937991265caa351ed4bc1cdf",
+          "evidenceHash": "f18b4772bbc6dc3c1267563e9a2f53d4ee577baabefb142a0e0d15ec82ffaee4"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (4 seconds.) Interrupts target foe's next attack. Interruption effect: 30…94…110 damage to nearby foes.",
+      "text": "降咒魔法。在接下來的 4 秒內打斷目標敵人的下一次攻擊。打斷效果：對附近敵人造成 30…94…110 點傷害。",
+      "reason": "Wandering Eye 51843/r2686634。固定 PvE 成長值只修飾打斷後的範圍傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51843/variants/skill-version:gww:51843/conciseDescription",
+          "englishHash": "d0edb0bb775307032a05ff140be8a27b4580e23146602ceea1b1521b39efda88",
+          "evidenceHash": "f18b4772bbc6dc3c1267563e9a2f53d4ee577baabefb142a0e0d15ec82ffaee4"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 4 seconds, the next time target foe attacks, that attack is interrupted and all nearby foes take 10…76…92 damage.",
+      "text": "降咒魔法。在接下來的 4 秒內，目標敵人下一次攻擊時，該次攻擊會被打斷，附近所有敵人受到 10…76…92 點傷害。",
+      "reason": "Wandering Eye (PvP) 253954/r2646603。固定 PvP 成長值只修飾打斷後的範圍傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51843/variants/skill-version:gww:253954/description",
+          "englishHash": "14191e05e6d25e3e22f52bb71f0b730fabd03254b5b6a1f366a2a7508224c92a",
+          "evidenceHash": "0db462beab97515b092940a0f8ab0f8f3555621e6fb40b9df22c0d407c2ca5f5"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 4 seconds, the next time target foe attacks, that attack is interrupted and all nearby foes take [[MO:growth:0:var1]] damage.",
+      "text": "降咒魔法。在接下來的 4 秒內，目標敵人下一次攻擊時，該次攻擊會被打斷，附近所有敵人受到 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "Wandering Eye (PvP) 253954/r2646603。固定 PvP 成長值只修飾打斷後的範圍傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51843/variants/skill-version:gww:253954/descriptionTemplate",
+          "englishHash": "a03f848c976dd57023ff1b01bd570abb1e15105f937991265caa351ed4bc1cdf",
+          "evidenceHash": "0db462beab97515b092940a0f8ab0f8f3555621e6fb40b9df22c0d407c2ca5f5"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (4 seconds.) Interrupts target foe's next attack. Interruption effect: 10…76…92 damage to nearby foes.",
+      "text": "降咒魔法。在接下來的 4 秒內打斷目標敵人的下一次攻擊。打斷效果：對附近敵人造成 10…76…92 點傷害。",
+      "reason": "Wandering Eye (PvP) 253954/r2646603。固定 PvP 成長值只修飾打斷後的範圍傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51843/variants/skill-version:gww:253954/conciseDescription",
+          "englishHash": "99d9957fe51fa0a4cf7ad3be45ca4b78add9685e026808e39a3ed5c13c1b1f69",
+          "evidenceHash": "0db462beab97515b092940a0f8ab0f8f3555621e6fb40b9df22c0d407c2ca5f5"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For 3…11…13 seconds, if target ally attacks a foe who is not attacking, that foe is interrupted.",
+      "text": "武裝魔法。持續 3…11…13 秒，若目標盟友攻擊一名當時未在攻擊的敵人，便打斷該敵人。",
+      "reason": "Warmonger's Weapon 6454/r2698669。依固定正文保留敵人未在攻擊的狀態條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6454/variants/skill-version:gww:6454/description",
+          "englishHash": "8da20aa78129e9bc1e01bcced1201c636f44be07e5cbf0e3af2d8f8b31a01662",
+          "evidenceHash": "dbec312903a188d65681d67b2416a5866388ab2c049ae914b2b5494a8794555b"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For [[MO:growth:0:var1]] seconds, if target ally attacks a foe who is not attacking, that foe is interrupted.",
+      "text": "武裝魔法。持續 [[MO:growth:0:var1]] 秒，若目標盟友攻擊一名當時未在攻擊的敵人，便打斷該敵人。",
+      "reason": "Warmonger's Weapon 6454/r2698669。依固定正文保留敵人未在攻擊的狀態條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6454/variants/skill-version:gww:6454/descriptionTemplate",
+          "englishHash": "fd4c4da4cc693b243c947bdc1fe4200ab0ea8f34968ca43f0afc4b6727614ee9",
+          "evidenceHash": "dbec312903a188d65681d67b2416a5866388ab2c049ae914b2b5494a8794555b"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. (3…11…13 seconds.) Attacks interrupt an action. Does not interrupt attacking foes.",
+      "text": "武裝魔法。持續 3…11…13 秒，攻擊可打斷敵人正在進行的動作。正在攻擊的敵人不受此打斷效果影響。",
+      "reason": "Warmonger's Weapon 6454/r2698669。依固定正文保留敵人未在攻擊的狀態條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6454/variants/skill-version:gww:6454/conciseDescription",
+          "englishHash": "cd7c168e7cd2242fde3a2dd82e193404e3f0d162caf047017553801cf9739476",
+          "evidenceHash": "dbec312903a188d65681d67b2416a5866388ab2c049ae914b2b5494a8794555b"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Interrupt target foe. For 10 seconds, target foe is hexed with Web of Disruption. When this hex ends, that foe is interrupted again.",
+      "text": "降咒魔法。打斷目標敵人，並對其施加瓦解之網，持續 10 秒。此降咒結束時，再次打斷該敵人。",
+      "reason": "Web of Disruption (PvP) 300167/r2609891。初始與結束時各打斷一次。完整正文與簡述依各自固定文字綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1686/variants/skill-version:gww:300167/description",
+          "englishHash": "b9139322e2e705d2161a3513b2cbaa30fdeb2ee93a2d17ec93b8f4f972070717",
+          "evidenceHash": "2a08dfaaed74782e8a1153131a392172c1c5cee2f97a1afbf15ed0b5b545886f"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Interrupt target foe. For 10 seconds, target foe is hexed with Web of Disruption. When this hex ends, that foe is interrupted again.",
+      "text": "降咒魔法。打斷目標敵人，並對其施加瓦解之網，持續 10 秒。此降咒結束時，再次打斷該敵人。",
+      "reason": "Web of Disruption (PvP) 300167/r2609891。初始與結束時各打斷一次。完整正文與簡述依各自固定文字綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1686/variants/skill-version:gww:300167/descriptionTemplate",
+          "englishHash": "b9139322e2e705d2161a3513b2cbaa30fdeb2ee93a2d17ec93b8f4f972070717",
+          "evidenceHash": "2a08dfaaed74782e8a1153131a392172c1c5cee2f97a1afbf15ed0b5b545886f"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (10 seconds.) Initial effect: interrupts a skill. End effect: interrupts a skill.",
+      "text": "降咒魔法。持續 10 秒。初始效果：打斷一個技能。結束效果：打斷一個技能。",
+      "reason": "Web of Disruption (PvP) 300167/r2609891。初始與結束時各打斷一次。完整正文與簡述依各自固定文字綁定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1686/variants/skill-version:gww:300167/conciseDescription",
+          "englishHash": "d94c3b449157621bc8249792facd057f96cf272f4bfa6eacd93fdc7db1ac20ca",
+          "evidenceHash": "2a08dfaaed74782e8a1153131a392172c1c5cee2f97a1afbf15ed0b5b545886f"
+        }
+      ]
+    }
+  ]
+}

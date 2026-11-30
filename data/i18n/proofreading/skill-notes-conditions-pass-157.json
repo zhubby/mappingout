@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* This skill affects foes near the target, not near the user.\nThe pet does not actually attack nearby foes when this skill is used, but instead deals a flat 5...20 damage to target and nearby foes in a separate packet. \n*The damage to nearby foes is not increased by Feral Aggression, \"Together as One!\" or Ebon Battle Standard of Honor. Heal as One does not cause extra life steal and Predatory Bond does not heal for each affected foe.",
+      "text": "* 此技能影響的是目標附近的敵人，而非使用者附近的敵人。\n來源錯誤註記：使用此技能時，寵物實際上不會攻擊附近的敵人，而是以獨立傷害包，對目標及附近敵人造成固定5…20點傷害。\n* 對附近敵人的傷害不會受到 Feral Aggression、\"Together as One!\" 或 Ebon Battle Standard of Honor 增強。治癒合一不會造成額外的生命偷取，獵殺連結也不會依每個受影響的敵人分別治療。",
+      "reason": "完整重審Melandru's Assault Notes。目標為範圍中心；來源bug區段說明寵物沒有實際攻擊鄰近敵人，而以獨立傷害包對目標及附近敵人造成固定5至20傷害，不是加傷。三項增傷及兩項偷取／治療協同限制均保留。缺中文身份名稱保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:2840/notes/0",
+          "englishHash": "1679c01d60b4506aa00fde66ef7113781443f858ada8c44505f6e5d956e11d0a",
+          "evidenceHash": "438fb1a0100a4b97293cab90024dbcfa61b0f1f8ed001cdee9a653aea113979a"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only skill that prevents touch skills; however, it does not work against Touch of Dhuum nor Smash of the Titans.\n* This skill will not prevent friendly touch skills and does not count them toward ending the shout's effect.\nUnlike most shouts, \"Can't Touch This!\" ends if it's reapplied before it expires, triggering the effects of echoes.\n\"Can't Touch This!\" is applied to party members only.",
+      "text": "* 此技能是唯一能阻止接觸技能的技能，但對 Touch of Dhuum 與 Smash of the Titans 無效。\n* 此技能不會阻止友方接觸技能，也不會將其計入結束戰嚎效果所需的次數。\n來源異常註記：不同於多數戰嚎，若在「別碰我！」到期前重新施加，原效果便會結束，並觸發迴響的效果。\n來源錯誤註記：「別碰我！」只會作用於隊伍成員。",
+      "reason": "完整重審Can't Touch This Notes。兩種敵方技能例外與友方接觸技能不消耗次數均保留。重施使戰嚎提前結束，因而觸發技能類型迴響，不是精英技能回音。正文稱盟友，bug限於隊伍成員，來源差異保留。兩個缺證敵方技能保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6688/variants/skill-version:gww:6688/notes/0",
+          "englishHash": "2d976f7fb8191b1e7b51086544da762d8e030bfa52558e0e774f6ff90e1c1646",
+          "evidenceHash": "551858c7990383c4e2d1e6331715ac11bde7441e68c31695740f2d023fd183a8"
+        }
+      ]
+    },
+    {
+      "source": "* The enchantment is maintained on the caster, not the targeted ally.\n** If the target dies, you will continue to maintain Recall.\n** If you dismiss the enchantment while the target is dead, you will not shadow step nor will your skills be disabled. Once the target is resurrected, the skill will resume its normal function.\n** If you die while maintaining Recall your corpse will not shadow step.\n* You will step to the target if the enchantment ends because you and the target move out of compass range from each other.\nThe full description does not state that this skill cannot self-target.",
+      "text": "* 此加持維持於施法者身上，不在指定的盟友身上。\n** 目標死亡後，你仍會繼續維持回歸。\n** 若在目標死亡時解除此加持，你不會暗影步，技能也不會被停用。目標復活後，此技能會恢復正常作用。\n** 若你在維持回歸時死亡，你的屍體不會暗影步。\n* 若你與目標彼此超出羅盤範圍，導致此加持結束，你仍會暗影步至目標身旁。\n來源異常註記：完整說明未指出此技能不能指定自身。",
+      "reason": "完整重審Recall Notes。維持者是施法者，不是目標；分開目標死亡、解除加持與施法者死亡。羅盤超距結束仍是暗影步，不是步行。保留來源中目標復活後恢復正常作用的敘述，不推導解除後會自動重新施加。完整說明漏自我指定限制的異常保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14847/variants/skill-version:gww:14847/notes/0",
+          "englishHash": "8c1966b9df0ba14d57e73e34785b92ed2b9c581e10a31c5e013aca3a0b0b16d3",
+          "evidenceHash": "975b6335f7bc292d371f35da253fb333c0cccd455a231d051b0106a163c5df92"
+        }
+      ]
+    },
+    {
+      "source": "* Deathly Swarm is rather similar to Chain Lightning. It is a non-projectile spell with standard spell range. It does not immediately strike target foe (as most spells do), there is a delay before doing so.\n:* 1 second after spell activation, the spell triggers on the target foe.\n:* 2 seconds after spell activation, the spell triggers on a second foe in the area of the primary target.\n:* 3 seconds after spell activation, the spell triggers on a third foe in the area of the secondary target.\n*The casting animation resembles a pentagram around the target.",
+      "text": "* 致命蟲群與連鎖閃電相似，是使用標準施法距離的非投射魔法。它不會像多數魔法那樣立即命中目標敵人，而是延遲後才生效。\n:* 魔法啟動後1秒，對指定的目標敵人生效。\n:* 魔法啟動後2秒，對第一個目標周圍的第二個敵人生效。\n:* 魔法啟動後3秒，對第二個目標周圍的第三個敵人生效。\n* 施法動畫會在目標周圍形成類似五芒星的圖案。",
+      "reason": "完整重審Deathly Swarm Notes。非投射魔法仍有延遲；依啟動後1、2、3秒逐次命中，後兩次的範圍中心分別是第一與第二個目標，不是都以首個目標為中心。修正1秒被誤讀成第二秒；保留五芒星動畫。中文模板僅支持技能名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12382/variants/skill-version:gww:12382/notes/0",
+          "englishHash": "6de3831b7e6981a6dba830e09274fa3fba1d248cce820dd08b4c49beb85b5bce",
+          "evidenceHash": "78c4d4dad801ab3e1fcba40938b16ba822062ecff8cc2f2f3cf9c67df9c9ecff"
+        }
+      ]
+    },
+    {
+      "source": "* The attack damage is not reduced.\n* Retribution deals holy damage.\n* Damage is rounded up to a minimum of 1.\n* Retribution will only trigger on the damage from attacks, not on the indirect damage from Hundred Blades or Vow of Strength.\n* Returned damage is calculated after the effects of enchantments (e.g. Protective Spirit), therefore is useless for 55 Monks.\n* Retribution is one of the keystone skills of 600+smiter combinations.\nIf you somehow manage to maintain Retribution on a foe, it will not deal damage back to you or your allies.",
+      "text": "* 原本的攻擊傷害不會減少。\n* 天譴造成神聖傷害。\n* 傷害向上取整，最低為1。\n* 天譴只會由攻擊傷害觸發，不會由快速劍或力量誓約的間接傷害觸發。\n* 反傷量在精神守護等加持效果之後計算，因此對55 Monk 配技沒有用。\n* 天譴是600+smiter 組合的關鍵技能之一。\n來源錯誤註記：若以某種方式將天譴維持於敵人身上，它不會將傷害反彈至你或盟友。",
+      "reason": "完整重審Retribution Notes。反傷不減原攻擊傷害，為神聖傷害，向上取整至少1。排除兩種間接傷害，反傷在加持減傷後計算。55 Monk與600+smiter是配技名稱而非等級；保留維持於敵人不反傷己方的bug。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1589/variants/skill-version:gww:1589/notes/0",
+          "englishHash": "44f6180b70644a36dfb5e8aa596cbad87c5aee0115fd160e2eee10048c0dc4e1",
+          "evidenceHash": "070a910324f1e5c861c151ae12ce0d7d3113634864aaa2e97cf422488a4533f6"
+        }
+      ]
+    },
+    {
+      "source": "* Has no duration (this is one of the few skills that last indefinitely without an upkeep).\n* Ends with no effect upon using a Healing Prayers resurrection spell.\n* Skills such as Aegis, Heal Party, and Light of Deliverance that are not targetable will not trigger the healing effect and will not end Boon Signet.\n* Although the skill's descriptions suggest an increase to a spell's base healing, the spell does not have to have an innate healing effect to gain the benefit of Boon Signet.",
+      "text": "* 沒有持續時間上限；此技能是少數無須維持消耗卻能無限持續的技能之一。\n* 使用治療祈禱的復活魔法時，此效果會結束，且不觸發額外治療。\n* 神賜之盾、治癒隊伍及拯救聖光等無法指定目標的技能，不會觸發治療效果，也不會使恩賜紋章結束。\n* 雖然技能說明看似表示增加魔法的基礎治療量，該魔法本身不必具有治療效果，也能獲得恩賜紋章的效益。",
+      "reason": "完整重審Boon Signet Notes。無期限不代表不能被下一技能消耗；治療祈禱復活魔法會結束效果且無額外治療，補回原譯漏掉的結束。無指定目標的三技能不觸發也不終止。受益魔法不必天生有治療效果，與基礎治療增加的表面描述分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2899/variants/skill-version:gww:2899/notes/0",
+          "englishHash": "0c77576930e9650a8a94b92fa572ca69764ef8efd1fa58a0b721b6277a5014f9",
+          "evidenceHash": "52a42dd7a76f4109d7a5ccc0562d262690f314d2e4d9df258e477c5f269271eb"
+        }
+      ]
+    },
+    {
+      "source": "*Since this skill does not target an ally, it will not remove conditions with Wielder's Remedy.\n*The created weapon spells are chosen randomly for each ally and cannot be a PvE-only weapon spell.\n*The created weapon spells will have the same duration as Weapons of Three Forges (factoring in the Spawning Power bonus) and their attributes all match the original caster's Spawning Power rank.\n**The created weapon spells will not list the correct duration in the effect window as a result.",
+      "text": "* 此技能不會指定盟友為目標，因此搭配指揮者療法時，不會移除病症。\n* 產生的武裝魔法會對每個盟友分別隨機選擇，且不會選中僅限PvE的武裝魔法。\n* 產生的武裝魔法持續時間與 Weapons of Three Forges 相同，包含召喚屬性的持續時間加成。這些武裝魔法的屬性階都等同於原施法者的召喚屬性階。\n** 因此，效果視窗不會列出這些武裝魔法的正確持續時間。",
+      "reason": "完整重審Weapons of Three Forges Notes。未指定盟友故不觸發指揮者療法的除病症，不是移除條件。各盟友獨立隨機且排除PvE限定武裝；持續包含召喚加成，效果屬性階等同原施法者召喚階。效果視窗時間不正確屬來源Notes，不擅自改正。主技能缺固定中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313297/variants/skill-version:gww:313297/notes/0",
+          "englishHash": "b86ea1b30adb92e17d64142c959d238bdfa6f19ff895e2322a92e03afce7d09a",
+          "evidenceHash": "b8170f5f5910d34412fa502a2f77d6f932e3eaf939c8f4d42b52fad6c8e382ca"
+        }
+      ]
+    },
+    {
+      "source": "* This skill will remove existing Crippled when used, although this is not stated in its description. This is similar to other skills that provide immunity to a condition, except for Frigid Armor.\n\nSimilarly to Illusionary Weaponry and Mantra of Signets, the armor provided by this skill is only applied at the end of the armor calculation. As such, it is not counted in the bonus armor cap of +25 and is not reduced by Armor penetration.",
+      "text": "* 使用此技能時，會移除既有的殘廢，但技能說明未列出此效果。其他提供病症免疫的技能也有類似效果，冰凍護甲除外。\n\n來源錯誤註記：與幻象武器及紋章頌歌相同，此技能提供的護甲只在護甲計算的最後加入。因此，它不計入+25的額外護甲上限，也不會受到護甲穿透減少。",
+      "reason": "完整重審I Am Unstoppable Notes。既有殘廢會被移除；Frigid Armor是病症免疫類比的例外。護甲在計算最後加入，因此不計+25加成上限也不被穿透減少；bug披露保留，不與正文+24護甲混同。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58318/variants/skill-version:gww:58318/notes/0",
+          "englishHash": "173d70a2a75ecf5dd4826e3bfeb73ee05919f27a5334e789c545aefbe1d11517",
+          "evidenceHash": "1785d53259b03b6dadeb9b255439bf970d0a04a88d25a25bd29a5fa75703f017"
+        }
+      ]
+    },
+    {
+      "source": "* This skill only increases the base adrenaline from hitting with an attack, not any other attack effects that grant adrenaline (such as Knee Cutter and Steelfang Slash).\n* This skill exactly requires 80 units of adrenaline to be fully charged, so 3 strikes and 5 units.\n* Can be maintained even with rank 0 in Strength as long as the user continuously hits a foe successfully (i.e. not have all attacks be blocked, miss, be obstructed, etc.) while this stance is active.\n* Due to effect stacking, this stance will not stack with other skills which increase adrenaline gain, such as \"For Great Justice!\".",
+      "text": "* 此技能只增加攻擊命中時取得的基本怒氣，不會增加 Knee Cutter 或鋼牙斬等其他攻擊效果所給予的怒氣。\n* 此技能完全蓄滿恰好需要80點怒氣，也就是3次成功命中量再加5點。\n* 即使力量為第0階，只要此態勢期間持續成功命中敵人，仍可維持。換言之，不能讓所有攻擊都被格擋、失手或被障礙物阻擋等。\n* 依效果疊加規則，此態勢不會與「為了正義！」等其他增加怒氣獲得量的技能疊加。",
+      "reason": "完整重審Battle Rage Notes。僅增加攻擊基本怒氣，不增加額外攻擊效果授予的怒氣。80點等於3次成功命中量加5點，不能譯成3次攻擊5單位。力量0階仍需連續成功命中；格擋、失手與障礙物阻擋分開。保留不與其他怒氣增益疊加，第88輪其他倍率暫緩不解除。Knee Cutter缺中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4052/variants/skill-version:gww:4052/notes/0",
+          "englishHash": "8a16562e1c9464c7cd0974c99c81ea3c920c3b173748b1f4165ed894eaa1c544",
+          "evidenceHash": "052551334ae7cc6f71c2d1688b79b9a7337f1deb8e733466bcd87f7ad4708603"
+        }
+      ]
+    },
+    {
+      "source": "* The damage bonus affects direct damage; damage from degeneration and hexes is excluded.\n* Make sure the target has a cover enchantment, since a well-placed enchantment removal from a foe will cause your party member to die.\n* Dying while enchanted by this skill does not count as a death; teams on Kill Count and Alliance Battle maps will not be awarded points for deaths of players under the effects of Vengeance.\n\nThis skill's duration can only be extended by any of Enchanting modifier on the target's weapon. The caster's weapon and buffs like Blessed Aura do not extend the duration.",
+      "text": "* 傷害加成只影響直接傷害，不包括體力衰減及降咒造成的傷害。\n* 確保目標有掩護加持，因為敵人若準確移除復仇意志，便會使該隊伍成員死亡。\n* 在此技能加持期間死亡，不計為一次死亡。因此，在 Kill Count 及 Alliance Battle 地圖中，隊伍不會因受到復仇意志影響的玩家死亡而得分。\n\n來源異常註記：此技能的持續時間，只能由目標武器上的 of Enchanting 詞綴延長。施法者的武器及祝福靈氣等增益效果，都不會延長持續時間。",
+      "reason": "完整重審Vengeance Notes。敵人除加持會殺死己方隊員，掩護加持用來保護復仇意志；不是從敵人身上移除加持。直接傷害加成排除衰減與降咒；死亡不計分與延長時間的裝備主體分開。只有目標武器的of Enchanting詞綴可延長，不是施法者裝備或祝福靈氣。模式及詞綴缺本輪固定中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2785/variants/skill-version:gww:2785/notes/0",
+          "englishHash": "a2c8b28a4ac4f429a67a3fe34297a19ae41fa1178d0994b69ced125a13510261",
+          "evidenceHash": "a18ec64310258dafabb5beb6c47fa3b8ce23674f3bc464b21e74a12e5a41f434"
+        }
+      ]
+    },
+    {
+      "source": "* The copied stance uses the foe's attribute rank, so you get the same benefit.\n* Stances are copied when the foe enters them while hexed; if multiple foes are hexed, you gain the most recently used one.\n** However, it cannot copy monster skills, such as Turtle Shell or Battle Scars.\n** Some stances can backfire on you, e.g. Frenzy or Primal Rage.\nIf the copied stance has an initial effect, the initial effect will not affect you. I.e. Bestial Fury/Tiger's Fury, Deadly Paradox, and Shadow Walk will not disable your skills; Shadow Walk will also not cause you to shadow step to a foe.",
+      "text": "* 複製的態勢使用敵人的屬性階，因此你會獲得相同效益。\n* 只有敵人在受到此降咒期間啟用態勢，才會複製。若多個敵人都受到此降咒，你會取得最近一次啟用的態勢。\n** 此技能無法複製 Turtle Shell 或 Battle Scars 等怪物技能。\n** 某些態勢可能反而對你不利，例如狂暴或盛怒。\n來源異常註記：若複製的態勢有初始效果，該初始效果不會影響你。因此，獸性之怒／虎之怒、暗殺者之舞及暗影微步不會停用你的技能；暗影微步也不會使你暗影步至敵人身旁。",
+      "reason": "完整重審Mirrored Stance Notes。使用敵人屬性階，僅複製受降咒期間新啟用的態勢，取最近一次；不是敵人施法時才複製。怪物技能不能複製，負面態勢仍可反噬。來源異常排除初始停用與暗影步，不把整個態勢效果排除。怪物專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14762/variants/skill-version:gww:14762/notes/0",
+          "englishHash": "8e9b86cef6be5e7e41bc8458d7dcd08cdf4bd3de2876fa26294c59830cf8f17b",
+          "evidenceHash": "2880522561e6939bf057b8fddc2e6ed73ba7907da5b710c6190072aebdde6797"
+        }
+      ]
+    },
+    {
+      "source": "* If Power Block interrupts a PvE-only skill or one without a linked attribute, only that skill will be disabled; the target will still be able to use other title-track or no attribute skills.\n* Wastrel's Worry and Wastrel's Demise are good sources of unconditional damage during the period that Power Block disables skills, especially against single-attribute builds (e.g. nukers).\n* Power Block will extend the recharge time of skills with a shorter disable/recharge time (skills with a longer downtime will not be affected).\n* Disables skills even if interruption is prevented.",
+      "text": "* 若強力封鎖中斷僅限PvE的技能，或沒有對應屬性的技能，只有該技能會被停用；目標仍可使用其他稱號技能或無屬性技能。\n* 強力封鎖停用技能期間，瓦思崔的憂慮及瓦斯崔之死可提供不需額外條件的傷害，尤其適合對付只使用單一屬性的配技，例如範圍輸出施法者。\n* 強力封鎖會延長原本停用或冷卻時間較短的技能；原本無法使用時間較長的技能不受影響。\n* 即使技能受到防止中斷的效果保護，仍會被停用。",
+      "reason": "完整重審Power Block Notes。PvE限定或無對應屬性時只停用該技，不擴及其他稱號及無屬性技能。兩種Wastrel技能在停用期間的用途與單屬性配技分開。較長原停用／冷卻不受影響，防止中斷不防停用。nuker為範圍輸出施法者，不是核彈。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1493/variants/skill-version:gww:1493/notes/0",
+          "englishHash": "64c73487f84b6b2cf66695123246127362169c91b99ab2e4f6283fc22aaef44c",
+          "evidenceHash": "43420089a8b85c53f522f1a6c504913c2f288c078524fc0a1f15b2e0389d1f0d"
+        }
+      ]
+    },
+    {
+      "source": "*Removes all enchantments any time the well is entered.\n*Foes in this well cannot be targeted by enchantment spells that target a foe, like Ice Spear.\n\nFoes in this well lose all enchantments and cannot be the target of further enchantments; however, untargeted enchantments still work, which includes all flash enchantment spells, and spells like Shadow Refuge. These enchantments don’t get stripped simply by being inside the well, but only each time the well is entered. If one manages to gain an enchantment while inside (i.e. Aegis, Orders, etc.), it is not removed. Source.",
+      "text": "* 每次進入池內時，都會移除所有加持。\n* 池內的敵人不能成為冰之矛等以敵人為目標的加持魔法的指定目標。\n\n來源異常註記：池內敵人會失去所有加持，且不能成為後續加持的指定目標。不過，無指定目標的加持仍然有效，包括所有閃現加持魔法及暗影庇護等魔法。這些加持不會只因角色留在池內便被移除，而是每次進入池內時才移除。若在池內取得神賜之盾、Orders 等加持，該加持不會被移除。來源連結見固定英文頁。",
+      "reason": "完整重審Well of the Profane Notes。每次進入才移除加持，不是持續剝除池內新取得的加持。禁止敵方指定目標加持，無指定目標加持與閃現加持仍有效。原Source連結指官方論壇，固定頁保留URL；本輪未另訪論壇，不冒充其獨立核驗。Orders保留英文配技名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/variants/skill-version:gww:16193/notes/0",
+          "englishHash": "84262bbdc71dd002a75e5b8b5736a700de71b0dfdbd832cfbc5dd582eaf55a91",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        }
+      ]
+    },
+    {
+      "source": "*This stance ends as a skill finishes activation, apparently before the activation itself.\n** Attack skills will benefit from the faster attack speed, but not from the 100% bonus adrenaline.\n** Barbarous Slice will cause bleeding, Standing Slash and the \"Dance with Death\" inscription (with an attack skill) will not grant bonus damage, so you are not considered in a stance for related effects.\n*Berserker Stance helps quickly build adrenaline for skills such as Brawling Headbutt and \"On Your Knees!\", which can in exchange recharge this stance.",
+      "text": "* 此態勢在技能完成啟動時結束；依來源觀察，似乎早於技能本身生效。\n** 攻擊技能會受益於較快的攻擊速度，但不會獲得100%的額外怒氣。\n** 殘暴切割會造成流血；態勢之斬及 \"Dance with Death\" 銘文在使用攻擊技能時，則不會提供額外傷害。因此，在判定這些效果時，你不算處於態勢中。\n* 狂戰士態勢可快速累積 Brawling Headbutt 及「跪下！」等技能所需的怒氣，而這些技能又能使此態勢完成冷卻。",
+      "reason": "完整重審Berserker Stance Notes。來源apparently的觀察性不確定保留，不把完成啟動與技能生效的時序宣稱為遊戲實測。攻速有效但100%額外怒氣無效；殘暴切割、態勢之斬及銘文顯示命中判定時不在態勢。配技能反向使此態勢完成冷卻，不是增強其他技能。缺證名稱保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15210/variants/skill-version:gww:15210/notes/0",
+          "englishHash": "598443ebb97c950d16747b2334d2d718827361bce3358313d0ada88283bdb8d5",
+          "evidenceHash": "bc6752afb3a6c711d412a90023c2484dff2f7215d0f8418b6cb8486ce858a3f0"
+        }
+      ]
+    },
+    {
+      "source": "* This skill can bypass Frozen Soil's effect since this skill can indirectly resurrect party members and the caster.\n* Cannot be cast in the area of a Frozen Soil spirit.\n* Can be combined with Frozen Soil to prevent enemy resurrection (unless they have the same skill) while still enabling the resurrection of the user's party with this skill or Lively Was Naomei.\n* Consider using with Rupture Soul, Feast of Souls or Spirit to Flesh.\n* If your entire party dies before this spirit does, you will not get resurrected.",
+      "text": "* 此技能可間接復活隊伍成員及施法者，因此能繞過凍土的效果。\n* 不能在凍土之靈的作用範圍內施放。\n* 可搭配凍土阻止敵人復活，除非敵人也有相同技能；己方仍可透過此技能或復活者娜歐梅復活隊伍成員。\n* 可考慮搭配生靈迸裂、生靈饗宴或生靈之血。\n* 若整個隊伍比此靈更早全滅，你就不會被復活。",
+      "reason": "完整重審Restoration PvP Notes，父技能6337與版本207631依key分開。間接復活可繞過凍土，但不能在凍土之靈範圍內施放，兩條限制並存。敵方同技能例外、己方兩種復活手段及三項摧毀靈協同保留；全隊先於靈死亡即不復活。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6337/variants/skill-version:gww:207631/notes/0",
+          "englishHash": "a157502f6343d023762ca976adfd55e9d280cd6133efaf348e193d197ebc942a",
+          "evidenceHash": "65e63c4cdc0054ea932ef7780ab74c4572e3af8b0c4d86eab74cf99f30c1ea20"
+        }
+      ]
+    },
+    {
+      "source": "*Useful for running as the Health boost cannot be removed unless the user plans to attack.\n* Has no duration (this is one of the few skills that last indefinitely without an upkeep).\n*When used for running, consider temporarily switching to an armor piece with a rune of superior strength before activating this signet.\n*Can be used in conjunction with Illusionary Weaponry because Signet of Stamina won't end when you swing your weapon.\n*Can be used by a mesmer to good effect with Symbolic Celerity.",
+      "text": "* 適合跑圖，因為只要使用者不打算攻擊，體力加成便無法被移除。\n* 沒有持續時間上限；此技能是少數無須維持消耗卻能無限持續的技能之一。\n* 用於跑圖時，可考慮在啟動此紋章前，暫時換上附有 rune of superior strength 的護甲部件。\n* 可搭配幻象武器，因為揮動武器不會使耐力紋章結束。\n* 幻術師可搭配迅捷標誌，有效使用此技能。",
+      "reason": "完整重審Signet of Stamina Notes。跑圖時不攻擊可保留體力加成；無期限及無維持消耗分開。啟動前暫換力量符文護甲，不是永久換裝。幻象武器揮動不終止，迅捷標誌供幻術師使用。符文缺固定中文身份，保留英文描述。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16225/variants/skill-version:gww:16225/notes/0",
+          "englishHash": "5d629637fbe1705790607c28259d043a6024e4c326a834a30e3813fb5e11fad7",
+          "evidenceHash": "e1c672849ea621dd0beb0460d6a8c6f93a47ba926c876df677d7152f18600d1d"
+        }
+      ]
+    },
+    {
+      "source": "*Can be effectively used by secondary warriors, since it is the only No Attribute skill that provides blocking.\n*Damage reduction, such as Protective Spirit, will be taken into account after Frenzied Defense, therefore mitigating the double damage.\n**If not using skills such as Protective Spirit, consider using a cancel stance.\n*Used with Spirit Bond, the attacks that are not blocked are more likely to trigger the healing effect and can effectively negate all incoming damage from attacks.",
+      "text": "* 適合副職為戰士的角色使用，因為它是唯一能提供格擋的無屬性技能。\n* 精神守護等減傷效果會在狂暴防禦的效果之後計算，因此能減輕雙倍傷害。\n** 若不使用精神守護等技能，可考慮攜帶取消態勢。\n* 搭配精神連結時，未被格擋的攻擊更容易觸發治療效果，能有效抵消所有受到的攻擊傷害。",
+      "reason": "完整重審Frenzied Defense Notes。secondary warriors是副職戰士，不是二級角色；唯一性限定無屬性且提供格擋的技能。減傷在雙倍傷害後計算；取消態勢及精神連結治療抵消傷害的配技敘述保留，不將治療誤當直接格擋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13036/variants/skill-version:gww:13036/notes/0",
+          "englishHash": "018c71367fb9a8de60186c30dc0ba935f733e62dcbb9bba6ab5b5ab5db7760a0",
+          "evidenceHash": "546046dbcb35ea43391269dc08e6ef80325cffe6b89ca5c3100f671258dfa757"
+        }
+      ]
+    },
+    {
+      "source": "*If a shadow step skill with a 0.25 activation time is in the target's skill queue after Ancestors' Rage is used on that target, it will deal damage just after the shadow step. Attempting this with a shadow step with a cast time longer than 0.25 second will cause the damage to occur before teleportation.\n*Similar to other skills with an end effect, if the target dies before this skill ends, the end effect will trigger upon death.\n*Can be used on allied spirits.",
+      "text": "* 對目標使用先人的盛怒後，若目標的技能佇列中有啟動時間為0.25秒的暗影步技能，傷害便會在暗影步之後立即發生。若暗影步技能的施法時間超過0.25秒，傷害則會在傳送之前發生。\n* 與其他具有結束效果的技能相同，若目標在此技能結束前死亡，結束效果會在死亡時觸發。\n* 可對盟方的靈使用。",
+      "reason": "完整重審Ancestors' Rage Notes。此技能是被施放於目標，暗影步位於目標自己的佇列，不是目標先使用此技能。0.25秒暗影步先移動後傷害，更慢則先傷後傳送。目標死亡提前觸發結束效果；盟方靈可成為目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2810/variants/skill-version:gww:2810/notes/0",
+          "englishHash": "32ceac2f22a077b304e076e65dbfafa26cf0a09c4af65e7eb8015c945f024fac",
+          "evidenceHash": "feccbc360a027c47b5f65db867d0fd083fc21fa149ba98c81f0c6a4c1ea7e433"
+        }
+      ]
+    },
+    {
+      "source": "*Cheap spells with a low recharge time combine better with this enchantment.\n**5 energy spells receive 20...80% energy reduction, while 10 energy spells receive only 10...40% energy reduction.\n**This skill does not reduce the healing from Divine Favor.\n*This skill does not reduce the healing from enchantments, except Patient Spirit. For details, see healing modifiers.\n*NPCs don't maintain this enchantment out of combat, unlike Unyielding Aura and Divine Boon.",
+      "text": "* 能量成本低且冷卻時間短的魔法，更適合搭配此加持。\n** 消耗5點能量的魔法可減少20…80%的能量成本；消耗10點能量的魔法則只能減少10…40%。\n** 此技能不會減少神恩的治療量。\n* 此技能不會減少加持的治療量，但 Patient Spirit 除外。詳細規則見治療量修正說明。\n* 不同於堅毅靈氣及神之恩賜，NPC不會在戰鬥外維持此加持。",
+      "reason": "完整重審Healer's Covenant Notes。5與10是基礎能量成本，20至80%及10至40%是減少比例；不是能量損失病症。神恩及一般加持治療不減，Patient Spirit例外。NPC戰外維持與另兩種加持不同。Patient Spirit缺固定中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2935/variants/skill-version:gww:2935/notes/0",
+          "englishHash": "8689d52b23fef82cdbf4bdd9f763e4c196b1bb249b280029fe78cfad9ea52cc9",
+          "evidenceHash": "c677f358d3f3fa5c2e5beb53548db46019ecd10c07acd01cf7c2ecb187b4a114"
+        }
+      ]
+    },
+    {
+      "source": "* Like all spells, this skill has a 0.75 second aftercast delay.\n* Primary PvP-only Assassins will be able to use this skill, even if it is not unlocked on your account.\n* Unlike other maintained enchantments, heroes will use this skill on their own, but will not dismiss it or recast it once enchanted.\nSimilar to other enchantments that target a foe, foes affected by Well of the Profane or spirits cannot be targeted by this enchantment.",
+      "text": "* 此技能與所有魔法一樣，有0.75秒施放後搖。\n* 以暗殺者為主職的PvP專用角色，即使帳號尚未解鎖此技能，也能使用。\n* 不同於其他須維持的加持，英雄會自行使用此技能，但加持生效後，不會自行解除或重新施放。\n來源異常註記：與其他以敵人為目標的加持相同，此加持不能指定受到褻瀆之池影響的敵人，也不能指定靈。",
+      "reason": "完整重審Aura of Displacement Notes。主職暗殺者與PvP專用角色是兩個條件，不是僅初級PvP刺客。英雄會自行使用，但不解除或重施。來源的or spirits是靈本身不能指定，不是受到靈影響的敵人；與褻瀆之池限制分開。0.75秒後搖保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4427/variants/skill-version:gww:4427/notes/0",
+          "englishHash": "ac8e7446eda7ad972a40479e7eadea68f5861c325de5a9aac4187a9df2a666c6",
+          "evidenceHash": "e3fe795344b4c27e002f0bb02b6cefd3641872f72080393f2c1544930075c467"
+        }
+      ]
+    }
+  ]
+}

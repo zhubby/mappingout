@@ -14,7 +14,7 @@ i18n.md: 繁体证据、逐文本校对绑定、待审边界与离线语言契�
 map-legend.md: 左上角职业图例按钮、两行五列浮框与验证边界。
 project-structure.md: 工程目录、依赖边界、命令入口与兼容约束。
 quest-guides.md: 任务覆盖、来源缺口、角色进度、全量离线准备及 v3 迁移。
-skills.md: 技能覆盖、查询语法、成长边界、原始图标及 Web 离线准备。
+skills.md: 技能覆蓋、引號空白跳脫與查詢語法、成長邊界、原始圖標及Web離線準備。
 wiki-data-review.md: Wiki 修订来源和校订范围。
 
 [PROTOCOL]: Update this header on change, then check AGENTS.md

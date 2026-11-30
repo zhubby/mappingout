@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖五套离线资料、Wiki 母页与子页快照及图像来源。
- * [OUTPUT]: 提供英文基线与事实、数量和固定修订审计。
+ * [OUTPUT]: 提供英文基線與事實、數量、NPC 完整地點及掉落條件的修訂審計。
  * [POS]: 双语编译前的来源检查；不授予中文审校状态。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -73,7 +73,7 @@ export function auditContent(root=projectRoot){
       }
       if(row.npc){
         const facts=npcFacts(page(row.npc.reference));
-        for(const key of ['boss','profession','secondaryProfession','thirdProfession','level','areas','skills','skillsText','drops','service'])same(facts[key],row.npc[key],`${row.id}/npc/${key}`);
+        for(const key of ['boss','profession','secondaryProfession','thirdProfession','level','areas','areasText','allianceLocationsText','skills','skillsText','drops','dropConditionsText','service'])same(facts[key],row.npc[key],`${row.id}/npc/${key}`);
         report.evidence.npcs++;
       }
       if(row.item?.unique&&row.item.reference&&(!row.item.classification||row.item.classification==='unique-weapon')){

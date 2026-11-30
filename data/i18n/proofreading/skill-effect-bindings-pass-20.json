@@ -1,0 +1,1163 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "You gain 1…3…3 Energy for each foe within earshot, maximum 8 Energy. When this enchantment ends, you gain 1…3…3 Energy for each foe within earshot, maximum 8 Energy",
+      "text": "音量所及範圍內每有一名敵人，你獲得 1…3…3 點能量，最多 8 點。此加持結束時，音量所及範圍內每有一名敵人，你再獲得 1…3…3 點能量，最多 8 點",
+      "reason": "Energy gain 行同時服務初次獲得及加持結束的再次獲得；兩次各有 8 點上限，不能合併為單次或共用一個總上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12845/variants/skill-version:gww:12845/effects/growth:0:var1/condition",
+          "englishHash": "bc318880a173b45acb17c7e9a04fe0480507e5408f793292258039364a2739f9",
+          "evidenceHash": "954205e2a11b9cad8b7fe9a8957b45be8658ebd21ba9c6f4065aad6664af51fa"
+        }
+      ]
+    },
+    {
+      "source": "Sword Attack. If this attack hits a Bleeding foe, you strike for [[MO:growth:0:var1]] more damage and that foe suffers a Deep Wound, lowering that foe's maximum Health by 20% for [[MO:growth:0:var2]] seconds.",
+      "text": "劍術技能。若此攻擊命中正在流血的敵人，你造成 [[MO:growth:0:var1]] 點額外傷害，並使其受到重傷影響，最大體力降低 20%，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "第一 MO 綁 + Damage / var1，第二 MO 綁重傷時間 var2；20% 是最大體力下降比例，不是任一 MO 的值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13124/variants/skill-version:gww:13124/descriptionTemplate",
+          "englishHash": "f6d1e2b570fb0d46fadbf5513fffeedb3c29fb969411973594c8eba853387a86",
+          "evidenceHash": "9751281ba1a18b4cf4919540399deebba34de0e84bc760831e8f42dcfd1c5467"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, this attack deals +1…8…10 damage and removes a Dervish enchantment. If an enchantment is removed, you do an additional +1…8…10 damage and strike all adjacent foes",
+      "text": "若此攻擊命中，造成 +1…8…10 點傷害，並移除一項神喚使加持。若因此移除加持，你再造成 +1…8…10 點傷害，並攻擊所有相鄰敵人",
+      "reason": "同一 + Damage 行涵蓋命中基礎加傷與移除加持後的額外加傷；保留第二分支的相鄰範圍，不讓該條件錯誤限制第一段傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13454/variants/skill-version:gww:13454/effects/growth:0:var1/condition",
+          "englishHash": "7b3dc4b1c9ac5d4c0162d823af9c5e903e15751aa77be8ec6b6c21b5104d05bd",
+          "evidenceHash": "6cbb6abb2bf69eb27e3e1245d998c1661cc5920c99bd783a09ef4a4bd968b9e6"
+        }
+      ]
+    },
+    {
+      "source": "Sword Attack. If this attack hits you strike for [[MO:growth:0:var1]] damage. If Seeking Blade is blocked, your target begins Bleeding for 25 seconds and takes [[MO:growth:0:var2]] damage.",
+      "text": "劍術技能。若此攻擊命中，你造成 [[MO:growth:0:var1]] 點傷害。若追擊刀被格擋，目標開始流血，持續 25 秒，並受到 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "第一 MO 為命中加傷 var1，第二 MO 為被格擋時傷害 var2；25 秒只修飾流血，且承傷者是目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13457/variants/skill-version:gww:13457/descriptionTemplate",
+          "englishHash": "472f9bbaa13abc2e21279284aabffde5c313ee815ae7d952bd31429ac1b3a671",
+          "evidenceHash": "fac8c833cc72c1d0e7baaccfa4c84c831ae13171bbf3ff2642d396467711c785"
+        }
+      ]
+    },
+    {
+      "source": "If Seeking Blade is blocked, your target begins Bleeding for 25 seconds and takes 1…16…20 damage",
+      "text": "若追擊刀被格擋，目標開始流血，持續 25 秒，並受到 1…16…20 點傷害",
+      "reason": "Damage if blocked 取被格擋句，不沿用一般命中加傷句；分開固定流血時間與傷害範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13457/variants/skill-version:gww:13457/effects/growth:0:var2/condition",
+          "englishHash": "2adf3ee74ed63f0cb6952528dbecc1369cfb4a9f98ee1fb506b089a7cfdac603",
+          "evidenceHash": "fac8c833cc72c1d0e7baaccfa4c84c831ae13171bbf3ff2642d396467711c785"
+        }
+      ]
+    },
+    {
+      "source": "Deal +3…13…15 damage and lose 1 Dervish enchantment. If you lose an enchantment in this way, Irresistible Sweep cannot be blocked, removes a stance, and deals +3…13…15 additional damage",
+      "text": "造成 +3…13…15 點傷害，並失去 1 項神喚使加持。若你以此方式失去加持，Irresistible Sweep 便無法被格擋、移除一個態勢，並再造成 +3…13…15 點額外傷害",
+      "reason": "同一 + Damage 行服務兩次傷害；第二分支須失去加持才有不可格擋、移除態勢及追加傷害，不能把條件套到第一段傷害。無固定中文身份詞，保留來源英文技能名，不承襲機器重譯名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13500/variants/skill-version:gww:13500/effects/growth:0:var1/condition",
+          "englishHash": "212c95ae7d90e878e418dc09c9c0e35e99b6e570ad6af0c759eb7ee47b798606",
+          "evidenceHash": "d82e4d02a4b9ca582b020d71cf0ddd970b036e27c043cf439b48fef420004089"
+        }
+      ]
+    },
+    {
+      "source": "Dual Attack. Must follow an off-hand attack. If it hits, Death Blossom strikes target foe for [[MO:growth:0:var1]] damage and all adjacent foes take [[MO:growth:0:var2]] damage.",
+      "text": "雙重攻擊。必須接在即刻攻擊之後。若命中，死神之花對目標敵人造成 [[MO:growth:0:var1]] 點傷害，所有相鄰敵人另受到 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "兩版本分別核對主目標加傷 var1 及相鄰敵人傷害 var2；兩次相同端點不共用同一 MO。固定中文死神之花 13854/r20017 將 off-hand attack 稱為即刻攻擊，依其前置類別用語校正；英文及兩個 MO 身份不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:14061/descriptionTemplate",
+          "englishHash": "587f42ec144225668b42e5b56529a5db3b825e3c286fe8a278868b34e7f8f99c",
+          "evidenceHash": "def0456f0f3fb3ac5c550860b872e7e49d5a158ead8519e5ea4b5f55fa6e3c6c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:221975/descriptionTemplate",
+          "englishHash": "587f42ec144225668b42e5b56529a5db3b825e3c286fe8a278868b34e7f8f99c",
+          "evidenceHash": "ec4bada0e7f4dfeddeb7bd5e58b7d62a510f7416ebd38e680e558c326e65886e"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, you deal +3…10…12 damage. If you are enchanted, this attack deals an additional +3…10…12 damage",
+      "text": "若此攻擊命中，你造成 +3…10…12 點傷害。若你受到加持，此攻擊再造成 +3…10…12 點額外傷害",
+      "reason": "同一 + Damage 行涵蓋命中加傷與有加持時的追加加傷；不把加持條件誤加至基礎傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14068/variants/skill-version:gww:14068/effects/growth:0:var1/condition",
+          "englishHash": "07535f6bdc099eaab1d8ed4f8fca9cf83dcf31b451732755dd40a09e9ee60cd3",
+          "evidenceHash": "36a5ab69c71aab42551bde8346f8f3e8993ec2a576cce65787399814a58b9a31"
+        }
+      ]
+    },
+    {
+      "source": "You are healed for 5…53…65 Health. Also heals all enchanted party members for 5…53…65 Health",
+      "text": "治療你 5…53…65 點體力，並治療所有受到加持的隊伍成員 5…53…65 點體力",
+      "reason": "Healing 行同時對應自身與有加持的隊伍成員；後者有加持條件不限制自身治療，也不擴大為全部盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14385/variants/skill-version:gww:14385/effects/growth:0:var1/condition",
+          "englishHash": "2d1bad27c746b894a8e3f36b388bd92f2267d7e5ec9dfeb0412c86d0faa1fa63",
+          "evidenceHash": "a644a022b60806301fbf4f431aa119bd7bb80f8395a07d2923e5f5dcc2318fe6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14385/variants/skill-version:gww:274798/effects/growth:0:var1/condition",
+          "englishHash": "2d1bad27c746b894a8e3f36b388bd92f2267d7e5ec9dfeb0412c86d0faa1fa63",
+          "evidenceHash": "2f204b3efb15eb836e22574a3cc548920e08e1ca9e8374d6d3a3912f5ca98ce4"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe loses [[MO:growth:0:var1]] Energy and takes 9 damage for each point of Energy lost.",
+      "text": "咒文魔法。目標敵人失去 [[MO:growth:0:var1]] 點能量；其每失去一點能量，就受到 9 點傷害。",
+      "reason": "唯一 MO 表示敵人的能量損失，綁 var1；9 是每點失能造成的傷害，不將派生 varf 傷害當作能量損失。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1477/variants/skill-version:gww:1477/descriptionTemplate",
+          "englishHash": "9c84b941d04e5af5e4e59cb726a7fdfdb0b2f9dcf3579dcbdfd791bbad962b3b",
+          "evidenceHash": "a68af50bec11daaff9f876de8ac420667e6c1274c2d629e0ef0d56bcf04b9467"
+        }
+      ]
+    },
+    {
+      "source": "For each point of Energy lost, that foe takes 7 damage and all nearby foes take 75% of that damage",
+      "text": "該敵人每失去一點能量，就受到 7 點傷害；附近所有敵人受到該傷害量 75% 的傷害",
+      "reason": "varf 為目標總傷害；新條件保留每點失能乘 7 及附近敵人承受 75% 的完整公式，不沿用只有失能範圍的舊句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1481/variants/skill-version:gww:1481/effects/growth:0:varf/condition",
+          "englishHash": "3723999022a0bb2a797a0ad34e5fe68d0767a79f7e523fbaca27c2fe290775aa",
+          "evidenceHash": "5e6d5a8ce13c04241d09cf0a4b2c5e028e2a6c0da32a0889a1c950bd602afa3f"
+        }
+      ]
+    },
+    {
+      "source": "Shout. For [[MO:growth:0:var1]] seconds, the next time target ally attacks, that ally deals [[MO:growth:0:var2]] damage and inflicts a Deep Wound for [[MO:growth:0:var3]] seconds.",
+      "text": "戰嚎。持續 [[MO:growth:0:var1]] 秒，目標盟友下一次攻擊時，造成 [[MO:growth:0:var2]] 點傷害，並使敵人受到重傷影響，持續 [[MO:growth:0:var3]] 秒。",
+      "reason": "三個 MO 依次為下一擊觸發窗口、傷害與重傷時間；最後 MO 綁 var3，不沿用開頭窗口 var1。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14942/variants/skill-version:gww:14942/descriptionTemplate",
+          "englishHash": "bd3a4c7b77e877b1fb6ba7abd2ab38c0bb0ebbcffc7037fa3d4245462f50e781",
+          "evidenceHash": "cc250d65c2e4f27cbf8ced8cb385281875b0a8d3394d0bedcbddeae1bdb547f6"
+        }
+      ]
+    },
+    {
+      "source": "Shout. For [[MO:growth:0:var1]] seconds, the next time target ally criticals, that ally also inflicts a Deep Wound for [[MO:growth:0:var2]] seconds.",
+      "text": "戰嚎。持續 [[MO:growth:0:var1]] 秒，目標盟友下一次造成致命一擊時，也使敵人受到重傷影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "PvP 第一 MO 為致命一擊觸發窗口 var1，第二 MO 為重傷時間 var2；不沿用開頭窗口身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14942/variants/skill-version:gww:207593/descriptionTemplate",
+          "englishHash": "0d88ef9a59e5e5816eb16fb0dd3ddde6c7bc5c4c78cb86646443ac9b18adacb1",
+          "evidenceHash": "d9ec19fc1d7a15c4a4711aa05510627bc9b32687baf88034c14d6438109b25fe"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Target foe takes [[MO:growth:0:var1]] damage. If that foe is under the effects of a hex or enchantment, foes adjacent to your target take [[MO:growth:0:var2]] damage. All your non-Mesmer skills except signets are disabled for 10 seconds.",
+      "text": "紋章。目標敵人受到 [[MO:growth:0:var1]] 點傷害。若該敵人受到降咒或加持影響，其相鄰敵人受到 [[MO:growth:0:var2]] 點傷害。你所有非幻術師技能，除了紋章以外，均停用 10 秒。",
+      "reason": "第一 MO 是目標本身傷害 var1，第二 MO 是目標有降咒或加持時的相鄰傷害 var2；保留或關係及非幻術師技能停用例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1509/variants/skill-version:gww:253814/descriptionTemplate",
+          "englishHash": "8555bc9235eab941431c16ea71996539a08dc3b4de17483d3df3cdff93ea477c",
+          "evidenceHash": "0326356800fd0310549d391282b9e68fb0450b030dd035d08bd08ac982b14de0"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is under the effects of a hex or enchantment, foes adjacent to your target take 10…50…60 damage",
+      "text": "若該敵人受到降咒或加持影響，其相鄰敵人受到 10…50…60 點傷害",
+      "reason": "Damage to adjacent 對應第二句及其條件；不是對目標本身的一般傷害句，且降咒或加持任一即可。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1509/variants/skill-version:gww:253814/effects/growth:0:var2/condition",
+          "englishHash": "db19d71e4a8fafee7562b01c07418db2f86c57ef822bfe6d2db7cdcbb152029e",
+          "evidenceHash": "0326356800fd0310549d391282b9e68fb0450b030dd035d08bd08ac982b14de0"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Target other ally is healed for [[MO:growth:0:var1]] Health. If you are not under the effects of an enchantment, you are also healed for [[MO:growth:0:var2]] Health.",
+      "text": "紋章。治療目標其他盟友 [[MO:growth:0:var1]] 點體力。若你未受到加持影響，也治療你 [[MO:growth:0:var2]] 點體力。",
+      "reason": "第一 MO 為目標其他盟友的治療，第二 MO 為未受加持時施法者的自療；不將否定條件移到盟友身上。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15246/variants/skill-version:gww:15246/descriptionTemplate",
+          "englishHash": "09435eb841085cee93333b6bf2d8fa798db6d3a8172b300058e9b05a970c33d4",
+          "evidenceHash": "dee48901712bef417b37f7d2b29aece656c983553eede6289f55147431946a3a"
+        }
+      ]
+    },
+    {
+      "source": "If you are not under the effects of an enchantment, you are also healed for 40…88…100 Health",
+      "text": "若你未受到加持影響，也治療你 40…88…100 點體力",
+      "reason": "Self heal 行的條件與受療者均是施法者，不沿用目標其他盟友的治療句；保留未受到加持的否定條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15246/variants/skill-version:gww:15246/effects/growth:0:var2/condition",
+          "englishHash": "2f280de6e62b9940cf1fc4e8b237745de4d84e5a0abb31f60105167eec3156f4",
+          "evidenceHash": "dee48901712bef417b37f7d2b29aece656c983553eede6289f55147431946a3a"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] cold damage. If that foe's Health is above 50%, you deal an additional [[MO:growth:0:var2]] shadow damage.",
+      "text": "咒文魔法。目標敵人受到 [[MO:growth:0:var1]] 點冰凍傷害。若該敵人的體力高於 50%，再受到 [[MO:growth:0:var2]] 點暗影傷害。",
+      "reason": "第一 MO 為冰凍傷害 var1，第二 MO 為體力高於 50% 時的暗影傷害 var2；不讓兩種傷害類型共用身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16178/variants/skill-version:gww:16178/descriptionTemplate",
+          "englishHash": "5b2d35ced33c9e24dd7265369ac74c305ed42a5b36203955cbc43ee6c8d7327f",
+          "evidenceHash": "974d69c15b74240b3fcc1efca7bd2d5d7fcef27465fa7179866267b7525534a3"
+        }
+      ]
+    },
+    {
+      "source": "If that foe's Health is above 50%, you deal an additional 5…41…50 shadow damage",
+      "text": "若該敵人的體力高於 50%，你再對其造成 5…41…50 點暗影傷害",
+      "reason": "Shadow damage 行對應高於 50% 的第二句；保留嚴格高於門檻與暗影類型，不沿用基礎冰凍傷害句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16178/variants/skill-version:gww:16178/effects/growth:0:var2/condition",
+          "englishHash": "64e45371d1c8984529e4f92f11ddac800974f3cba686c926b11b7f3a93b250a5",
+          "evidenceHash": "974d69c15b74240b3fcc1efca7bd2d5d7fcef27465fa7179866267b7525534a3"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] cold damage. If target foe is on fire, Steam Blinds that foe for [[MO:growth:0:var2]] seconds and they take an additional [[MO:growth:0:var3]] fire damage.",
+      "text": "咒文魔法。目標敵人受到 [[MO:growth:0:var1]] 點冰凍傷害。若該敵人處於著火狀態，蒸汽使其受到盲目影響，持續 [[MO:growth:0:var2]] 秒，並再受到 [[MO:growth:0:var3]] 點火焰傷害。",
+      "reason": "三個 MO 分別為基礎冰凍傷害、著火條件下的盲目時間與追加火焰傷害；最後 MO 改綁 var3，不沿用 var1。Burning 病症沿 pass13 已審用語著火；固定中文病症 14281/r22994 與著火 14542/r21328 支持此名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16267/variants/skill-version:gww:16267/descriptionTemplate",
+          "englishHash": "8319661026420aa492a0fbe8c1e282f9c3ab10886a645af42dd62e9d469102e6",
+          "evidenceHash": "6cfb866e0b6ab8214d91551c22f1fba18e1753befed811821bd203f21325cada"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is on fire, Steam Blinds that foe for 5…9…10 seconds and they take an additional 20…52…60 fire damage",
+      "text": "若目標敵人處於著火狀態，蒸汽使其受到盲目影響，持續 5…9…10 秒，並再受到 20…52…60 點火焰傷害",
+      "reason": "Fire damage 行對應著火條件句，同時保留盲目時間與追加火焰傷害；不沿用基礎冰凍傷害。Burning 病症沿 pass13 已審用語著火；固定中文病症 14281/r22994 與著火 14542/r21328 支持此名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16267/variants/skill-version:gww:16267/effects/growth:0:var3/condition",
+          "englishHash": "3de30bf823a0f72bbc4fbe307ce08d4869f1e0ce3ce4350c3a7471a5b5e4d9ad",
+          "evidenceHash": "6cfb866e0b6ab8214d91551c22f1fba18e1753befed811821bd203f21325cada"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove one Mesmer hex from target foe. If a hex was removed in this way, that foe loses [[MO:growth:0:var1]] Energy and you gain 4 Energy for each point lost.",
+      "text": "咒文魔法。移除目標敵人身上的一項幻術師降咒。若以此方式移除降咒，該敵人失去 [[MO:growth:0:var1]] 點能量；該敵人每失去一點，你獲得 4 點能量。",
+      "reason": "逐項核對移除降咒、敵人失能及施法者得能。唯一 MO 綁 Energy loss / var1；varf 為乘四後的獲得量，不直接代入失能位置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1634/variants/skill-version:gww:1634/descriptionTemplate",
+          "englishHash": "6ba3f729a0db9126af2a8168cff0b12e90bac14a5d152fa2afa9637ab7b8fe0f",
+          "evidenceHash": "ab7a857459d8bdda7e8d27d5fe604c085253634928a37cea5ded024d73309785"
+        }
+      ]
+    },
+    {
+      "source": "Target foe loses 3 Energy. You are healed 20…56…65 for each point of Energy lost",
+      "text": "目標敵人失去 3 點能量。該敵人每失去一點能量，你恢復 20…56…65 點體力",
+      "reason": "派生最大治療量同時依賴敵人最多失去 3 點能量及每點治療量；保留兩句前提，不把治療對象寫成敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1638/variants/skill-version:gww:1638/effects/growth:0:varf/condition",
+          "englishHash": "c5d56af465fb23fc9c3f56fd0abd4ba657db9e5a504ce49421788ebc6cd7b672",
+          "evidenceHash": "757d19ec8334199ea0ebd232c7868bc4f48d87a44bf67a15162483fd817ec763"
+        }
+      ]
+    },
+    {
+      "source": "You gain 2 Energy for each point of Energy lost",
+      "text": "目標敵人每失去一點能量，你獲得 2 點能量",
+      "reason": "此句為 Energy gain 的乘二公式。完整固定正文的前句指定失能者為目標敵人；施法者是獲得能量者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1639/variants/skill-version:gww:1639/effects/growth:0:varf/condition",
+          "englishHash": "d33f5c4f8e39bb2f71d62b562e392fbf6542b927e3270caaaf8e832dc9174d38",
+          "evidenceHash": "883c6d36300b66c31e25b100be510c7b72f78d97f9e8d15554c547a7ec2f7dca"
+        }
+      ]
+    },
+    {
+      "source": "You gain 3 Energy for each point of Energy lost",
+      "text": "目標敵人每失去一點能量，你獲得 3 點能量",
+      "reason": "此句為 Energy gain 的乘三公式。完整固定正文的前句指定失能者為目標敵人，不沿用能量損失行的範圍句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1640/variants/skill-version:gww:1640/effects/growth:0:varf/condition",
+          "englishHash": "6881cbf702483553eafcb53d5514a83748a915f991fd01ae033e0ae1071e455f",
+          "evidenceHash": "dfab4261ae953e89266555f2cb2c7b70a34d3f31582ff034a57057ef925327af"
+        }
+      ]
+    },
+    {
+      "source": "Your animal companion attempts a Brutal Strike that deals +5…29…35 damage. If that attack strikes a foe whose Health is below 50%, that foe takes an additional +5…29…35 damage",
+      "text": "你的動物夥伴嘗試使用殘暴衝擊，造成 +5…29…35 點傷害。若此攻擊擊中的敵人體力低於 50%，該敵人再受到 +5…29…35 點額外傷害",
+      "reason": "同一成長行供基礎加傷與低於 50% 時的額外加傷使用；兩個來源分支都保留，且 below 不寫成低於或等於。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2023/variants/skill-version:gww:2023/effects/growth:0:var1/condition",
+          "englishHash": "20d3b571a2ab1aaadb80adb16ad57871f14bb2d5b1312d01291005b6faa3d724",
+          "evidenceHash": "bb531a3920bc5516282dcdc731a67dac9c5bbee7f8ede70518b4f99c5283dd12"
+        }
+      ]
+    },
+    {
+      "source": "This damage is doubled if your target was below 50% Health",
+      "text": "若目標原本的體力低於 50%，此傷害加倍",
+      "reason": "Additional damage 行對應獨立的加倍條件句。保留 was 的原本時點、此傷害的指代及嚴格低於 50% 門檻；Notes 限定加倍技能額外傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2026/variants/skill-version:gww:2026/effects/growth:0:var2/condition",
+          "englishHash": "dd0349b3177fe3dac0b8b0c237b8300f1024971dde46dacc4d6f7d5be5ee44c5",
+          "evidenceHash": "7fdcc85cb8d6dffa05d95b7d426f5b9591f9679f969aa408d687b12a3364b0b7"
+        }
+      ]
+    },
+    {
+      "source": "Sword Attack. If it hits, Standing Slash deals [[MO:growth:0:var1]] damage plus an additional [[MO:growth:0:var2]] damage if you are in a stance.",
+      "text": "劍術技能。若此攻擊命中，態勢之斬造成 [[MO:growth:0:var1]] 點傷害；若你處於態勢，再造成 [[MO:growth:0:var2]] 點額外傷害。",
+      "reason": "依次核對帶加號的基礎傷害 var1，以及態勢條件下的獨立 Damage / var2。兩個相同端點不共用一個 MO。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2028/variants/skill-version:gww:2028/descriptionTemplate",
+          "englishHash": "6ed05554218c856cd8383148626a650060515f5a22b11b11d2b6270919dea138",
+          "evidenceHash": "e9c16923b130337d44beeec3afcd1a224b1983568326cb47a7b629de81921654"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Target foe suffers [[MO:growth:0:var1]] lightning damage. If you have more Energy than target foe, that foe suffers [[MO:growth:0:var2]] more lightning damage and is knocked down. This spell has 25% armor penetration.",
+      "text": "精英咒文魔法。目標敵人受到 [[MO:growth:0:var1]] 點閃電傷害。若你的能量多於該敵人的能量，該敵人再受到 [[MO:growth:0:var2]] 點閃電傷害並被擊倒。此魔法具有 25% 護甲穿透。",
+      "reason": "兩版本逐一核對：第一 MO 為基礎閃電傷害 var1，第二 MO 為能量較多時的追加閃電傷害 var2；保留擊倒及 25% 護甲穿透。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:2390/descriptionTemplate",
+          "englishHash": "765e337119343eed3f5ec670c6f65e337d14ace84af1efc514e23dfed78ebda3",
+          "evidenceHash": "29d161c9a9add5ef25586b4cffcd6215f0eea59e8efccc214b95b67077897412"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:293537/descriptionTemplate",
+          "englishHash": "765e337119343eed3f5ec670c6f65e337d14ace84af1efc514e23dfed78ebda3",
+          "evidenceHash": "b2a460e977edd95a4789a8c4e395d2c7537784730c3f82fe45191fe2370042d8"
+        }
+      ]
+    },
+    {
+      "source": "If you have more Energy than target foe, that foe suffers 10…42…50 more lightning damage and is knocked down",
+      "text": "若你的能量多於目標敵人的能量，該敵人再受到 10…42…50 點閃電傷害並被擊倒",
+      "reason": "條件屬於 + Lightning damage 行；保留能量比較、追加傷害及擊倒，不沿用只描述基礎傷害的舊句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:2390/effects/growth:0:var2/condition",
+          "englishHash": "fcbec253097e7630eebf9d0433b527729a8aad392d15353ecc9ea071acd2732d",
+          "evidenceHash": "29d161c9a9add5ef25586b4cffcd6215f0eea59e8efccc214b95b67077897412"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:293537/effects/growth:0:var2/condition",
+          "englishHash": "fcbec253097e7630eebf9d0433b527729a8aad392d15353ecc9ea071acd2732d",
+          "evidenceHash": "b2a460e977edd95a4789a8c4e395d2c7537784730c3f82fe45191fe2370042d8"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 7…91…112 fire damage. If that foe is attacking or casting a spell, nearby foes are also struck for 7…91…112 fire damage",
+      "text": "目標敵人受到 7…91…112 點火焰傷害。若該敵人正在攻擊或施放魔法，附近敵人也受到 7…91…112 點火焰傷害",
+      "reason": "同一 Fire damage 行供目標傷害與條件範圍傷害使用；兩個來源分支都保留，or 不改成同時滿足。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2603/variants/skill-version:gww:2603/effects/growth:0:var1/condition",
+          "englishHash": "dc46af79ee038f85194dbc5997a7ae8dc66592c7d5d6927829abba5d883a5939",
+          "evidenceHash": "154abf964d1198fa0eb67d8724c27fbebefec715f829ae7e37d22f9bd86f58ff"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Heal target ally for [[MO:growth:0:var1]] . If target ally is casting a spell or attacking, that ally is healed for an additional [[MO:growth:0:var2]] Health.",
+      "text": "紋章。治療目標盟友 [[MO:growth:0:var1]] 點體力。若該盟友正在施放魔法或攻擊，再治療該盟友 [[MO:growth:0:var2]] 點體力。",
+      "reason": "第一 MO 為基礎治療 var1，第二 MO 為施法或攻擊時的 Additional healing / var2；固定完整正文補足首句省略的體力單位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2960/variants/skill-version:gww:2960/descriptionTemplate",
+          "englishHash": "1ef6ada7143bdebe06cb4138851afc9a0e1b393da85309f2d81ff163d1481efb",
+          "evidenceHash": "eda2ba450175cb94d0820a37bfd9136bce41375292ed97370bc0cdf319a1f623"
+        }
+      ]
+    },
+    {
+      "source": "If target ally is casting a spell or attacking, that ally is healed for an additional 15…63…75 Health",
+      "text": "若目標盟友正在施放魔法或攻擊，再治療該盟友 15…63…75 點體力",
+      "reason": "Additional healing 由第二句提供條件；保留或關係及額外治療，不沿用無條件基礎治療句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2960/variants/skill-version:gww:2960/effects/growth:0:var2/condition",
+          "englishHash": "c44b14001a504677ab3797b97641b57c49b612c2fbf8680c98bf93d565916f7f",
+          "evidenceHash": "eda2ba450175cb94d0820a37bfd9136bce41375292ed97370bc0cdf319a1f623"
+        }
+      ]
+    },
+    {
+      "source": "All foes in the area take 15…51…60 earth damage and are Weakened for 1…8…10 seconds. Nearby foes also take +15…51…60 earth damage and have Cracked Armor for 1…8…10 seconds. Adjacent foes suffer the previous effects, take +15…51…60 earth damage, and are Blinded for 1…8…10 seconds",
+      "text": "區域內所有敵人受到 15…51…60 點土系傷害，並受到虛弱影響，持續 1…8…10 秒。附近敵人再受到 +15…51…60 點土系傷害，並受到碎甲影響，持續 1…8…10 秒。相鄰敵人承受前述效果，再受到 +15…51…60 點土系傷害，並受到盲目影響，持續 1…8…10 秒",
+      "reason": "逐項保留區域內、附近、相鄰三層範圍；同一傷害行和病症時間行共用全部三句。碎甲沿既有校訂用語，時間只修飾各病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/effects/growth:0:var1/condition",
+          "englishHash": "a7b9186621977cb930e4370a453a6bf899408f0f7e8ddc76497f62f719a8ebd3",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/effects/growth:0:var4/condition",
+          "englishHash": "a7b9186621977cb930e4370a453a6bf899408f0f7e8ddc76497f62f719a8ebd3",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Elite Ward Spell. You create a Time Ward at your location. For [[MO:growth:0:var1]] seconds, non-spirit allies in this area cast spells [[MO:growth:0:var2]] faster and recharge skills [[MO:growth:0:var3]] faster. PvE Skill",
+      "text": "精英結界魔法。在你的位置建立 Time Ward。持續 [[MO:growth:0:var1]] 秒，區域內的非靈盟友施放魔法的時間縮短 [[MO:growth:0:var2]]，技能冷卻時間縮短 [[MO:growth:0:var3]]。PvE 技能。",
+      "reason": "三個 MO 分別為結界時間、施法時間縮短及冷卻時間縮短；第三 MO 綁 Faster Recharge % / var3，不沿用 Faster Cast % / var2。沿先前已核對的時間縮短措辭，不另推導倍率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313296/variants/skill-version:gww:313296/descriptionTemplate",
+          "englishHash": "a413b290aed183cc0d7f846755daac21590ff768b9d8ba9324fb85f078f455a2",
+          "evidenceHash": "b5a5b6499f5612879c912bcbb240ec1f55dbeb7935a86c6f73f9660007da5e20"
+        }
+      ]
+    },
+    {
+      "source": "You and all adjacent foes are afflicted with burning while this enchantment is active",
+      "text": "此加持持續期間，你和所有相鄰敵人都受到著火影響",
+      "reason": "Burning duration 行對應加持存續期間自身與相鄰敵人的著火；不沿用另一行的過載減少句。Burning 病症沿 pass13 已審用語著火；固定中文病症 14281/r22994 與著火 14542/r21328 支持此名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:321740/variants/skill-version:gww:321740/effects/growth:0:var2/condition",
+          "englishHash": "06a7fb26c292dd6f7b7fd7365ba910e7b16fcf6d3d9eec428b59b2087fdc36bd",
+          "evidenceHash": "3b393b41448df96a9000f7eeb60ab68f968667c1dd31b8de017b292c38e2acd4"
+        }
+      ]
+    },
+    {
+      "source": "Elite Axe Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage and hit [[MO:growth:0:var2]] adjacent foes for [[MO:growth:0:var3]] slashing damage.",
+      "text": "精英斧術技能。若此攻擊命中，造成 [[MO:growth:0:var1]] 點傷害，並對 [[MO:growth:0:var2]] 名相鄰敵人造成 [[MO:growth:0:var3]] 點斬擊傷害。",
+      "reason": "三個 MO 依次為主目標加傷 var1、相鄰敵人數 var2 及相鄰斬擊傷害 var3；第一與第三端點相同仍須區分對象。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4050/variants/skill-version:gww:4050/descriptionTemplate",
+          "englishHash": "823d2c8193b39f50a12cdc0187d19c4fc0f826fdab5f58ba411630b765891325",
+          "evidenceHash": "eb748179efacf012f3cb9423f50cf3a4d69428422832969cf369089f5df26855"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target other ally is healed for [[MO:growth:0:var1]] Health. If you are within earshot of a spirit, you are also healed for [[MO:growth:0:var2]] Health.",
+      "text": "咒文魔法。治療目標其他盟友 [[MO:growth:0:var1]] 點體力。若你位於一個靈的音量所及範圍內，也治療你 [[MO:growth:0:var2]] 點體力。",
+      "reason": "第一 MO 的受療者為其他盟友；第二 MO 的受療者為施法者，綁 Self heal / var2。範圍以你是否位於靈的音量範圍判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4102/variants/skill-version:gww:4102/descriptionTemplate",
+          "englishHash": "b85bed9eb6919d10b62656bd5ce2dd99fb81dd4f1c6c7629574a4f700ce6fecb",
+          "evidenceHash": "2e72c181993d613175b6b32af0f29f97cb21583e59b9ce41acd1c61d626583f9"
+        }
+      ]
+    },
+    {
+      "source": "If you are within earshot of a spirit, you are also healed for 15…75…90 Health",
+      "text": "若你位於一個靈的音量所及範圍內，也治療你 15…75…90 點體力",
+      "reason": "Self heal 行對應施法者的條件治療，不沿用治療目標其他盟友的句子；保留靈的音量範圍條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4102/variants/skill-version:gww:4102/effects/growth:0:var2/condition",
+          "englishHash": "2937f3679f432cb4815821160e93c0fa2e047c107a38ceb3c2474370fb0b0b1c",
+          "evidenceHash": "2e72c181993d613175b6b32af0f29f97cb21583e59b9ce41acd1c61d626583f9"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Create a level [[MO:growth:0:var1]] spirit that dies after [[MO:growth:0:var2]] seconds. Attacks by this spirit steal up to [[MO:growth:1:var3]] Health, and you are healed for [[MO:growth:0:var4]] Health.",
+      "text": "縛靈儀式。創造一個等級 [[MO:growth:0:var1]] 的靈，此靈在 [[MO:growth:0:var2]] 秒後死亡。此靈的攻擊最多竊取 [[MO:growth:1:var3]] 點體力，並治療你 [[MO:growth:0:var4]] 點體力。",
+      "reason": "四個 MO 逐次核對為靈等級、壽命、靈的竊取量及施法者自療量。第三綁 var3，第四綁 var4；最多僅修飾竊取量，不將已知異常取代正文措辭。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/descriptionTemplate",
+          "englishHash": "bbbb6ac318269488c5b70e88b1a370b262f49f2167660ac02e0b7f5539170c58",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Elite Weapon Spell. For 10 seconds, target ally gains [[MO:growth:0:var1]] Health per second and an additional [[MO:growth:0:var2]] Health per second if that ally is within earshot of a spirit.",
+      "text": "精英武裝魔法。持續 10 秒，目標盟友每秒獲得 [[MO:growth:0:var1]] 點體力；若該盟友位於一個靈的音量所及範圍內，每秒再獲得 [[MO:growth:0:var2]] 點體力。",
+      "reason": "兩個 MO 分別為每秒基礎體力獲得與靈範圍內的額外獲得；第二句的範圍判定對象是盟友，不改寫為施法者或治療事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4221/variants/skill-version:gww:4221/descriptionTemplate",
+          "englishHash": "2903b1c50fc9b9d21e17d2f4a3fb3789e87ee80c5cd1db4bafd36fbf0253e292",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        }
+      ]
+    },
+    {
+      "source": "Elite Ward Spell. Create a Ward Against Harm at this location. For [[MO:growth:0:var1]] seconds, non-spirit allies in this area have [[MO:growth:0:var2]] health regeneration, [[MO:growth:0:var3]] armor, and an additional [[MO:growth:0:var4]] armor against elemental damage. This spell is disabled for 30 seconds.",
+      "text": "精英結界魔法。在此位置建立守護結界。持續 [[MO:growth:0:var1]] 秒，區域內的非靈盟友獲得 [[MO:growth:0:var2]] 體力再生及 [[MO:growth:0:var3]] 護甲，對元素傷害再額外獲得 [[MO:growth:0:var4]] 護甲。此魔法停用 30 秒。",
+      "reason": "PvP 四個 MO 逐項核對為時間、體力再生、通用護甲與元素額外護甲；最後一項綁 var4。單獨保留 PvP 停用 30 秒，不照抄 PvE 的 20 秒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:293522/descriptionTemplate",
+          "englishHash": "46f4ec14560d5eab570dcb9bc3f8b04e7e9bb79eef4c76946e3b7dc49d9b18a5",
+          "evidenceHash": "2ace09638978b72101b9f442f98908b5f32be83ecf32e3532c7aaff96e4cd5b3"
+        }
+      ]
+    },
+    {
+      "source": "Elite Ward Spell. Create a Ward Against Harm at this location. For [[MO:growth:0:var1]] seconds, non-spirit allies in this area have [[MO:growth:0:var2]] health regeneration, [[MO:growth:0:var3]] armor, and an additional [[MO:growth:0:var4]] armor against elemental damage. This spell is disabled for 20 seconds.",
+      "text": "精英結界魔法。在此位置建立守護結界。持續 [[MO:growth:0:var1]] 秒，區域內的非靈盟友獲得 [[MO:growth:0:var2]] 體力再生及 [[MO:growth:0:var3]] 護甲，對元素傷害再額外獲得 [[MO:growth:0:var4]] 護甲。此魔法停用 20 秒。",
+      "reason": "四個 MO 依次為結界時間、體力再生、通用護甲與元素額外護甲；var4 不再共用 var3，也不作額外傷害。保留 PvE 停用 20 秒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:4234/descriptionTemplate",
+          "englishHash": "95fbcdb9d63513cf8223531783a99ec15c06b9f38108423ca8136d912a22ee80",
+          "evidenceHash": "e013608bc37bcf632f8f0485c1fa514780e6966180f0ddcf1c9a7b3e87860535"
+        }
+      ]
+    },
+    {
+      "source": "Elite Shout. Your animal companion instantly moves to your target and causes Bleeding for [[MO:growth:0:var1]] seconds with its next attack. The next time you hit with an attack, target foe is Crippled for [[MO:growth:0:var2]] seconds.",
+      "text": "精英戰嚎。你的動物夥伴立即移動到你的目標，並在其下一次攻擊時造成流血，持續 [[MO:growth:0:var1]] 秒。你下一次攻擊命中時，目標敵人受到殘廢影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "第一 MO 為寵物下一擊的流血時間，第二 MO 為玩家下一次命中的殘廢時間；分清寵物與玩家的觸發事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4267/variants/skill-version:gww:4267/descriptionTemplate",
+          "englishHash": "ea7fe4dc8595bb8465b3e8a60e95345fdbb6623a0c1a803b7eea60f5f0429b5b",
+          "evidenceHash": "6109f8162d1e048f65f1b217340e171d8b85424878158dd1674c456efa64f98d"
+        }
+      ]
+    },
+    {
+      "source": "The next time you hit with an attack, target foe is Crippled for 5…13…15 seconds",
+      "text": "你下一次攻擊命中時，目標敵人受到殘廢影響，持續 5…13…15 秒",
+      "reason": "Crippled duration 對應玩家下一擊命中；不借用寵物移動及流血句，也不漏寫命中條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4267/variants/skill-version:gww:4267/effects/growth:0:var2/condition",
+          "englishHash": "26c008033a0fab5dfc1178907dde493dbf406972662cb272ac5db0b8ca994fcc",
+          "evidenceHash": "6109f8162d1e048f65f1b217340e171d8b85424878158dd1674c456efa64f98d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Target foe is struck for 25…85…100 cold damage, moves 66% slower, and is hexed with Shatterstone for 3 seconds. When Shatterstone ends, that foe and all nearby foes are struck for 25…85…100 cold damage.",
+      "text": "精英降咒魔法。目標敵人受到 25…85…100 點冰凍傷害，移動速度降低 66%，並受到碎裂冰石降咒，持續 3 秒。碎裂冰石結束時，該敵人及附近所有敵人受到 25…85…100 點冰凍傷害。",
+      "reason": "僅校對固定正文的靜態範圍。兩行 Cold damage 的身份仍未唯一證明；不指定 MO、不聲稱初始與結束行已核定。保留移速、時間與結束範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4332/variants/skill-version:gww:4332/descriptionTemplate",
+          "englishHash": "ae165b3b78651840e2cc913042bac151f43c02a5d822bee49d70c0b7e1aba117",
+          "evidenceHash": "017e9816da94746e9a716c3a371fc06bff33ca581e04f9a52d80ea5309bd44e9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For [[MO:growth:0:var1]] seconds, you and target ally have [[MO:growth:0:var2]] armor and are immune to critical hits. When you cast this spell, all foes near you and your target take [[MO:growth:0:var3]] earth damage and are Weakened for [[MO:growth:0:var4]] seconds.",
+      "text": "精英加持魔法。持續 [[MO:growth:0:var1]] 秒，你和目標盟友獲得 [[MO:growth:0:var2]] 護甲，並免疫致命一擊。施放此魔法時，你和你的目標附近的所有敵人受到 [[MO:growth:0:var3]] 點土系傷害，並受到虛弱影響，持續 [[MO:growth:0:var4]] 秒。",
+      "reason": "四個 MO 分別為加持時間、護甲、施放時土系傷害和虛弱時間。最後 MO 綁 Weakness duration / var4，不能沿用加持時間 var1；兩個附近範圍均保留。第二句按 your target 譯為你的目標；Notes 明示可選敵人，不能限定成盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4337/variants/skill-version:gww:4337/descriptionTemplate",
+          "englishHash": "79d545ea588b45d8756f59455b61b0ef0ed542d4e35a6eb62dab973ccc62dc82",
+          "evidenceHash": "2731d1a6c684ad9bdd4f3c68ed0b80da3bf00a11b3c78377b9384a6af47e64da"
+        }
+      ]
+    },
+    {
+      "source": "When you cast this spell, all foes near you and your target take 15…59…70 earth damage and are Weakened for 5…17…20 seconds",
+      "text": "施放此魔法時，你和你的目標附近的所有敵人受到 15…59…70 點土系傷害，並受到虛弱影響，持續 5…17…20 秒",
+      "reason": "Weakness duration 取施放事件句；受影響者是你和你的目標附近的敵人；Notes 明示可選敵人，不能把第二處範圍限定成盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4337/variants/skill-version:gww:4337/effects/growth:0:var4/condition",
+          "englishHash": "813989dd4001ed4d804110fe39890f35396623ee3aad47df9feef6013c617c28",
+          "evidenceHash": "2731d1a6c684ad9bdd4f3c68ed0b80da3bf00a11b3c78377b9384a6af47e64da"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, target foe suffers from Bleeding for 5…17…20 seconds, and you lose 1 Dervish enchantment. If an enchantment is removed, target foe also suffers from a Deep Wound for 5…17…20 seconds",
+      "text": "若此攻擊命中，目標敵人受到流血影響，持續 5…17…20 秒，且你失去 1 項神喚使加持。若因此移除加持，該敵人另受重傷影響，持續 5…17…20 秒",
+      "reason": "PvP 時間行供流血與重傷共用；失去加持的是施法者，且只有成功移除加持才有重傷。不得補入 PvE 才有的加傷句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:280169/effects/growth:0:var1/condition",
+          "englishHash": "3376c637a4527caca9dab3347e4e7c97703d4f0d961991b3d2b23af77bcfb89a",
+          "evidenceHash": "b72647e0b5cabd2ac2f81cbb5ea027d7f0c8312d65c219a46930fe0bcd57d9ca"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, you do +5…17…20 damage, target foe suffers from Bleeding for 5…17…20 seconds, and you lose 1 Dervish enchantment. If an enchantment is removed, target foe also suffers from a Deep Wound for 5…17…20 seconds",
+      "text": "若此攻擊命中，你造成 +5…17…20 點傷害，目標敵人受到流血影響，持續 5…17…20 秒，且你失去 1 項神喚使加持。若因此移除加持，該敵人另受重傷影響，持續 5…17…20 秒",
+      "reason": "時間行共用流血及重傷兩種病症；保留移除加持才有重傷的條件，並明確失去加持者是施法者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:4551/effects/growth:0:var2/condition",
+          "englishHash": "16b263baa4dde2ae806c4da82195e4f2b212045475a29a835e8a31aa74c6e557",
+          "evidenceHash": "accd7304f494295af5e2f067a58f9986fc0be9094ef19a694d8fe2b4c522c990"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For [[MO:growth:0:var1]] seconds, target ally's melee attacks cause Weakness for [[MO:growth:0:var2]] seconds.",
+      "text": "加持魔法。持續 [[MO:growth:0:var1]] 秒，目標盟友的近身攻擊會造成虛弱，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "第一 MO 為加持本身時間 var1，第二 MO 為每次近身攻擊造成的虛弱時間 var2；兩種時間不共用身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51854/variants/skill-version:gww:51854/descriptionTemplate",
+          "englishHash": "e1c3d114d62aba9ae5cfe294bb975b651389d3516a0ca56d681aea3963884ead",
+          "evidenceHash": "71ace7fa15bd2f7e5eb6a14a1a1fad17960023bd24bdff780a5df7ab91d5e76c"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Create a level [[MO:growth:0:var1]] spirit. This spirit causes [[MO:growth:0:var2]] Health loss each second to foes within earshot. This spirit loses [[MO:growth:0:var3]] Health for each foe hurt in this way. This spirit dies after [[MO:growth:0:var4]] seconds.",
+      "text": "縛靈儀式。創造一個等級 [[MO:growth:0:var1]] 的靈。此靈使音量所及範圍內的敵人每秒失去 [[MO:growth:0:var2]] 點體力。每有一名敵人因此失去體力，此靈也失去 [[MO:growth:0:var3]] 點體力。此靈在 [[MO:growth:0:var4]] 秒後死亡。",
+      "reason": "兩版本逐次核對：等級 var1、敵人每秒失去體力 var2、靈按每名受影響敵人失去體力 var3、壽命 var4。var2 與 var3 的承受者不同，不能交換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:207518/descriptionTemplate",
+          "englishHash": "cc08b46623c9729c24d3ec4042c9f3b4a0f083f7052c4f8860da90525d60b515",
+          "evidenceHash": "baf9d8e66eb8231fe6dff45f03e4576329e6b80d0f7b8402b04a50507054c6c0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:51860/descriptionTemplate",
+          "englishHash": "cc08b46623c9729c24d3ec4042c9f3b4a0f083f7052c4f8860da90525d60b515",
+          "evidenceHash": "773e93756af74a3fdb343251d5ba03d1cca70f003533e6fd604704cdbbc6f64c"
+        }
+      ]
+    },
+    {
+      "source": "This spirit loses 3…9…10 Health for each foe hurt in this way",
+      "text": "每有一名敵人因此失去體力，此靈便失去 3…9…10 點體力",
+      "reason": "此行受損者是靈，計算單位是每名因此受影響的敵人；不沿用對敵人每秒造成體力損失的句子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:207518/effects/growth:0:var3/condition",
+          "englishHash": "1d6eeccc86d1785d30fa56dc43415e8b0e57e17524b6caec2d1685ca49080c79",
+          "evidenceHash": "baf9d8e66eb8231fe6dff45f03e4576329e6b80d0f7b8402b04a50507054c6c0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:51860/effects/growth:0:var3/condition",
+          "englishHash": "1d6eeccc86d1785d30fa56dc43415e8b0e57e17524b6caec2d1685ca49080c79",
+          "evidenceHash": "773e93756af74a3fdb343251d5ba03d1cca70f003533e6fd604704cdbbc6f64c"
+        }
+      ]
+    },
+    {
+      "source": "This spirit heals all party members within earshot for 3…9…10 Health each second. This spirit loses 3…9…10 Health for each party member healed in this way",
+      "text": "此靈每秒治療音量所及範圍內的所有隊伍成員 3…9…10 點體力。每治療一名隊伍成員，此靈就失去 3…9…10 點體力",
+      "reason": "同一 Heal/second-loss/member 行同時服務隊員每秒治療量及靈按受療隊員人數失去體力；不混淆每秒和每人兩種計算單位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51865/variants/skill-version:gww:207694/effects/growth:0:var2/condition",
+          "englishHash": "e68fc498d1b35f34145377193d20c7c4dc5f0cfa8fa021c0ee50dfbc0f2561aa",
+          "evidenceHash": "e450b0a48d5e08282a61a7ed5b55e6461decb90579f1aecc68694645f54c7d3a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51865/variants/skill-version:gww:51865/effects/growth:0:var2/condition",
+          "englishHash": "e68fc498d1b35f34145377193d20c7c4dc5f0cfa8fa021c0ee50dfbc0f2561aa",
+          "evidenceHash": "f46493f4ad25cac9be13c18e386b1ecdf103117049668ec89d1d8390ebf9816b"
+        }
+      ]
+    },
+    {
+      "source": "Skill. For [[MO:growth:0:var1]] seconds, all of your spirits within earshot deal [[MO:growth:0:var2]] less damage and steal [[MO:growth:0:var2]] Health when they attack.",
+      "text": "技能。持續 [[MO:growth:0:var1]] 秒，音量所及範圍內你所有的靈在攻擊時，造成的傷害減少 [[MO:growth:0:var2]] 點，並竊取 [[MO:growth:0:var2]] 點體力。",
+      "reason": "第一 MO 為整體時間；第二、第三 MO 合法共用 Damage converted to life stealing / var2，分別為傷害減量與竊取量，不以一次消耗規則刪掉重複使用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51869/variants/skill-version:gww:51869/descriptionTemplate",
+          "englishHash": "f42d3a8d2a3bf6486f7bacddbd18034d4712a7489662f66d993d8a2418393d1b",
+          "evidenceHash": "d50f6bbd565770a7563653e788d9fabc8ce4ae344194838a482ffb764170cac2"
+        }
+      ]
+    },
+    {
+      "source": "Glyph. For 15 seconds, your next [[MO:growth:0:var1]] spells that targets a foe also causes Burning for [[MO:growth:0:var2]] seconds.",
+      "text": "符號。持續 15 秒，你接下來以敵人為目標的 [[MO:growth:0:var1]] 個魔法也會造成著火，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "第一 MO 為受影響魔法數量 var1，第二 MO 為著火時間 var2；15 秒是固定觸發窗口，不由任一成長行替代。Burning 病症沿 pass13 已審用語著火；固定中文病症 14281/r22994 與著火 14542/r21328 支持此名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51870/variants/skill-version:gww:51870/descriptionTemplate",
+          "englishHash": "cbe7eefe8822226ec30cf3eda2a014da83debf3695619c6b8989ce957464c124",
+          "evidenceHash": "428d7b69ed27ec58d8410a7640d10e1a407ceb714498306430f4763631ec767e"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. You create a Ward of Weakness at your current location. For [[MO:growth:0:var1]] seconds, foes in this area become Weakened for [[MO:growth:0:var2]] seconds whenever they take elemental damage.",
+      "text": "結界魔法。在你目前的位置建立 Ward of Weakness。持續 [[MO:growth:0:var1]] 秒，區域內敵人每次受到元素傷害時，便受到虛弱影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "第一 MO 為結界時間 var1，第二 MO 為元素傷害觸發的虛弱時間 var2。技能名保留固定英文，避免沿用錯誤的病區機譯。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/descriptionTemplate",
+          "englishHash": "6f55f76f9011c89028b7f61c94be99f38344e47de26bf91f2dd11b953e2e1110",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds, you deal 5…21…25 less damage and steal 5…21…25 Health whenever you hit with a scythe attack. When you cast this enchantment you steal 5…21…25 Health from all adjacent foes",
+      "text": "持續 20 秒，你每次以鐮刀攻擊命中時，造成的傷害減少 5…21…25 點，並竊取 5…21…25 點體力。施放此加持時，你也從所有相鄰敵人各竊取 5…21…25 點體力",
+      "reason": "同一行涵蓋命中時的傷害轉竊取，以及施放時對相鄰敵人的竊取；後者不是每次命中觸發，也不能漏掉。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51909/variants/skill-version:gww:51909/effects/growth:0:var1/condition",
+          "englishHash": "3dd87b952fec5e768313d994d1ae9e82b73201c309d8b11b8a54d811aea5e53d",
+          "evidenceHash": "0b270e9dfbd420cb387d23da3376cba1e53870d4aa4b7031950b5814d14b57fc"
+        }
+      ]
+    },
+    {
+      "source": "If you have less Health than your pet, you are healed for 30…102…120 Health. If your pet has less Health than you, it is healed for 30…102…120 Health",
+      "text": "若你的體力少於寵物，治療你 30…102…120 點體力。若寵物的體力少於你，則治療寵物 30…102…120 點體力",
+      "reason": "Healing 行共用施法者與寵物的兩個比較分支；不把較少體力者顛倒，也不擴寫成相等時必有治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51919/variants/skill-version:gww:51919/effects/growth:0:var1/condition",
+          "englishHash": "b769fc8e0ab437ac08a65a02570822e61e7dc6fcc5bc676d9aefd5cbcff2b780",
+          "evidenceHash": "4c7243ccb287d84291033069290da4a461ca8ff1a882b5b1da362a1f1a7fb7e6"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage. If Swift Chop is blocked, target foe takes [[MO:growth:0:var2]] damage and suffers a Deep Wound for 20 seconds.",
+      "text": "斧術技能。若此攻擊命中，你造成 [[MO:growth:0:var1]] 點傷害。若快砍被格擋，目標敵人受到 [[MO:growth:0:var2]] 點傷害，並受到重傷影響，持續 20 秒。",
+      "reason": "命中加傷綁 var1，被格擋傷害綁 var2；兩個 MO 不因數列接近共用。修正舊譯把造成傷害寫成自身受傷的主體錯誤。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5239/variants/skill-version:gww:5239/descriptionTemplate",
+          "englishHash": "d590ea3d07b0848e7828a08d6353e71a2a0523deb85771a6fdb7d9a7bae14fa2",
+          "evidenceHash": "c5395123ffdbfbdce035d2ad95af62417de41b93cf62aea7e5693259230e9c5a"
+        }
+      ]
+    },
+    {
+      "source": "If Swift Chop is blocked, target foe takes 1…16…20 damage and suffers a Deep Wound for 20 seconds",
+      "text": "若快砍被格擋，目標敵人受到 1…16…20 點傷害，並受到重傷影響，持續 20 秒",
+      "reason": "Damage if blocked 對應被格擋分支；保留重傷時間，不借用命中加傷句，也不讓施法者承傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5239/variants/skill-version:gww:5239/effects/growth:0:var2/condition",
+          "englishHash": "52f3863ff91bd688c646f83074dc75080f2b493eb7b819109054df48dc909a98",
+          "evidenceHash": "c5395123ffdbfbdce035d2ad95af62417de41b93cf62aea7e5693259230e9c5a"
+        }
+      ]
+    },
+    {
+      "source": "For 30…198…240 seconds, enchantments and hexes cast by non-spirit creatures in range take 50…70…75% longer to cast, and it costs twice as much Energy to maintain enchantments. This spirit dies after 30…198…240 seconds",
+      "text": "持續 30…198…240 秒，範圍內的非靈生物施放加持或降咒時，施放時間延長 50…70…75%；維持加持所需的能量加倍。此靈在 30…198…240 秒後死亡",
+      "reason": "PvP Duration 行共用效果時間與靈壽命；施放時間增加的百分比和維持能量加倍為不同機制，不照抄 PvE 的施放時間加倍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6586/variants/skill-version:gww:321778/effects/growth:0:var2/condition",
+          "englishHash": "c743ca84cffbeb3734ee3c26f6e45d6151f94a8bd6694bf478c2886b1476bd46",
+          "evidenceHash": "04c45f3705d32ae34cd0bb07c445bdacc5280488e8b2930944e3830fe814d8c6"
+        }
+      ]
+    },
+    {
+      "source": "For 30…198…240 seconds, enchantments and hexes cast by non-spirit creatures in range take twice as long to cast, and it costs twice as much Energy to maintain enchantments. This spirit dies after 30…198…240 seconds",
+      "text": "持續 30…198…240 秒，範圍內的非靈生物施放加持或降咒時，施放時間加倍；維持加持所需的能量也加倍。此靈在 30…198…240 秒後死亡",
+      "reason": "Duration 行同時服務效果持續與靈的壽命；保留非靈生物、加持與降咒的施放時間及維持能量兩種倍率，不漏掉死亡句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6586/variants/skill-version:gww:6586/effects/growth:0:var2/condition",
+          "englishHash": "bce5499df7653f8046a7a0ed9003cbc5b940e20bade45cb935311eddaea98cf4",
+          "evidenceHash": "bc3b2090a5e88c98121433f7876cdb8f0ca4a2cd85ff52fff9a67bbe0242e157"
+        }
+      ]
+    },
+    {
+      "source": "This attack has a 10% chance of doing an additional +540…900 piercing damage. If this attack hits a Charr it has a 25% chance of doing an additional +540…900 piercing damage",
+      "text": "此攻擊有 10% 機率再造成 +540…900 點穿刺傷害。若此攻擊命中夏爾，則有 25% 機率再造成 +540…900 點穿刺傷害",
+      "reason": "同一 Additional piercing damage 行涵蓋普通 10% 與命中夏爾時 25% 兩種機率；25% 是替代機率，不與 10% 相加。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65953/variants/skill-version:gww:65953/effects/growth:0:var2/condition",
+          "englishHash": "3d36f1c01b21aecbaea54e35a22339592c5ba08ab3a53f66764e2a8481da5a64",
+          "evidenceHash": "1f2c830dcf909c04260ea46458784e7a8e6e9156c7d81f52abdf11ea889e927d"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage. If Irresistible Blow is blocked, your target is knocked down and takes [[MO:growth:0:var2]] damage.",
+      "text": "鎚術技能。若此攻擊命中，你造成 [[MO:growth:0:var1]] 點傷害。若致命之鎚被格擋，目標會被擊倒，並受到 [[MO:growth:0:var2]] 點傷害。",
+      "reason": "第一 MO 為命中加傷 var1，第二 MO 為被格擋時傷害 var2；完整保留擊倒。修正舊譯將命中加傷指向自身受傷的主體錯誤。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6697/variants/skill-version:gww:6697/descriptionTemplate",
+          "englishHash": "6c78e72f42b14a5a60fb31fe3b127f24d306c2bf3a4918a0b9104a586111190b",
+          "evidenceHash": "b18f3d22d093385b080fa9c8b34aa2403cb4f1737d3bb84dc6140ec6bfa64d58"
+        }
+      ]
+    },
+    {
+      "source": "If Irresistible Blow is blocked, your target is knocked down and takes 5…17…20 damage",
+      "text": "若致命之鎚被格擋，目標會被擊倒，並受到 5…17…20 點傷害",
+      "reason": "Damage if blocked 只綁被格擋句；不沿用命中句，保留擊倒與目標承傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6697/variants/skill-version:gww:6697/effects/growth:0:var2/condition",
+          "englishHash": "70a94413b4ef00fb06809cf81048c4b850a90e44f1b332fef87f63a9121f9870",
+          "evidenceHash": "b18f3d22d093385b080fa9c8b34aa2403cb4f1737d3bb84dc6140ec6bfa64d58"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. If Lacerating Chop hits, you deal [[MO:growth:0:var1]] damage. If it strikes a knocked down foe your target suffers from Bleeding for [[MO:growth:0:var2]] seconds.",
+      "text": "斧術技能。若撕裂砍擊命中，你造成 [[MO:growth:0:var1]] 點傷害。若擊中已被擊倒的敵人，該敵人受到流血影響，持續 [[MO:growth:0:var2]] 秒。",
+      "reason": "第一 MO 為命中加傷 var1，第二 MO 為已倒地敵人的流血時間 var2；不把相同數列的加傷當作秒數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7828/variants/skill-version:gww:7828/descriptionTemplate",
+          "englishHash": "c7df3fb5784f19d67420b02f9feff6f9bd47f30e83e2bae8e2c0bcbfd4b03ac4",
+          "evidenceHash": "c5a42e998ad4435fedc3ef675d52aec8ca439771464d31789c77aa3416873ff3"
+        }
+      ]
+    },
+    {
+      "source": "If it strikes a knocked down foe your target suffers from Bleeding for 5…17…20 seconds",
+      "text": "若此攻擊擊中已被擊倒的敵人，該敵人受到流血影響，持續 5…17…20 秒",
+      "reason": "Bleeding 行依擊中已倒地敵人的分支；不沿用一般命中傷害句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7828/variants/skill-version:gww:7828/effects/growth:0:var2/condition",
+          "englishHash": "3992d1348805735ebf986c7de3967275176fde7858acf0348b721647438a3ec3",
+          "evidenceHash": "c5a42e998ad4435fedc3ef675d52aec8ca439771464d31789c77aa3416873ff3"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes one Mesmer hex from target foe. Causes 1…4…5 Energy loss. You gain 4 Energy for each point lost. No effect unless a hex was removed.",
+      "text": "咒文魔法。移除目標敵人身上的一項幻術師降咒。使該敵人失去 1…4…5 點能量；該敵人每失去一點，你獲得 4 點能量。若未移除降咒，則無效果。",
+      "reason": "固定完整與簡短說明逐項比較；敵人失去能量，施法者按其損失量獲得能量。移除降咒是必要條件，不把失去能量者寫成施法者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1634/variants/skill-version:gww:1634/conciseDescription",
+          "englishHash": "25e0e9ae7bd11e1171ef8964233cb0271b6aec54737ffa0cc5e3e7395cd14189",
+          "evidenceHash": "ab7a857459d8bdda7e8d27d5fe604c085253634928a37cea5ded024d73309785"
+        }
+      ]
+    },
+    {
+      "source": "If a hex was removed in this way, that foe loses 1…4…5 Energy and you gain 4 Energy for each point lost",
+      "text": "若以此方式移除降咒，該敵人失去 1…4…5 點能量；該敵人每失去一點，你獲得 4 點能量",
+      "reason": "兩個成長行分別為敵人能量損失及施法者能量獲得；同一來源句保留移除降咒條件與每點乘數，不交換主體。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1634/variants/skill-version:gww:1634/effects/growth:0:var1/condition",
+          "englishHash": "a4504b8735c1562633d55a888fb86e9e3a6a53a9e4e266aba8e33e2c6528f9f8",
+          "evidenceHash": "ab7a857459d8bdda7e8d27d5fe604c085253634928a37cea5ded024d73309785"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1634/variants/skill-version:gww:1634/effects/growth:0:varf/condition",
+          "englishHash": "a4504b8735c1562633d55a888fb86e9e3a6a53a9e4e266aba8e33e2c6528f9f8",
+          "evidenceHash": "ab7a857459d8bdda7e8d27d5fe604c085253634928a37cea5ded024d73309785"
+        }
+      ]
+    },
+    {
+      "source": "If a hex was removed in this way, that foe loses 1…4…5 Energy and you gain 4 Energy for each point lost",
+      "text": "若以此方式移除降咒，該敵人失去 1…4…5 點能量；該敵人每失去一點，你獲得 4 點能量",
+      "reason": "固定數值條件中的 ◆ 是敵人的能量損失，不是乘四後的能量獲得；保留一個 ◆ 和 4 的乘數。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1634/variants/skill-version:gww:1634/effects/fixed:2/condition",
+          "englishHash": "a4504b8735c1562633d55a888fb86e9e3a6a53a9e4e266aba8e33e2c6528f9f8",
+          "evidenceHash": "ab7a857459d8bdda7e8d27d5fe604c085253634928a37cea5ded024d73309785"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe loses 1…8…10 Energy and takes 9 damage for each point of Energy lost.",
+      "text": "咒文魔法。目標敵人失去 1…8…10 點能量；其每失去一點能量，就受到 9 點傷害。",
+      "reason": "逐項核對固定正文；能量損失為 1…8…10，9 是每點損失造成的傷害，不是損失量的乘數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1477/variants/skill-version:gww:1477/description",
+          "englishHash": "b7610b88b44a282cd5f172235242bcbb3a8a34d3bc0daf937d38b49c06b850c3",
+          "evidenceHash": "a68af50bec11daaff9f876de8ac420667e6c1274c2d629e0ef0d56bcf04b9467"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Causes 1…8…10 Energy loss. Deals 9 damage for each point of Energy lost.",
+      "text": "咒文魔法。使目標敵人失去 1…8…10 點能量。該敵人每失去一點能量，就受到 9 點傷害。",
+      "reason": "依固定完整正文釐清簡短說明的兩個主體均為目標敵人；分開失去能量的數列與每點 9 傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1477/variants/skill-version:gww:1477/conciseDescription",
+          "englishHash": "c3cf330582259e8dc80ae7f7734d470ae15c2dd31a020eee97b34294f7b1db47",
+          "evidenceHash": "a68af50bec11daaff9f876de8ac420667e6c1274c2d629e0ef0d56bcf04b9467"
+        }
+      ]
+    },
+    {
+      "source": "Target foe loses 1…8…10 Energy and takes 9 damage for each point of Energy lost",
+      "text": "目標敵人失去 1…8…10 點能量；其每失去一點能量，就受到 9 點傷害",
+      "reason": "能量損失行與派生傷害行共用完整來源句；派生傷害行不替代正文的能量範圍。修復原繁體的英文殘句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1477/variants/skill-version:gww:1477/effects/growth:0:var1/condition",
+          "englishHash": "550260c7977d4abae07d352dd8fd7fae41c5e804b68ff7147a0f5ef9f374c93b",
+          "evidenceHash": "a68af50bec11daaff9f876de8ac420667e6c1274c2d629e0ef0d56bcf04b9467"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1477/variants/skill-version:gww:1477/effects/growth:0:varf/condition",
+          "englishHash": "550260c7977d4abae07d352dd8fd7fae41c5e804b68ff7147a0f5ef9f374c93b",
+          "evidenceHash": "a68af50bec11daaff9f876de8ac420667e6c1274c2d629e0ef0d56bcf04b9467"
+        }
+      ]
+    },
+    {
+      "source": "Target foe loses 1…8…10 Energy and takes 9 damage for each point of Energy lost",
+      "text": "目標敵人失去 1…8…10 點能量；其每失去一點能量，就受到 9 點傷害",
+      "reason": "◆ 代表能量損失，9 是傷害乘數；分清兩種數值的單位與作用，不把 9 倍傷害當能量損失。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1477/variants/skill-version:gww:1477/effects/fixed:2/condition",
+          "englishHash": "550260c7977d4abae07d352dd8fd7fae41c5e804b68ff7147a0f5ef9f374c93b",
+          "evidenceHash": "a68af50bec11daaff9f876de8ac420667e6c1274c2d629e0ef0d56bcf04b9467"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Create a level 4…14 spirit that dies after 75…150 seconds. Attacks by this spirit steal up to 10…20 Health, and you are healed for 10…20 Health.",
+      "text": "縛靈儀式。創造一個等級 4…14 的靈，此靈在 75…150 秒後死亡。此靈的攻擊最多竊取 10…20 點體力，並治療你 10…20 點體力。",
+      "reason": "逐項核對等級、存續時間、靈的窃血與施法者自療；依正文保留治療措辭，相關異常由固定備註另行披露。兩個同值範圍用途不同，不共用舊窃血曲線。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/description",
+          "englishHash": "76ada81400241d87421d31dcbb0cbb249ff8e596151ce0488aa5863db84c59f0",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Creates a level 4…14 spirit (lifespan 75…150 seconds). Its attacks steal 10…20 Health, and you are healed for 10…20.",
+      "text": "縛靈儀式。創造一個等級 4…14 的靈，存續 75…150 秒。其攻擊竊取 10…20 點體力，並治療你 10…20 點體力。",
+      "reason": "簡短說明未寫 up to，不擅加最多；兩個 10…20 分別為靈的窃血及施法者自療。靈不譯為精神。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/conciseDescription",
+          "englishHash": "d0d194f351e957a557936880a3bb531dc0500a3b2b3ced39b226be52366d79f5",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Create a level 4…14 spirit that dies after 75…150 seconds",
+      "text": "創造一個等級 4…14 的靈，此靈在 75…150 秒後死亡",
+      "reason": "固定成長條件同時描述等級與存續時間；level 指靈的等級，不是關卡，保留兩個不同單位的範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/effects/growth:0:var1/condition",
+          "englishHash": "0f2acf44acd1fc0466a438a3919d9f38a393512bcffb39f64a15c19e4f885b27",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/effects/growth:0:var2/condition",
+          "englishHash": "0f2acf44acd1fc0466a438a3919d9f38a393512bcffb39f64a15c19e4f885b27",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Attacks by this spirit steal up to 10…20 Health, and you are healed for 10…20 Health",
+      "text": "此靈的攻擊最多竊取 10…20 點體力，並治療你 10…20 點體力",
+      "reason": "完整來源句支持窃血與自療兩個作用；保留 up to 只修飾窃血。新舊成長模板的數值曲線按各自角色區分，不因端點相同共用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/effects/growth:0:var4/condition",
+          "englishHash": "aa0a961f4f91a5086b6b2a889aae36b01ca26caec0cd0de62296c49e995e1b99",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41123/variants/skill-version:gww:41123/effects/growth:1:var3/condition",
+          "englishHash": "aa0a961f4f91a5086b6b2a889aae36b01ca26caec0cd0de62296c49e995e1b99",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Dual Attack. Must follow an off-hand attack. If it hits, Death Blossom strikes target foe for +20…40…45 damage and all adjacent foes take 20…40…45 damage.",
+      "text": "雙重攻擊。必須接在即刻攻擊之後。若命中，目標敵人受到 +20…40…45 點傷害，所有相鄰敵人受到 20…40…45 點傷害。",
+      "reason": "固定中文同一技能正文以即刻攻擊對應 off-hand attack；不誤指副手武器。兩版本分別核對命中、主目標加傷與相鄰傷害，保留全部範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:14061/description",
+          "englishHash": "d28a0823e737ce336be6fb2aceeb9288cd17ba894e56cca3b1852b4e22361bbf",
+          "evidenceHash": "def0456f0f3fb3ac5c550860b872e7e49d5a158ead8519e5ea4b5f55fa6e3c6c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:221975/description",
+          "englishHash": "d28a0823e737ce336be6fb2aceeb9288cd17ba894e56cca3b1852b4e22361bbf",
+          "evidenceHash": "ec4bada0e7f4dfeddeb7bd5e58b7d62a510f7416ebd38e680e558c326e65886e"
+        }
+      ]
+    },
+    {
+      "source": "Dual Attack. Deals +20…40…45 damage. Also affects foes adjacent to target foe. Must follow an off-hand attack.",
+      "text": "雙重攻擊。造成 +20…40…45 點傷害，也會影響與目標敵人相鄰的敵人。必須接在即刻攻擊之後。",
+      "reason": "簡短說明同樣要求接續即刻攻擊；逐項保留傷害範圍和相鄰敵人，不將 off-hand attack 譯為副手武器攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:14061/conciseDescription",
+          "englishHash": "5f3fe39dcb240c4e29bb18a98b3a265601d2c6c1a78c9398da94e9f2aaddb14c",
+          "evidenceHash": "def0456f0f3fb3ac5c550860b872e7e49d5a158ead8519e5ea4b5f55fa6e3c6c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:221975/conciseDescription",
+          "englishHash": "5f3fe39dcb240c4e29bb18a98b3a265601d2c6c1a78c9398da94e9f2aaddb14c",
+          "evidenceHash": "ec4bada0e7f4dfeddeb7bd5e58b7d62a510f7416ebd38e680e558c326e65886e"
+        }
+      ]
+    },
+    {
+      "source": "For 5…17…20 seconds, the next time target ally criticals, that ally also inflicts a Deep Wound for 5…17…20 seconds",
+      "text": "持續 5…17…20 秒，目標盟友下一次造成致命一擊時，該盟友也會造成重傷，持續 5…17…20 秒",
+      "reason": "criticals 的主詞是 target ally。固定原文將 criticals 連至 Critical hit；盟友打出致命一擊，盟友也造成重傷。舊譯「下一個目標盟友受到重擊時」將攻擊主體改成受擊對象，並把 next time 改成下一個盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14942/variants/skill-version:gww:207593/effects/growth:0:var1/condition",
+          "englishHash": "0579afac429a6b8be17399b7e05927430b9fb296a6d59bf57830845d0452f7c2",
+          "evidenceHash": "d9ec19fc1d7a15c4a4711aa05510627bc9b32687baf88034c14d6438109b25fe"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14942/variants/skill-version:gww:207593/effects/growth:0:var2/condition",
+          "englishHash": "0579afac429a6b8be17399b7e05927430b9fb296a6d59bf57830845d0452f7c2",
+          "evidenceHash": "d9ec19fc1d7a15c4a4711aa05510627bc9b32687baf88034c14d6438109b25fe"
+        }
+      ]
+    }
+  ]
+}

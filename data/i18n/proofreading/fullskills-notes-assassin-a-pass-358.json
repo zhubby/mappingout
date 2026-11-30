@@ -1,0 +1,540 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* This skill only recharges Resurrection Signet, Sunspear Rebirth Signet or Celestial skills if they were disabled by another skill (e.g. by Distracting Shot); it will not recharge them if they were used successfully.\n* Assassin's Promise stacks and recharges itself.\n** Synergizes well with Glyph of Sacrifice and skills with a long recharge time such as Meteor Shower.\n* Heroes will not cast this skill on targets already hexed with Assassin's Promise, even though it can be stacked (i.e. each caster will receive the energy gain and skill recharge when the foe dies).",
+      "text": "* 復活紋章、Sunspear Rebirth Signet 或天界技能若被震暈之箭等其他技能停用，暗殺者誓言可讓它們完成冷卻。若該技能已成功使用，便無法補回。\n* 暗殺者誓言可疊加，亦可補回自身冷卻。\n** 適合搭配犧牲符號及隕石雨等冷卻時間長的技能。\n* 即使暗殺者誓言可以疊加，英雄也不會對已帶有此降咒的目標施放。目標死亡時，每名施法者會各自得到能量，技能也會完成冷卻。",
+      "reason": "Assassin's Promise 4407/r2712717。區分他技停用與成功使用，保留疊加、回能、冷卻和英雄限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4407/variants/skill-version:gww:4407/notes/0",
+          "englishHash": "18111e326c0cb4277b69165ea618c92f5c1133db6cc79099893145a61fb0caaa",
+          "evidenceHash": "60288b4509362efc2e894d8539a13561ec170b69dd8c2cdf8d193b0c4d8d931c"
+        }
+      ]
+    },
+    {
+      "source": "* Unlike Grenth's Grasp, Assassin's Remedy does not require you to hit with an attack skill.\n* Conditions are removed before the attack skill connects. This is useful for preventing blind from stopping your combo. This means the enchantment will be removed before your last attack skill hits.\nUsing a pet attack while enchanted with Assassin's Remedy doesn't remove a condition, unlike Zealous Anthem and Anthem of Fury.",
+      "text": "* 古蘭斯之爪要求攻擊命中，Assassin's Remedy 無此要求。\n* 病症在攻擊技能命中前移除，可免於失明打斷連段。因此，最後一個攻擊技能命中前，此加持就會移除。\n在 Assassin's Remedy 生效時使用寵物攻擊，不會移除病症。與熱望聖歌及狂暴聖歌的行為不同。",
+      "reason": "Assassin's Remedy 14559/r2703521。保留命中前移除、最後一次及寵物技能例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14559/variants/skill-version:gww:14559/notes/0",
+          "englishHash": "1d4163006df33b88c011ccd6aead987b43cedcd6adcbc13357af55a364a0bf02",
+          "evidenceHash": "d686dc945b080a24e017e366cd764ec134c10f0e6b5c44ec5b72feb412628d67"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Using a pet attack while enchanted with Assassin's Remedy doesn't remove a condition, unlike Zealous Anthem and Anthem of Fury.",
+      "text": "異常：在 Assassin's Remedy 生效時使用寵物攻擊，不會移除病症。熱望聖歌及狂暴聖歌的行為不同。",
+      "reason": "Assassin's Remedy 14559/r2703521。保留寵物攻擊和兩個聖歌比較。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14559/variants/skill-version:gww:14559/notes/1",
+          "englishHash": "3b96bff82e9a9a345a0cb43edee5980a25ceef017f7321b382f370313087dfdf",
+          "evidenceHash": "d686dc945b080a24e017e366cd764ec134c10f0e6b5c44ec5b72feb412628d67"
+        }
+      ]
+    },
+    {
+      "source": "* The deep wound is applied before the damage; if the deep wound brings the health of the target below zero, that foe will die without the need for a separate trigger.\n\nSimilar to Life Siphon and enchantments with upkeep, if a hexed foe moves out of compass range of the caster, Augury of Death will end.",
+      "text": "* 先施加重傷，再造成傷害。若重傷令目標體力降到零以下，目標會直接死亡，無需另一次觸發。\n\n如同吸取生命和須維持的加持，受降咒的敵人若離開施法者的羅盤範圍，Augury of Death 便會結束。",
+      "reason": "Augury of Death 14607/r2609929。保留先重傷、零以下及羅盤範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14607/variants/skill-version:gww:14607/notes/0",
+          "englishHash": "fc2c126e84ed96e7dd583eeecbfd0c4cc7c845baa7c3c8d2c0410009ff80ea87",
+          "evidenceHash": "08847a90f70732ddc8966ca94f2b624de3a2de013b21b78d5ad0977f0b7d975f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Similar to Life Siphon and enchantments with upkeep, if a hexed foe moves out of compass range of the caster, Augury of Death will end.",
+      "text": "異常：如同吸取生命和須維持的加持，受降咒的敵人若離開施法者的羅盤範圍，Augury of Death 便會結束。",
+      "reason": "Augury of Death 14607/r2609929。保留兩個對照及羅盤距離。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14607/variants/skill-version:gww:14607/notes/1",
+          "englishHash": "256e7834a43558791ea5385d3dd99d62a0443a065b6c0588db4bf67cfefd3141",
+          "evidenceHash": "08847a90f70732ddc8966ca94f2b624de3a2de013b21b78d5ad0977f0b7d975f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Similar to other enchantments that target a foe, foes affected by Well of the Profane or spirits cannot be targeted by this enchantment.",
+      "text": "異常：此加持與其他以敵人為目標的加持相同，無法指定受到褻瀆之池影響的敵人或靈為目標。",
+      "reason": "Aura of Displacement 4427/r2738262。保留加持類型及兩種禁止目標，靈採已核用語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4427/variants/skill-version:gww:4427/notes/1",
+          "englishHash": "763dee8959a65782dab9d7003940fd06838e37dc853a50a7d47b77dbe8fc6b6e",
+          "evidenceHash": "e3fe795344b4c27e002f0bb02b6cefd3641872f72080393f2c1544930075c467"
+        }
+      ]
+    },
+    {
+      "source": "* The AI will use this skill on targets without any equipped spells. [Source claim needs verification]\n* The AI will sometimes use this skill only to interrupt.",
+      "text": "* AI 會對未裝備任何魔法的目標使用此技能。［來源說法待驗證］\n* AI 有時只為中斷目標而使用此技能。",
+      "reason": "Beguiling Haze 4421/r2731170。保留待驗證標記與兩種 AI 行為。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4421/variants/skill-version:gww:4421/notes/0",
+          "englishHash": "4a053be5e51961626d05bc193a6513347e26bc6726c1b873159ce14797ec50bd",
+          "evidenceHash": "107573518d5d81bc4c2db0e159d6e3bd5f51b56a4c9b086b87264fc75623d8bf"
+        }
+      ]
+    },
+    {
+      "source": "* Like other attack skills, the attack occurs halfway through the activation, meaning it actually only takes 0.5 second.",
+      "text": "* 如同其他攻擊技能，攻擊會在啟動過半時發動，因此實際只需 0.5 秒。",
+      "reason": "Black Mantis Thrust 14492/r2733188。保留啟動中點及實際時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14492/variants/skill-version:gww:14492/notes/0",
+          "englishHash": "a648da36ed04bfd0b437c2077c64f3e78368ebe463a78a5e67a743b7ff1bb583",
+          "evidenceHash": "cf2bc7fefaa2a994e8cfc3a1c93c8e8090935981057118b4a3c5f57408e26fe9"
+        }
+      ]
+    },
+    {
+      "source": "bug: Melee attacks also contribute to the bonus damage of this skill.",
+      "text": "錯誤：近戰攻擊也會計入此技能的額外傷害。",
+      "reason": "Blades of Steel 6779/r2733184。保留近戰攻擊計數例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6779/variants/skill-version:gww:6779/notes/1",
+          "englishHash": "8a0c061208da1131af62482f07c9b0308b653eeb9fd90da4844d9dc15404ddf3",
+          "evidenceHash": "1631eab75ce1ff9a2ccfa30095f9f27da53b95faf19278e9cd0fc08fcbc67806"
+        }
+      ]
+    },
+    {
+      "source": "* Every time this enchantment is refreshed, the duration is affected by enchantment extending modifications on your equipment.\n* Unlike Seed of Life and \"There's Nothing to Fear!\", this can still be useful for secondary Assassins, as long as you are running a weapon build and have enough enchantment extending effects and/or critical strike chance to reliably maintain it.\n** Consider using with an of the Assassin weapon upgrade to reduce the number of critical hits you need to maintain it.",
+      "text": "* 每次更新此加持時，持續時間都會受裝備上的加持延長效果影響。\n* 與 Seed of Life 和「There's Nothing to Fear!」不同，若使用武器配裝，且有足夠的加持延長效果或暴擊機率可穩定維持此加持，以刺客為副職業也能使用。\n** 搭配「of the Assassin」武器強化，可降低維持所需的暴擊次數。",
+      "reason": "Critical Agility 41120/r2742816。保留裝備生效、兩技能比較、副職業、任一維持來源與強化用途。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41120/variants/skill-version:gww:41120/notes/0",
+          "englishHash": "c27f2677ddb245ce027cbcb646eab70211f22816178b992ac7fc2988cef36565",
+          "evidenceHash": "5024889f55eb018c6221a95ba6e1b43b4c184956d9b42ff9eb789966c8336cf5"
+        }
+      ]
+    },
+    {
+      "source": "* Every time this enchantment is refreshed, the duration is affected by enchantment extending modifications on your equipment.",
+      "text": "* 每次更新此加持時，持續時間都會受裝備上的加持延長效果影響。",
+      "reason": "Critical Defenses 14581/r2693537。保留每次更新及裝備來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14581/variants/skill-version:gww:14581/notes/0",
+          "englishHash": "071336e3f41051c136d082a1b78dc204b85f1344ef7250ecf20603a69ffd1171",
+          "evidenceHash": "ae2fd1403c70b33b2d7d5d7a15f9c2bb66a171a0f314c0615f1e3b779bc17f41"
+        }
+      ]
+    },
+    {
+      "source": "* The energy you gain from this skill stacks on top of the energy you already gain from your Critical Strikes rank.",
+      "text": "* 此技能給予的能量會加在致命攻擊屬性原本給予的能量上。",
+      "reason": "Critical Eye 14596/r2732782。保留疊加對象和屬性來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14596/variants/skill-version:gww:14596/notes/0",
+          "englishHash": "a833bb012597780e30681c9f7b8b73f8a7ad5a69ff1cfeb6def310125a754aa1",
+          "evidenceHash": "caa792d4a711c0afbc2453071caf671cf51cb75c6435b691613feadd20259f93"
+        }
+      ]
+    },
+    {
+      "source": "* Dash boosts speed enough to allow a character to pass through and trigger a trap without being affected.\n* This skill increases average speed by 18.75% if used every time it recharges.\n** Combine with Dwarven Stability for up to 6 seconds speed boost every 8 seconds and up to 37.5% average speed boost.\n* Despite being linked to an Attribute, this skill does not benefit from that attribute in any way.",
+      "text": "* 急衝使移速提高到足以通過並觸發陷阱，同時避開陷阱效果。\n* 每次冷卻完成立即使用時，平均移速增加 18.75%。\n** 搭配 Dwarven Stability，最多可維持 6 秒移速加成，每 8 秒一次，平均移速最多可增加 37.5%。\n* 此技能連結到一項屬性，但效果完全不受該屬性影響。",
+      "reason": "Dash 1658/r2739056。保留陷阱、各數值和無屬性加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1658/variants/skill-version:gww:1658/notes/0",
+          "englishHash": "2088d83ceb4648379a962dbd16058cf65593aab5ed07c4db457cefbf86e007d8",
+          "evidenceHash": "bdd3ab7781a0bd151beced0078c99612abfa9d630d7f9ac2d2d72b0133b97e44"
+        }
+      ]
+    },
+    {
+      "source": "* Dash boosts speed enough to allow a character to pass through and trigger a trap without being affected.\nUsing this skill while hexed with Diversion will not increase its recharge time.",
+      "text": "* 急衝使移速提高到足以通過並觸發陷阱，同時避開陷阱效果。\n受牽制降咒影響時使用此技能，冷卻時間不會增加。",
+      "reason": "Dash (PvP) 321733/r2743334。PvP 特有的牽制例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1658/variants/skill-version:gww:321733/notes/0",
+          "englishHash": "d35a3c0087e44d5bf7dd3a52fb817550e8a0adf300aee965184c8d72770568f0",
+          "evidenceHash": "14a59ff11b7a90b913ec8f3129069c8062b8fb126966bcbf1efff3cbe62bee33"
+        }
+      ]
+    },
+    {
+      "source": "bug: Using this skill while hexed with Diversion will not increase its recharge time.",
+      "text": "錯誤：受牽制降咒影響時使用此技能，冷卻時間不會增加。",
+      "reason": "Dash (PvP) 321733/r2743334。保留降咒和冷卻例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1658/variants/skill-version:gww:321733/notes/1",
+          "englishHash": "13bf9c11c54e535ac68b51b2de9e6f0dea3b945fdb0874021d589380b5bd2d4d",
+          "evidenceHash": "14a59ff11b7a90b913ec8f3129069c8062b8fb126966bcbf1efff3cbe62bee33"
+        }
+      ]
+    },
+    {
+      "source": "bug: Similar to Migraine, this skill does not decrease the activation time of dagger attack skills. Recharge time of dagger attack skills are affected as the skill describes.",
+      "text": "錯誤：和頭痛一樣，此技能不會縮短匕首攻擊技能的啟動時間。匕首攻擊技能的冷卻時間會依說明改變。",
+      "reason": "Deadly Paradox 14766/r2684024。分開啟動與冷卻時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14766/variants/skill-version:gww:14766/notes/1",
+          "englishHash": "ae7c4c028b5b60de010346bd38a43e6a1af588352110700fcaa1deab99f8d25b",
+          "evidenceHash": "e8567f43e549553c6e85c4deb31df30adba81528b8acbf3c719333ae93300fac"
+        }
+      ]
+    },
+    {
+      "source": "*The damage to adjacent foes is armor-ignoring.\n*Can be rotated with Moebius Strike for constant area of effect damage.\n*This skill is one of the three skills that form the basis of dagger spammer builds.",
+      "text": "* 對相鄰敵人造成的傷害無視護甲。\n* 可與莫比斯狙殺輪流使用，持續造成範圍傷害。\n* 此技能是頻繁施放匕首技能配裝的三個基礎技能之一。",
+      "reason": "Death Blossom 14061/r2733145。保留相鄰傷害屬性、輪替及三個基礎技能之一。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14061/variants/skill-version:gww:14061/notes/0",
+          "englishHash": "f44c50c97ab6f43e0e27f9ae38f13e6bd36e4a5cb72abfd2361aff9501a0004e",
+          "evidenceHash": "def0456f0f3fb3ac5c550860b872e7e49d5a158ead8519e5ea4b5f55fa6e3c6c"
+        }
+      ]
+    },
+    {
+      "source": "* If you invoke this on a non-hostile target (e.g. a charmable animal), it will turn hostile.\n* This skill can also be useful when running. You are healed and shadow step ahead, escaping from foes and getting closer to your destination.\n* Like all spells, this skill has a 0.75 second aftercast delay.\n* Heroes will use Death's Charge to close in on foes even if the heal effect isn't needed.",
+      "text": "* 對非敵對的目標使用時，例如可馴服的動物，會使目標轉為敵對。\n* 趕路時也能使用。你可恢復體力，並以暗影步向前移動，遠離敵人並接近目的地。\n* 如同其他魔法，此技能有 0.75 秒施放後延遲。\n* 即使不需要治療，英雄也會用索命靠近敵人。",
+      "reason": "Death's Charge 14744/r2719809。保持敵對切換、位移與治療、延遲及英雄目的。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14744/variants/skill-version:gww:14744/notes/0",
+          "englishHash": "afb7c5d965f03530a6d23ab8120748c8d3eb0c80e25d615bbefc759b9b62da73",
+          "evidenceHash": "ea43ea7131e016c7725902282567d4bbc4382df05f82d9b39643f83aeaca6c05"
+        }
+      ]
+    },
+    {
+      "source": "Death's Retreat is one of the few spells that do not suffer from aftercast delay.",
+      "text": "致命撤退是少數無施放後延遲的魔法之一。",
+      "reason": "Death's Retreat 14759/r2697377。保留施放後延遲例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14759/variants/skill-version:gww:14759/notes/0",
+          "englishHash": "4adbb7857f1755a3e424f0e1a95ee166bc1863d32529a423fce9bb803eaea409",
+          "evidenceHash": "1b98a29729bd18ca300672c9d9f837eaaecfc72b1fbcf08e2cac2654389e5d73"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Death's Retreat is one of the few spells that do not suffer from aftercast delay.",
+      "text": "異常：致命撤退是少數無施放後延遲的魔法之一。",
+      "reason": "Death's Retreat 14759/r2697377。保持異常標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14759/variants/skill-version:gww:14759/notes/1",
+          "englishHash": "7646a15395ebc5752497fb6da2373221dc2f289b30ceb37055a629a5740b52f3",
+          "evidenceHash": "1b98a29729bd18ca300672c9d9f837eaaecfc72b1fbcf08e2cac2654389e5d73"
+        }
+      ]
+    },
+    {
+      "source": "* Requirement for bonus damage can be achieved by using skills such as Illusion of Weakness.",
+      "text": "* 可用虛弱幻象等技能滿足額外傷害的條件。",
+      "reason": "Desperate Strike 14495/r2732841。保留傷害前提及搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14495/variants/skill-version:gww:14495/notes/0",
+          "englishHash": "fff1c9437e04b56dcaeb30da452bd1a957cbb57ad12b55eb950ec3f64ea29efd",
+          "evidenceHash": "bab35e416f5dcd8a7b20ec3532e5c6ecbd08de59e44a28635c53356945d629dc"
+        }
+      ]
+    },
+    {
+      "source": "*Distracting Shot has the same energy cost, activation time and recharge time as this skill, in addition to disabling the interrupted skill for +20 seconds. As such, consider bringing Distracting Shot over this skill if you need the interrupt rather than the damage and are not worried about blocks.",
+      "text": "* 震暈之箭的能量消耗、啟動時間與冷卻時間都與此技能相同，還會將被中斷的技能額外停用 +20 秒。如果目的是中斷，且不擔心被格擋，可優先選擇震暈之箭。",
+      "reason": "Disrupting Dagger 16293/r2733045。比較三項成本、停用及格擋取捨。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16293/variants/skill-version:gww:16293/notes/0",
+          "englishHash": "030a43e639a66567e50860b1e70dd9b7ce044bb8653e86614387f81223559826",
+          "evidenceHash": "c042c0d4f57a613f58c5073836cbb647174c48754621842e252b6b8427bc5836"
+        }
+      ]
+    },
+    {
+      "source": "* The AI will use this skill to start an attack chain, without regard to its interruption effect.\n* This skill will not disable spells that are prevented from being interrupted.",
+      "text": "* AI 會用此技能開啟攻擊連段，不考慮中斷效果。\n* 若魔法受到防止中斷的效果保護，此技能不會將其停用。",
+      "reason": "Disrupting Stab 14496/r2701388。區分 AI 行為及防中斷時的停用結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14496/variants/skill-version:gww:14496/notes/0",
+          "englishHash": "cd24ce1bf26d50a3a63830e562c2d93463fb82e468cca09c7b331c27d5ae29c6",
+          "evidenceHash": "6ea31697c8fb2b9003d48955655421c9c0b5bf629779b50992fc822bc3a733a3"
+        }
+      ]
+    },
+    {
+      "source": "* Even if the target foe cannot be knocked down, it still becomes poisoned.\n* Synergizes with Iron Palm, as it counts as a lead attack and is also a Deadly Arts skill.",
+      "text": "* 即使無法擊倒目標敵人，該敵人仍會中毒。\n* 可搭配鐵掌。鐵掌視為引導攻擊，也是暗殺技巧技能。",
+      "reason": "Entangling Asp 16302/r2683975。分開擊倒和中毒，保留鐵掌兩個分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16302/variants/skill-version:gww:16302/notes/0",
+          "englishHash": "bb45b6387190285a1af1f45ee8acc35a8ee4fbf8bbd983524b2ed6b778bc1080",
+          "evidenceHash": "68dff66be1fcae8bcedcd9cff25fe890735e51a95f5a7c114b2be4dc25c2ca31"
+        }
+      ]
+    },
+    {
+      "source": "* This hex will end on the target if the caster dies.",
+      "text": "* 若施法者死亡，此降咒會從目標身上消失。",
+      "reason": "Expose Defenses 16304/r2733048。死亡者與受降咒者不同。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16304/variants/skill-version:gww:16304/notes/0",
+          "englishHash": "a9cbd2718c10d6248b4add12f1f06a2e7a7eec22d850e12bb74509a2fa48c011",
+          "evidenceHash": "d3079073835d1e81e381b08b5629c5f372a99bbc436ce1baffff8e11a62083d4"
+        }
+      ]
+    },
+    {
+      "source": "* This is one of the few enchantment removal skills that can remove enchantments that prevent spell targeting and doesn't need a certain circumstance to work, or a very heavy penalty for most melee professions.",
+      "text": "* 此技能可移除阻止魔法指定目標的加持。少數技能能做到這點，同時無需特定情境，也不會讓多數近戰職業承受重大代價。",
+      "reason": "Expunge Enchantments 16305/r2738340。保留被移除的加持性質、低條件與職業代價。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16305/variants/skill-version:gww:16305/notes/0",
+          "englishHash": "93cada0278e585711f207837a000b5ead7826662d08a61210164b74ea353150a",
+          "evidenceHash": "592c3fde7f402425e032527c7f761c1cee1b23a1eb132715a5430ea312866be0"
+        }
+      ]
+    },
+    {
+      "source": "* The damage is armor-ignoring, non-physical and non-elemental.\nThe non-concise description is wrong, attacks blocked by another blocking source while under the effects of this skill and while attacking will still trigger the damage.",
+      "text": "* 傷害無視護甲，且不屬於物理或元素傷害。\n完整說明有誤。你在此技能生效期間攻擊時，其他效果格擋的攻擊也會觸發傷害。",
+      "reason": "Flashing Blades 3961/r2709272。保留三個傷害分類及格擋來源和攻擊狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3961/variants/skill-version:gww:3961/notes/0",
+          "englishHash": "3f35b0f044ab4a2c55fb6b3c1f73e528cb2ac4e1ab285dad24b8f2cb4de3bc88",
+          "evidenceHash": "e3ef4e106208b0cd6abe8b3525ba5e1ccfd39adeecc9d363e31e644efd91708f"
+        }
+      ]
+    },
+    {
+      "source": "bug: The non-concise description is wrong, attacks blocked by another blocking source while under the effects of this skill and while attacking will still trigger the damage.",
+      "text": "錯誤：完整說明有誤。你在此技能生效期間攻擊時，其他效果格擋的攻擊也會觸發傷害。",
+      "reason": "Flashing Blades 3961/r2709272。保留其他格擋來源及主角正在攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3961/variants/skill-version:gww:3961/notes/1",
+          "englishHash": "92ccaf1159de2037fa38611314dda0307c3c137440d1abb748776343cc8cc0cd",
+          "evidenceHash": "e3ef4e106208b0cd6abe8b3525ba5e1ccfd39adeecc9d363e31e644efd91708f"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is used by Ebon Vanguard Assassins summoned via Ebon Vanguard Assassin Support.\n* This is the only skill with \"Fang\" in the name that does not cause Deep Wound.\n* This skill is often used to quickly link a Lead Attack with a Dual Attack, e.g. in dagger spammer builds.",
+      "text": "* 透過 Ebon Vanguard Assassin Support 召喚的黑檀先鋒隊刺客會使用此技能。\n* 在名稱含有「Fang」的技能中，只有此技能不會施加重傷。\n* 常用此技能快速銜接引導攻擊和雙重攻擊，例如頻繁施放匕首技能的配裝。",
+      "reason": "Fox Fangs 14503/r2733150。保留召喚來源、英文名稱字面比較與連段角色。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14503/variants/skill-version:gww:14503/notes/0",
+          "englishHash": "1c986b68930531beef7e52a5fca444f7ea095b8a60a1894a8d05884db718468e",
+          "evidenceHash": "01c00f96f3028cde177cdfa959452617766698ea1458ab414f4307e99c8d5667"
+        }
+      ]
+    },
+    {
+      "source": "* This enchantment will end if an attack misses or if a dagger attack fails due to being used out of order.",
+      "text": "* 若攻擊未命中，或因順序錯誤而無法施展匕首攻擊，此加持便會結束。",
+      "reason": "Fox's Promise 4430/r2629035。兩種結束條件分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4430/variants/skill-version:gww:4430/notes/0",
+          "englishHash": "2be7788f5e07758153fc4cb7de83c5f846842b4d99c9b3cdf2f44a53ab1317ba",
+          "evidenceHash": "1ed9bb9b08d0a00c7a02e77c88385189a7643279245a2c5558b2f1d312270b22"
+        }
+      ]
+    },
+    {
+      "source": "*In PvP, this skill has the shortest recharge time amongst all off-hand attacks which follow a lead attack (as Fox Fangs (PvP) and Wild Strike (PvP) have increased recharge times and both Repeating Strike and Moebius Strike cannot be used after a lead attack).",
+      "text": "* 在 PvP 中，能接在引導攻擊後使用的副手攻擊之中，此技能的冷卻時間最短。Fox Fangs（PvP）和 Wild Strike（PvP）的冷卻較長，連環狙殺與莫比斯狙殺則無法接在引導攻擊後。",
+      "reason": "Golden Fang Strike 51827/r2684032。保留 PvP、同類四技能與兩組理由。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51827/variants/skill-version:gww:51827/notes/0",
+          "englishHash": "7cec4e20a967149e2b54d3f40e3cf20aec8bd5480a80b49c06090adab5ae0a06",
+          "evidenceHash": "1c94518c8f85db001452cc85d2083f0f06a4dd0d58d00fbe58915a6f463bbaec"
+        }
+      ]
+    },
+    {
+      "source": "* In PvP, consider using Sight Beyond Sight to meet this skill's enchantment conditional.",
+      "text": "* 在 PvP 中，可用天外視覺滿足此技能的加持條件。",
+      "reason": "Golden Fox Strike 14504/r2733261。保留 PvP 並確認加持門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14504/variants/skill-version:gww:14504/notes/0",
+          "englishHash": "9fecf1445c9de313ddac07df779be0df1b4ef7d5c684ccdb1ec852125c1d213b",
+          "evidenceHash": "d858abec62785f22cd5e0334810820c96dd106ceb09d85436187c8618be055d6"
+        }
+      ]
+    },
+    {
+      "source": "* Despite being separate in the skill descriptions, energy will only be gained if the attack hits.",
+      "text": "* 技能說明將回能另列，但只有攻擊命中才會獲得能量。",
+      "reason": "Golden Lotus Strike 14507/r2733189。保留回能依賴命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14507/variants/skill-version:gww:14507/notes/0",
+          "englishHash": "53546f3198d7b0b09745814ee928c35fc70f125b58ea7b6481034b8e0553f4c4",
+          "evidenceHash": "25bb30fd1c099c5ea27dad056e99452e92c6566da2d751a27c07e4e83bc4cdbb"
+        }
+      ]
+    },
+    {
+      "source": "The concise description fails to mention that only daze will not have effect if not enchanted (the attack will not fail).",
+      "text": "簡述省略了未受加持時的行為。攻擊仍可成功，但不會施加暈眩。",
+      "reason": "Golden Skull Strike 4433/r2727430。未加持只影響病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4433/variants/skill-version:gww:4433/notes/0",
+          "englishHash": "602c42c3ab36a166b75451e90cac42e7cee59d1e00a76d75a75320a7f6c1fe16",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The concise description fails to mention that only daze will not have effect if not enchanted (the attack will not fail).",
+      "text": "異常：簡述省略了未受加持時的行為。攻擊仍可成功，但不會施加暈眩。",
+      "reason": "Golden Skull Strike 4433/r2727430。保留異常標記與病症作用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4433/variants/skill-version:gww:4433/notes/1",
+          "englishHash": "8d37ceaaf9915a628959c39fe8764597722d288a34220ecc6f5471d810cec569",
+          "evidenceHash": "688c75b33e3549095ba027ed64a2a6cf946ef9ca78e37f4a8aa1d18334c32269"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This spell does not have an aftercast delay.",
+      "text": "異常：此魔法沒有施放後延遲。",
+      "reason": "Heart of Shadow 14761/r2683985。保留施放後延遲例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14761/variants/skill-version:gww:14761/notes/0",
+          "englishHash": "6400a67b167b657fd888207c73a1172a2aa0dd0061bf219b85245157382b3a39",
+          "evidenceHash": "5b62859503c76e3536cf9713b29bb6568d760f1aa65ba2c93ba4971ac80cffdb"
+        }
+      ]
+    },
+    {
+      "source": "*The full description is not clear about whose allies the foe cannot be adjacent to for the conditional knock down effect.",
+      "text": "* 完整說明未說清楚，敵人須避開與哪一方的盟友相鄰，才會觸發擊倒。",
+      "reason": "Horns of the Ox 14513/r2733147。如實保留原說明的範圍歧義。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14513/variants/skill-version:gww:14513/notes/0",
+          "englishHash": "ee179ef034ab6c7e1229ffec9b2117caa07f9fcd76e13f9f78084c8889876d4e",
+          "evidenceHash": "439212659ff56ec117d8b4dbb80d2b5ce6c5deaea27dd1e37fb7dae324fcb47d"
+        }
+      ]
+    },
+    {
+      "source": "* The damage is applied before the deep wound, so this skill will not kill its target unless the damage was sufficient to kill without the deep wound.",
+      "text": "* 先造成傷害，再施加重傷。因此，只有傷害本身足以致死時，此技能才會殺死目標。",
+      "reason": "Impale 16307/r2733020。保留傷害先於重傷和致死門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16307/variants/skill-version:gww:16307/notes/0",
+          "englishHash": "2c6d51ab9ff53c7fc28e85460da447c84f794741b600c08c8ebef53d26d33411",
+          "evidenceHash": "fec9a64ef65532c167b38d66fc77efc6a1586987a453ad33d4228cbb792f3c98"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is used by Ebon Vanguard Assassin summoned via Ebon Vanguard Assassin Support.",
+      "text": "* 透過 Ebon Vanguard Assassin Support 召喚的黑檀先鋒隊刺客會使用此技能。",
+      "reason": "Iron Palm 16310/r2683988。保留召喚技能和施放者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16310/variants/skill-version:gww:16310/notes/0",
+          "englishHash": "cd0573a14262ccb360df70bea1476c06bf5431236fb088560b74c06eb331efd0",
+          "evidenceHash": "af76593c8edd4e525bd24e74c9914d637e2b8fb1bb307346395a8f59738132d7"
+        }
+      ]
+    },
+    {
+      "source": "* Since this is an attack skill with an activation time, its activation time is actually 0.25 second.\n* This skill is one of the three skills that form the basis of dagger spammer builds.",
+      "text": "* 此攻擊技能有啟動時間，實際為 0.25 秒。\n* 此技能是頻繁施放匕首技能配裝的三個基礎技能之一。",
+      "reason": "Jagged Strike 14043/r2731014。保留攻擊時間及三個技能之一。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14043/variants/skill-version:gww:14043/notes/0",
+          "englishHash": "cb9787406e2bb9f6aed0df0f8bd754d8f82be6ce4e7e3c84585f80cdf3fb862f",
+          "evidenceHash": "e40b0395e6b381a0ead3a01967bfb4d2ae67b5123a9135e762a34f5addf3f451"
+        }
+      ]
+    },
+    {
+      "source": "*Only affect auto attacks. Does not affect attack skills, since non-dual attack skills cannot double strike.",
+      "text": "* 只影響普通攻擊。攻擊技能不受影響，因為非雙重攻擊的技能無法觸發連擊。",
+      "reason": "Locust's Fury 4403/r2731174。區分普通攻擊和技能，保留無法連擊的原因。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4403/variants/skill-version:gww:4403/notes/0",
+          "englishHash": "c61f3e3da14561abe4611adc118b4d10df649a85205e891477e0afff7dcc5972",
+          "evidenceHash": "61c4bd632a401ed1c5fdda634dd13dbf26740e17dbf0e182e34db88ef10330b3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "anomaly: The description omits to mention that all pets in the party are affected as well.",
+      "text": "異常：技能說明省略了隊伍內所有寵物也會受到影響。",
+      "reason": "\"Together as One!\" 313334/r2737986。保留隊伍與寵物範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313334/variants/skill-version:gww:313334/notes/1",
+          "englishHash": "60b5b2a776a8dfd259b9c1e521751b5e8cbbf47436071e1f0c1d9fb3fa39b500",
+          "evidenceHash": "087f4331e1de2d6319916f7331d39d395d1597454257de0cf0374b1688430835"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only preparation that affects weapons besides bows. \n* The condition is applied after the strike, making it valuable as a cover condition for skills such as Crippling Shot and Broad Head Arrow.\n* Physical attacks refers to attacks made by a martial weapon, even those that deal non-physical damage.",
+      "text": "* 這是唯一也會影響弓以外武器的準備技能。\n* 病症會在攻擊命中後施加，因此可用來覆蓋致殘之箭或闊首箭等技能所施加的病症。\n* 物理攻擊指以武鬥武器進行的攻擊，即使造成的是非物理傷害。",
+      "reason": "Apply Poison 3713/r2734333。保留武器例外、病症時序和攻擊與傷害分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3713/variants/skill-version:gww:3713/notes/0",
+          "englishHash": "406aa41599853f4b0c6b6979c283d63e2e94a11ee6e3e5b82a5d3ffd2633807c",
+          "evidenceHash": "1a960540474afd530b72ef0ebe310c166506261fe86b468a055d70978ccd06f5"
+        }
+      ]
+    },
+    {
+      "source": "bug: Heroes wielding a ranged weapon will target swap to new unpoisoned targets, but will not attack already poisoned ones.",
+      "text": "錯誤：使用遠程武器的英雄會切換到尚未中毒的新目標，不會攻擊已經中毒的目標。",
+      "reason": "Apply Poison 3713/r2734333。保留武器類型和切換目標條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3713/variants/skill-version:gww:3713/notes/1",
+          "englishHash": "ebd309b794d23e353885fcacffcfe1af5d877333d579c64af0a19a87fc4f18b0",
+          "evidenceHash": "1a960540474afd530b72ef0ebe310c166506261fe86b468a055d70978ccd06f5"
+        }
+      ]
+    },
+    {
+      "source": "*Synergises well with Read the Wind or Favourable Winds, as both increase arrow speed.",
+      "text": "* 可搭配風之解讀或 Favourable Winds，兩者都能提高箭矢飛行速度。",
+      "reason": "Arcing Shot 1232/r2733222。兩項技能同時對應箭速。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1232/variants/skill-version:gww:1232/notes/0",
+          "englishHash": "87dbb47135a7d1e269bdac94bd18c001cfb898ea29b5f5f42c0290cb90140006",
+          "evidenceHash": "d1d9b22a8d2371430e7b492b9200607f7467557ed9b6c22b4d8967e7def35288"
+        }
+      ]
+    },
+    {
+      "source": "* Crippled covers bleeding.",
+      "text": "* 殘廢覆蓋流血。",
+      "reason": "Barbed Trap 3715/r2731324。保留覆蓋順序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3715/variants/skill-version:gww:3715/notes/0",
+          "englishHash": "4faefe635c41cc8bf5619c2db1eeb4a47f47946597dc72252b13886e9a3def17",
+          "evidenceHash": "1548208090c99ad53c74aa2b5abab00cc1f1190df9a772ddb70e3722bfebb31e"
+        }
+      ]
+    },
+    {
+      "source": "* Synergizes with Bestial Mauling to inflict Daze.",
+      "text": "* 可與獸性之爪搭配來使敵人暈眩。",
+      "reason": "Bestial Pounce 2022/r2732689。保留搭配技能與暈眩結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2022/variants/skill-version:gww:2022/notes/0",
+          "englishHash": "640f9e328da8e58f6c9917757daa6a749bf8410161b6c7c77124a6b7a0552f30",
+          "evidenceHash": "45d4b764b1df28faa063b6425ede271e6c557e4858e29fe2e2e46479a3ac2cff"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Brambles.",
+      "text": "* 此技能會創造 Spirit of Brambles。",
+      "reason": "Brambles 6531/r2731254。保留固定召喚物名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6531/variants/skill-version:gww:6531/notes/0",
+          "englishHash": "b09fe94702167d6a000d7cd79f5fc2fdbcef8b8f539ed9b1fe94d1a12ffa06b4",
+          "evidenceHash": "57e2da31e538976a180f5903b30936c8633ad75b77f9fc5b21f7481ebb3c0e63"
+        }
+      ]
+    },
+    {
+      "source": "* Its slow moving arrow always follows a high arc: it can be easily avoided at long distances and is unaffected by Read the Wind and Favorable Winds, which flatten the path of the arrow. This makes it more effective against nearby targets or those that are snared.\n* Bow choice makes no difference on flight time for this particular skill.\n* NPCs will use this skill on foes wielding a spellcasting weapon, but will only target those wielding a martial weapon if they are activating a spell.",
+      "text": "* 箭矢飛行慢，一律沿高拋物線飛行，遠距離容易被閃過。風之解讀與 Favorable Winds 雖會壓低一般箭矢的彈道，對此箭無效。對近處或移動受限的目標較有效。\n* 弓的種類不影響此技能箭矢的飛行時間。\n* NPC 會對持施法武器的敵人使用此技能。敵人若持武鬥武器，則須正在啟動魔法才會成為目標。",
+      "reason": "Broad Head Arrow 1730/r2731328。保留彈道、飛時、兩技能例外與 NPC 的分類判斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1730/variants/skill-version:gww:1730/notes/0",
+          "englishHash": "5d781325d94b61a1fe804a865de63a2effefd995be7cc68957f827fb8a466dd5",
+          "evidenceHash": "2a1dd6be6fdf7f71a29d33ad14adc88cf95b39a303927f6e6dd3975e7b8e4c7c"
+        }
+      ]
+    },
+    {
+      "source": "* Brutal Strike is the highest damage dealing Pet Attack in PvE and the second highest in PvP (the first being Enraged Lunge (PvP)) when the conditional requirement is met.",
+      "text": "* 滿足條件時，Brutal Strike 是 PvE 傷害最高的寵物攻擊，並在 PvP 排第二，僅次於 Enraged Lunge（PvP）。",
+      "reason": "Brutal Strike 2023/r2733138。保留條件和兩模式各自名次。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2023/variants/skill-version:gww:2023/notes/0",
+          "englishHash": "a136df52ab715e8af3f785a9280428c818eae439ea399dffb6c23be725e32229",
+          "evidenceHash": "bb531a3920bc5516282dcdc731a67dac9c5bbee7f8ede70518b4f99c5283dd12"
+        }
+      ]
+    },
+    {
+      "source": "* Though pets move 25% faster than players, it is not counted against them when being given a movement speed bonus, effectively increasing them to be moving 66.2% faster than players\n* The attack speed boost can help to land time sensitive pet attacks (Disrupting Lunge or Bestial Pounce, for example).",
+      "text": "* 寵物移速本來就比玩家快 25%。這項差異不會扣減額外的移速加成，實際可令寵物比玩家快 66.2%。\n* 攻速加成有助於在適當時機命中擾亂衝刺或野獸突襲等講求時機的寵物攻擊。",
+      "reason": "Call of Haste 2504/r2683433。區分原有移速、加成結果和可搭配的攻速效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2504/variants/skill-version:gww:2504/notes/0",
+          "englishHash": "351aa73dbf308d2bc645f500eb055a874c46527dc077f79d28a63c3b87cf2eb9",
+          "evidenceHash": "02f28de4b38f88c16d9a97df0661e72eaa545ae0a7cbf923ce533fda3ee40057"
+        }
+      ]
+    },
+    {
+      "source": "*Though pets move 25% faster than players, it is not counted against them when being given a movement speed bonus, effectively increasing them to be moving 56.2% faster than players, and conveniently helps to better place time sensitive pet attacks (Disrupting Lunge or Bestial Pounce, for example).",
+      "text": "* 寵物移速本來就比玩家快 25%。這項差異不會扣減額外的移速加成，實際可令寵物比玩家快 56.2%，也有助於在適當時機施展擾亂衝刺或野獸突襲等講求時機的寵物攻擊。",
+      "reason": "Call of Haste (PvP) 215066/r2658378。保留 PvP 規格與施展時機。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2504/variants/skill-version:gww:215066/notes/0",
+          "englishHash": "6034132507e3de22bbb662b480c4b17ea293ac55eedc73164ebc1f7aff46f5b1",
+          "evidenceHash": "771c8c9e3091beed9d7bc543fd95ad4a8fbcc9c58008dc8e6b74253e0970d68a"
+        }
+      ]
+    },
+    {
+      "source": "* Because of the long recharge time, this skill synergizes well with Enraged Lunge (PvP).\n* This skill cannot be activated unless you are traveling with a pet.",
+      "text": "* 此技能冷卻時間長，適合搭配 Enraged Lunge（PvP）。\n* 必須有寵物同行才能啟動。",
+      "reason": "Call of Protection 2506/r2718886。保留搭配原因和寵物同行前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2506/variants/skill-version:gww:2506/notes/0",
+          "englishHash": "89b8e599e81b8c09b6a1cf08f5e47dbbfc303e6934672453dc3f67f0c75c318a",
+          "evidenceHash": "5ec2ae5370fa4ae8e7cd724ac6a26f934936af79fe76bce4c3169a1846568cc6"
+        }
+      ]
+    },
+    {
+      "source": "*The speed and arc of Called Shot are not altered by Read the Wind, Favorable Winds, and/or the type of bow.",
+      "text": "* 風之解讀、Favorable Winds 和弓的種類均不會改變 Called Shot 的箭速或彈道。",
+      "reason": "Called Shot 3640/r2740765。保持速度及彈道的三類例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3640/variants/skill-version:gww:3640/notes/0",
+          "englishHash": "fbb06a48fbdf1e28a20f37411e7c1d2de587b8d18d6adab3b1d79309d448dd80",
+          "evidenceHash": "231489b6ca1f833c4ec580d3df6ee3da1802aa42df7f242491b23db17720aa14"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although technically considered a pet, occasionally a charmed animal will retain the red wording associated with a hostile enemy just after completing the charm animal skill.",
+      "text": "異常：馴服完成後，動物已屬於寵物，但名稱有時仍維持敵對生物的紅字。",
+      "reason": "Charm Animal 1490/r2730833。保留寵物狀態和畫面提示差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1490/variants/skill-version:gww:1490/notes/1",
+          "englishHash": "fe6984688910f591bb9b34e219b1b2b0803099094f3de9431959e20b916152ff",
+          "evidenceHash": "7cf1ebcd7251e9da12b45cc5687870252fd864a5b9f20c1ab246561a3f3b3db2"
+        }
+      ]
+    },
+    {
+      "source": "* This skill's maximum range is slightly larger than compass range.\n\nIf this skill is cast at the exact moment of your pet's death, the pet will be resurrected without any of your skills being disabled.\n\nUsing this skill without a pet will still use the energy and return the message \"Your pet is out of range.\"\nThis skill bypasses the effects of Frozen Soil",
+      "text": "* 此技能的最大範圍略大於羅盤範圍。\n\n若恰好在寵物死亡瞬間施展，寵物會復活，你的技能都不會被停用。\n\n沒有寵物時使用此技能，仍會消耗能量，並顯示「Your pet is out of range.」。\n這項技能可繞過凍土的效果。",
+      "reason": "Comfort Animal 1258/r2738417。保持範圍、死亡瞬間、停用、原介面訊息與凍土。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:1258/notes/0",
+          "englishHash": "60b72a50cf4c4791f2e61658ed732ede4eb16f9f11dc35388d018d31a7766d99",
+          "evidenceHash": "704fe9abd256916305763bc021942f3db197e10a9c0d270b6a11c744482056a6"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: If this skill is cast at the exact moment of your pet's death, the pet will be resurrected without any of your skills being disabled.",
+      "text": "異常：若恰好在寵物死亡瞬間施展，寵物會復活，你的技能都不會被停用。",
+      "reason": "Comfort Animal 1258/r2738417。保留精確施放時點與技能狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:1258/notes/1",
+          "englishHash": "f9d192a8c82038252867f5715a9c2f83fa1bbf57aba29cf109e9d36ce63bd5dd",
+          "evidenceHash": "704fe9abd256916305763bc021942f3db197e10a9c0d270b6a11c744482056a6"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Using this skill without a pet will still use the energy and return the message \"Your pet is out of range.\"",
+      "text": "異常：沒有寵物時使用此技能，仍會消耗能量，並顯示「Your pet is out of range.」。",
+      "reason": "Comfort Animal 1258/r2738417。保留失敗仍耗能量與原介面訊息。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:1258/notes/2",
+          "englishHash": "77d556c06a5aeec2717e9eb475e3a3750f71c3736b1eb58ed37f8d8fd9a34fc3",
+          "evidenceHash": "704fe9abd256916305763bc021942f3db197e10a9c0d270b6a11c744482056a6"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill bypasses the effects of Frozen Soil",
+      "text": "異常：這項技能可繞過凍土的效果。",
+      "reason": "Comfort Animal 1258/r2738417。保留凍土例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:1258/notes/3",
+          "englishHash": "2ee376e87834aadd55f81b727bc0a5ccf7c107855de1298bd3a9b70a2111371c",
+          "evidenceHash": "704fe9abd256916305763bc021942f3db197e10a9c0d270b6a11c744482056a6"
+        }
+      ]
+    },
+    {
+      "source": "*Due to the short activation time, energy required, and amount of health healed upon use, you can often get more benefit from this skill if you wait for your pet to die before using it.",
+      "text": "* 考量啟動時間短、需要的能量和施放時恢復的體力，等到寵物死亡後再使用，往往可獲得較大效益。",
+      "reason": "Comfort Animal (PvP) 215068/r2738418。保留使用時機和三項因素。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:215068/notes/0",
+          "englishHash": "9e3a6d550d41c29ec748cd63f69347166b10fb1dd783e4cbc0854f1c9b9e1e61",
+          "evidenceHash": "8e3ce4861b8b473ae1210aeaee5ff80ac4126cc1b7f545482a3e857d69c0eb28"
+        }
+      ]
+    },
+    {
+      "source": "* If pet and caster have the exact same health, the pet will be healed.\n* This skill has no effect if the pet is dead.",
+      "text": "* 寵物和施術者的體力相同時，寵物會受到治療。\n* 寵物死亡時，此技能無效。",
+      "reason": "Companionship 51919/r2699693。體力相同和死亡結果分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51919/variants/skill-version:gww:51919/notes/0",
+          "englishHash": "17d75b7073da7bd58f6eee59f8b7777df3d24f487484e9fc1b4022eab91a8aee",
+          "evidenceHash": "4c7243ccb287d84291033069290da4a461ca8ff1a882b5b1da362a1f1a7fb7e6"
+        }
+      ]
+    },
+    {
+      "source": "* If it is used to interrupt a spell on an already-dazed target, dazed will not be reapplied.\n* This skill will inflict daze on a foe casting a spell even if that foe is using a skill that prevents interruption (i.e Mantra of Concentration).\nThis skill does not interrupt spells; the application of daze does: if the daze is not applied (i.e. if the target is enchanted by Infuse Condition and has a minion to transfer the daze to), no interrupt will occur.",
+      "text": "* 用此技能中斷已暈眩的目標施法時，不會重新施加暈眩。\n* 即使敵人用專注頌歌等技能防止中斷，只要正在施放魔法仍會受到暈眩。\n中斷來自暈眩的施加。若暈眩沒有實際施加，例如目標受到狀態移轉加持，並有僕從可接收暈眩，就不會發生中斷。",
+      "reason": "Concussion Shot 1944/r2732550。分開既有暈眩、防中斷、病症轉移和中斷的關係。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1944/variants/skill-version:gww:1944/notes/0",
+          "englishHash": "60490e654142b03b4cd3101ff2265c3080d0f4264442f1788c1e5830e13e30f6",
+          "evidenceHash": "c7a6b73ce2981f600479cc9b4116baf6dc7f5efb47c10b673485309a20b4fad8"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill does not interrupt spells; the application of daze does: if the daze is not applied (i.e. if the target is enchanted by Infuse Condition and has a minion to transfer the daze to), no interrupt will occur.",
+      "text": "錯誤：中斷來自暈眩的施加。若暈眩沒有實際施加，例如目標受到狀態移轉加持，並有僕從可接收暈眩，就不會發生中斷。",
+      "reason": "Concussion Shot 1944/r2732550。保留暈眩觸發中斷和兩項轉移條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1944/variants/skill-version:gww:1944/notes/1",
+          "englishHash": "332b3d54583d43ba53856a941f0b4d9f8cad170c5876c4bd7591585363b5329b",
+          "evidenceHash": "c7a6b73ce2981f600479cc9b4116baf6dc7f5efb47c10b673485309a20b4fad8"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This spirit also causes Bone Fiend attacks and spear attacks to strike with fire damage.",
+      "text": "異常：此靈也會使 Bone Fiend 的攻擊與矛術攻擊造成火焰傷害。",
+      "reason": "Conflagration 6535/r2739628。保留兩種攻擊與火焰傷害類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6535/variants/skill-version:gww:6535/notes/1",
+          "englishHash": "63e6dc671c2825a890ba068314cdbea356c9569e88fc5cb014f3242c847ea6ee",
+          "evidenceHash": "0e6531ebd865b16a0e6b76142965819a79779f53f394305ef02114c3973bf21c"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike Winter, this skill requires the attacker to be inside the spirit area of effect.",
+      "text": "異常：與寒冬不同，此技能要求攻擊者位於靈的效果範圍內。",
+      "reason": "Conflagration 6535/r2739628。是攻擊者的範圍限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6535/variants/skill-version:gww:6535/notes/2",
+          "englishHash": "8e87ccba3a43309d34c0f0425f2fff202a4132d2faff06ed40185f48bd0fb301",
+          "evidenceHash": "0e6531ebd865b16a0e6b76142965819a79779f53f394305ef02114c3973bf21c"
+        }
+      ]
+    },
+    {
+      "source": "* Using with Apply Poison, Poison Tip Signet or Barbed Arrows will cover the crippled condition with the other one.",
+      "text": "* 搭配塗毒、Poison Tip Signet 或倒刺箭，可用另一種病症覆蓋殘廢。",
+      "reason": "Crippling Shot 1952/r2739054。保持覆蓋方向和三個技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1952/variants/skill-version:gww:1952/notes/0",
+          "englishHash": "5dba3802060628f02fb7bd3c5971bf9d2977deede6748e8f53959ec7cd57b4a4",
+          "evidenceHash": "4fb42aa85709fe451ff86249ef8f82e049ba7f6672439c8592a332efa6f48def"
+        }
+      ]
+    },
+    {
+      "source": "* Using with Apply Poison, Poison Tip Signet or Barbed Arrows will cover the crippled condition with the other one.",
+      "text": "* 搭配塗毒、Poison Tip Signet 或倒刺箭，可用另一種病症覆蓋殘廢。",
+      "reason": "Crippling Shot (PvP) 321762/r2738643。PvP 版本同樣適用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1952/variants/skill-version:gww:321762/notes/0",
+          "englishHash": "5dba3802060628f02fb7bd3c5971bf9d2977deede6748e8f53959ec7cd57b4a4",
+          "evidenceHash": "b70c901946cf231e5ce79035d8741b82bf5b505eecf4acf77e75c0dc9541987e"
+        }
+      ]
+    },
+    {
+      "source": "* An animal companion counts as an ally.",
+      "text": "* 動物夥伴會算作盟友。",
+      "reason": "Crossfire 1233/r2733223。保留盟友計數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1233/variants/skill-version:gww:1233/notes/0",
+          "englishHash": "af4bbd72c16b6c2289b4398475b49ac476434c39ce48a4945205fd7b31270d84",
+          "evidenceHash": "812024eb01deac89a37f44081c29aed2989f3a4b5b7d8408d00a8fa246e69bf2"
+        }
+      ]
+    },
+    {
+      "source": "* At Marksmanship rank 15, the energy loss equals ~2.3 pips of energy degeneration, assuming you hit every time Debilitating Shot recharges, use it as fast as you can(say 0.6secs counting lag and reflexes) and use a recurve bow.",
+      "text": "* 弓術 15 級時，削減的能量相當於約 2.3 格能量衰減。這是假設使用反曲弓，每次冷卻後都盡快使用並命中，而且算上延遲與反應時間約需 0.6 秒。",
+      "reason": "Debilitating Shot 1977/r2695823。保留近似值、射程裝備、全程命中及時間假設。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1977/variants/skill-version:gww:1977/notes/0",
+          "englishHash": "416e6ba6708b64ffe7407f437344611fba89efa5bf531d5f6d5746a4971788ee",
+          "evidenceHash": "9a7c3dd6b0ee82991fce5ff0ae07b88dbc0fb5155d7d31df4afe392718bc47eb"
+        }
+      ]
+    },
+    {
+      "source": "* To get the recharge effect, consider using this attack while line of sight is blocked. Momentarily switching to attack a blocking opponent or attacking whilst blind can give a good chance of getting the effect too.\n** The Luxon/Kurzick skill Shadow Sanctuary and Signet of Midnight can inflict blind on the user.",
+      "text": "* 為了觸發完成冷卻的效果，可在視線被遮擋時使用此攻擊。臨時改攻會格擋的對手，或在失明時攻擊，也有較大機會觸發。\n** 勒克森／庫茲柯技能 Shadow Sanctuary 與幽暗紋章可使使用者失明。",
+      "reason": "Determined Shot 2222/r2733123。保留遮擋、格擋、失明與兩個自己失明的例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2222/variants/skill-version:gww:2222/notes/0",
+          "englishHash": "3e6aaf074c1866895b94f9c7f5710d0c768b3e3c3b19fdde20adbbc71ee90cf1",
+          "evidenceHash": "25d02205d01cd167c9de307d5bccca6fef3745b4520f08c860d6d4283e33be49"
+        }
+      ]
+    },
+    {
+      "source": "* Pet attacks take effect on the animal companion's next attack, making it difficult to time the interrupt.",
+      "text": "* 寵物技能會在動物夥伴的下一次攻擊生效，因此難以掌握中斷時機。",
+      "reason": "Disrupting Lunge 2507/r2733139。保留寵物下次攻擊的觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2507/variants/skill-version:gww:2507/notes/0",
+          "englishHash": "9a50e51ac0a0e09675a3748574af7f168b553e6065801fdf68321fd156f94266",
+          "evidenceHash": "77574bfa12ebc5e79b661e69df653de5d60ae5ed21f97a4641e302dbb31f172b"
+        }
+      ]
+    },
+    {
+      "source": "* The arrow leaves the bow 0.25 seconds into this skill's activation, as attack skills hit halfway through their stated activation time.\n* Deals additional damage even if skill interruption is prevented.\n* If used to interrupt a target under the effect of Daze, the Daze will interrupt the target before the skill does, and no additional damage will be dealt.",
+      "text": "* 箭矢在此技能啟動後 0.25 秒離弦，因為攻擊技能的命中時點在所列啟動時間的一半。\n* 即使技能中斷遭到防止，也會造成額外傷害。\n* 若用於中斷受暈眩的目標，暈眩會先造成中斷，此技能便不會給予額外傷害。",
+      "reason": "Disrupting Shot 51922/r2733286。保留時間、常規防中斷與暈眩先行的兩種不同結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51922/variants/skill-version:gww:51922/notes/0",
+          "englishHash": "0313c0cd1d1adb08687c4dd7a7160270c3190fb4bf6bbb7bde17403a093b2ec7",
+          "evidenceHash": "0e784a13991d078cc6743cc091905d42c9a3ad912f4e8b55bb427b8e97964e0b"
+        }
+      ]
+    },
+    {
+      "source": "* Combine with skills that trigger \"on hit\", as there are likely 2 hits.\n* Bonus damage (i.e. from Conjure spells, Glass Arrows and certain weapon spells) is not reduced.\n* This skill triggers Empathy only once, as it targets a single foe.",
+      "text": "* 可搭配「命中時」觸發的技能，因為很可能命中 2 次。\n* 召喚元素魔法、玻璃箭和某些武裝魔法等來源的額外傷害不會減少。\n* 此技能只指定一名敵人，因此自虐只會觸發一次。",
+      "reason": "Dual Shot 3641/r2718887。保留命中次數、額外傷害及指定目標數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3641/variants/skill-version:gww:3641/notes/0",
+          "englishHash": "099c8cdff7e0aa8f77e728452a83001a350db69d5e00992ad7ec80c2f73c411d",
+          "evidenceHash": "453b93b7e9399440c2d116f684a03e479558dfa585a827af3916a98fc01e206d"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Energizing Wind.\n* Can be combined with Quickening Zephyr to reduce the recharge cost introduced by this skill.\n* If affected by both Energizing Wind and Quickening Zephyr, 10 and 15 energy skills are cheaper with Energizing Wind applied last, while 25 Energy skills are cheaper if Quickening Zephyr is applied last.\n* The effects of Expertise are calculated after the effects of Energizing Wind.",
+      "text": "* 此技能會召喚 Spirit of Energizing Wind。\n* 可搭配活力微風，減少此技能造成的冷卻負擔。\n* 若同時受到能量之風與活力微風影響，原耗能為 10 或 15 的技能在能量之風最後套用時消耗較低。原耗能為 25 的技能則在活力微風最後套用時消耗較低。\n* 專精效果在能量之風之後計算。",
+      "reason": "Energizing Wind 2567/r2732154。保留召喚物、兩種套用順序、三種能量成本及專精時序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2567/variants/skill-version:gww:2567/notes/0",
+          "englishHash": "0888aed57523028bd91a4c3aa71faa1502ecb5cc2694a67791d63ab210f8a5f6",
+          "evidenceHash": "41a43b9bb7477858fa91fab3c7256197d4acfde6d927323148a879847e9e5c50"
+        }
+      ]
+    },
+    {
+      "source": "*This skill is initially usable on PvP-only primary Rangers, even if Escape is not unlocked.",
+      "text": "* PvP 專用角色只要以遊俠為主職業，即使帳號尚未解鎖，也可直接使用此技能。",
+      "reason": "Escape (PvP) 221968/r2645353。保留模式、主職業及解鎖例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4053/variants/skill-version:gww:221968/notes/0",
+          "englishHash": "49588b251e19d32ff31a12f97589a1c992434755c89e95ef40018da072ed7b03",
+          "evidenceHash": "9c02ce5bf8b17ee2ce346a87ed2990edceb9386d8901130c670b088030d5c0c0"
+        }
+      ]
+    }
+  ]
+}

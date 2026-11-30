@@ -1,0 +1,984 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Elite Spell. Transfer all conditions and their remaining durations from your allies to you.",
+      "text": "精英咒文魔法。將盟友身上的全部病症及其剩餘持續時間轉移到你身上。",
+      "reason": "固定 Martyr 1519/r2726518 之完整說明。與技能百科同角色同修訂校對一致。保留全部病症、剩餘時間、從盟友轉到施術者三項關係。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:15/description",
+          "englishHash": "7919deb3ff996b5b510b81a3f58bef50e4668d2ee032b12f9d1e086354388e13",
+          "evidenceHash": "15b52ebac5e3a3264f8853c875fa27ba434121e0dfa0fc2f901a6bc59badb2fa"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:15/skill/description",
+          "englishHash": "7919deb3ff996b5b510b81a3f58bef50e4668d2ee032b12f9d1e086354388e13",
+          "evidenceHash": "15b52ebac5e3a3264f8853c875fa27ba434121e0dfa0fc2f901a6bc59badb2fa"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Target foe loses 1…8…10 Energy. For each point of Energy lost, that foe takes 7 damage and all nearby foes take 75% of that damage.",
+      "text": "精英咒文魔法。目標敵人失去 1…8…10 點能量。每實際失去一點能量，該敵人受到 7 點傷害，附近所有敵人受到該傷害量的 75%。",
+      "reason": "固定 Energy Surge 1481/r2743590 之完整說明。與技能百科同角色同修訂校對一致。保留實際失去的能量、每點七傷害與附近敵人的75%比例。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:21/description",
+          "englishHash": "255f88cc4a49dad3d277f0044c6981e6aedf7f157c6dde0a04fc269a98192ec2",
+          "evidenceHash": "5e6d5a8ce13c04241d09cf0a4b2c5e028e2a6c0da32a0889a1c950bd602afa3f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:21/skill/description",
+          "englishHash": "255f88cc4a49dad3d277f0044c6981e6aedf7f157c6dde0a04fc269a98192ec2",
+          "evidenceHash": "5e6d5a8ce13c04241d09cf0a4b2c5e028e2a6c0da32a0889a1c950bd602afa3f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Target foe loses 2…8…9 Energy. You gain 3 Energy for each point of Energy lost.",
+      "text": "精英咒文魔法。目標敵人失去 2…8…9 點能量。該敵人每失去一點能量，你便獲得 3 點能量。",
+      "reason": "固定 Energy Drain 1640/r2731190 之完整說明。與技能百科同角色同修訂校對一致。明確指定目標失去能量與施術者逐點獲回3點能量。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:24/description",
+          "englishHash": "f2d16bc2fb828c6713a1b99a734e531d349582d0353580a1198edb178428cc6b",
+          "evidenceHash": "dfab4261ae953e89266555f2cb2c7b70a34d3f31582ff034a57057ef925327af"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:24/skill/description",
+          "englishHash": "f2d16bc2fb828c6713a1b99a734e531d349582d0353580a1198edb178428cc6b",
+          "evidenceHash": "dfab4261ae953e89266555f2cb2c7b70a34d3f31582ff034a57057ef925327af"
+        }
+      ]
+    },
+    {
+      "source": "Elite Preparation. For 18 seconds, you gain 5…9…10 Energy whenever your arrows hit, but lose 10 Energy whenever your arrows fail to strike.",
+      "text": "精英準備技能。持續 18 秒，每當你的箭命中，獲得 5…9…10 點能量；每當你的箭未命中，失去 10 點能量。",
+      "reason": "固定 Marksman's Wager 4083/r2720389 之完整說明。與技能百科同角色同修訂校對一致。保留18秒、射中回能與失手扣能的相反條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:152/description",
+          "englishHash": "47e9b6abf4b93ffc6f4658c5c606bc368fdabc20264d7389a7dbe7d53e234004",
+          "evidenceHash": "8153c372ffc8a5e74a099f13a7114ebd1e3b4bfe948ab3062e538d3175ceb81d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:152/skill/description",
+          "englishHash": "47e9b6abf4b93ffc6f4658c5c606bc368fdabc20264d7389a7dbe7d53e234004",
+          "evidenceHash": "8153c372ffc8a5e74a099f13a7114ebd1e3b4bfe948ab3062e538d3175ceb81d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 10 seconds, whenever target ally takes damage, that ally is healed for 5…29…35 Health.",
+      "text": "精英加持魔法。在 10 秒內，每當目標盟友受到傷害時，該盟友會恢復 5…29…35 點體力。",
+      "reason": "固定 Healing Hands 2939/r2731195 之完整說明。與技能百科同角色同修訂校對一致。保留10秒、受傷為觸發點、受傷盟友為治療對象。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:165/description",
+          "englishHash": "9517694c985411be4eb2b9831e5d0a965a2a0667b6a926d29395fdc686397745",
+          "evidenceHash": "ec79dc5167c3e4ea5ff46a9a6be742c778fa0dd412dd9fdb885066a4184f3576"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:165/skill/description",
+          "englishHash": "9517694c985411be4eb2b9831e5d0a965a2a0667b6a926d29395fdc686397745",
+          "evidenceHash": "ec79dc5167c3e4ea5ff46a9a6be742c778fa0dd412dd9fdb885066a4184f3576"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 5…17…20 seconds, each time you cast a spell, you gain 1…3…4 Energy and 5…17…20 Health for each enchantment on you.",
+      "text": "精英加持魔法。持續 5…17…20 秒，你每次施放魔法時，身上每有一項加持，你便獲得 1…3…4 點能量與 5…17…20 點體力。",
+      "reason": "固定 Ether Renewal 4228/r2695769 之完整說明。與技能百科同角色同修訂校對一致。施放者為獲得者，身上每項加持各提供兩種資源。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:195/description",
+          "englishHash": "04d49ddde9a97a50dda8f544f7bca70d148a3cbd7b2eadadad8958ea71164ffd",
+          "evidenceHash": "114bb75687a42cc3e213055d1a3a42358407309b0fa890e72a213d7baac8ab7e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:195/skill/description",
+          "englishHash": "04d49ddde9a97a50dda8f544f7bca70d148a3cbd7b2eadadad8958ea71164ffd",
+          "evidenceHash": "114bb75687a42cc3e213055d1a3a42358407309b0fa890e72a213d7baac8ab7e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Target foe loses all enchantments. For each enchantment removed this way, Shatter Storm is disabled for an additional 7 seconds.",
+      "text": "精英咒文魔法。移除目標敵人的所有加持。每以此方式移除一項加持，此技能額外停用 7 秒。",
+      "reason": "固定 Shatter Storm 1683/r2629978 之完整說明。與技能百科同角色同修訂校對一致。保留移除目標全部加持、每項令技能額外停用7秒。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:250/description",
+          "englishHash": "7e90f976390ccd160b7e951a11b99bd870a958198928c30eaf837e6561f79d17",
+          "evidenceHash": "5426d5d41150f2a6fdcb3d7cd77d3514ec14a46a88beb56c7a7ade5d37ce4825"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:250/skill/description",
+          "englishHash": "7e90f976390ccd160b7e951a11b99bd870a958198928c30eaf837e6561f79d17",
+          "evidenceHash": "5426d5d41150f2a6fdcb3d7cd77d3514ec14a46a88beb56c7a7ade5d37ce4825"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Target foe is struck for 25…85…100 cold damage, moves 66% slower, and is hexed with Shatterstone for 3 seconds. When Shatterstone ends, that foe and all nearby foes are struck for 25…85…100 cold damage.",
+      "text": "精英降咒魔法。目標敵人受到 25…85…100 點冰凍傷害、移動速度降低 66%，並受到碎裂冰石降咒，持續 3 秒。碎裂冰石結束時，該敵人及附近所有敵人受到 25…85…100 點冰凍傷害。",
+      "reason": "固定 Shatterstone 4332/r2740609 之完整說明。與技能百科同角色同修訂校對一致。保留兩段冰凍傷害、66%緩速、三秒降咒及結束時附近目標。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:259/description",
+          "englishHash": "ae165b3b78651840e2cc913042bac151f43c02a5d822bee49d70c0b7e1aba117",
+          "evidenceHash": "017e9816da94746e9a716c3a371fc06bff33ca581e04f9a52d80ea5309bd44e9"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:259/skill/description",
+          "englishHash": "ae165b3b78651840e2cc913042bac151f43c02a5d822bee49d70c0b7e1aba117",
+          "evidenceHash": "017e9816da94746e9a716c3a371fc06bff33ca581e04f9a52d80ea5309bd44e9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. For 10 seconds, the next time you would be knocked down, you gain 1…3…4 strikes of adrenaline and 1…6…7 Energy instead.",
+      "text": "精英態勢。持續 10 秒，下一次原本會被擊倒時，改為獲得 1…3…4 次攻擊所累積的怒氣和 1…6…7 點能量，並免於該次擊倒。",
+      "reason": "固定 Steady Stance 2035/r2726454 之完整說明。與技能百科同角色同修訂校對一致。原本被擊倒時，改獲怒氣和能量。只觸發下一次。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:39/description",
+          "englishHash": "9145db69be0592faf42c3e2357d04acf1a0493ce51de4a9fb28652a095b3a369",
+          "evidenceHash": "23f99e347f3b535bfbd12d15468d1504ef6ce8c3bae30780015f961b8d44d007"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:39/skill/description",
+          "englishHash": "9145db69be0592faf42c3e2357d04acf1a0493ce51de4a9fb28652a095b3a369",
+          "evidenceHash": "23f99e347f3b535bfbd12d15468d1504ef6ce8c3bae30780015f961b8d44d007"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. All party members are healed for 5…57…70 Health.",
+      "text": "精英咒文魔法。治療所有隊伍成員 5…57…70 點體力。",
+      "reason": "固定 Light of Deliverance 2947/r2708605 之完整說明。與技能百科同角色同修訂校對一致。全部隊友皆獲得來源指定成長值的治療。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:55/description",
+          "englishHash": "5f046856ac1a0a3beca3f3893ac56a5bc92a3fec436cf0f4dd35c5247717a246",
+          "evidenceHash": "f775b9b6c9292aeda0fad621c84d037f20306edfc3f9567410773c3efb1d94d5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:55/skill/description",
+          "englishHash": "5f046856ac1a0a3beca3f3893ac56a5bc92a3fec436cf0f4dd35c5247717a246",
+          "evidenceHash": "f775b9b6c9292aeda0fad621c84d037f20306edfc3f9567410773c3efb1d94d5"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deal 20…36…40 damage and steal 20…36…40 Health from target foe and all nearby foes.",
+      "text": "精英咒文魔法。對目標敵人及其附近的所有敵人造成 20…36…40 點傷害，並各竊取 20…36…40 點體力。",
+      "reason": "固定 Ravenous Gaze 1768/r2732025 之完整說明。與技能百科同角色同修訂校對一致。目標與附近各敵皆承受傷害並被竊取體力。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:61/description",
+          "englishHash": "22fd48c153ac00559d98071d989fa2fec87f53de469e47d2a9b83314b538b3cf",
+          "evidenceHash": "1bcc3929e4491949e9807a62399969cbe7d7844d205a4f54f4974268131c372c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:61/skill/description",
+          "englishHash": "22fd48c153ac00559d98071d989fa2fec87f53de469e47d2a9b83314b538b3cf",
+          "evidenceHash": "1bcc3929e4491949e9807a62399969cbe7d7844d205a4f54f4974268131c372c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Target foe loses 1…3…3 enchantments. If an enchantment was lost in this way, that foe and all adjacent foes lose 10…82…100 Health.",
+      "text": "精英咒文魔法。目標敵人失去 1…3…3 項加持。若以此方式移除了加持，該敵人與相鄰所有敵人失去 10…82…100 點體力。",
+      "reason": "固定 Pain of Disenchantment 4318/r2629775 之完整說明。與技能百科同角色同修訂校對一致。須先移除至少一項加持，才令該敵與相鄰敵人失去體力。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:64/description",
+          "englishHash": "d4ddc208823b8d6b94c741f85d1274d24edadc2504eed59a443fa942c8934de0",
+          "evidenceHash": "ca6abefee295294ed2d8dfc70ea45e882e11edc11c6a1656fd3d5591bdd5033b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:64/skill/description",
+          "englishHash": "d4ddc208823b8d6b94c741f85d1274d24edadc2504eed59a443fa942c8934de0",
+          "evidenceHash": "ca6abefee295294ed2d8dfc70ea45e882e11edc11c6a1656fd3d5591bdd5033b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. For 3 seconds, all damage you take is reduced by 75%. When Ether Prism ends, you gain 5…17…20 Energy.",
+      "text": "精英技能。持續 3 秒，你受到的所有傷害減少 75%。「精神稜鏡」結束時，你獲得 5…17…20 點能量。",
+      "reason": "固定 Ether Prism 4339/r2726539 之完整說明。與技能百科同角色同修訂校對一致。三秒內減傷75%，結束後才取得能量。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:85/description",
+          "englishHash": "1d85ab3b6f1aae4a35081a88ae59e0a9de5d03c145c0c009e0bc914e0cc31bf9",
+          "evidenceHash": "0476cc1f34e0d960484a6b6e241c7281efcbb3ed8d677780b086a47a8abfc2ee"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:85/skill/description",
+          "englishHash": "1d85ab3b6f1aae4a35081a88ae59e0a9de5d03c145c0c009e0bc914e0cc31bf9",
+          "evidenceHash": "0476cc1f34e0d960484a6b6e241c7281efcbb3ed8d677780b086a47a8abfc2ee"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 5…17…20 seconds, your dagger attacks cannot be blocked. This enchantment ends the next time you fail to hit.",
+      "text": "精英加持魔法。持續 5…17…20 秒，你的匕首攻擊無法被格擋。下一次攻擊未命中時，此加持結束。",
+      "reason": "固定 Fox's Promise 4430/r2629035 之完整說明。與技能百科同角色同修訂校對一致。保留匕首攻擊不可格擋與下一次未命中終止加持。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:92/description",
+          "englishHash": "56f926f36256f7faa38188c28c020ed4de844d6d557e66b7acd4623e543cf459",
+          "evidenceHash": "1ed9bb9b08d0a00c7a02e77c88385189a7643279245a2c5558b2f1d312270b22"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:92/skill/description",
+          "englishHash": "56f926f36256f7faa38188c28c020ed4de844d6d557e66b7acd4623e543cf459",
+          "evidenceHash": "1ed9bb9b08d0a00c7a02e77c88385189a7643279245a2c5558b2f1d312270b22"
+        }
+      ]
+    },
+    {
+      "source": "Elite Weapon Spell. For 5…17…20 seconds, target ally gains 100% more adrenaline and 1 Energy whenever that ally successfully hits with an attack.",
+      "text": "精英武裝魔法。持續 5…17…20 秒，目標盟友每次以攻擊成功命中時，獲得的怒氣增加 100%，並獲得 1 點能量。",
+      "reason": "固定 Weapon of Fury 4216/r2738733 之完整說明。與技能百科同角色同修訂校對一致。目標盟友成功命中時增加100%怒氣並取得1點能量。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:104/description",
+          "englishHash": "3044b7cb1ead75bda661fee6efdd59854732be710f03d6f42f6ee45f924eb481",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:104/skill/description",
+          "englishHash": "3044b7cb1ead75bda661fee6efdd59854732be710f03d6f42f6ee45f924eb481",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. For 20 seconds, the next 1…5…6 skills used by each ally within earshot remove 1 condition from that ally.",
+      "text": "精英聖歌。在 20 秒內，音量所及範圍內的每個盟友，接下來 1…5…6 次使用技能時，各移除自身 1 項病症。",
+      "reason": "固定 Song of Purification 4525/r2730269 之完整說明。與技能百科同角色同修訂校對一致。二十秒內各盟友前數次用技能時各自移除自身一項病症。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:121/description",
+          "englishHash": "3fd094fb664c29944fc434d58f5f72e8ab90f7017beb6d44a9bccc8de15db505",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:121/skill/description",
+          "englishHash": "3fd094fb664c29944fc434d58f5f72e8ab90f7017beb6d44a9bccc8de15db505",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 20 seconds, you have -2 Energy regeneration, and you gain 1…5…6 Energy every time you hit with an attack.",
+      "text": "精英加持魔法。持續 20 秒，你有 -2 格能量再生，且每次攻擊命中時獲得 1…5…6 點能量。",
+      "reason": "固定 Zealous Vow 4564/r2726541 之完整說明。與技能百科同角色同修訂校對一致。-2格能量再生與命中後回能各自保留。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:140/description",
+          "englishHash": "154ef9cf1b31f5ae1d9c1129d1c3e3c91fe7f288bb53082676bdae3998700198",
+          "evidenceHash": "ed7d75118b0d2447e484fee653ea291041010018015817eff583645ef1ea9c29"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:140/skill/description",
+          "englishHash": "154ef9cf1b31f5ae1d9c1129d1c3e3c91fe7f288bb53082676bdae3998700198",
+          "evidenceHash": "ed7d75118b0d2447e484fee653ea291041010018015817eff583645ef1ea9c29"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Create a level 4…14 spirit that dies after 75…150 seconds. Attacks by this spirit steal up to 10…20 Health, and you are healed for 10…20 Health.",
+      "text": "縛靈儀式。創造一個等級 4…14 的靈，此靈在 75…150 秒後死亡。此靈的攻擊最多竊取 10…20 點體力，並治療你 10…20 點體力。",
+      "reason": "固定 Vampirism 41123/r2645581 之完整說明。與技能百科同角色同修訂校對一致。保留靈的等級與壽命，靈的竊取上限和對施術者的治療。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:378/description",
+          "englishHash": "76ada81400241d87421d31dcbb0cbb249ff8e596151ce0488aa5863db84c59f0",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:378/skill/description",
+          "englishHash": "76ada81400241d87421d31dcbb0cbb249ff8e596151ce0488aa5863db84c59f0",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. You lose all effects and take on the aspect of the raven. For 60 seconds, you have 80 armor, 660…700 Health, and a 20…30% chance to block, All your attributes are set to 0 and raven attacks replace your skills.",
+      "text": "精英型態。失去所有效果，變為渡鴉型態。持續 60 秒，你擁有 80 護甲、660…700 點體力和 20…30% 格擋機率。所有屬性設為 0，技能替換成渡鴉攻擊。",
+      "reason": "固定 Raven Blessing 58324/r2707357 之完整說明。與技能百科同角色同修訂校對一致。保留移除全部效果、六十秒、護甲、體力、格擋、屬性和技能取代。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:294/description",
+          "englishHash": "e9291aee30fa1e4087ae78a5d7420309ff03babf691b18923c3fe0fea12e9841",
+          "evidenceHash": "bcfa9c774b1d7b603a2caba7354212d1747956a999e105e71eb9ca113e2269ce"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:294/skill/description",
+          "englishHash": "e9291aee30fa1e4087ae78a5d7420309ff03babf691b18923c3fe0fea12e9841",
+          "evidenceHash": "bcfa9c774b1d7b603a2caba7354212d1747956a999e105e71eb9ca113e2269ce"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. You lose all effects and take on the aspect of the bear. For 60 seconds, you have 100 armor and 750…790…800 Health. All your attributes are set to 0 and bear attacks replace your skills.",
+      "text": "精英型態。失去所有效果，變為熊型態。持續 60 秒，你擁有 100 護甲和 750…790…800 點體力。所有屬性設為 0，技能替換成熊攻擊。",
+      "reason": "固定 Ursan Blessing 58325/r2743607 之完整說明。與技能百科同角色同修訂校對一致。保留移除全部效果、熊型態護甲與體力、屬性歸零和技能取代。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:295/description",
+          "englishHash": "4d7cc482f7095574f2ea7935c263abb0c6446476e4ca948d9c8934d598af2906",
+          "evidenceHash": "3b29516407517aea6fecc2fd64de52c898444f8f828abbacb2b001383684c349"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:295/skill/description",
+          "englishHash": "4d7cc482f7095574f2ea7935c263abb0c6446476e4ca948d9c8934d598af2906",
+          "evidenceHash": "3b29516407517aea6fecc2fd64de52c898444f8f828abbacb2b001383684c349"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. You lose all effects and take on the aspect of the wolf. For 60 seconds, you have 80 armor, 660…700 Health, and 2…4 Health regeneration. All your attributes are set to 0 and wolf attacks replace your skills.",
+      "text": "精英型態。失去所有效果，變為狼型態。持續 60 秒，你擁有 80 護甲、660…700 點體力和 2…4 體力再生。所有屬性設為 0，技能替換成狼攻擊。",
+      "reason": "固定 Volfen Blessing 58326/r2707358 之完整說明。與技能百科同角色同修訂校對一致。保留移除全部效果、狼型態護甲與體力再生、屬性歸零和技能取代。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:296/description",
+          "englishHash": "8e3d08cc5278b119e768f137e546e84f4b655b42d3727147da7c3dc2f115bd73",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:296/skill/description",
+          "englishHash": "8e3d08cc5278b119e768f137e546e84f4b655b42d3727147da7c3dc2f115bd73",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        }
+      ]
+    },
+    {
+      "source": "Elite Axe Attack. Deals +10…34…40 damage and hits 1…2…2 adjacent foes for 10…34…40 slashing damage.",
+      "text": "精英斧術技能。對目標敵人造成 +10…34…40 點傷害，並對其 1…2…2 名相鄰敵人造成 10…34…40 點斬擊傷害。",
+      "reason": "固定 Cleave 4050/r2733878 之簡述。與技能百科同角色同修訂校對一致。簡述明列目標額外傷害與相鄰目標數量、斬擊傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:1/skill/conciseDescription",
+          "englishHash": "0fd1b6454f7c489bd7b987827ec0e92e2231e868cad56bebebe7a9184578b329",
+          "evidenceHash": "eb748179efacf012f3cb9423f50cf3a4d69428422832969cf369089f5df26855"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:1/skill/conciseDescription",
+          "englishHash": "0fd1b6454f7c489bd7b987827ec0e92e2231e868cad56bebebe7a9184578b329",
+          "evidenceHash": "eb748179efacf012f3cb9423f50cf3a4d69428422832969cf369089f5df26855"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Transfer all conditions from all allies to you.",
+      "text": "精英咒文魔法。將所有盟友的所有病症轉移給你。",
+      "reason": "固定 Martyr 1519/r2726518 之簡述。與技能百科同角色同修訂校對一致。簡述保留全部盟友的全部病症移至施術者。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:15/skill/conciseDescription",
+          "englishHash": "5df7a2adef5186e47e4aa07ab531020289d399c21d860906d9f228463755ae26",
+          "evidenceHash": "15b52ebac5e3a3264f8853c875fa27ba434121e0dfa0fc2f901a6bc59badb2fa"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (10 seconds.) +3…5…6 Energy regeneration. Cannot self-target.",
+      "text": "精英加持魔法。持續 10 秒。提供 +3…5…6 能量再生。無法指定自己為目標。",
+      "reason": "固定 Blood is Power 1738/r2733073 之簡述。與技能百科同角色同修訂校對一致。保留10秒能量再生及不可選擇自己為目標。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:16/skill/conciseDescription",
+          "englishHash": "3deca6ccb8b0d03ea6e096df9abd829e64576a627ecb523fefeef672595b7494",
+          "evidenceHash": "3748b9e5b579aced386ccee41293fc9871e09f156ea4365b984658b99a7553ab"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Causes 1…8…10 Energy loss. Deals 7 damage to target for each point of Energy lost and 75% of that damage to nearby foes.",
+      "text": "精英咒文魔法。使目標敵人失去 1…8…10 點能量。該敵人每失去一點能量，就受到 7 點傷害；附近敵人受到該傷害量 75% 的傷害。",
+      "reason": "固定 Energy Surge 1481/r2743590 之簡述。與技能百科同角色同修訂校對一致。保留目標能量損失、逐點傷害與附近敵人的75%比例。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:21/skill/conciseDescription",
+          "englishHash": "83dc36eb01b3b36c4f919e81bfd382e5e7dc1dcdbcd32451ce3d4d9a7e7d63db",
+          "evidenceHash": "5e6d5a8ce13c04241d09cf0a4b2c5e028e2a6c0da32a0889a1c950bd602afa3f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Causes 2…8…9 Energy loss. You gain 3 Energy for each point of Energy lost.",
+      "text": "精英咒文魔法。使目標敵人失去 2…8…9 點能量。該敵人每失去一點能量，你就獲得 3 點能量。",
+      "reason": "固定 Energy Drain 1640/r2731190 之簡述。與技能百科同角色同修訂校對一致。保留每點敵方損失換施術者回復3點能量。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:24/skill/conciseDescription",
+          "englishHash": "c61b39171897f8fc38b761f933ac37be79edbeade34e4a4f668eef28dc41ab30",
+          "evidenceHash": "dfab4261ae953e89266555f2cb2c7b70a34d3f31582ff034a57057ef925327af"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Deals 10…50…60 cold damage. If you have more Energy than target foe, deals +10…50…60 cold damage and causes 90% slower movement (1…4…5 seconds).",
+      "text": "精英降咒魔法。對目標敵人造成 10…50…60 點冰凍傷害。若你的能量多於該敵人，再造成 +10…50…60 點冰凍傷害，並使其移動速度降低 90%，持續 1…4…5 秒。",
+      "reason": "固定 Mind Freeze 3957/r2733080 之簡述。與技能百科同角色同修訂校對一致。保留基礎冰凍傷害、能量大小條件、額外傷害和90%緩速。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:30/skill/conciseDescription",
+          "englishHash": "cb2993861f97de5a285acb33329caa74cf0193b0ae2dcb9a937e266b8b474fae",
+          "evidenceHash": "4ceb607fca733cb0d25132652b7df17bb80a9fbc5488b88ca524ec7f1dbd0a78"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (10 seconds.) Heals for 5…29…35 whenever target takes damage.",
+      "text": "精英加持魔法。（10 秒。）目標每次受到傷害時，恢復 5…29…35 點體力。",
+      "reason": "固定 Healing Hands 2939/r2731195 之簡述。與技能百科同角色同修訂校對一致。保留十秒及目標每次受傷時的治療。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:165/skill/conciseDescription",
+          "englishHash": "c650e431ba2d6ff7b00af900129790537dbc9e07910d04155f1bf4544c02636f",
+          "evidenceHash": "ec79dc5167c3e4ea5ff46a9a6be742c778fa0dd412dd9fdb885066a4184f3576"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (30 seconds.) Deals 20…52…60 damage to foes in place of other damage or effects from melee attacks. You have +5 armor for each equipped Illusion Magic skill. Your melee attacks neither hit nor fail to hit.",
+      "text": "精英加持魔法。（30 秒。）此加持在你近身攻擊時，對敵人造成 20…52…60 點傷害，取代該攻擊的其他傷害或效果。每裝備一個幻術魔法技能，你獲得 +5 護甲。你的近身攻擊既不會命中，也不會判定為未命中。",
+      "reason": "固定 Illusionary Weaponry 1583/r2738384 之簡述。與技能百科同角色同修訂校對一致。保留 PvE 的額外護甲條件及傷害替代攻擊效果。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:185/skill/conciseDescription",
+          "englishHash": "6c1558f5ea646e729928449c2ac25410bfe502d758bc702b5bd0817df669609e",
+          "evidenceHash": "1dc922c6f136287c6ff163345401126838be308ee51d8e81fe9db3ebcd417b43"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 10…42…50 lightning damage. If you have more Energy than target foe, deals +10…42…50 lightning damage and causes knockdown. 25% armor penetration.",
+      "text": "精英咒文魔法。對目標敵人造成 10…42…50 點閃電傷害。若你的能量多於該敵人，再造成 +10…42…50 點閃電傷害，並將其擊倒。具有 25% 護甲穿透。",
+      "reason": "固定 Mind Shock 2390/r2733082 之簡述。與技能百科同角色同修訂校對一致。保留閃電傷害、較高能量時的額外傷害和擊倒、25%護甲穿透。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:192/skill/conciseDescription",
+          "englishHash": "6ed2cc0414797aa598bb0179f8c2f980b6ebd2d2dcc3ff4c4a032327f81381b3",
+          "evidenceHash": "29d161c9a9add5ef25586b4cffcd6215f0eea59e8efccc214b95b67077897412"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (5…17…20 seconds.) Each time you cast a spell, you gain 1…3…4 Energy and 5…17…20 Health for each enchantment on you.",
+      "text": "精英加持魔法。持續 5…17…20 秒，你每次施放魔法時，身上每有一項加持，就獲得 1…3…4 點能量及 5…17…20 點體力。",
+      "reason": "固定 Ether Renewal 4228/r2695769 之簡述。與技能百科同角色同修訂校對一致。保留每次施放魔法按自身加持數計算兩種所得。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:195/skill/conciseDescription",
+          "englishHash": "4b4335a2171063117f8dbf9fe54b6c2846f521ee4f43a5bdb67b86bec5c8f948",
+          "evidenceHash": "114bb75687a42cc3e213055d1a3a42358407309b0fa890e72a213d7baac8ab7e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 30…94…110 damage. No effect unless target foe has a condition and is either hexed or enchanted.",
+      "text": "精英咒文魔法。造成 30…94…110 點傷害。只有目標敵人帶有病症，且同時受到降咒或加持影響時才生效。",
+      "reason": "固定 Discord 4313/r2717610 之簡述。與技能百科同角色同修訂校對一致。病症是必要條件，且降咒或加持至少有一種同時存在。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:238/skill/conciseDescription",
+          "englishHash": "df6d8be1d74d771d48d96303b6a79b5e3273da8c0a5551a7f5a2ad0a97ac9ee7",
+          "evidenceHash": "25e3ed616f5e7b6961f6d4267ec85b641362809390300519563fa5ea0cfbd9af"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (1…8…10 seconds.) Target foe's spells cause 10 Overcast.",
+      "text": "精英降咒魔法。持續 1…8…10 秒，目標敵人施放魔法時會累積 10 點過載。",
+      "reason": "固定 Arcane Languor 1516/r2661871 之簡述。與技能百科同角色同修訂校對一致。保留持續時間、敵方施放魔法的觸發點和10點過載。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:243/skill/conciseDescription",
+          "englishHash": "7f26776fd072547b3f5b8feebe5fcc3eb52aea03c194ff4d661048ea86858f10",
+          "evidenceHash": "6fd50bd7dd5b3380c9440b81f3d28fde0212554ee5a57743891259fc6286e662"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (10 seconds.) You have +0…4…5 Energy regeneration. Renewal: every time you cast a spell on an enemy.",
+      "text": "精英加持魔法。（10 秒。）你獲得 +0…4…5 格能量再生。效果續期：每當你對敵人施放魔法時，重新施加此加持。",
+      "reason": "固定 Lyssa's Aura 1651/r2733155 之簡述。與技能百科同角色同修訂校對一致。十秒能量再生、對敵人施放魔法才重新施加。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:247/skill/conciseDescription",
+          "englishHash": "3d8b33264e2aeaa60312c0df4c7da0538449f5786138aa58aeea7b145dee731b",
+          "evidenceHash": "bea05c98442dab41b0e82d6bd170dff754e3ed7225215d170ab71376c5604a10"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Interrupt a spell or a chant. Interruption effect: steal 5…13…15 Energy whenever target foe casts a spell (10 seconds).",
+      "text": "精英降咒魔法。中斷一個法術或聖歌；在隨後 10 秒內，目標敵人每次施放法術，你便偷取 5…13…15 點能量。",
+      "reason": "固定 Power Leech 1668/r2731694 之簡述。與技能百科同角色同修訂校對一致。保留開頭中斷法術或吟唱，以及後續十秒內逐次偷取能量。 第375輪：先列 10 秒，再列每次施法竊取的能量數列。將 chant 譯為聖歌。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:248/skill/conciseDescription",
+          "englishHash": "3db061c9f66d42bced22534beddf4f3550947048a5b16c3eb7fbb99967b9536c",
+          "evidenceHash": "bbe2ec550a5f0ac7a7e22cadb323c6b96418cb49109dbd2b88c33a4012b33d8c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Removes 2 hexes from target ally.",
+      "text": "精英咒文魔法。移除目標盟友的 2 個降咒。",
+      "reason": "固定 Expel Hexes 1678/r2628833 之簡述。與技能百科同角色同修訂校對一致。保留目標為盟友、移除兩個降咒。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:249/skill/conciseDescription",
+          "englishHash": "1816afa3df6178c3b24a540d1c4bc1129835733deca619f6b8ca2f64e91854b7",
+          "evidenceHash": "18fd8fb37301483df1223ac79413a5df3247d8fc6e99ffee95e80eaa9d4aee18"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (36…55…60 seconds.) Maximum Health for you and target ally is increased by 1…3…3 for each point of maximum Energy. Initial effect: Both gain 1…10…12 Energy. You gain +1 Energy for every 2 points of Energy Storage.",
+      "text": "精英加持魔法。（36…55…60 秒。）你與目標盟友按各自最大能量的每一點，使各自的最大體力增加 1…3…3 點。初始效果：雙方各獲得 1…10…12 點能量。你額外獲得 +1 點能量，每 2 點能量儲存計算一次。",
+      "reason": "固定 Energy Boon 4328/r2726540 之簡述。與技能百科同角色同修訂校對一致。保留各自最大能量與最大體力的換算，及施術者才有的額外回能。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:255/skill/conciseDescription",
+          "englishHash": "f83e52cddf1e791b72b6ab2d8b99cd5f96b776111050b4d35ebacebcf4026951",
+          "evidenceHash": "b41f7b04b8dd998786f2e85de55fcb176d75f1fc1fa42d33faa4a4c5fe0203d4"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (3 seconds.) Initial effect: deals 25…85…100 cold damage and target moves 66% slower. End effect: deals 25…85…100 cold damage to target and all nearby foes.",
+      "text": "精英降咒魔法。持續 3 秒。初始效果：造成 25…85…100 點冰凍傷害，使目標移動速度降低 66%。結束效果：對目標及附近所有敵人造成 25…85…100 點冰凍傷害。",
+      "reason": "固定 Shatterstone 4332/r2740609 之簡述。與技能百科同角色同修訂校對一致。分開初始緩速傷害和對目標與附近敵人的結束傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:259/skill/conciseDescription",
+          "englishHash": "cd0dd98719c57035f4bfa465db94869004d6f372202ac1a4826e04f1e2b00544",
+          "evidenceHash": "017e9816da94746e9a716c3a371fc06bff33ca581e04f9a52d80ea5309bd44e9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Weapon Spell. (10 seconds.) Target ally gains 5…21…25 Health each second. 5…21…25 more healing per second while within earshot of a spirit.",
+      "text": "精英武裝魔法。持續 10 秒，目標盟友每秒獲得 5…21…25 點體力。若該盟友位於一個靈的音量所及範圍內，每秒額外治療該盟友 5…21…25 點體力。",
+      "reason": "固定 Spirit Light Weapon 4221/r2732017 之簡述。與技能百科同角色同修訂校對一致。將每秒獲得體力與靠近靈時的每秒額外治療分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:283/skill/conciseDescription",
+          "englishHash": "7bd0594d4ba652036c3554216e6eb59e416790695bb1508b7aa5aeca683256e8",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (12 seconds.) You have +1…5…6 Energy regeneration. Initial effect: you gain 3…10…12 Energy if you are within earshot of a spirit.",
+      "text": "精英加持魔法。（12 秒。）你獲得 +1…5…6 格能量再生。初始效果：若你位於任一靈的音量所及範圍內，便獲得 3…10…12 點能量。",
+      "reason": "固定 Spirit Channeling 4230/r2733203 之簡述。與技能百科同角色同修訂校對一致。保留能量再生及位於靈音量範圍內才有的初始回能。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:289/skill/conciseDescription",
+          "englishHash": "ff7df02dd290d359323e1d7f6669c3964d989d36eb450d370d0edd89a64d68a3",
+          "evidenceHash": "b664c37ba5547ba0b7ca3e66784098ba1ac60fcb1c8850e6c543374769dfc81b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Shout. Your animal companion instantly moves to your target and inflicts Bleeding (5…13…15 seconds) with its next attack. The next time you hit with an attack, you inflict Crippled condition (5…13…15 seconds).",
+      "text": "精英戰嚎。你的動物夥伴立即移動到你的目標，並在其下一次攻擊時造成流血，持續 5…13…15 秒。你下一次攻擊命中時，使目標敵人受到殘廢影響，持續 5…13…15 秒。",
+      "reason": "固定 Strike as One 4267/r2684882 之簡述。與技能百科同角色同修訂校對一致。分開動物夥伴下次攻擊的流血與施術者下次命中的殘廢。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:42/skill/conciseDescription",
+          "englishHash": "32372d20902aeb969a792d2e36dab6c1cd323e31fc600d64bcd4203f18b1c1fa",
+          "evidenceHash": "6109f8162d1e048f65f1b217340e171d8b85424878158dd1674c456efa64f98d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Heals entire party for 5…57…70.",
+      "text": "精英咒文魔法。治療全隊 5…57…70 點體力。",
+      "reason": "固定 Light of Deliverance 2947/r2708605 之簡述。與技能百科同角色同修訂校對一致。簡述保留全隊及原文治療值。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:55/skill/conciseDescription",
+          "englishHash": "3ebb49efc7826b63a42c7cd71af73e87e74f16dd38fd45b96a0e43ff83cbc4d8",
+          "evidenceHash": "f775b9b6c9292aeda0fad621c84d037f20306edfc3f9567410773c3efb1d94d5"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 20…36…40 damage and steals 20…36…40 Health from target and nearby foes.",
+      "text": "精英咒文魔法。對目標敵人及附近敵人造成 20…36…40 點傷害，並從每個受影響敵人竊取 20…36…40 點體力。",
+      "reason": "固定 Ravenous Gaze 1768/r2732025 之簡述。與技能百科同角色同修訂校對一致。保留目標與附近敵人各自受傷並被竊取體力。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:61/skill/conciseDescription",
+          "englishHash": "7d27f12079c40129a638357cacb833b5ce13b78373bdc313e84bca9032f697d6",
+          "evidenceHash": "1bcc3929e4491949e9807a62399969cbe7d7844d205a4f54f4974268131c372c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Also hexes foes near your target (5…17…20 seconds). Remove one enchantment from target and nearby foes. Enchantments expire 150…270…300% faster on those foes.",
+      "text": "精英降咒魔法。也會對目標附近的敵人施加降咒，持續 5…17…20 秒。移除目標與附近敵人各一項加持。這些敵人身上的加持失效速度加快 150…270…300%。",
+      "reason": "固定 Air of Disenchantment 1538/r2733062 之簡述。與技能百科同角色同修訂校對一致。保留附近目標、各移除一項與失效速度上升。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:77/skill/conciseDescription",
+          "englishHash": "73af17cef1e83f5bfd70d3ac04f22f5aa63d1adf89a0d51a5aeddcb251c3c9b8",
+          "evidenceHash": "6d2602ff72b4acbecab6de2526d2546ab3bbc74a475e8126dd4bfd6fcdff7c0c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (5…17…20 seconds.) Gives you and target ally +1…24…30 armor and immunity to critical hits. Initial effect: Foes near you and target ally are struck for 15…59…70 earth damage and are Weakened (5…17…20 seconds).",
+      "text": "精英加持魔法。持續 5…17…20 秒，你和目標盟友獲得 +1…24…30 護甲，並免疫致命一擊。初始效果：你和目標盟友附近的敵人受到 15…59…70 點土系傷害，並受到虛弱影響，持續 5…17…20 秒。",
+      "reason": "固定 Stone Sheath 4337/r2733210 之簡述。與技能百科同角色同修訂校對一致。施術者與友方是護甲受益者，兩人附近敵人才受傷害與虛弱。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:84/skill/conciseDescription",
+          "englishHash": "c852f900bd35641d3ed4016e5212fc80c45c18b30da860ce2ef9fad3e5cff19b",
+          "evidenceHash": "2731d1a6c684ad9bdd4f3c68ed0b80da3bf00a11b3c78377b9384a6af47e64da"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 5…17…20 fire damage for each second since casting this spell (5 seconds). Hits foes near target's initial location.",
+      "text": "精英咒文魔法。對目標初始位置附近的敵人，每秒造成 5…17…20 點乘以此魔法已生效秒數的火焰傷害，持續 5 秒。",
+      "reason": "固定 Savannah Heat 4342/r2640757 之簡述。與技能百科同角色同修訂校對一致。保留初始地點、五秒及傷害逐秒遞增。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:88/skill/conciseDescription",
+          "englishHash": "00d0d65d62050f197736c03682854a400f5a25ec50f9e288522186399805c6e3",
+          "evidenceHash": "06bbd406b98dea93338cd6021110c6b55928a926588edf0cf7febb75f989a455"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (1…8…10 seconds.) Causes 50% slower movement. End effect: inflicts Crippled condition (1…12…15 seconds). Your non-Assassin skills are disabled (3 seconds.)",
+      "text": "精英降咒魔法。持續 1…8…10 秒，使目標移動速度降低 50%。結束時施加殘廢，持續 1…12…15 秒。你的非暗殺者技能停用 3 秒。",
+      "reason": "固定 Hidden Caltrops 4440/r2720688 之簡述。與技能百科同角色同修訂校對一致。保留緩速、結束時殘廢與自己非暗殺者技能停用。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:98/skill/conciseDescription",
+          "englishHash": "2a97bc4047f57c6954d6d24570c27cc668c5c8a53a61473a0f13d48e22fd01a7",
+          "evidenceHash": "643ea0d04479592a3259c121dab0f2e724b22c5112e932cbc8976311c15719f6"
+        }
+      ]
+    },
+    {
+      "source": "Elite Chant. (20 seconds.) Allies in earshot lose one condition with their next 1…5…6 skills.",
+      "text": "精英聖歌。（20 秒。）音量所及範圍內的盟友，接下來 1…5…6 次使用技能時，各移除自身一項病症。",
+      "reason": "固定 Song of Purification 4525/r2730269 之簡述。與技能百科同角色同修訂校對一致。保留20秒、音量範圍與每名盟友逐次解除自身病症。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:121/skill/conciseDescription",
+          "englishHash": "250d0f0a3a4e76502ac236f0ede6a3295718627a7b0e161989ca616e49915b4f",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "Elite Scythe Attack. Deals +5…17…20 damage and inflicts Bleeding condition (5…17…20 seconds). Remove 1 Dervish enchantment. Removal Effect: inflicts Deep Wound condition (5…17…20 seconds).",
+      "text": "精英鐮刀攻擊。對目標敵人造成 +5…17…20 點傷害，並使其受到流血影響，持續 5…17…20 秒。移除你身上的 1 項神喚使加持。成功移除時，目標敵人也受到重傷影響，持續 5…17…20 秒。",
+      "reason": "固定 Wounding Strike 4551/r2733239 之簡述。與技能百科同角色同修訂校對一致。保留額外傷害及流血，移除自己的加持才使目標受到重傷。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:137/skill/conciseDescription",
+          "englishHash": "324f17f41eab6b50b5003201a4a713293b5bc881625b58ef898518896498699a",
+          "evidenceHash": "accd7304f494295af5e2f067a58f9986fc0be9094ef19a694d8fe2b4c522c990"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (20 seconds.) You gain 1…5…6 Energy each time you hit with an attack. You have -2 Energy regeneration.",
+      "text": "精英加持魔法。（20 秒。）每次攻擊命中時，你獲得 1…5…6 點能量。你有 -2 格能量再生。",
+      "reason": "固定 Zealous Vow 4564/r2726541 之簡述。與技能百科同角色同修訂校對一致。保留每次命中回能與負兩格能量再生。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:140/skill/conciseDescription",
+          "englishHash": "87892e57182b178944d7e8bf60125f64cf03b0d604bb2a2f9b29b8ca4c91ff05",
+          "evidenceHash": "ed7d75118b0d2447e484fee653ea291041010018015817eff583645ef1ea9c29"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Interrupts a skill. If target foe had a Mesmer hex, deals 25…50 damage to target and foes in the area and causes 3…5 Health degeneration (10 seconds).",
+      "text": "咒文魔法。打斷一項技能。若目標敵人已帶有幻術師降咒，便對目標及區域內敵人造成 25…50 點傷害，並使其受到 3…5 體力衰減，持續 10 秒。",
+      "reason": "固定 Cry of Pain 41105/r2658272 之簡述。與技能百科同角色同修訂校對一致。有幻術師降咒才有區域傷害與體力衰減，前段中斷獨立。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:372/skill/conciseDescription",
+          "englishHash": "b9c0ae3587d589d8aa52e375544b601444158c86629809e094f5d90a51998ec8",
+          "evidenceHash": "a8ca8277e906662ee316c502d3113a327ad6780f1f98ebf76b358e4db2bf74a1"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (2…5) seconds. Heals party members for 2 for each rank in Divine Favor whenever target takes damage. Cannot self target.",
+      "text": "加持魔法。持續 2…5 秒；目標承受傷害時，治療其隊伍成員，你每有一級神恩便治療 2 點體力。無法以自己為目標。",
+      "reason": "固定 Seed of Life 41109/r2665972 之簡述。與技能百科同角色同修訂校對一致。保留受傷觸發、按施術者神恩等級治療隊員及不可自我指定。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:377/skill/conciseDescription",
+          "englishHash": "75bc86a0d915a7b66153c5d5eb2d86adfc5e535ac2bbe8767ed04a137843d23e",
+          "evidenceHash": "abc238fb16131e8097cb8d416cb7808dec7ff0adb4df3633037053986ac93163"
+        }
+      ]
+    },
+    {
+      "source": "Binding Ritual. Creates a level 4…14 spirit (lifespan 75…150 seconds). Its attacks steal 10…20 Health, and you are healed for 10…20.",
+      "text": "縛靈儀式。創造一個等級 4…14 的靈，存續 75…150 秒。其攻擊竊取 10…20 點體力，並治療你 10…20 點體力。",
+      "reason": "固定 Vampirism 41123/r2645581 之簡述。與技能百科同角色同修訂校對一致。簡述保留竊取與治療各自的數值，使用靈的統一用詞。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:378/skill/conciseDescription",
+          "englishHash": "d0d194f351e957a557936880a3bb531dc0500a3b2b3ced39b226be52366d79f5",
+          "evidenceHash": "a7e53c6295379588c6b2beba068fe416edfbdf45957bc3f81b81dfccb395ec69"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 54…90 piercing damage and inflicts Bleeding condition (5…25 seconds). 10% chance of +540…900 piercing damage. 25% chance of +540…900 piercing damage if target foe is a Charr.",
+      "text": "咒文魔法。對目標敵人造成 54…90 點穿刺傷害，並使其受到流血影響，持續 5…25 秒。有 10% 機率再造成 +540…900 點穿刺傷害；若目標敵人是夏爾，則有 25% 機率再造成 +540…900 點穿刺傷害。",
+      "reason": "固定 Ebon Vanguard Sniper Support 65953/r2732699 之簡述。與技能百科同角色同修訂校對一致。夏爾分支的25%替換一般10%分支，保留各值與流血時間。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:322/skill/conciseDescription",
+          "englishHash": "5b31ac2cbcd8e81754c5bde86ee24d75783e95a0c302042dfe2ea2bb6318f301",
+          "evidenceHash": "1f2c830dcf909c04260ea46458784e7a8e6e9156c7d81f52abdf11ea889e927d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. For 5…29…35 seconds, you gain 3 Energy each time you hit with a melee attack. Warrior's Endurance cannot raise your Energy above 10…22…25.",
+      "text": "精英態勢。持續 5…29…35 秒，每次近身攻擊命中時，你獲得 3 點能量。此技能無法將你的能量提高至 10…22…25 點以上。",
+      "reason": "固定 Warrior's Endurance (PvP) 202639/r2630217 之完整說明。與技能百科同角色同修訂校對一致。PvP固定頁保留近身命中回能與技能無法突破的能量門檻。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:148/skill/pvp/description",
+          "englishHash": "85ecb6e947517593acab39e6dbd57028e3aa33500df681c86a3633097f4b5a51",
+          "evidenceHash": "4417c5493ecb758c776f88c216712b01c318efbce2a6a694d204a7e09704d957"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 30 seconds, your melee attacks neither hit nor fail to hit. Instead, Illusionary Weaponry deals 20…52…60 damage to your targets for each melee attack.",
+      "text": "精英加持魔法。持續 30 秒，你的近身攻擊既不會命中，也不會判定為未命中。改為由幻象武器在每次近身攻擊時，對你的目標造成 20…52…60 點傷害。",
+      "reason": "固定 Illusionary Weaponry (PvP) 253807/r2738386 之完整說明。與技能百科同角色同修訂校對一致。按PvP版本保留不判定命中或未命中，及加持對目標造成傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:185/skill/pvp/description",
+          "englishHash": "cb36b625695923c671c80d4458f641a1602dd6ddc6209c2db62adf497c5553f9",
+          "evidenceHash": "08403a734d3a2da1106e9552943505d9bcba3277ce9c03f5fd9aec8b257d4e40"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hammer Attack. If Enraged Smash hits, you gain 1…3…3 strikes of adrenaline. If you hit a moving foe, you strike for +10…34…40 damage, and target foe is knocked down.",
+      "text": "精英鎚術技能。若此攻擊命中，你獲得 1…3…3 次攻擊所累積的怒氣。若命中移動中的敵人，造成 +10…34…40 點傷害，並將該敵人擊倒。",
+      "reason": "固定 Enraged Smash (PvP) 294250/r2738490 之完整說明。與技能百科同角色同修訂校對一致。命中回怒氣，命中移動敵人才另有傷害與擊倒。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:203/skill/pvp/description",
+          "englishHash": "767cd1d257ba7f79453d4d71a6f4fb20ed2b3e5805171e7f9884e1e3c5a65149",
+          "evidenceHash": "d5fe0937e4ee046da114a1fee0ad557a511b6499a204dc644fb010e7ce9f99d3"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. All party members are healed for 5…57…70 Health. All your Smiting Prayers are disabled for 20 seconds.",
+      "text": "精英咒文魔法。治療所有隊伍成員 5…57…70 點體力；你的所有懲戒祈禱技能停用 20 秒。",
+      "reason": "固定 Light of Deliverance (PvP) 136081/r2738566 之完整說明。與技能百科同角色同修訂校對一致。保留全隊治療與自己的懲戒祈禱技能停用20秒。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:55/skill/pvp/description",
+          "englishHash": "b7528c856ef2f5dac061b32e4da0b0d0d55b4147d7c5ca17bf47c6998fb192cb",
+          "evidenceHash": "43250434eeedcf6b56e3a318eca2aff3f8e9e133c28285e62ff844422e19529e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Scythe Attack. If this attack hits, target foe suffers from Bleeding for 5…17…20 seconds, and you lose 1 Dervish enchantment. If an enchantment is removed, target foe also suffers from a Deep Wound for 5…17…20 seconds.",
+      "text": "精英鐮刀攻擊。若此攻擊命中，使目標敵人流血 5…17…20 秒，並使你失去 1 項神喚使加持。若移除了加持，目標敵人也受到重傷，持續 5…17…20 秒。",
+      "reason": "固定 Wounding Strike (PvP) 280169/r2676419 之完整說明。與技能百科同角色同修訂校對一致。命中後目標流血、自己失去神喚使加持，只有成功移除才加重傷。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:137/skill/pvp/description",
+          "englishHash": "7ae5d84696415982f795531f749619e7853f9b0c742ae01a3a4d6ce6e211db7c",
+          "evidenceHash": "b72647e0b5cabd2ac2f81cbb5ea027d7f0c8312d65c219a46930fe0bcd57d9ca"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Deals 10…50…60 cold damage. If you have more Energy than target foe, deals +10…50…60 cold damage and causes 90% slower movement (1…4…5 seconds).",
+      "text": "精英降咒魔法。對目標敵人造成 10…50…60 點冰凍傷害。若你的能量多於該敵人，再造成 +10…50…60 點冰凍傷害，並使其移動速度降低 90%，持續 1…4…5 秒。",
+      "reason": "固定 Mind Freeze (PvP) 293538/r2733294 之簡述。與技能百科同角色同修訂校對一致。獨立 PvP 修訂與簡述實文相符，保留能量比較及緩速。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:30/skill/pvp/conciseDescription",
+          "englishHash": "cb2993861f97de5a285acb33329caa74cf0193b0ae2dcb9a937e266b8b474fae",
+          "evidenceHash": "93a6457f0fce2b911ab65e393221f88f4e5a1e706cbfc570513655bd36d0eacf"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (30 seconds.) Deals 20…52…60 damage to foes in place of other damage or effects from melee attacks. Your melee attacks neither hit nor fail to hit.",
+      "text": "精英加持魔法。（30 秒。）此加持在你近身攻擊時，對敵人造成 20…52…60 點傷害，取代該攻擊的其他傷害或效果。你的近身攻擊既不會命中，也不會判定為未命中。",
+      "reason": "固定 Illusionary Weaponry (PvP) 253807/r2738386 之簡述。與技能百科同角色同修訂校對一致。PvP只保留傷害替代及無命中判定，無額外護甲條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:185/skill/pvp/conciseDescription",
+          "englishHash": "4fe271c1b1840ed9af898aad56a54e58bdb9df94f304a1cf51394b850020b78b",
+          "evidenceHash": "08403a734d3a2da1106e9552943505d9bcba3277ce9c03f5fd9aec8b257d4e40"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 10…42…50 lightning damage. If you have more Energy than target foe, deals +10…42…50 lightning damage and causes knockdown. 25% armor penetration.",
+      "text": "精英咒文魔法。對目標敵人造成 10…42…50 點閃電傷害。若你的能量多於該敵人，再造成 +10…42…50 點閃電傷害，並將其擊倒。具有 25% 護甲穿透。",
+      "reason": "固定 Mind Shock (PvP) 293537/r2733295 之簡述。與技能百科同角色同修訂校對一致。獨立 PvP 修訂保留條件傷害、擊倒與固定護甲穿透。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:192/skill/pvp/conciseDescription",
+          "englishHash": "6ed2cc0414797aa598bb0179f8c2f980b6ebd2d2dcc3ff4c4a032327f81381b3",
+          "evidenceHash": "b2a460e977edd95a4789a8c4e395d2c7537784730c3f82fe45191fe2370042d8"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Heals entire party for 5…57…70. Disables your Smiting Prayers (20 seconds).",
+      "text": "精英咒文魔法。治療全隊 5…57…70 點體力；你的懲戒祈禱技能停用 20 秒。",
+      "reason": "固定 Light of Deliverance (PvP) 136081/r2738566 之簡述。與技能百科同角色同修訂校對一致。保留全隊治療及 PvP 的停用懲戒祈禱限制。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:55/skill/pvp/conciseDescription",
+          "englishHash": "b457d58cd3d9fa538315f71e13b88d2026345eb5815310e0470eb03367a57322",
+          "evidenceHash": "43250434eeedcf6b56e3a318eca2aff3f8e9e133c28285e62ff844422e19529e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 5…17…20 fire damage for each second since casting this spell (5 seconds). Hits foes near target's initial location.",
+      "text": "精英咒文魔法。對目標初始位置附近的敵人，每秒造成 5…17…20 點乘以此魔法已生效秒數的火焰傷害，持續 5 秒。",
+      "reason": "固定 Savannah Heat (PvP) 207517/r2640758 之簡述。與技能百科同角色同修訂校對一致。獨立 PvP 修訂保留初始地點、五秒與逐秒增傷。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:88/skill/pvp/conciseDescription",
+          "englishHash": "00d0d65d62050f197736c03682854a400f5a25ec50f9e288522186399805c6e3",
+          "evidenceHash": "24d304c4a93b032904e7f885db7509fd9fa9b88064992ce5ec178816ddd79078"
+        }
+      ]
+    },
+    {
+      "source": "Elite Scythe Attack. Inflicts Bleeding condition (5…17…20 seconds). Removes 1 Dervish enchantment. Removal effect: inflicts Deep Wound condition (5…17…20 seconds).",
+      "text": "精英鐮刀攻擊。使目標敵人受到流血影響，持續 5…17…20 秒。移除你身上的 1 項神喚使加持。成功移除時，目標敵人也受到重傷影響，持續 5…17…20 秒。",
+      "reason": "固定 Wounding Strike (PvP) 280169/r2676419 之簡述。與技能百科同角色同修訂校對一致。移除神喚使加持後才有重傷，PvP 簡述未列額外傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:137/skill/pvp/conciseDescription",
+          "englishHash": "87030dc8ef6ce157158cf705544c7dcaf8e4b9bab5bea131df6a9d12620c5354",
+          "evidenceHash": "b72647e0b5cabd2ac2f81cbb5ea027d7f0c8312d65c219a46930fe0bcd57d9ca"
+        }
+      ]
+    }
+  ]
+}

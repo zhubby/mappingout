@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "anomaly: This skill actually behaves identically to Glyph of Energy, in that your elemental attributes are boosted for all purposes while under the effects of this glyph.\n* Non-spell skills (Lightning Touch, Shock, Glyph of Immolation and Glyph of Swiftness) will take advantage of the bonus and will not count as a use of the glyph. \n* Any elemental attribute raised to at least 9 will trigger the bonus armor from Prismatic Insignia.",
+      "text": "異常：這個技能的實際行為和 Glyph of Energy 一樣。生效期間，元素屬性加成會影響所有相關效果。\n* Lightning Touch、Shock、Glyph of Immolation 和 Glyph of Swiftness 等非法術技能也會獲得加成，而且不會消耗符號的使用次數。\n* 任一元素屬性升至至少 9 級，就會觸發 Prismatic Insignia 的護甲加成。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14041/variants/skill-version:gww:14041/notes/1",
+          "englishHash": "98679453743b7cc30c8ca9bf5c59b17ab250a08e1414df574352fc69da97cf54",
+          "evidenceHash": "a698924993d7d22af4019bec7f7bc6e3cc42b7ad5eadbdd81718c7ef16edfeed"
+        }
+      ]
+    },
+    {
+      "source": "* The amount of energy loss can be lowered by energy hiding.\n* Energy gain skills such as Auspicious Incantation or Attunements will not help to counter the energy loss, as it happens after the gain from these skills, leaving you at 0 energy.\n* Synergizes well with Ether Lord, since the energy loss would happen anyway. Synergizes even better with Rebirth, since it has an especially long cast time.",
+      "text": "* 暫時隱藏能量可以降低損失的能量。\n* Auspicious Incantation 或元素協調等回復能量的技能無法抵銷這項損失。能量先增加，之後仍會被扣成 0。\n* 適合搭配 Ether Lord，因為無論如何都會失去能量。Rebirth 的施法時間特別長，搭配效果更好。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16252/variants/skill-version:gww:16252/notes/0",
+          "englishHash": "f8a8a962c7d4fab59291a441e6f066f1bb67ee32da536d0c11cc8ff33a37a481",
+          "evidenceHash": "15cef46934fc2a34f51e2c9368fbdb053105ca28f0cda7240c9da5d440345b91"
+        }
+      ]
+    },
+    {
+      "source": "* Charges are used up if the spell is cancelled or interrupted while being cast.\n** However, charges will not be used if a spell fails due to its target dying while the spell is being cast.",
+      "text": "* 施放中的法術被取消或打斷時，仍會消耗使用次數。\n** 若法術因目標在施放期間死亡而失敗，則不會消耗使用次數。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1677/variants/skill-version:gww:1677/notes/0",
+          "englishHash": "5717850c25f86d63c8753798d3fb18d5ceded29158bf882b3ca0f268cc2d652d",
+          "evidenceHash": "71f4a6dc376d42af9510b369ec1ac002e0fe657f8f4c75c3b4eaeb454fe9107f"
+        }
+      ]
+    },
+    {
+      "source": "* The instant recharge provided by Glyph of Renewal overrides the effects of Diversion and Auspicious Incantation.\n* The instant recharge will occur even if the spell is interrupted.\n* NPCs will use skills indiscriminately after invoking a Glyph of Renewal, not prioritizing spells with long cooldowns, nor delay those to invoke the Glyph first.",
+      "text": "* Glyph of Renewal 的立即冷卻效果會覆蓋 Diversion 和 Auspicious Incantation 的效果。\n* 法術即使遭到打斷，也會立即完成冷卻。\n* NPC 使用 Glyph of Renewal 後，不會優先施放冷卻時間較長的法術，也不會為了先用符號而延後施放這些法術。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4237/variants/skill-version:gww:4237/notes/0",
+          "englishHash": "75efec1c8bffa7fb1336b91837846ecb3bd89d34fa9b805a18785f118676c05f",
+          "evidenceHash": "eb5d9025b79b34687cbdcf35e1149601aed0ba0bdb40fbf994550905c3c87f96"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is used by Ice Imps summoned via Summon Ice Imp.\n* If the target foe dies while Ice Spikes is being cast, this spell will not fail and adjacent foes will still be affected.",
+      "text": "* Summon Ice Imp 召出的 Ice Imp 會使用這個技能。\n* 若目標敵人在施放 Ice Spikes 時死亡，法術仍會發動，鄰近敵人仍會受影響。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16260/variants/skill-version:gww:16260/notes/0",
+          "englishHash": "5b191fe8ff1838a1e340e151afe2da5fe1fbfc203f43f4ad00bcabf579fc0270",
+          "evidenceHash": "85bb8070f10c5fb94bfc2032e4e3e056672a8853d72e57bc1c09824a75f911ad"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is used by Ruby Djinn summoned via Summon Ruby Djinn.",
+      "text": "* Summon Ruby Djinn 召出的 Ruby Djinn 會使用這個技能。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10784/variants/skill-version:gww:10784/notes/0",
+          "englishHash": "2e60db3b5a12e19afdca5978fb977eba0e1ea662b185a6daf95b15a818e59362",
+          "evidenceHash": "9d6f4567d00b2834caac224dff81fb0d414c306686d1e1310497dd18edd225c4"
+        }
+      ]
+    },
+    {
+      "source": "Similar to Lightning Strike and Lightning Surge, removing the hex before it ends will negate the end effect, unlike Shatterstone and most other skills with an end effect.",
+      "text": "和 Lightning Strike 及 Lightning Surge 一樣，提前移除降咒會取消降咒結束時的效果。Shatterstone 和大多數具有結束效果的技能則有不同的行為。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16248/variants/skill-version:gww:16248/notes/0",
+          "englishHash": "a5baee0a45a028bcc4013924e0c595666cb188cada837e6c699d830dad4e2e40",
+          "evidenceHash": "33ea9b4cf4ebad45a0656440271b5d3b24e1d18d01815c2e2609bb2f4efaeaf0"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Similar to Lightning Strike and Lightning Surge, removing the hex before it ends will negate the end effect, unlike Shatterstone and most other skills with an end effect.",
+      "text": "異常：和 Lightning Strike 及 Lightning Surge 一樣，提前移除降咒會取消降咒結束時的效果。Shatterstone 和大多數具有結束效果的技能則有不同的行為。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16248/variants/skill-version:gww:16248/notes/1",
+          "englishHash": "f70f5ca6c4942b8270ea5c5cdae2d316f46ecb51ceeca821fb321a7c42a682de",
+          "evidenceHash": "33ea9b4cf4ebad45a0656440271b5d3b24e1d18d01815c2e2609bb2f4efaeaf0"
+        }
+      ]
+    },
+    {
+      "source": "bug: When sorting skills by campaign, this is listed under Core although it's a Nightfall skill.",
+      "text": "錯誤：按篇章排列技能時，這個《夜幕》技能會列在「核心」。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41117/variants/skill-version:gww:41117/notes/1",
+          "englishHash": "e02bfca72b3f60949a01247efd9cd0158cf8c30ba82726c28c4ec5307145b0c0",
+          "evidenceHash": "5a96b9add5245deadf886bd5e59e0a7b5743e7998d328fd045b7c90ad57bc023"
+        }
+      ]
+    },
+    {
+      "source": "* Each of the targets struck will be in roughly a straight line compared to each other. This sometimes causes the third foe affected to be farther than nearby from the initial target (although it will still be near the second one); this also results in some closer foes avoiding damage altogether.\nInvoke Lightning's animation shows strikes on all possible targets, not just the three that are actually hit.",
+      "text": "* 命中的目標大致排成直線。有時第三名敵人超出初始目標的「附近」範圍，但仍在第二名敵人附近。部分較接近初始目標的敵人反而可能完全不受傷害。\nInvoke Lightning 的動畫會在所有可能的目標身上顯示落雷，實際上只會命中其中三個。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1936/variants/skill-version:gww:1936/notes/0",
+          "englishHash": "d5315786f7f4b378b39ec8957c341362d0db6cd5550dee5cfdc139ae78e2d3db",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Invoke Lightning's animation shows strikes on all possible targets, not just the three that are actually hit.",
+      "text": "異常：Invoke Lightning 的動畫會在所有可能的目標身上顯示落雷，實際上只會命中其中三個。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1936/variants/skill-version:gww:1936/notes/1",
+          "englishHash": "7f2d7e9a9d3b2b0974fb2ddef2a1ec217323a2efec04c21ef104550591083a67",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        }
+      ]
+    },
+    {
+      "source": "* This skill's duration is affected by potential enchantment modifiers at the time it is renewed.\n* Any other enchantment spell cast by the user will cover Kinetic Armor.",
+      "text": "* 每次刷新時，這個技能的持續時間會受當時有效的加持修正影響。\n* 使用者接著施放的其他加持魔法都會覆蓋 Kinetic Armor。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3053/variants/skill-version:gww:3053/notes/0",
+          "englishHash": "6fe1324e8e36dc44aca2b996090039c05e32ff2d4a826882a83bb488129879a2",
+          "evidenceHash": "a658e2d26b14315dcc2c3dd7b61cbb410c54d1d76113bb778d78232e1293e612"
+        }
+      ]
+    },
+    {
+      "source": "* The flight time for this spell is noticeably longer than that of Flare.\n* Like Volley, the two secondary foes affected by this spell will always be the same, assuming none of them have moved.",
+      "text": "* 這個法術的飛行時間明顯長於 Flare。\n* 和 Volley 一樣，只要敵人都沒有移動，這個法術每次都會影響相同的兩個次要目標。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10596/variants/skill-version:gww:10596/notes/0",
+          "englishHash": "2807448540a3a5904ec3123001c21a6726d89ea2bc804ae33089202b88ee6680",
+          "evidenceHash": "610c59cf32e54ffe372625701e6727d1050a346314c56d479a7b4ea2cfc4acba"
+        }
+      ]
+    },
+    {
+      "source": "* Though not stated in the description, this skill's projectile actually moves faster than normal.\n* If this skill hits a moving target, its additional damage is dealt in a separate packet.\n* Provided that the prerequisites for additional damage of the skills are met, Lightning Hammer, Lightning Orb, and Mind Shock deal the same amount of damage from Air Magic rank 14 to 16.\n\"Master of My Domain\" considers each packet a separate skill.",
+      "text": "* 說明未提到，這個技能的投射物實際上比平常更快。\n* 命中移動中的目標時，額外傷害會分成另一筆結算。\n* 各技能都達成額外傷害條件時，風系魔法為 14 到 16 的 Lightning Hammer、Lightning Orb 和 Mind Shock 會造成相同傷害。\n「Master of My Domain」會將每筆傷害視為不同的技能。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1937/variants/skill-version:gww:1937/notes/0",
+          "englishHash": "389abc4909f2d001fd54fbc7502ee3a47db7b5a9574f39829fe57a45f090bc8d",
+          "evidenceHash": "3f67f16d146f99303d2f778f8237abeb78871148704496bc994a245dc68e3378"
+        }
+      ]
+    },
+    {
+      "source": "bug: \"Master of My Domain\" considers each packet a separate skill.",
+      "text": "錯誤：「Master of My Domain」會將每筆傷害視為不同的技能。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1937/variants/skill-version:gww:1937/notes/1",
+          "englishHash": "db30499e6a1b3a561fe0e498da20284191496a83428b8cc76cd41ae0722b5a6b",
+          "evidenceHash": "3f67f16d146f99303d2f778f8237abeb78871148704496bc994a245dc68e3378"
+        }
+      ]
+    },
+    {
+      "source": "* Provided that the prerequisites for additional damage of the skills are met, Lightning Bolt, Lightning Hammer, and Mind Shock deal the same amount of damage from Air Magic rank 14 to 16.",
+      "text": "* 各技能都達成額外傷害條件時，風系魔法為 14 到 16 的 Lightning Bolt、Lightning Hammer 和 Mind Shock 會造成相同傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1946/variants/skill-version:gww:1946/notes/0",
+          "englishHash": "2003ad47b6f7a1804638b6c4eb4560f775a045b5fd72c1f3a35e05283305d5de",
+          "evidenceHash": "3eafc8376a317e5f7849195b38100f2192f1d1600dc81743d1a0d6605aaffb22"
+        }
+      ]
+    },
+    {
+      "source": "* Using Water Magic hexes, such as Deep Freeze or Ice Spikes, can help keep foes in the area of effect.\n* It is possible to cast skills with short activation times in between Maelstrom pulses.",
+      "text": "* Deep Freeze 或 Ice Spikes 等水系降咒，有助將敵人留在作用範圍內。\n* 可以在兩次 Maelstrom 脈衝之間施放發動時間短的技能。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10799/variants/skill-version:gww:10799/notes/0",
+          "englishHash": "df6b20c8a11ece57857f4049ca380f43a6fc408e0429c9412f4786d3702585b5",
+          "evidenceHash": "3bd88420d0154449ad7bf77cf46d9237d89af141bdab4d69e7f147be2c0cebc1"
+        }
+      ]
+    },
+    {
+      "source": "* Effective for spreading the burning condition with low energy fire damage spells, fire damage weapons or a Hound of Balthazar animal companion, (inflicting fire damage).\n* Like all spells that cause burning, it works well with \"They're on Fire!\".\n* Frequently combined with Searing Flames to keep the target burning (as well as deal significant damage).",
+      "text": "* 低能量消耗的火焰傷害法術、火焰傷害武器，或造成火焰傷害的 Hound of Balthazar 寵物，都可有效擴散燃燒。\n* 和其他會造成燃燒的法術一樣，適合搭配「They're on Fire!」。\n* 常搭配 Searing Flames，讓目標持續燃燒並造成可觀的傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10394/variants/skill-version:gww:10394/notes/0",
+          "englishHash": "1050db41699b4cf38bb5148c9c6ecbc26f8daa22a7549e2eaf9dbdb6786b35a4",
+          "evidenceHash": "1034dca35677cbe1dcfcdd2d2f05bb3797f113f543f226d9bd8f729ee9235c6d"
+        }
+      ]
+    },
+    {
+      "source": "This skill checks the energy condition independently for each target hit.\n* Temporarily swap to a high-energy set if you think you'll need the boost to have more energy than your target.\n* This skill can provide the longest burning condition of all skills.",
+      "text": "此技能會對每個命中的目標分別檢查能量條件。\n* 若需要讓能量比目標更高，可暫時換上高能量裝備組。\n* 這個技能可施加所有技能中持續最久的燃燒。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4065/variants/skill-version:gww:4065/notes/0",
+          "englishHash": "d93b6b753a54595ba2c14d04dad447ebc0068133d7bbf3927a58706a7f9152fc",
+          "evidenceHash": "3fd5a255c355e2866215c9cc59fb3d00ea9fae9c465b5de22af96973db6af9fc"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill checks the energy condition independently for each target hit.",
+      "text": "異常：此技能會對每個命中的目標分別檢查能量條件。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4065/variants/skill-version:gww:4065/notes/1",
+          "englishHash": "e6624230a86eecc556cb6ce1ecc9e802db3046cdea13d4007f9314c2a7a3b170",
+          "evidenceHash": "3fd5a255c355e2866215c9cc59fb3d00ea9fae9c465b5de22af96973db6af9fc"
+        }
+      ]
+    },
+    {
+      "source": "* Temporarily swap to a high-energy set if you think you'll need the boost to have more energy than your target.",
+      "text": "* 若需要讓能量比目標更高，可暫時換上高能量裝備組。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3957/variants/skill-version:gww:3957/notes/0",
+          "englishHash": "bb8242aced6f1da30b8c1d95f58c10b8665070737a338b3dbdc4502a98b6bc9c",
+          "evidenceHash": "4ceb607fca733cb0d25132652b7df17bb80a9fbc5488b88ca524ec7f1dbd0a78"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3957/variants/skill-version:gww:293538/notes/0",
+          "englishHash": "bb8242aced6f1da30b8c1d95f58c10b8665070737a338b3dbdc4502a98b6bc9c",
+          "evidenceHash": "93a6457f0fce2b911ab65e393221f88f4e5a1e706cbfc570513655bd36d0eacf"
+        }
+      ]
+    },
+    {
+      "source": "* Temporarily swap to a high-energy set if you think you'll need the boost to have more energy than your target.\n* Provided that the prerequisites for additional damage of the skills are met, Lightning Bolt, Lightning Hammer, and Lightning Orb deal the same amount of damage from Air Magic rank 14 to 16.",
+      "text": "* 若需要讓能量比目標更高，可暫時換上高能量裝備組。\n* 各技能都達成額外傷害條件時，風系魔法為 14 到 16 的 Lightning Bolt、Lightning Hammer 和 Lightning Orb 會造成相同傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:2390/notes/0",
+          "englishHash": "88bead4746ff81da7e9ecccfba7bd627f346b389e3d79c0bdb8a078f38abeabe",
+          "evidenceHash": "29d161c9a9add5ef25586b4cffcd6215f0eea59e8efccc214b95b67077897412"
+        }
+      ]
+    },
+    {
+      "source": "* Temporarily swap to a high-energy set if you think you'll need the boost to have more energy than your target. \n* Especially potent in environments with opportunities to clear exhaustion (flag running, splitting) and Random Arenas - since matches tend to be short, you'll often kill the other team or lose before exhausting out)",
+      "text": "* 若需要讓能量比目標更高，可暫時換上高能量裝備組。\n* 適合用在可趁空檔消除超量施法的情境，例如跑旗或分兵，也適合隨機競技場。競技場對局通常很短，往往在能量上限因超量施法耗盡前，就已擊敗對手或輸掉比賽。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2390/variants/skill-version:gww:293537/notes/0",
+          "englishHash": "18277b1d50a26210387f3b567bc6f70a03dbb48ddabc3d5bd9114a22e66e7a4f",
+          "evidenceHash": "b2a460e977edd95a4789a8c4e395d2c7537784730c3f82fe45191fe2370042d8"
+        }
+      ]
+    },
+    {
+      "source": "* The amount of healing is based on the base costs of the spell, before modifiers like Glyph of Lesser Energy. Fractional amounts are always rounded down.",
+      "text": "* 治療量使用法術的基礎消耗來計算，不受 Glyph of Lesser Energy 等修正影響。小數一律向下取整。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:4231/notes/0",
+          "englishHash": "c1e1f54a130357b9ce28d9a5c99cd6301cd31614807aef6dbf15fdb94aa55298",
+          "evidenceHash": "ac978a7709d07a508a7fe1cbf23ab97e6505ef09ef6788687952f67e8f490822"
+        }
+      ]
+    },
+    {
+      "source": "bug: The armor bonus from this skill only applies to physical damage.",
+      "text": "錯誤：這個技能提供的護甲加成只適用於物理傷害。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4061/variants/skill-version:gww:4061/notes/1",
+          "englishHash": "ee1017329df4333a8573c7f2e7003e4770513dd29044fd6b57e1a252c2edf51b",
+          "evidenceHash": "8f1511adc433d97cacc8816408d9bc802f227af76aa9e162dcc1daced8010941"
+        }
+      ]
+    },
+    {
+      "source": "* The blindness is applied to foes adjacent to the target, not the user's initial location.\n* This skill is mechanically the same as a shadow step.\n* This skill (and its PvP version) is the only shadow step skill able to move the user to any target regardless of whether the target is a foe or ally.",
+      "text": "* 盲目施加給目標周圍的鄰近敵人。使用者的起始位置不影響範圍。\n* 此技能的移動機制等同暗影步。\n* 此技能及其 PvP 版本是唯一能暗影步到任何目標身旁的技能，敵人和盟友都可以作為目標。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2392/variants/skill-version:gww:2392/notes/0",
+          "englishHash": "c303653e178ed6345d149c66dcc761efd67ad64ee52e8806e41e3f16f961d9ee",
+          "evidenceHash": "5d13a845a267e350d15978a5f6e457ca9754212ca10034a4a72c89fadafc1d80"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is mechanically the same as a shadow step.\n* This skill (and its PvE version) is the only shadow step skill able to move the user to any target, regardless of whether the target is a foe or ally.",
+      "text": "* 此技能的移動機制等同暗影步。\n* 此技能及其 PvE 版本是唯一能暗影步到任何目標身旁的技能，敵人和盟友都可以作為目標。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2392/variants/skill-version:gww:293543/notes/0",
+          "englishHash": "546ccafe4cd1e3db5ada55788ab98384af4f3594f439fab4f151d855b85583f8",
+          "evidenceHash": "430774a2b87c77eb99cf175b3766fa9ab09801ac126d1590d70513b1324b83c2"
+        }
+      ]
+    },
+    {
+      "source": "* This spell will not fail if your target dies mid-cast.",
+      "text": "* 施法期間目標死亡，這個法術也不會失敗。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12698/variants/skill-version:gww:12698/notes/0",
+          "englishHash": "13446bba9251c143c5b82aeab42351f7df04b2961d92da07e2dbcf9531a895a4",
+          "evidenceHash": "db3a99bc2d2b346b91ec827f89cdee85552964a93f304a1cb503b4f1be7ebe70"
+        }
+      ]
+    },
+    {
+      "source": "* Consider using Fire Attunement, Glowing Gaze, and Glyph of Lesser Energy to compensate for this spell's high energy cost.\n* Under Glyph of Immolation, burning is applied to the target before the condition is checked for, so damage will be applied to target. Nearby foes will only suffer burning.\n** Intensity can be used to perform half-damage to foes around target in addition to the previous action.\n* If your target dies while you are casting Searing Flames, the spell will not fail.",
+      "text": "* 可搭配 Fire Attunement、Glowing Gaze 或 Glyph of Lesser Energy，補償此法術的高能量消耗。\n* 受 Glyph of Immolation 影響時，會先對目標施加燃燒，才檢查是否符合燃燒條件，因此目標會受到傷害。附近敵人只會受到燃燒。\n** 也可以用 Intensity 對目標周圍的敵人造成一半傷害。\n* 若目標在施放 Searing Flames 時死亡，法術依然會發動。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3058/variants/skill-version:gww:3058/notes/0",
+          "englishHash": "1532da298a47517b469a426bc84df4f550ae98889e2c65bd1cc266f0f49a9420",
+          "evidenceHash": "84318c15579198f8177e73c5678be8297af740d16ffd8af7527087a26528ffe2"
+        }
+      ]
+    },
+    {
+      "source": "* The projectile from this spell has the same trajectory as - and moves slightly faster than - an arrow fired from a Shortbow.",
+      "text": "* 這個法術的投射物與短弓箭矢的軌跡相同，速度稍快。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/notes/0",
+          "englishHash": "d59011202271ccad93661e80d1259489f224d1a66af17b09accbe5d0dc19141e",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        }
+      ]
+    },
+    {
+      "source": "* Damage is dealt directly after a spell is cast, but before the spell's effect takes place. For example, if an assassin uses Death's Charge on an elementalist enchanted with Sliver Armor, the assassin will take damage from Sliver Armor before being healed by Death's Charge.",
+      "text": "* 傷害在法術施放完成後立即結算，早於該法術生效。例如暗殺者對受 Sliver Armor 加持的元素使使用 Death's Charge，會先受到 Sliver Armor 傷害，再受到 Death's Charge 治療。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14388/variants/skill-version:gww:14388/notes/0",
+          "englishHash": "ad3fab8bebddc74e984e64142410a77446dc5d331a298a121dc25ecd85d650b2",
+          "evidenceHash": "7a2027539c6581744aaba42a58cc89ac73cc8378c853a7e7ecb7413460f2db28"
+        }
+      ]
+    },
+    {
+      "source": "* Even with a small investment in Water Magic, an elementalist primarily using Fire Magic can use this skill to great effect to blind foes.\n* Synergy with Double Dragon and Glyph of Immolation, since the burning condition applies first.",
+      "text": "* 主修火系魔法的元素使，即使只投入少量水系魔法，也能用此技能有效施加盲目。\n* 搭配 Double Dragon 和 Glyph of Immolation 效果佳，因為會先施加燃燒。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16267/variants/skill-version:gww:16267/notes/0",
+          "englishHash": "80bf98e8e4a00dc3fdd806579b28ee1a944e1bcede8d5cca3e8774244b4346cf",
+          "evidenceHash": "6cfb866e0b6ab8214d91551c22f1fba18e1753befed811821bd203f21325cada"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This also converts chaos, dark, holy and spirit attacks damage types into earth damage.[Source claim needs verification]",
+      "text": "異常：這個技能也會把渾沌、暗影、神聖和靈魂攻擊傷害轉為土系傷害。［來源待查證］",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16244/variants/skill-version:gww:16244/notes/1",
+          "englishHash": "cb751104aed8e831dad24f6b541b2d75d367ef6c50d5211102a7043ac23dd919",
+          "evidenceHash": "b9077c465162c148ba331a672d08cb349eb79c95aeca0c2b2b7fe1ef76643407"
+        }
+      ]
+    },
+    {
+      "source": "bug: This enchantment does not actually make you immune to critical hits, but prevents extra damage from them. As such, effects that may result from them, such as knock down, or the re-applying effect of Critical Agility and Critical Defenses will still apply. However, the damage-nullified critical hit will not trigger the energy gain of Critical Strikes.",
+      "text": "錯誤：這項加持只會防止致命一擊造成的額外傷害。擊倒等致命一擊附帶效果，以及 Critical Agility 和 Critical Defenses 的刷新效果，仍會觸發。傷害遭抵銷的致命一擊則不會觸發致命攻擊屬性的能量回復。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14670/variants/skill-version:gww:14670/notes/1",
+          "englishHash": "a0ad2f68081b5cf550b3bd3c58f9578178819546ae8709c0051e8ddef01d571a",
+          "evidenceHash": "c90788f548416bf3a064ba102fe8d96c7020b277357be761f09f20b8bd9fb38d"
+        }
+      ]
+    },
+    {
+      "source": "* This skill is used by Naga Shamans summoned via Summon Naga Shaman.",
+      "text": "* Summon Naga Shaman 召出的 Naga Shaman 會使用這個技能。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14394/variants/skill-version:gww:14394/notes/0",
+          "englishHash": "303a50ea8895a6d287fc4574fe5ac9667db60bf63ee6c1e58003228c09b23220",
+          "evidenceHash": "7589d61eaec76d63bf4668b6ff159253c36c4403805761698220d88d7e15e508"
+        }
+      ]
+    },
+    {
+      "source": "* While moving when under the effects of this enchantment, you suffer the equivalent of -3 energy degeneration.",
+      "text": "* 受此加持影響且正在移動時，會承受等同於能量再生 −3 的效果。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2398/variants/skill-version:gww:2398/notes/0",
+          "englishHash": "558ebad5e521584bac29ade292e3a3aac0f9bf8e63e27e6ec5859a8f69d31be5",
+          "evidenceHash": "2ac7995c2efd283ac86ff9b1ec71c2ac039333c44164b1baec559d41ecc07441"
+        }
+      ]
+    },
+    {
+      "source": "* Glyph of Immolation can be used to meet the burning requirement.\n* The interruption takes effect before the additional damage.\nUnlike all other Elementalist skills that deal both damage and additional damage (except Blinding Surge and Sandstorm), this skill's additional damage is not dealt in a separate packet.",
+      "text": "* 可用 Glyph of Immolation 滿足燃燒條件。\n* 先打斷，再結算額外傷害。\n其他同時造成基本傷害與額外傷害的元素使技能通常會分開結算兩筆傷害。這個技能的額外傷害會併入同一筆，Blinding Surge 和 Sandstorm 也有相同行為。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2400/variants/skill-version:gww:2400/notes/0",
+          "englishHash": "f30c9069b9164b88462815da4b38bc9a3b6aadd7c65bc0c644ac0e3c5f8ebc9f",
+          "evidenceHash": "f8fe2ee2df7c53b9c13a897e58bf8356c4687b85666b6c5b72f10c97e744967f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike all other Elementalist skills that deal both damage and additional damage (except Blinding Surge and Sandstorm), this skill's additional damage is not dealt in a separate packet.",
+      "text": "異常：其他同時造成基本傷害與額外傷害的元素使技能通常會分開結算兩筆傷害。這個技能的額外傷害會併入同一筆，Blinding Surge 和 Sandstorm 也有相同行為。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2400/variants/skill-version:gww:2400/notes/1",
+          "englishHash": "e52ddac02d0224e254f7b9e31cb944ac79c7d99790b5deb65b1cabc3773a129d",
+          "evidenceHash": "f8fe2ee2df7c53b9c13a897e58bf8356c4687b85666b6c5b72f10c97e744967f"
+        }
+      ]
+    },
+    {
+      "source": "* In combination with a speed reducing skill, this is an effective method to snare up to three foes.",
+      "text": "* 搭配減速技能，可有效限制最多三名敵人的移動。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4235/variants/skill-version:gww:4235/notes/0",
+          "englishHash": "dc0642d35ebd591a5fb52871cc95f930eba11566b2e545677a55bc275904c45d",
+          "evidenceHash": "543c294ede0ad9791def720179cf81d0d286798051b212c98643d59449a7d20a"
+        }
+      ]
+    },
+    {
+      "source": "* The Masters of Winds aid movement in the explorable areas of the Battle Isles with this spell.\n* The skill affects average speed by -1.7%…+18.4% if used on self every time the enchantment ends, including casting time and aftercast delay.",
+      "text": "* Masters of Winds 會在戰鬥群島的探索區域用此法術協助移動。\n* 每次加持結束後立即對自己重施，計入施法時間與施法後延遲，平均速度會變動 −1.7%…+18.4%。",
+      "reason": "逐段校對固定技能 Wiki 備註和原頁異常標記，保留機制、觸發條件、數值與例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2409/variants/skill-version:gww:2409/notes/0",
+          "englishHash": "d0ac51764d44cf8085b7a17f7639283b31b5b9962706558e33e1b9dc51bce702",
+          "evidenceHash": "8fd50ed8a041dd8164204033d50f87e533913983a27bbeb1256e1daebf65ba59"
+        }
+      ]
+    }
+  ]
+}

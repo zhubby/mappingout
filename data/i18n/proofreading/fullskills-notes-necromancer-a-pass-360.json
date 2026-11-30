@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Bone Horrors are melee attackers, and as such are very useful for blocking choke points, or preventing/slowing enemy movement.\n* Like all minions, they are very susceptible to AoE damage.",
+      "text": "* Bone Horror 是近戰攻擊者，適合阻塞狹窄通道，或阻止、減慢敵人移動。\n* 如同其他僕從，Bone Horror 很容易受到範圍傷害。",
+      "reason": "Animate Bone Horror 14340/r2731096。保留近戰用途、通道限制及範圍弱點。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14340/variants/skill-version:gww:14340/notes/0",
+          "englishHash": "2d4d8c3f71cb80c6ab7686d5eab7f2f2731c0a390be56226db045c5cddb47fd0",
+          "evidenceHash": "f2eff5ad8e20fa32c77a610b9285f0b4dc6fbc1ba678afe399888d2823cc64ca"
+        }
+      ]
+    },
+    {
+      "source": "bug: On some very rare occasions, living NPCs will spawn rather than corpses when the golem dies.",
+      "text": "錯誤：極少數情況下，高崙死後會出現存活的 NPC，原本應出現的屍體便不會生成。",
+      "reason": "Animate Flesh Golem 3952/r2743404。保留罕見性及生成物差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3952/variants/skill-version:gww:3952/notes/1",
+          "englishHash": "e3b718f283c9395a200c3ca757d15cafa3341ca28be8ec86117463a7088ea4b3",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        }
+      ]
+    },
+    {
+      "source": "* Consider using Splinter Weapon on this creature as the damage caused by Splinter Weapon will also increase the health you gain.",
+      "text": "* 可對此生物使用爆刺武裝。爆刺武裝造成的傷害也會提高你獲得的體力。",
+      "reason": "Animate Vampiric Horror 14326/r2731099。保留武裝施放對象、傷害與回體結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14326/variants/skill-version:gww:14326/notes/0",
+          "englishHash": "cae3c2707158b41ba66b2f3c0c323203d455033922e326d57833f8227f0eee78",
+          "evidenceHash": "aacc6ac235acc9f64835c3690f9a054b7c3400dc284269b89635f43f548beb01"
+        }
+      ]
+    },
+    {
+      "source": "* This can be a very useful tool for taking down a powerful, single target when used with allies (e.g. minions) that deal physical damage.\n* Damage from this skill is dealt as a separate packet from the damage which triggers it.\nCauses skills such as Xinrae's Weapon and Vengeful Weapon to trigger twice.",
+      "text": "* 與可造成物理傷害的盟友搭配，例如僕從，可有效擊倒強大的單一目標。\n* 此技能的傷害會與觸發它的傷害分開結算。\n會使欣雷武裝和復仇武裝等技能觸發兩次。",
+      "reason": "Barbs 14858/r2738763。保持物理傷害前提、獨立傷害事件及兩個雙觸發例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14858/variants/skill-version:gww:14858/notes/0",
+          "englishHash": "9b8408c2b2c3bc86403ae229e3d35cf1d99c2f27a4253f774124a93a42b50942",
+          "evidenceHash": "16a0e04cbd23a1963580caf3b119baecd61a4f91e6b85a67f0e673e6b4ff89de"
+        }
+      ]
+    },
+    {
+      "source": "bug: Causes skills such as Xinrae's Weapon and Vengeful Weapon to trigger twice.",
+      "text": "錯誤：會使欣雷武裝和復仇武裝等技能觸發兩次。",
+      "reason": "Barbs 14858/r2738763。保留兩個例子及觸發次數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14858/variants/skill-version:gww:14858/notes/1",
+          "englishHash": "17d4c7c8f6e289e2cc8501ce2219f769acb9a24e199a17078e5981a47b3ed676",
+          "evidenceHash": "16a0e04cbd23a1963580caf3b119baecd61a4f91e6b85a67f0e673e6b4ff89de"
+        }
+      ]
+    },
+    {
+      "source": "* The instant recharge of this skill ignores the effect of Diversion.\n* Useful against bosses for sustained damage per second.",
+      "text": "* 此技能立即完成冷卻的效果無視牽制。\n* 適合對頭目持續輸出傷害。",
+      "reason": "Bitter Chill 14342/r2667487。保留立即冷卻與牽制關係。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14342/variants/skill-version:gww:14342/notes/0",
+          "englishHash": "18e34794534aa911a8fe94c108dd341262b890dc4dff39464d5794c03451b92f",
+          "evidenceHash": "393a612b27ba05f626ef51447830b18a72773bbefbe10e8800fa77322f09b66f"
+        }
+      ]
+    },
+    {
+      "source": "* Synergy with offensive spirits summoned by binding rituals, since spirits will gain health when attacking foes hexed with this spell.\n* Foes attacking masterless minions hexed with this spell will gain health. \n* Consider casting this to counter the damage from Afflicted Soul Explosion and/or Death Nova.",
+      "text": "* 可搭配縛靈儀式召喚的攻擊型靈。靈攻擊受到此魔法降咒的敵人時會獲得體力。\n* 若無主僕從受到此降咒，攻擊它們的敵人也會獲得體力。\n* 可施放此技能抵銷 Afflicted Soul Explosion 或死亡新星造成的傷害。",
+      "reason": "Blood Bond 1734/r2683683。保留靈與敵人的反向回體、無主僕從和兩種抵銷來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1734/variants/skill-version:gww:1734/notes/0",
+          "englishHash": "bbb92d4b835779476d94c363b2e0e76a0f19af65eaf379a96e84bbc362dc83dc",
+          "evidenceHash": "ff92708979681313618398cbc011eb065a0bea1f5bf391cc5994840be59b9c26"
+        }
+      ]
+    },
+    {
+      "source": "* Synergy with Angorodon's Gaze.",
+      "text": "* 可搭配 Angorodon's Gaze。",
+      "reason": "Blood Drinker 1735/r2726496。確認搭配技能身分。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1735/variants/skill-version:gww:1735/notes/0",
+          "englishHash": "f3e1f78cea94610c97878ae65a013214e07aa8839d4d8b9558594233ae208a25",
+          "evidenceHash": "e1ca351120e59e7667999dd7f956db14b37992939bb705707ae83fb0f4f8422c"
+        }
+      ]
+    },
+    {
+      "source": "bug: Heroes will spam this skill on allies with heavy overcast, regardless of what percentage of energy the ally has.",
+      "text": "錯誤：無論盟友剩餘多少比例的能量，英雄都會對處於高度過載的盟友頻繁使用此技能。",
+      "reason": "Blood is Power 1738/r2733073。保持大量過載和忽略能量比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1738/variants/skill-version:gww:1738/notes/1",
+          "englishHash": "eb7e8cb2614300ae06782437aae180466c68cda7518dba995ad8be81b163660b",
+          "evidenceHash": "3748b9e5b579aced386ccee41293fc9871e09f156ea4365b984658b99a7553ab"
+        }
+      ]
+    },
+    {
+      "source": "Contrary to the full description, this skill causes healing and not health gain.\nDespite causing healing, this skill cannot trigger Scourge Healing.",
+      "text": "完整說明寫的是取得體力，但此技能實際造成治療。\n此治療仍無法觸發災禍治癒。",
+      "reason": "Blood Renewal 1736/r2733072。保留治療事件與災禍治癒例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1736/variants/skill-version:gww:1736/notes/0",
+          "englishHash": "3e8ba9296494bbcdca05b6af685a02e57b0b681df021b718f6b83dacdec4d25d",
+          "evidenceHash": "2f3927982a82199f3860aae286b87683d5164ee283b701cdb8a980a4a016c31f"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the full description, this skill causes healing and not health gain.",
+      "text": "錯誤：完整說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Blood Renewal 1736/r2733072。區分兩種體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1736/variants/skill-version:gww:1736/notes/1",
+          "englishHash": "6a846fdeac6484a27ba83fa29f6ce9e3c0b6a994e82e3937d74301432839748d",
+          "evidenceHash": "2f3927982a82199f3860aae286b87683d5164ee283b701cdb8a980a4a016c31f"
+        }
+      ]
+    },
+    {
+      "source": "bug: Despite causing healing, this skill cannot trigger Scourge Healing.",
+      "text": "錯誤：此技能會治療，但仍無法觸發災禍治癒。",
+      "reason": "Blood Renewal 1736/r2733072。保留治療仍不觸發的特例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1736/variants/skill-version:gww:1736/notes/2",
+          "englishHash": "c02406ebb34b5ea2a9b7f5d0d0ec1f94479854dea21f56519fa2dae2f82a6dfe",
+          "evidenceHash": "2f3927982a82199f3860aae286b87683d5164ee283b701cdb8a980a4a016c31f"
+        }
+      ]
+    },
+    {
+      "source": "* Consider combining with Auspicious Incantation due to its high energy cost and low recharge.\n* Angorodon's Gaze can help with the energy cost of this skill, while the life stealing it provides can alleviate the health loss from the poison. \n* Consider using Plague Signet, Plague Sending or Plague Touch to transfer the Poison condition to your foes.\n* AI will only use this skill on an enchanted foe.",
+      "text": "* 可搭配幸運咒語，因為此技能能量消耗高，冷卻時間短。\n* Angorodon's Gaze 可彌補能量成本，它偷取的體力也能減輕中毒造成的體力損失。\n* 可用疫病紋章、散播疫病或疫病之觸將中毒轉移給敵人。\n* AI 只會對受加持的敵人施展此技能。",
+      "reason": "Chilblains 15400/r2695847。保留回能與回體、三種轉移方式及 AI 加持前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15400/variants/skill-version:gww:15400/notes/0",
+          "englishHash": "2405d8499592c0f2d1ca4e74f45843fbd9b693a88ca07450af01af7d90b9fe5a",
+          "evidenceHash": "0b40ad9da55bc2e653103dc5ba4fb9ffb7b0dbe2e32090b0bb1e2ab582b81dc9"
+        }
+      ]
+    },
+    {
+      "source": "* Synergizes well with Angorodon's Gaze.\n* Using Plague Sending while enchanted with Cultist's Fervor will instantly transfer the bleeding to the target.\nCauses bleeding when non-fleshy creatures, such as Shadow Vaettirs, cast Necromancer spells.",
+      "text": "* 可搭配 Angorodon's Gaze。\n* 受 Cultist's Fervor 加持時使用散播疫病，會立刻將流血轉移給目標。\nShadow Vaettir 等無血肉生物施放死靈法師魔法時，也會流血。",
+      "reason": "Cultist's Fervor 1742/r2738924。保留搭配、瞬間轉移與無血肉例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1742/variants/skill-version:gww:1742/notes/0",
+          "englishHash": "3dab8c4b8361c6231ad60f0b200d0b1cf0872c7d8ab5313c3bc56e8b49922361",
+          "evidenceHash": "3e0a00ff89a39bd6fc03ce1df7f29fa011b391433a41c5176bce3da42d5aba1b"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Causes bleeding when non-fleshy creatures, such as Shadow Vaettirs, cast Necromancer spells.",
+      "text": "異常：Shadow Vaettir 等無血肉生物施放死靈法師魔法時，也會流血。",
+      "reason": "Cultist's Fervor 1742/r2738924。保留生物類別與職業魔法限定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1742/variants/skill-version:gww:1742/notes/1",
+          "englishHash": "ac71e16661a3ec2753205a3242523922a1a7954849049bb9fb810d378c8079d9",
+          "evidenceHash": "3e0a00ff89a39bd6fc03ce1df7f29fa011b391433a41c5176bce3da42d5aba1b"
+        }
+      ]
+    },
+    {
+      "source": "* You lose more health as Dark Aura deals more damage with each rank in Death Magic.\n\nDoes not cause charmable animals to turn hostile.\n\n;Player builds\n* This skill is frequently used by Saccers to forced-trigger Death Nova.\n** Combine Dark Aura with touch or point-blank skills that require sacrifices such as Signet of Agony and Touch of Agony. Other sacrifice skills, touch skills, or point-blank skills may also work well.\n\n;AI tactics\n* If triggered too rapidly in PvE, creatures will flee the AoE.",
+      "text": "* 死亡魔法每提升一級，暗黑靈氣造成的傷害就會提高，你失去的體力也會增加。\n\n此技能不會使可馴服的動物轉為敵對。\n\n玩家配裝\n* 犧牲體力流派常用此技能強制觸發死亡新星。\n** 可搭配劇痛紋章或劇痛之觸等要求犧牲體力的接觸或自身近距離技能。其他犧牲體力、接觸或自身近距離技能也可能適用。\n\nAI 行為\n* 在 PvE 中若觸發太頻繁，生物會逃離作用範圍。",
+      "reason": "Dark Aura 14343/r2733679。保留屬性代價、馴服生物例外、配裝觸發、兩種距離與 AI。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14343/variants/skill-version:gww:14343/notes/0",
+          "englishHash": "24cecbe79eed4842796ebb6bcf8c8f4850f7d927355f77d81c7cc39eb27ec12a",
+          "evidenceHash": "42352a3ee5b70fc8f119ac833ba575b52a12d9e9dd04d135e6c100f6894b1f3f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Does not cause charmable animals to turn hostile.",
+      "text": "異常：此技能不會使可馴服的動物轉為敵對。",
+      "reason": "Dark Aura 14343/r2733679。保留可馴服條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14343/variants/skill-version:gww:14343/notes/1",
+          "englishHash": "935d0dc717126643e4cfc449043fcaa489196a4d1f70a4b0873cd26a19968445",
+          "evidenceHash": "42352a3ee5b70fc8f119ac833ba575b52a12d9e9dd04d135e6c100f6894b1f3f"
+        }
+      ]
+    },
+    {
+      "source": "*Dark Bond only transfers damage to minions under the caster's control, not other allied minions.\n*This skill can be easily maintained without assigning attribute points to Blood Magic.",
+      "text": "* 暗黑連結只會把傷害轉移給施法者控制的僕從。其他友方僕從不會承受轉移傷害。\n* 即使不投入血魔法點數，也很容易維持此技能。",
+      "reason": "Dark Bond 1743/r2695707。保留所有者邊界與零投入。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1743/variants/skill-version:gww:1743/notes/0",
+          "englishHash": "922e8110ea551bd82e99597c7f8920a37957b2c81b6701c1e4ba8551e3bcc896",
+          "evidenceHash": "83b9ca09d74ce89d11c717497c8cf2a5d7463c93b0a6d9c61328e68c9189accd"
+        }
+      ]
+    },
+    {
+      "source": "* While this skill typically deals more damage to the user than the target, there are multiple situations where this can be useful: \n** The short recharge time allows it to trigger Dark Aura frequently. This can become even more frequent if combining it with Masochism. \n** Dark Pact has an energy cost of just 1, making it a very cost-efficient choice for damage. This can be useful if the user has a surplus of health from the many life-stealing skills associated with Blood Magic.",
+      "text": "* 此技能對使用者造成的傷害往往高於對目標的傷害，但以下情況仍有用。\n** 冷卻時間短，可頻繁觸發暗黑靈氣。若搭配 Masochism，觸發可更加頻繁。\n** Dark Pact 只需消耗 1 點能量，能以很低的成本造成傷害。若使用者藉由多種血魔法的偷取體力技能維持充足體力，這會特別有用。",
+      "reason": "Dark Pact 1745/r2738925。保持自己承受較多、冷卻搭配、1 點能量及血魔法補體。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1745/variants/skill-version:gww:1745/notes/0",
+          "englishHash": "da6e01329c56e588b43dc2f5e30046a69bf80a5b379a2a44831c896f775625a0",
+          "evidenceHash": "c1696856cc29c5f487e3c6f7cf699d04a569caac297b7c370652c5e0bea37073"
+        }
+      ]
+    },
+    {
+      "source": "*The damage is dealt by the caster, not the target, which means it can trigger skills such as Pain Inverter.\n*Saccers are known to use Signet of Agony, Dark Aura, and Contagion to force trigger Death Nova by sacrificing oneself to death.\n*Consider using this skill with Putrid Flesh on allied minions.\n*This enchantment is also present as an environment effect in the fourth chamber of the Dragon's Lair. Both foes and allies are enchanted; however, the effect is quite weak (equal to 0 Death Magic).",
+      "text": "* 傷害由施法者造成，可觸發 Pain Inverter 等技能。\n* 犧牲體力流派可使用劇痛紋章、暗黑靈氣和病症蔓延，犧牲體力至死亡，強制觸發死亡新星。\n* 可搭配惡臭肉體用於友方僕從。\n* 此加持也會以環境效果出現在 Dragon's Lair 的第四個房間。敵我雙方都會受到加持，但效果較弱，相當於死亡魔法為 0。",
+      "reason": "Death Nova 16177/r2718867。保留傷害歸屬、死亡觸發、僕從和環境施加雙方與等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16177/variants/skill-version:gww:16177/notes/0",
+          "englishHash": "87aaba6e62252a6f5c6af117431429c95fa7cf9c0b16c241800fe13d0743660b",
+          "evidenceHash": "f7c9c4c78cfb5ea5e9ae640591a8af8ce08c1c07fe440c3fb2f8cd6c34feca4f"
+        }
+      ]
+    },
+    {
+      "source": "*The concise description fails to mention that the bonus damage caused by this skill is shadow damage.",
+      "text": "* 簡述省略了此技能的額外傷害屬暗影傷害。",
+      "reason": "Deathly Chill 16178/r2695849。明確補上所指傷害類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16178/variants/skill-version:gww:16178/notes/0",
+          "englishHash": "ca000fd5a86bb811fb62f75c271096e242385da9b44a9880c6c9bc1cba4f7a89",
+          "evidenceHash": "974d69c15b74240b3fcc1efca7bd2d5d7fcef27465fa7179866267b7525534a3"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes will only use this on foes with an enchantment.",
+      "text": "* 英雄只會對受加持的敵人使用此技能。",
+      "reason": "Defile Enchantments 15399/r2733388。保留英雄施放條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15399/variants/skill-version:gww:15399/notes/0",
+          "englishHash": "40dd5ddc6ded87cc0fdb5f550f098a5338ad4b7ca3ae121682db667cb81f35a2",
+          "evidenceHash": "29e73fc2dfece56ba40a9a787d6ae2fd46eb54752de94766b068d3b6fcdc98af"
+        }
+      ]
+    },
+    {
+      "source": "* Great synergy with Dagger spammer builds.\n* Does not trigger on failed dagger attack skills.\n* Demonic Flesh does not damage the foe you used the triggering skill on, even if that foe is also adjacent to you.",
+      "text": "* 適合頻繁使用匕首技能的配裝。\n* 匕首攻擊技能失敗時不會觸發。\n* Demonic Flesh 不會傷害觸發技能所指定的敵人，即使該敵人也與你相鄰。",
+      "reason": "Demonic Flesh 1747/r2742084。保留配裝、施放失敗及排除主要目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1747/variants/skill-version:gww:1747/notes/0",
+          "englishHash": "a386c50db77e3b904d643238e4b1f3e40a0b40f705c97a7a3ca669e7afab62ce",
+          "evidenceHash": "6643daa1df16197b5726c3e2c3ef7255185c762e008339b7aa4e2fca55178a94"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes will only use this on foes with an enchantment.",
+      "text": "* 英雄只會對受加持的敵人使用此技能。",
+      "reason": "Desecrate Enchantments 15398/r2712873。逐欄核對同文 AI 條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15398/variants/skill-version:gww:15398/notes/0",
+          "englishHash": "40dd5ddc6ded87cc0fdb5f550f098a5338ad4b7ca3ae121682db667cb81f35a2",
+          "evidenceHash": "b8b3f2f0a27d347a7d2fbe2aab923aa1963f27f258e65d7bc3b5373694e7f7d3"
+        }
+      ]
+    },
+    {
+      "source": "* If the target has 4 or more enchantments, this skill can provide the longest-lasting poison condition. If the target has 3 enchantments or less, Toxic Chill will last longer.",
+      "text": "* 目標有 4 項以上加持時，此技能能施加持續時間最長的中毒。若目標只有 3 項以下加持，劇毒嚴寒造成的中毒會更久。",
+      "reason": "Envenom Enchantments 15394/r2738923。保留不重疊的兩組加持數門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15394/variants/skill-version:gww:15394/notes/0",
+          "englishHash": "565a285ef18c96fa82dd42b2d3a49f14247442072e7e0718fb1f738856b25241",
+          "evidenceHash": "5f2a6ff0a27edac33dfe3997b49507c72ad4176171f63a7420dd3ddc669573d8"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with Animate Flesh Golem, since you can simply use the corpse to create another Flesh Golem.\n* Only the caster's own minions can be targeted or are healed (The concise description is accurate).",
+      "text": "* 可搭配操縱血肉高崙，直接用留下的屍體造出另一隻鮮血高崙。\n* 只可指定施法者自己的僕從為目標，也只會治療這些僕從。簡述正確保留此限制。",
+      "reason": "Feast for the Dead 16014/r2683704。保持屍體再利用及選擇和治療限於自己的僕從。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16014/variants/skill-version:gww:16014/notes/0",
+          "englishHash": "b4e72084d0d252fea77fecb756b150153149dd9775ceb335cb3fc6a29354b662",
+          "evidenceHash": "d60beffaa29b1854bafe985a9615a765d1158c61c1fc209fa8ae4f86f2a31a9d"
+        }
+      ]
+    },
+    {
+      "source": "*There are no Necromancer skills that cause knock down, so you will need to use either a PvE only skill or one from your other profession to take advantage of the second effect.",
+      "text": "* 死靈法師技能無法造成擊倒。要使用第二項效果，須搭配僅限 PvE 的技能，或你另一職業的技能。",
+      "reason": "Fetid Ground 16022/r2742815。維持死靈法師限制與兩種方式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16022/variants/skill-version:gww:16022/notes/0",
+          "englishHash": "54c96e0843bba1c7b6e291e2ea76b256cf2328400a3137319fd08a27e4d0beaa",
+          "evidenceHash": "924c7eb76851e7b9aeba1add5875994b126bc27b53606e3f57aa6774aecfe7bc"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "錯誤：技能說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Foul Feast 51856/r2739061。區分兩種體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51856/variants/skill-version:gww:51856/notes/3",
+          "englishHash": "adbeb593320f391d99b68958a1fcb04ced2e4525c94a4a210a25f17e800e96f2",
+          "evidenceHash": "ca08b1e6a6b1f2dfb674f18110acc6df6a646fd6845603d8df77da879f6b76c7"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The concise description omits the fact that your health gain (and your target's health loss) is capped by your maximum health.",
+      "text": "異常：簡述省略了體力上限。你獲得的體力和目標失去的體力，都不能超過你的最大體力。",
+      "reason": "Grenth's Balance 4060/r2695710。保留上限所有者及兩個效果分量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4060/variants/skill-version:gww:4060/notes/1",
+          "englishHash": "64d4e7ad54e047f9b300b8d77944c45f8dabdc2170e4e9013cd57e74fd0bfa20",
+          "evidenceHash": "9d29a24a586d5b8d7b337e743f514a869829f3fff9733118dcd7d20df13fe20e"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill does transfer Bleeding, Disease, and Poison to minions, despite them being non-fleshy.",
+      "text": "錯誤：即使僕從沒有血肉，此技能仍會把流血、疾病和中毒轉移給它們。",
+      "reason": "Infuse Condition 14332/r2695760。保留三種病症及無血肉例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14332/variants/skill-version:gww:14332/notes/1",
+          "englishHash": "ecba91065705a6227cd76fdf9e8913afdef45b76db9839b24bca87e62105969a",
+          "evidenceHash": "3765ec2b8bc1b305aac9dc25f03c3fa5b8bb477d4aea70a470b163ce641748c4"
+        }
+      ]
+    },
+    {
+      "source": "* Even if the casting time of a spell is to be reduced to 0 by this spell, the spell cannot be activated while moving or while activating another skill and aftercast delay will still occur.\n* The cast time reduction applies before effects that lengthen it, like Nature's Renewal.\nSimilar to other enchantments that target a foe, foes affected by Well of the Profane or spirits cannot be targeted by this enchantment.",
+      "text": "* 即使此加持將魔法的施放時間縮短到 0，移動或啟動其他技能時仍不能使用該魔法，施放後也仍有延遲。\n* 先套用施法時間縮短，再套用 Nature's Renewal 等延長效果。\n與其他指定敵人為目標的加持相同，此加持無法指定受到褻瀆之池影響的敵人或靈。",
+      "reason": "Jaundiced Gaze 1749/r2721779。保留零施法時長、啟動限制、修正時序及兩類目標例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1749/variants/skill-version:gww:1749/notes/0",
+          "englishHash": "deea26a28f819b32a6fba3c170dcfb01bcd58d8b9c0bb78ddba17bf7d8db85f0",
+          "evidenceHash": "f52f996cefe0f273991515e2153e416bc975ebf93506c912902033c7e029a521"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Similar to other enchantments that target a foe, foes affected by Well of the Profane or spirits cannot be targeted by this enchantment.",
+      "text": "異常：與其他指定敵人為目標的加持相同，此加持無法指定受到褻瀆之池影響的敵人或靈。",
+      "reason": "Jaundiced Gaze 1749/r2721779。保留禁止目標及一致類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1749/variants/skill-version:gww:1749/notes/1",
+          "englishHash": "763dee8959a65782dab9d7003940fd06838e37dc853a50a7d47b77dbe8fc6b6e",
+          "evidenceHash": "f52f996cefe0f273991515e2153e416bc975ebf93506c912902033c7e029a521"
+        }
+      ]
+    },
+    {
+      "source": "* Multiple copies on different foes have cumulative health regeneration effect.\n* This hex will end on the target if the caster dies.\nSimilar to Augury of Death and enchantments with upkeep, if a hexed foe moves out of compass range of the caster, Life Siphon will end.",
+      "text": "* 在不同敵人身上維持多個此降咒，體力再生效果會累加。\n* 若施法者死亡，此降咒會從目標身上消失。\n如同 Augury of Death 和須維持的加持，受降咒的敵人若離開施法者的羅盤範圍，吸取生命便會結束。",
+      "reason": "Life Siphon 1751/r2733071。保留不同敵人可累加、死亡及距離終止。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1751/variants/skill-version:gww:1751/notes/0",
+          "englishHash": "d4a5c6d46ec17a5cd12d20f3de006d60e1192b4baaeebbf170fad017be02787b",
+          "evidenceHash": "46f51004a4d50510db7c7da22df5473f54f283da3cfd8c69ba26c54516ec61a0"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Similar to Augury of Death and enchantments with upkeep, if a hexed foe moves out of compass range of the caster, Life Siphon will end.",
+      "text": "異常：如同 Augury of Death 和須維持的加持，受降咒的敵人若離開施法者的羅盤範圍，吸取生命便會結束。",
+      "reason": "Life Siphon 1751/r2733071。保持施法者為中心及對照。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1751/variants/skill-version:gww:1751/notes/1",
+          "englishHash": "025ef78e1759690ceb4ecae8d18e09c49465ccbaaa269ebccb810541f0a07215",
+          "evidenceHash": "46f51004a4d50510db7c7da22df5473f54f283da3cfd8c69ba26c54516ec61a0"
+        }
+      ]
+    },
+    {
+      "source": "* The caster gains regeneration for each hexed foe.\n* If the caster has 20 Blood Magic, this skill can cause maximum health degeneration and regeneration on its own.\n* This hex will end on the target if the caster dies.\n* The regeneration you gain as a result of casting this spell on a foe does not appear in your Effects Monitor, and the regeneration ends for you if the hex ends on your target (for example, if it was removed from your target by an opposing Monk with Remove Hex).\nThe concise description fails to mention that the regeneration is gained for each hexed foe.",
+      "text": "* 每名受降咒的敵人都會使施法者得到體力再生。\n* 施法者的血魔法達 20 級時，單靠此技能即可造成最大體力衰減與再生。\n* 若施法者死亡，此降咒會從目標身上消失。\n* 對敵人施放此魔法所得的體力再生不會出現在效果監視器上。目標身上的降咒若結束，例如被敵方僧侶用降咒消除移除，你的這項再生也會結束。\n簡述省略了每名受降咒敵人都各自提供體力再生。",
+      "reason": "Life Transfer 1752/r2733074。保留每敵人、20 級、施法者死亡、顯示與目標降咒移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1752/variants/skill-version:gww:1752/notes/0",
+          "englishHash": "2e8b2c1c1328afe540db4a3e13cab6db3630bc6f7cf98c5fe113b2d51167137f",
+          "evidenceHash": "bc3ef404feddc8fbf54ca9a53dee7d72b75231187e3252f8992ebf36e1600311"
+        }
+      ]
+    },
+    {
+      "source": "bug: The concise description fails to mention that the regeneration is gained for each hexed foe.",
+      "text": "錯誤：簡述省略了每名受降咒敵人都各自提供體力再生。",
+      "reason": "Life Transfer 1752/r2733074。保持每名敵人各給予再生。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1752/variants/skill-version:gww:1752/notes/1",
+          "englishHash": "9aa09de8bde4b6cdeefd55b78cbbe8f5b9968c81fc7e007299d9d6023726edf1",
+          "evidenceHash": "bc3ef404feddc8fbf54ca9a53dee7d72b75231187e3252f8992ebf36e1600311"
+        }
+      ]
+    }
+  ]
+}

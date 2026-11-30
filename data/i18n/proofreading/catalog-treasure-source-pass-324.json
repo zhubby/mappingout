@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Treasure requires neither a key nor a lockpick. It drops one item on the ground and usually adds gold directly to your character's inventory.",
+      "text": "開啟寶藏無須鑰匙或開鎖工具。寶藏會在地上掉落一件物品，通常也會直接把金幣放入角色的背包。",
+      "reason": "Treasure 6326/r2723362 的 Contents 及 Notes 記載物品落地和金幣進背包。保留罕見無金幣的異常，因此用「通常」。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:046cb800aa7f8dee/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:a3abb88a7e87011c/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:847929e9b547e185/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:417fd6a3d27eab38/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:6e0bfd54ef9730ce/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:32c26da5d4ec85d0/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:6cd66176b847ddc2/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:ac83faeac9cf9f86/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:3bade4d1a8e17ea5/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:727bbaff94bc9f0e/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:e9eba943ca1b9937/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:18e7bed57fd8be70/details/0",
+          "englishHash": "e568a22448e3db3e1c631f5062e167496b7860e407f030c18f6c2275a3272c00",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        }
+      ]
+    },
+    {
+      "source": "Treasure quality decreases permanently for each character as they reveal more treasures. Waiting for treasure to become available again does not restore the initial reward quality.",
+      "text": "同一角色找到的寶藏越多，獎勵品質便會永久降低。等到寶藏可以再次開啟，也不會恢復初次的獎勵品質。",
+      "reason": "Treasure 6326/r2723362 將金幣及物品品質衰減按角色計算。permanently 表示等候期結束不會重置品質，保留此語義。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:046cb800aa7f8dee/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:a3abb88a7e87011c/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:847929e9b547e185/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:417fd6a3d27eab38/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:6e0bfd54ef9730ce/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:32c26da5d4ec85d0/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:6cd66176b847ddc2/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:ac83faeac9cf9f86/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:3bade4d1a8e17ea5/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:727bbaff94bc9f0e/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:e9eba943ca1b9937/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:18e7bed57fd8be70/details/1",
+          "englishHash": "4bea7ad96b3f279a256ad46ba26a127be8ba761e24cdd0fbf088db1b727e9eb7",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        }
+      ]
+    },
+    {
+      "source": "The Wiki estimates about 30 days per treasure. Opening one too early or obtaining loot from another treasure may reset the waiting period. MappingOut records dates only and cannot guarantee when a treasure resets.",
+      "text": "Wiki 估計每個寶藏約需等候 30 天。過早開啟寶藏或從另一個寶藏取得戰利品，都可能重置等候期。MappingOut 只記錄日期，無法保證寶藏何時重置。",
+      "reason": "Treasure 6326/r2723362 按角色及寶藏描述約 30 天的估計，將過早嘗試與成功領取其他寶藏列為可能重置等候期的情況。另保留專案只記錄日期的說明。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:046cb800aa7f8dee/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:a3abb88a7e87011c/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:847929e9b547e185/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:417fd6a3d27eab38/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "def8e29830ced9a6b3f3bd7b3e5b7ce57fd7e2a9a97625bb293900f2f354145e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:6e0bfd54ef9730ce/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:32c26da5d4ec85d0/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:6cd66176b847ddc2/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:ac83faeac9cf9f86/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:3bade4d1a8e17ea5/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:727bbaff94bc9f0e/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "32d64fa39a8c82835d6cf2010e48cc46454c04bba0375a79be8e56232c4372f3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:e9eba943ca1b9937/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:18e7bed57fd8be70/details/2",
+          "englishHash": "6293f31cf68139cac679ef2ef50608e7d96565480a36bdad0415d9f740639231",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        }
+      ]
+    },
+    {
+      "source": "Opening the treasure can spawn 3–5 fire-based djinn defenders. The Wiki documents an anomaly where no defenders appear.",
+      "text": "開啟寶藏時可能出現 3–5 隻火系巨靈守衛。Wiki 記載有時沒有守衛出現。",
+      "reason": "Do Not Touch 6375/r2691877 記載兩處寶藏各自的火系巨靈種類、3–5 隻，以及守衛有機率完全不出現的異常。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:e9eba943ca1b9937/details/3",
+          "englishHash": "82f41363afca460ba42cbd867b3d5a905af5eee9412cc08deab068261110e14f",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/treasure:3:18e7bed57fd8be70/details/3",
+          "englishHash": "82f41363afca460ba42cbd867b3d5a905af5eee9412cc08deab068261110e14f",
+          "evidenceHash": "96dbe7c53248bcadc763f1954eab3fb5b621c5f25b02b4f3f89011dcbfac845a"
+        }
+      ]
+    }
+  ]
+}

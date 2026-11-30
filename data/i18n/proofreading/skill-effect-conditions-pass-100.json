@@ -1,0 +1,799 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Snare ends after 90 seconds",
+      "text": "圈套會在 90 秒後結束。",
+      "reason": "Snare的90秒為陷阱期限，不是殘廢持續時間；名稱沿用現有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2518/variants/skill-version:gww:2518/effects/fixed:1/condition",
+          "englishHash": "a8303b4ec0bde5088c9bdbc3e91463f49695bd8db4baed73719c8fd86ad0090c",
+          "evidenceHash": "55bffdfd469080765eeb67e32322a7180e82987e7040d581d623e98633b936c1"
+        }
+      ]
+    },
+    {
+      "source": "Tripwire ends after 90 seconds",
+      "text": "絆網會在 90 秒後結束。",
+      "reason": "Tripwire的90秒為陷阱期限，不是擊倒或傷害期限；名稱沿用現有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6595/variants/skill-version:gww:6595/effects/fixed:1/condition",
+          "englishHash": "1afcebdba48a8c439bf45a16022e2aa55ac149512e38332790a8dae247faf450",
+          "evidenceHash": "facdca4a130f07e8149b9d571eea1f9ccbc0c33beda3774a5e1dde25c18933ff"
+        }
+      ]
+    },
+    {
+      "source": "Dust Trap ends after 90 seconds",
+      "text": "塵土陷阱會在 90 秒後結束。",
+      "reason": "Dust Trap的90秒為陷阱期限，與觸發後5秒逐秒效果分開；Notes傷害類型差異不納入此句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6571/variants/skill-version:gww:6571/effects/fixed:3/condition",
+          "englishHash": "ccc49f83d6561a1a30c64263b9d07a845809d8e7e49d67a7ab48fb42e9ff966d",
+          "evidenceHash": "037ced949bb9ae746b4600403261476b8743e2fee038d70acbf4e98d9bdfa509"
+        }
+      ]
+    },
+    {
+      "source": "Flame Trap ends after 90 seconds",
+      "text": "火焰陷阱會在 90 秒後結束。",
+      "reason": "Flame Trap的90秒為陷阱期限，與觸發後3秒效果及著火病症期限分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6572/variants/skill-version:gww:6572/effects/fixed:3/condition",
+          "englishHash": "16375ed8068777a0c9cc8677d11abf056705aa4946130018f43cf67f6dfb34b6",
+          "evidenceHash": "2b4fff3468f08443a25bba3f7ab1eee285d86f7596a21f0f75bed4f83c337b1b"
+        }
+      ]
+    },
+    {
+      "source": "Smoke Trap ends after 90 seconds",
+      "text": "煙霧陷阱會在 90 秒後結束。",
+      "reason": "Smoke Trap的90秒為陷阱期限，不是目盲或暈眩持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4284/variants/skill-version:gww:4284/effects/fixed:1/condition",
+          "englishHash": "bce910d93cf750e492a81fcf2ee00c035c1d0831aa4325a39f763460c2ae80d4",
+          "evidenceHash": "7a8f63c01eae61f45cf3f19d0d8cd4b0a4b1418c124b7ce55fb9c2237d3352ce"
+        }
+      ]
+    },
+    {
+      "source": "Spike Trap ends after 90 seconds",
+      "text": "尖刺陷阱會在 90 秒後結束。",
+      "reason": "Spike Trap的90秒為陷阱期限，與觸發後2秒連續效果分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4571/variants/skill-version:gww:4571/effects/fixed:3/condition",
+          "englishHash": "4bf60a9a3ea929657592015d728275dda65697f48c92f97cd01b1ac8b298ee53",
+          "evidenceHash": "9758b02c517ed756e2bb757710412eeec7ae8d23fea1ffd14f48e06733bea1f6"
+        }
+      ]
+    },
+    {
+      "source": "Barbed Trap ends after 90 seconds",
+      "text": "荊棘陷阱會在 90 秒後結束。",
+      "reason": "Barbed Trap的90秒為陷阱期限，不是殘廢及流血持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3715/variants/skill-version:gww:3715/effects/fixed:2/condition",
+          "englishHash": "d9b19b7a204a129fa6eb31e33bcc85016ac61fd6b8a911db1af856e2b9904c13",
+          "evidenceHash": "1548208090c99ad53c74aa2b5abab00cc1f1190df9a772ddb70e3722bfebb31e"
+        }
+      ]
+    },
+    {
+      "source": "These arrows deal 25% less damage",
+      "text": "這些箭造成的傷害降低 25%。",
+      "reason": "Dual Shot兩箭的傷害減少比例為25%；Notes額外加傷不減少，不把降低25%改為剩餘25%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3641/variants/skill-version:gww:3641/effects/fixed:0/label",
+          "englishHash": "c6fe4642d73d21fe5ce54b08444c317ed7cd4ea51beadc6a286331e6f4addbd3",
+          "evidenceHash": "453b93b7e9399440c2d116f684a03e479558dfa585a827af3916a98fc01e206d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3641/variants/skill-version:gww:3641/effects/fixed:0/condition",
+          "englishHash": "c6fe4642d73d21fe5ce54b08444c317ed7cd4ea51beadc6a286331e6f4addbd3",
+          "evidenceHash": "453b93b7e9399440c2d116f684a03e479558dfa585a827af3916a98fc01e206d"
+        }
+      ]
+    },
+    {
+      "source": "Knock down target foe for 2 seconds",
+      "text": "將目標敵人擊倒，持續 2 秒。",
+      "reason": "Gale的2秒是敵人擊倒期限；風系魔法不足的50%失敗條件為另句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1805/variants/skill-version:gww:1805/effects/fixed:0/condition",
+          "englishHash": "0b05b383c4bccacf37ca4580f98bd78ba488c4f6860642a79f209ae4e5edbaa9",
+          "evidenceHash": "94b3406f755928f9dbbd9cf2932c28846a4db3667358756e4db54a97d57684d5"
+        }
+      ]
+    },
+    {
+      "source": "Piercing Trap ends after 90 seconds",
+      "text": "刺穿陷阱會在 90 秒後結束。",
+      "reason": "Piercing Trap的90秒為陷阱期限；名稱沿用現有刺穿陷阱，不批准其他碎甲加傷機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51917/variants/skill-version:gww:51917/effects/fixed:2/condition",
+          "englishHash": "5b142c851a0e4251f949f513f258a3d0a56c62294e8122daaa07bb21c745d0ec",
+          "evidenceHash": "61a9149f265f05de89210f568cfce748d6b70d0580d30ee7959c9084b47210de"
+        }
+      ]
+    },
+    {
+      "source": "Weakness Trap ends after 90 seconds",
+      "text": "虛弱陷阱會在 90 秒後結束。",
+      "reason": "Weakness Trap的90秒為陷阱期限，與虛弱持續時間及夏爾擊倒分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65951/variants/skill-version:gww:65951/effects/fixed:2/condition",
+          "englishHash": "1742e327568dd4a341c725c5e00b9e8253f37e12e69e82c6268587e76cf8ad5e",
+          "evidenceHash": "3f22305ea7b868e7e7806541dbbe4401126fe1536d08d94d2d5e40a8df5048ee"
+        }
+      ]
+    },
+    {
+      "source": "These arrows deal 40…25% less damage",
+      "text": "這些箭造成的傷害降低 40…25%。",
+      "reason": "Triple Shot按固定正文保留40…25%減傷；Notes實際為50…35%的來源差異明列，額外加傷不受減傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41144/variants/skill-version:gww:41144/effects/growth:0:var1/condition",
+          "englishHash": "339beea41356a5d9943842b1ac9f065bbfc8141d9f581c4a6fce98471b9499ca",
+          "evidenceHash": "0c4e135b7be69a280d08562cb910d3e3663ef10d2d9687657632f0b2b64ae9be"
+        }
+      ]
+    },
+    {
+      "source": "Shock Arrow has 25% armor penetration",
+      "text": "電擊之箭具有 25% 護甲穿透率。",
+      "reason": "Shock Arrow的25%是護甲穿透，不是額外雷擊傷害或機率；碎甲回能條件不帶入此句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/effects/fixed:5/label",
+          "englishHash": "dbf4a79dee907b3322670e33fa4ad56e4488543e2565b473d257f5fc761b3df0",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2396/variants/skill-version:gww:2396/effects/fixed:5/condition",
+          "englishHash": "dbf4a79dee907b3322670e33fa4ad56e4488543e2565b473d257f5fc761b3df0",
+          "evidenceHash": "6623d837d859fc66b7ecfe8fb482d944ec1ca10041efbb00b62d476fa015c8e0"
+        }
+      ]
+    },
+    {
+      "source": "Steal 10…42…50 Health from target foe",
+      "text": "從目標敵人竊取 10…42…50 點體力。",
+      "reason": "Angorodon Gaze由使用者竊取敵人體力，不改為治療；自身病症只限定另項回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51863/variants/skill-version:gww:51863/effects/growth:0:var1/condition",
+          "englishHash": "e85c3b2f3b5218031eadb483f0053e176f85ad31fb28584e2e1a9f68574820f6",
+          "evidenceHash": "0a8d4ba98b7a9b958c5d737c095407341be2c6599f8e0d9860b3d55a32722337"
+        }
+      ]
+    },
+    {
+      "source": "Viper's Nest expires after 90 seconds",
+      "text": "毒蛇之巢會在 90 秒後失效。",
+      "reason": "Viper Nest的90秒為陷阱期限，不是中毒持續時間；名稱沿用現有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6515/variants/skill-version:gww:6515/effects/fixed:2/condition",
+          "englishHash": "aee3b042a5db520692470b36509f05bba168967fb7ca249638973908dd91f231",
+          "evidenceHash": "5de19ed2be0270b01c20f1e4defd9b721d5cfc7ef507f589b535590b1627b0fc"
+        }
+      ]
+    },
+    {
+      "source": "Black Powder Mine ends after 90 seconds",
+      "text": "黑火藥地雷會在 90 秒後結束。",
+      "reason": "Black Powder Mine的90秒為陷阱期限；Notes火焰傷害差異不納入此句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64161/variants/skill-version:gww:64161/effects/fixed:2/condition",
+          "englishHash": "c2b7dba549f249f0822a1f89a4f218839f89b8a4267a2a0a5cd1d2bec28a2271",
+          "evidenceHash": "aab5486a73bf4620046175b52cc5aa92414966e5ee63f9e8384c048985a0f0ef"
+        }
+      ]
+    },
+    {
+      "source": "Hold Lee Sa's ashes for 5…13…15 seconds",
+      "text": "持有李莎的骨灰，持續 5…13…15 秒。",
+      "reason": "Energetic Was Lee Sa的Hold為持有而非儲存；持有再生與放下回能另列，人物名沿用現有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51888/variants/skill-version:gww:51888/effects/growth:0:var1/condition",
+          "englishHash": "87353ed182a30f67465e10a0c0561c5c592da29881d092325a3ef566de2d1134",
+          "evidenceHash": "4b28dcb2dc9f26e1c16fe1d01870851fdf704dbe72abd9f808c255f1413faa2d"
+        }
+      ]
+    },
+    {
+      "source": "Hold Khanhei's ashes for 5…10…11 seconds",
+      "text": "持有漢何的骨灰，持續 5…10…11 秒。",
+      "reason": "Vengeful Was Khanhei的Hold為持有；受敵人攻擊才竊取體力為另句，漢何沿用既有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2978/variants/skill-version:gww:2978/effects/growth:0:var1/condition",
+          "englishHash": "76784c825eeec7c2f07aa2c85e8da8162d29f5351b7ce273467250b2dea86466",
+          "evidenceHash": "497f39fd90b45554003c248d6e4f3661618c74d15016dc9d4330c1c4cc6eb125"
+        }
+      ]
+    },
+    {
+      "source": "Hold Li Ming's ashes for 5…17…20 seconds",
+      "text": "持有李明的骨灰，持續 5…17…20 秒。",
+      "reason": "Pure Was Li Ming的Hold為持有而非按住按鈕；持有縮短病症與放下移除病症分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51885/variants/skill-version:gww:51885/effects/growth:0:var1/condition",
+          "englishHash": "d4e1d5c138201693251a32b65823bbd185b35ead1987c25df4003ae4d40cc25d",
+          "evidenceHash": "8ab87e35ed78472427023f43373641378df50292b45426d619da82bf1feefda0"
+        }
+      ]
+    },
+    {
+      "source": "Hold Naomei's ashes for up to 45 seconds",
+      "text": "持有娜歐梅的骨灰，最多 45 秒。",
+      "reason": "Lively Was Naomei允許提前放下；45秒是持有上限，不是復活延遲或復活體力比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5887/variants/skill-version:gww:5887/effects/fixed:1/condition",
+          "englishHash": "a0fab21da56505dcb6710e2d6e627f932f9fc3f895707eeb7aa3cc70c1d69e2a",
+          "evidenceHash": "d17f6ab5e150b3221d3672f43fde782f1c95490fc2e5594bcb65d11cf74e4ce6"
+        }
+      ]
+    },
+    {
+      "source": "That foe becomes Dazed for 3…8…9 seconds",
+      "text": "該敵人陷入暈眩，持續 3…8…9 秒。",
+      "reason": "Beguiling Haze的暈眩由敵人承受；使用者暗影步是前句，不把數字當移動時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4421/variants/skill-version:gww:4421/effects/growth:0:var1/condition",
+          "englishHash": "f7a5143e14e91ea9a1efe66fd2ab2ce57687122c681a1ffd8d8347a21f86f4c6",
+          "evidenceHash": "107573518d5d81bc4c2db0e159d6e3bd5f51b56a4c9b086b87264fc75623d8bf"
+        }
+      ]
+    },
+    {
+      "source": "Touch target foe to deal 20…56…65 damage",
+      "text": "接觸目標敵人，造成 20…56…65 點傷害。",
+      "reason": "Vile Touch的Touch為接觸技能而非觸控；來源未指定傷害類型，不新增類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16192/variants/skill-version:gww:16192/effects/growth:0:var1/condition",
+          "englishHash": "e332c53b42504c77f465b0c72fa70514795dbda97286ab5a703fcdcadaaccc3d",
+          "evidenceHash": "1f936e9eef79e47d56ed80c0743c3f46dbff14bd5f683b38bd2db090ade788be"
+        }
+      ]
+    },
+    {
+      "source": "Hold Songkai's ashes for up to 45 seconds",
+      "text": "持有松凱的骨灰，最多 45 秒。",
+      "reason": "Attuned Was Songkai的45秒為持有上限；能量消耗百分比不納入此句，松凱沿用現有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5084/variants/skill-version:gww:5084/effects/fixed:1/condition",
+          "englishHash": "ab111b5b7ebf49b102ffd7632b0eba594e40c3b58af751ba0503332439e58a32",
+          "evidenceHash": "22e7b4b21e1252ea18d75253c1be1deff96ee8c5c276abcc52965ae70f4c7720"
+        }
+      ]
+    },
+    {
+      "source": "Lightning Hammer has 25% armor penetration",
+      "text": "閃電之鎚具有 25% 護甲穿透率。",
+      "reason": "Lightning Hammer兩版本同為25%護甲穿透；只有PvE施加碎甲，且Notes在傷害計算後，不擴大PvP機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/effects/fixed:2/label",
+          "englishHash": "faa7b33569e882512303c8455801d4169d5e6fea205a197078bb535c72f58f06",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:302376/effects/fixed:1/label",
+          "englishHash": "faa7b33569e882512303c8455801d4169d5e6fea205a197078bb535c72f58f06",
+          "evidenceHash": "61b9f62d29c8fe33cfc34c0c8acf5b8e3604a0c8f76eddead0dd461fcd6e8dca"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:1940/effects/fixed:2/condition",
+          "englishHash": "faa7b33569e882512303c8455801d4169d5e6fea205a197078bb535c72f58f06",
+          "evidenceHash": "7b07d7749861d4783f3eb1d5c4069bd9764c4e1ef3d902c82476ef05b1d07944"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1940/variants/skill-version:gww:302376/effects/fixed:1/condition",
+          "englishHash": "faa7b33569e882512303c8455801d4169d5e6fea205a197078bb535c72f58f06",
+          "evidenceHash": "61b9f62d29c8fe33cfc34c0c8acf5b8e3604a0c8f76eddead0dd461fcd6e8dca"
+        }
+      ]
+    },
+    {
+      "source": "Steal up to 5…37…45 Health from target foe",
+      "text": "從目標敵人竊取最多 5…37…45 點體力。",
+      "reason": "Blood of the Aggressor保留up to上限；敵人攻擊時虛弱為另句，竊取不是治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1741/variants/skill-version:gww:1741/effects/growth:0:var1/condition",
+          "englishHash": "f7f85f6e457bda64f31ce427f5732d72c6938b4291cce18710404bc26728d23c",
+          "evidenceHash": "c92e1ada59cc7ab36c88ab8667a18c5db979f820c6f0cb795d8c9f2511c6153f"
+        }
+      ]
+    },
+    {
+      "source": "That foe is also Crippled for 8…15 seconds",
+      "text": "該敵人也陷入殘廢，持續 8…15 秒。",
+      "reason": "You Move Like a Dwarf的殘廢由目標敵人承受；不把擊倒與殘廢期限合併。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58320/variants/skill-version:gww:58320/effects/growth:0:var2/condition",
+          "englishHash": "7621c59aaa0c6e8ab685c981ada6f685f5ee2d5c822a5954543cf3868c809550",
+          "evidenceHash": "a807b8be8e509a4d504dfe6212d366c8e139f24a9fe04587147e171752582674"
+        }
+      ]
+    },
+    {
+      "source": "Shoot 3 arrows simultaneously at target foe",
+      "text": "同時向目標敵人射出 3 支箭。",
+      "reason": "Triple Shot同時射出三箭，不是依次三次攻擊；減傷與Notes差異另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41144/variants/skill-version:gww:41144/effects/fixed:1/label",
+          "englishHash": "81887e23611de259ba0ac20c16b45a4863ba71468682e9fd23b1a9496a519603",
+          "evidenceHash": "0c4e135b7be69a280d08562cb910d3e3663ef10d2d9687657632f0b2b64ae9be"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41144/variants/skill-version:gww:41144/effects/fixed:1/condition",
+          "englishHash": "81887e23611de259ba0ac20c16b45a4863ba71468682e9fd23b1a9496a519603",
+          "evidenceHash": "0c4e135b7be69a280d08562cb910d3e3663ef10d2d9687657632f0b2b64ae9be"
+        }
+      ]
+    },
+    {
+      "source": "Steal up to 15…51…60 Health from target foe",
+      "text": "從目標敵人竊取最多 15…51…60 點體力。",
+      "reason": "Vampiric Spirit保留up to竊取上限；10秒體力再生為另句，不改為治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1781/variants/skill-version:gww:1781/effects/growth:0:var1/condition",
+          "englishHash": "74b30b5646f8625a6b834d385c3f50b66acf4fe7aab4d7f4ffcb15ee1b61c7b2",
+          "evidenceHash": "4ab593f8c5d62fd68e785b1220552b418ba05e69dd5d6ed3fd206d16ef675992"
+        }
+      ]
+    },
+    {
+      "source": "Steal up to 18…52…60 Health from target foe",
+      "text": "從目標敵人竊取最多 18…52…60 點體力。",
+      "reason": "Vampiric Gaze保留up to竊取上限；不把敵人失去及使用者獲得合併成治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1780/variants/skill-version:gww:1780/effects/growth:0:var1/condition",
+          "englishHash": "df4a6468a772fefd16f2ac79c2c3d49674cbc1bd45771f95b1e581c389769dd4",
+          "evidenceHash": "9aa29643e68424357bff987460392a760fe11171d666b50afbd30e70943a390d"
+        }
+      ]
+    },
+    {
+      "source": "Steal up to 20…56…65 Health from target foe",
+      "text": "從目標敵人竊取最多 20…56…65 點體力。",
+      "reason": "Blood Drinker的竊取上限獨立；自身體力高於90%才承受流血，不擴大到竊取前置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1735/variants/skill-version:gww:1735/effects/growth:0:var1/condition",
+          "englishHash": "a81bb7d572c69da6634815f20c25f3390b8b0f6d7a78f0976a03eed5e16cba53",
+          "evidenceHash": "e1ca351120e59e7667999dd7f956db14b37992939bb705707ae83fb0f4f8422c"
+        }
+      ]
+    },
+    {
+      "source": "They come back to life with 10…77…94% Health",
+      "text": "這些動物夥伴復活時具有 10…77…94% 體力。",
+      "reason": "Revive Animal復活範圍內所有己方動物夥伴；百分比不是治療量或施法者體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6504/variants/skill-version:gww:6504/effects/growth:0:var1/condition",
+          "englishHash": "4f8d63dda1e86152a86594757629ed067ecbcee3713d254d6ee5f6be9a5f25be",
+          "evidenceHash": "4338c4b081ed88c3171e90f651de7888f5ebe9a5d430b886b9ea190e10e0f4d9"
+        }
+      ]
+    },
+    {
+      "source": "Those foes are set on fire for 1…3…3 seconds",
+      "text": "這些敵人著火，持續 1…3…3 秒。",
+      "reason": "Incendiary Arrows使目標與附近命中的敵人著火；數列為病症持續時間，沿用既有Burning術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4092/variants/skill-version:gww:4092/effects/growth:0:var2/condition",
+          "englishHash": "f8523eb89b59f26e6400106500a3048048ffd65f4c396b58e19daa1f2aed7d89",
+          "evidenceHash": "3af1ce967461397a2af5efb1036f4d19e968880a89e9bf458b81b1c85a681a24"
+        }
+      ]
+    },
+    {
+      "source": "Verata's Aura ends after 120…264…300 seconds",
+      "text": "芙瑞達的靈氣會在 120…264…300 秒後結束。",
+      "reason": "Verata Aura期限限定本次加持；Notes重施獨立計時且非持續光環，來源差異明列，名稱沿用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16189/variants/skill-version:gww:16189/effects/growth:0:var1/condition",
+          "englishHash": "35644309f0009f8749abbeeeccdaac3d51371146774c0265838653d458cb3304",
+          "evidenceHash": "0036d2dcc1fabd477ca32806ad0241188e529fbe28fe8f71aa5ffa09db1da4fc"
+        }
+      ]
+    },
+    {
+      "source": "Hold Glaive's ashes for up to 30…54…60 seconds",
+      "text": "持有葛雷薇的骨灰，最多 30…54…60 秒。",
+      "reason": "Destructive Was Glaive兩版本共用持有期限；各自20%與10%護甲穿透不混用，人物名沿用現有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:3064/effects/growth:0:var1/condition",
+          "englishHash": "ea196805b6f605f867eae87cab16ec61a7de904df253ea03f42b8c6bd759424c",
+          "evidenceHash": "25aba6773c69ec2e8d68fecd9e98117c77ffc9c202c8bc86d8f785ecae774873"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:243841/effects/growth:0:var1/condition",
+          "englishHash": "ea196805b6f605f867eae87cab16ec61a7de904df253ea03f42b8c6bd759424c",
+          "evidenceHash": "3b1e37956ad770d1e21fad64f25d541bb3292373d269fc09434841a62eb5ee79"
+        }
+      ]
+    },
+    {
+      "source": "Hold Tanasen's ashes for up to 5…17…20 seconds",
+      "text": "持有譚納辛的骨灰，最多 5…17…20 秒。",
+      "reason": "Tranquil Was Tanasen的Hold為持有上限；護甲與不可中斷只在持有期間生效，名稱沿用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4217/variants/skill-version:gww:4217/effects/growth:0:var1/condition",
+          "englishHash": "7c7a3006d200f05a2422e8ad9fa96e7d29e67928e210e6ef821d72bbe86a661d",
+          "evidenceHash": "145df8a3befe572ff21d980f8a51d3b42f54555d7ed3b84b326558fff89c5c7b"
+        }
+      ]
+    },
+    {
+      "source": "Hold Xinrae's ashes for up to 15…51…60 seconds",
+      "text": "持有欣雷的骨灰，最多 15…51…60 秒。",
+      "reason": "Defiant Was Xinrae的持有上限與單次受擊體力限制分開；放下才竊取附近敵人體力，名稱沿用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4344/variants/skill-version:gww:4344/effects/growth:0:var1/condition",
+          "englishHash": "2de16d9302418c9a6d655d35fabeabdbbba7918aa9951ea144480dfecfe99040",
+          "evidenceHash": "61de2cba32c19230fbd2ed0a68d2fb541b592982945b9d0c499ad7fb31317e77"
+        }
+      ]
+    },
+    {
+      "source": "Soul Twisting ends after 1…3…3 Binding Rituals",
+      "text": "使用 1…3…3 次縛靈儀式後，生靈扭轉結束。",
+      "reason": "Soul Twisting兩版本共用儀式次數上限；PvE立即回充與PvP加快回充分開，沿用縛靈儀式術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/effects/growth:0:var1/condition",
+          "englishHash": "c6d67f957d1a16db0a7290bc3d2727282ceb149f1067dcb98a39904799d85a07",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/growth:0:var1/condition",
+          "englishHash": "c6d67f957d1a16db0a7290bc3d2727282ceb149f1067dcb98a39904799d85a07",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        }
+      ]
+    },
+    {
+      "source": "Hold Daoshen's ashes for up to 15…51…60 seconds",
+      "text": "持有道森的骨灰，最多 15…51…60 秒。",
+      "reason": "Cruel Was Daoshen持有期限與放下雷擊傷害分開；人物名沿用現有顯示，不新增名稱批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2822/variants/skill-version:gww:2822/effects/growth:0:var1/condition",
+          "englishHash": "ac0f426d713f07b7196f6dd63e1eca38c067829fdb8c3ed2e7b36ea9115fbe99",
+          "evidenceHash": "b9f736a33599a8296e36512e22e566ed04557ec3429a5119230d5ff1529b32f2"
+        }
+      ]
+    },
+    {
+      "source": "Hold Kuurong's ashes for up to 15…51…60 seconds",
+      "text": "持有古朗的骨灰，最多 15…51…60 秒。",
+      "reason": "Grasping Was Kuurong允許提前放下；期限不是放下時擊倒持續時間，人物名沿用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3140/variants/skill-version:gww:3140/effects/growth:0:var1/condition",
+          "englishHash": "18f0e13c48cdb3125816dc487d6ff96d17a13ff1c9597070ba54aa30beb3a522",
+          "evidenceHash": "6a32a5b8d462204666d09988574e7a0c851bc7437c527c9c1c90d777b477c2cf"
+        }
+      ]
+    },
+    {
+      "source": "Hold Lingwah's ashes for up to 10…50…60 seconds",
+      "text": "持有琳葳的骨灰，最多 10…50…60 秒。",
+      "reason": "Anguished Was Lingwah持有與放下分開；Notes死亡掉落不回充的差異不帶入期限句，人物名沿用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6365/variants/skill-version:gww:6365/effects/growth:0:var1/condition",
+          "englishHash": "fa1159f810abf77a2ced9940dfa196ea783f392c05f3fb5385ca37181eaac507",
+          "evidenceHash": "9a092fb81618f3e8035c6b36c3e3f24eba348c81ee02dcf324850d2bd146ac83"
+        }
+      ]
+    },
+    {
+      "source": "Hold Mingson's ashes for up to 15…51…60 seconds",
+      "text": "持有明森的骨灰，最多 15…51…60 秒。",
+      "reason": "Blind Was Mingson的持有上限與放下目盲期限分開；人物名沿用現有顯示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5893/variants/skill-version:gww:5893/effects/growth:0:var1/condition",
+          "englishHash": "10536350315db5afaa9d81ae10f617546bc26362580317d6d63f8d7cd9fbe02d",
+          "evidenceHash": "5b343b0a011920643075ddb6141137dce2d978a598e2d4ddb7d8883557cdf3f8"
+        }
+      ]
+    },
+    {
+      "source": "Hold Vorizun's ashes for up to 15…51…60 seconds",
+      "text": "持有莫里諾的骨灰，最多 15…51…60 秒。",
+      "reason": "Mighty Was Vorizun的持有上限與護甲、最大能量增加分開；人物名沿用現有顯示，不新增名稱批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1040/variants/skill-version:gww:1040/effects/growth:0:var1/condition",
+          "englishHash": "fc814e850e8b29f4326d2b64ed4d06ba9b97c9646325dea3f3f6480ddad8112a",
+          "evidenceHash": "1558ec086100ca49bfce2f16492c8589d3422fa278bc8fc8b22a80dbcb4a53d5"
+        }
+      ]
+    },
+    {
+      "source": "Touch target foe to steal up to 29…65…74 Health",
+      "text": "接觸目標敵人，竊取最多 29…65…74 點體力。",
+      "reason": "Vampiric Bite與Vampiric Touch共用接觸竊取句；保留up to，不改為普通傷害或治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1779/variants/skill-version:gww:1779/effects/growth:0:var1/condition",
+          "englishHash": "c1f0a6d5e65394794e9ee66a388ad2d57cef26da24a3523ee3eb7753e5fda5ed",
+          "evidenceHash": "a35ba4e09ac4745b1106a218cbe212749323851bd2c530ccd64359bdc222f691"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1783/variants/skill-version:gww:1783/effects/growth:0:var1/condition",
+          "englishHash": "c1f0a6d5e65394794e9ee66a388ad2d57cef26da24a3523ee3eb7753e5fda5ed",
+          "evidenceHash": "770cbb65575778747282839c512e4f92ed172a839dc06ea67ac0532e3da6c390"
+        }
+      ]
+    },
+    {
+      "source": "Exploit nearest corpse to gain 50…234…280 Health",
+      "text": "利用最近的屍體，獲得 50…234…280 點體力。",
+      "reason": "Soul Feast利用最靠近使用者的屍體取得體力；不是選取仍存活目標或治療他人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16186/variants/skill-version:gww:16186/effects/growth:0:var1/condition",
+          "englishHash": "b4847478ce47f42296c2d06ff39a67ec6bdddf2c7192409606f3388bbac07951",
+          "evidenceHash": "997c6fed004d534b8a6a4ceea57d65065dac806ba8809bb580c1f3e139e2d49f"
+        }
+      ]
+    },
+    {
+      "source": "Resurrected party members deal 25…33% more damage",
+      "text": "復活的小隊成員造成的傷害增加 25…33%。",
+      "reason": "By Ural Hammer的比例只屬受此效果復活的小隊成員；30秒到期死亡與死亡懲罰例外不納入此句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64072/variants/skill-version:gww:64072/effects/growth:0:var1/condition",
+          "englishHash": "81bdfb03695d49be65579d42c23fa440ab0fcafc2bafd1bba519862367d648b8",
+          "evidenceHash": "3659fc25db2a32845bfeb69cff163153e23534796d9a0d61f96673cf2a2d83f8"
+        }
+      ]
+    },
+    {
+      "source": "These arrows strike for +5…17…20 damage if they hit",
+      "text": "這些箭命中時，造成額外 +5…17…20 點傷害。",
+      "reason": "Barrage來源正號表示額外傷害，且需命中；移除準備效果與最多相鄰五敵人為另句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1728/variants/skill-version:gww:1728/effects/growth:0:var1/condition",
+          "englishHash": "8bc92df0d1c07c4b74d2fb81fbb6e6cbcd47c1279893f1d09fac892dede891f6",
+          "evidenceHash": "0c557f325b80509bd517a3952c00ec093405d5393ec0e99246fc011ee2d2d7d5"
+        }
+      ]
+    },
+    {
+      "source": "Give target ally a Brutal Weapon for 10…34…40 seconds",
+      "text": "給予目標盟友殘暴武裝，持續 10…34…40 秒。",
+      "reason": "Brutal Weapon為給予盟友武器魔法的期限；盟友未受加持才有加傷，不把加傷條件變為施放限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6360/variants/skill-version:gww:6360/effects/growth:0:var1/condition",
+          "englishHash": "3e043b1a260c2670923233f57a6742a8ebe6c9c8c2a6a19ba186420df507910e",
+          "evidenceHash": "568a0f38cffe4aec81a469629ef8b69c8bed0f86ea362dd4024f4b4cd182d2c5"
+        }
+      ]
+    },
+    {
+      "source": "Otherwise, that foe moves 66% slower for 1…4…5 seconds",
+      "text": "否則，該敵人的移動速度降低 66%，持續 1…4…5 秒。",
+      "reason": "Freezing Gust的otherwise是未受水系降咒分支；速度降低66%，不是剩餘66%或無條件同時造成冰冷傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16256/variants/skill-version:gww:16256/effects/fixed:2/label",
+          "englishHash": "97454eed06b1b72590202adf961489dce635a1aee5cf13445799e7c2ad66729a",
+          "evidenceHash": "09b61ffae2108a4cda959cb54b4cde75ab8c2d258042c37543a88560541d6af8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16256/variants/skill-version:gww:16256/effects/growth:0:var2/condition",
+          "englishHash": "97454eed06b1b72590202adf961489dce635a1aee5cf13445799e7c2ad66729a",
+          "evidenceHash": "09b61ffae2108a4cda959cb54b4cde75ab8c2d258042c37543a88560541d6af8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16256/variants/skill-version:gww:16256/effects/fixed:2/condition",
+          "englishHash": "97454eed06b1b72590202adf961489dce635a1aee5cf13445799e7c2ad66729a",
+          "evidenceHash": "09b61ffae2108a4cda959cb54b4cde75ab8c2d258042c37543a88560541d6af8"
+        }
+      ]
+    },
+    {
+      "source": "Serpent's Quickness ends if your Health drops below 50%",
+      "text": "若你的體力低於 50%，蛇之敏捷便結束。",
+      "reason": "Serpent Quickness按固定來源保留嚴格低於50%；Notes實際須在低於50%時承受直接傷害，犧牲或衰減不結束的差異明列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6590/variants/skill-version:gww:6590/effects/fixed:2/label",
+          "englishHash": "9fd6ab2bb9a752194ac879e2ac7ddc9f420e89c876ac763ed19234f553daf3b5",
+          "evidenceHash": "08e2e6214e7dbc816d0f8c57c15c22c1838c711322c65a5de478b7af36ae0b79"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6590/variants/skill-version:gww:6590/effects/fixed:2/condition",
+          "englishHash": "9fd6ab2bb9a752194ac879e2ac7ddc9f420e89c876ac763ed19234f553daf3b5",
+          "evidenceHash": "08e2e6214e7dbc816d0f8c57c15c22c1838c711322c65a5de478b7af36ae0b79"
+        }
+      ]
+    },
+    {
+      "source": "That foe and all adjacent foes take 5…41…50 holy damage",
+      "text": "該敵人與所有相鄰敵人受到 5…41…50 點神聖傷害。",
+      "reason": "Signet of Judgment PvP傷害較低且半程；相鄰不擴大為附近，半程限制不移入PvE。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1720/variants/skill-version:gww:148636/effects/growth:0:var1/condition",
+          "englishHash": "2e326a47e29bbac4f1c9f24f4ce1fee8da2be450947420c9e138621ed3469433",
+          "evidenceHash": "bc711030f0a7785ede69f1d6df70d2daabf07858712184e02d988b0181cf1635"
+        }
+      ]
+    },
+    {
+      "source": "That foe and all adjacent foes take 15…63…75 holy damage",
+      "text": "該敵人與所有相鄰敵人受到 15…63…75 點神聖傷害。",
+      "reason": "Signet of Judgment PvE傷害數列與PvP分開；來源限定相鄰敵人，不擴大為附近。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1720/variants/skill-version:gww:1720/effects/growth:0:var1/condition",
+          "englishHash": "ab305339bf5ac86b13f0018eb325f66dedfd2e1f3ab4d0108ca0be3d8cfbdcab",
+          "evidenceHash": "23c3e733b23d50b48e1657775671137c1df8ddb41b0f071d5a2f8b128c623bc9"
+        }
+      ]
+    },
+    {
+      "source": "They are returned to life with 25% Health and zero Energy",
+      "text": "他們復活時具有 25% 體力，能量為零。",
+      "reason": "Light of Dwayna復活範圍內已死亡小隊成員；25%體力與零能量分開，不移植Naomei可繞過Frozen Soil的機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2779/variants/skill-version:gww:2779/effects/fixed:0/label",
+          "englishHash": "be099cf1305885171988d489b31f6b773b83793c7fe1106bfb23b2c42af53199",
+          "evidenceHash": "2d80c5c7d02e46d27b099e4bffb543e489414deb24898a47c0e2593034b6959b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2779/variants/skill-version:gww:2779/effects/fixed:0/condition",
+          "englishHash": "be099cf1305885171988d489b31f6b773b83793c7fe1106bfb23b2c42af53199",
+          "evidenceHash": "2d80c5c7d02e46d27b099e4bffb543e489414deb24898a47c0e2593034b6959b"
+        }
+      ]
+    },
+    {
+      "source": "Hexed foes within the Well of Darkness miss 50% of the time",
+      "text": "暗夜之池內受到降咒的敵人有 50% 機率攻擊失誤。",
+      "reason": "Well of Darkness的hexed為受到降咒，miss為攻擊失誤機率；不是敵人施咒或錯過一半時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15418/variants/skill-version:gww:15418/effects/fixed:2/label",
+          "englishHash": "79195458da0630ae8d3483e2bcca5f5d35e9d38004a9068e287f75032b16175b",
+          "evidenceHash": "037bd4ef9ce88f632cce9fc65d21da4057b2da555050f3251bf68314e9efcae0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15418/variants/skill-version:gww:15418/effects/fixed:2/condition",
+          "englishHash": "79195458da0630ae8d3483e2bcca5f5d35e9d38004a9068e287f75032b16175b",
+          "evidenceHash": "037bd4ef9ce88f632cce9fc65d21da4057b2da555050f3251bf68314e9efcae0"
+        }
+      ]
+    },
+    {
+      "source": "Warrior's Endurance cannot raise your Energy above 10…22…25",
+      "text": "戰士忍耐態勢的回能無法使你的能量超過 10…22…25 點。",
+      "reason": "Warrior Endurance兩版本同回能上限；限制此技能提升現有能量，不是角色最大能量屬性，名稱沿用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4077/variants/skill-version:gww:4077/effects/growth:0:var2/condition",
+          "englishHash": "50793e467cc7916bf9ddeb106ff16b8db7b0a5c1f7fbded7e22b95c612aa46c3",
+          "evidenceHash": "a2161d210d6929a1f733ecb3b9d9d863d242178ff111b8859daceb14056dbc54"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4077/variants/skill-version:gww:202639/effects/growth:0:var2/condition",
+          "englishHash": "50793e467cc7916bf9ddeb106ff16b8db7b0a5c1f7fbded7e22b95c612aa46c3",
+          "evidenceHash": "4417c5493ecb758c776f88c216712b01c318efbce2a6a694d204a7e09704d957"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Your animal companion attempts an Enraged Lunge that deals +3…19…23 damage (maximum bonus 60) for each recharging Beast Mastery skill",
+      "text": "你的動物夥伴會嘗試使用 Enraged Lunge；你每有一個正在冷卻的野獸支配技能，此攻擊便額外造成 +3…19…23 點傷害，總傷害加成最高為 60。",
+      "reason": "固定Enraged Lunge PvP修訂2738428：寵物嘗試攻擊；依施法者正在冷卻的野獸支配技能數量增加傷害，並非冷卻開始或完成事件。每項技能提供+3…19…23點加成，總加成最高60點；不增加遊戲內驗證或人工批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:215073/effects/fixed:1/label",
+          "englishHash": "605ce0d01de143595f6b0c095db626d42ab4dc823352d48259b64b2e0372e1ff",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:215073/effects/growth:0:var1/condition",
+          "englishHash": "605ce0d01de143595f6b0c095db626d42ab4dc823352d48259b64b2e0372e1ff",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2569/variants/skill-version:gww:215073/effects/fixed:1/condition",
+          "englishHash": "605ce0d01de143595f6b0c095db626d42ab4dc823352d48259b64b2e0372e1ff",
+          "evidenceHash": "01b765ae40fcee122c4fed238a835a2529e613a4e36f543a2580a13c674d4236"
+        }
+      ]
+    }
+  ]
+}

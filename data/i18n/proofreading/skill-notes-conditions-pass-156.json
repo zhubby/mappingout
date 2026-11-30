@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Used with Boon of Creation at rank 12, this skill can reduce the cost of binding rituals to 0 energy.\n* While this skill has no casting time, it cannot be used while performing other actions or while knocked down.\n* Distracting Shot is the only interrupt that disables Soul Twisting's effects.\n** Interrupted rituals will not benefit from this skill's instant recharge effect and will be disabled by that attack.\n** In contrast, those interrupted by Psychic Distraction will benefit from this skill's instant recharge effect, even though they will have been disabled briefly.",
+      "text": "* 搭配第12階的創物者恩賜使用時，此技能可使縛靈儀式的能量成本降至0。\n* 雖然此技能沒有施法時間，仍無法在進行其他動作或倒地時使用。\n* 震暈之箭是唯一會使生靈扭轉效果失效的中斷技能。\n** 被該攻擊中斷的儀式不會受益於此技能的立即完成冷卻效果，而且會被該攻擊停用。\n** 相較之下，被心靈錯亂中斷的儀式雖然會短暫停用，仍會受益於此技能的立即完成冷卻效果。",
+      "reason": "完整重審Soul Twisting兩版本Notes。第12階是創物者恩賜的屬性階，0是儀式淨能量成本；零施放時間不允許動作重疊或倒地施放。被中斷者是儀式，不是人物。保留震暈之箭與心靈錯亂的停用及立即冷卻差異。PvP固定正文為加快冷卻，固定Notes仍稱立即完成冷卻；忠實保留兩段來源差異，不把備註改寫成新機制。中文來源只支持技能名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/notes/0",
+          "englishHash": "27948c65af81e1bbe173a433de17476bfeaddcc683bda156c206e4fba6aac3cc",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/notes/0",
+          "englishHash": "27948c65af81e1bbe173a433de17476bfeaddcc683bda156c206e4fba6aac3cc",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        }
+      ]
+    },
+    {
+      "source": "* Damage will not occur if this enchantment is removed with a teardown attack (or by any means other than hitting an enemy). This is the case even if the teardown hits multiple enemies (using a scythe).\n* Attacks with ranged weapons cause damage to be dealt to other foes near the target rather than yourself.",
+      "text": "* 若此加持被消耗加持的攻擊移除，或以命中敵人以外的任何方式移除，便不會造成傷害。即使該攻擊使用鐮刀命中多個敵人，也是如此。\n* 使用遠程武器攻擊時，傷害會作用於目標附近的其他敵人，而非自身附近的其他敵人。",
+      "reason": "完整重審Whirling Charge兩版本Notes。teardown是消耗加持的攻擊；以非命中方式移除時不觸發，即使鐮刀命中多敵。遠程攻擊改變傷害範圍中心為目標，rather than yourself不是自己免受傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14397/variants/skill-version:gww:14397/notes/0",
+          "englishHash": "31fec18905adeb0e41e4d7a5a282f29a223581a15143007bfbcab527ae021c18",
+          "evidenceHash": "440e7d039b810d17bdddf8f219a06a0bbb8b752cf512253405f243968e9f7cdd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14397/variants/skill-version:gww:321801/notes/0",
+          "englishHash": "31fec18905adeb0e41e4d7a5a282f29a223581a15143007bfbcab527ae021c18",
+          "evidenceHash": "d3a3cee670f07cddc518633ae3b35caf0d179b95fb2d4147dde700e6c41392aa"
+        }
+      ]
+    },
+    {
+      "source": "* Generally used by sword and axe warriors in PvP. Hammer warriors tend to use Flail instead, partly due to their lower armor rating and partly because Flail has less of a drawback when foes are knocked down. \n* Damage reduction, such as Protective Spirit, will be taken into account after Frenzy, therefore mitigating the additional damage.\n** If not using skills such as Protective Spirit, the use of a cancel stance, such as Rush, is advisable.\n* Frenzy is generally too risky to use on secondary warriors, as their lower armor rating combined with the Frenzy drawback makes them too vulnerable.\n* It is the only stance available in pre-Searing.",
+      "text": "* PvP中的劍戰士與斧戰士通常使用此技能。鎚戰士則較常使用連枷，部分原因是他們的護甲較低，部分原因是敵人倒地時，連枷的缺點較小。\n* 精神守護等減傷效果會在狂暴的效果之後計算，因此能減輕額外傷害。\n** 若不使用精神守護等技能，建議攜帶突進等取消態勢。\n* 副職為戰士的角色使用狂暴通常風險太高。其較低的護甲加上狂暴的缺點，會使他們過於脆弱。\n* 此技能是崩壞前唯一可取得的態勢。",
+      "reason": "完整重審Frenzy Notes。保留劍斧與鎚戰士的來源建議、護甲風險、減傷計算順序及取消態勢。secondary warriors是副職戰士，pre-Searing是崩壞前時期，不是先前版本。技能名稱逐一對照固定中文身份，未將中文舊效果導入。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1302/variants/skill-version:gww:1302/notes/0",
+          "englishHash": "0e28e0a30b948bf22dbabeae851b06e34344c3bd81e2ac9a23a34fd1e64120b6",
+          "evidenceHash": "2e7e16548dc2e8cce41ea85668d8daae4c72b7635f08aa4a39f1c93e86e5ab00"
+        }
+      ]
+    },
+    {
+      "source": "*Not counting elite skills, the longest recharge time for a player-useable attack skill is 30 seconds, which is the recharge time for Renewing Smash. Aside from Renewing Smash, the longest recharge time is 20 seconds, which is the recharge time of Disarm, Overbearing Smash, Bestial Mauling, Disrupting Lunge, Pounce, and Spear Swipe.\n*Often used with energy-based attack skills causing knockdown such as Bull's Strike, Horns of the Ox or Trampling Ox (and with an effect depending on knockdowns such as Falling Lotus Strike or Falling Spider) to keep an opponent on the ground.\n*Useful for recharging dagger attacks that have long recharge times.",
+      "text": "* 不計精英技能，玩家可用攻擊技能中最長的冷卻時間是30秒，即復原猛擊的冷卻時間。除復原猛擊外，最長為20秒，包括 Disarm、傲慢猛擊、獸性之爪、擾亂衝刺、突襲及 Spear Swipe。\n* 常搭配消耗能量且能擊倒敵人的攻擊技能，例如公牛衝擊、牛角衝擊或 Trampling Ox，再配合須以倒地敵人為條件的技能，例如 Falling Lotus Strike 或毒蛛墜殺，使對手持續倒地。\n* 適合用來使冷卻時間較長的匕首攻擊完成冷卻。",
+      "reason": "完整重審Flourish Notes。30秒與20秒是排除精英後的攻擊技能冷卻上限，不是本技能冷卻。分開消耗能量的擊倒技能與以倒地為前置的連段技能。dagger為匕首；Disarm、Spear Swipe、Trampling Ox及Falling Lotus Strike缺固定中文身份，保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4076/variants/skill-version:gww:4076/notes/0",
+          "englishHash": "b02f945367f135eb165cb08e81b70125cbd9747677dc578319a74772700d7648",
+          "evidenceHash": "78d969f65457794b7642eb8de4b63416febe1f59944fa60798af4cc94788a42d"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Rejuvenation.\n* The spirit is created with a higher level than other spirits at the same attribute rank. At 21 Restoration Magic, it is level 28, which is the highest leveled summoned spirit in the game. \n* Only heals party members below full health, so while your party hasn't started combat, try not to equip vampiric weapon modifiers.\n* At level 14 (0 Spawning Power), Rejuvenation does the equivalent of 5 pips of health regeneration for a total of 38 seconds distributed amongst the party members (1 party member under its effect will receive 38 seconds while 4 party members will receive 9.5 seconds, etc.).",
+      "text": "* 此技能會召喚 Spirit of Rejuvenation。\n* 在相同屬性階下，此靈的等級高於其他靈。復原魔法達第21階時，此靈為28級，是遊戲中等級最高的召喚靈。\n* 此靈只治療體力未滿的隊伍成員。因此，隊伍尚未開始戰鬥時，盡量不要裝備吸血武器詞綴。\n* 此靈為14級、召喚屬性為0時，治療量相當於5格體力再生，共38秒，由隊伍成員分配。只有1名隊伍成員受益時，可獲得38秒；4名隊伍成員受益時，各獲得9.5秒，依此類推。",
+      "reason": "完整重審Rejuvenation Notes。分開復原魔法屬性階21、靈等級28與14、召喚屬性0；5格是再生刻度，38秒是全隊分配總量，1人38秒、4人各9.5秒。vampiric為吸血詞綴，不是吸血鬼角色。靈名稱缺獨立中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51865/variants/skill-version:gww:51865/notes/0",
+          "englishHash": "5ad5f6fd65fec1089264f4aaedc68cae2e91ad2238e5eaf6cd98436a6796242f",
+          "evidenceHash": "f46493f4ad25cac9be13c18e386b1ecdf103117049668ec89d1d8390ebf9816b"
+        }
+      ]
+    },
+    {
+      "source": "* This skill will affect both targeted enchantments targeted at the caster as well as all untargeted enchantment spells (which include party-wide enchantments such as Aegis).\n** Combines well with Mystic Healing and Orders build skills.\n** Consider using this signet to cast Eternal Aura instantly to resurrect allies in mid-battle.\n* Even though enchantments are made to cast instantly, they are still queued and cannot be cast while moving, knocked down etc.\n* Unlike Flash enchantments, this skill does not cause enchantments to bypass aftercast delay.\n\nThe counter does not reset if the signet is recast before the original duration ends.",
+      "text": "* 此技能會影響以施法者自身為指定目標的加持，以及所有無指定目標的加持魔法，包含神賜之盾這類影響全隊的加持。\n** 適合搭配治癒秘法與 Orders 配技中的技能。\n** 可考慮用此紋章立即施放 Eternal Aura，在戰鬥中復活盟友。\n* 即使加持變成立即施放，仍須進入技能佇列，無法在移動、倒地等狀態下施放。\n* 此技能不會讓加持略過施放後搖；這點與閃現加持魔法不同。\n\n來源錯誤註記：若在原持續時間結束前重施此紋章，使用次數計數器不會重設。",
+      "reason": "完整重審Signet of Mystic Speed Notes。目標包括自我指定加持與所有無指定目標加持，不限單人加持。Orders是配技名稱，不是訂單。立即施放仍有技能佇列、動作限制與後搖。counter依本頁限次正文譯使用次數計數器；保留重施不重設的bug。Eternal Aura缺固定中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51897/variants/skill-version:gww:51897/notes/0",
+          "englishHash": "7e4ba34f642daaf329173f6826367cdf40f27f406789d73764153da617309d27",
+          "evidenceHash": "62c6c33dde734c3444ddcac2af67ecc3ea70dfc9101296a22d701b84bdcf432a"
+        }
+      ]
+    },
+    {
+      "source": "* Using a skill with the property \"recharges instantly\" will end Diversion without increasing that skill's recharge time. This is also true of skills with a hidden instant recharge effect, such as Assassin chain attacks made without meeting the prerequisite.\n* Inspired Hex/Revealed Hex will also end Diversion without increasing that skill's recharge time.\n** If an affected target uses any other hex removal, Diversion will still activate and increase the recharge time of the hex removal skill.\n* Preventing a skill from being diverted (especially in PvP) is one of the main uses of cancelling.\nThis skill has no effect on Dash (PvP).",
+      "text": "* 使用具有「立即完成冷卻」特性的技能，會使牽制結束，而不增加該技能的冷卻時間。具有隱藏立即冷卻效果的技能也一樣，例如未滿足前置條件便使用的暗殺者連鎖攻擊。\n* 降咒吸收／降咒顯露也會使牽制結束，而不增加該技能的冷卻時間。\n** 若受影響的目標使用其他移除降咒的技能，牽制仍會觸發，並增加該除降咒技能的冷卻時間。\n* 取消施放的主要用途之一，是避免技能受到牽制影響，尤其在PvP中。\n來源錯誤註記：此技能對 Dash (PvP) 無效。",
+      "reason": "完整重審Diversion Notes。保留立即冷卻與未滿前置的刺客連鎖例外、兩個指定除降咒技能與其他除降咒的差別。cancelling是取消施放，diverted是受牽制效果而非被轉移；保留Dash PvP無效的bug。缺獨立PvP中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1474/variants/skill-version:gww:1474/notes/0",
+          "englishHash": "73457df5bb291942e8a4b3ee557d407aaf50033ea8287ab43b075d594e485bc5",
+          "evidenceHash": "877ec798601a3eb627b40991a35355f73dd4cbf105b28451db3e5fbe6cc2baef"
+        }
+      ]
+    },
+    {
+      "source": "* This skill can be used to effectively replace fiery bowstring, and synergizes with Conjure Flame and/or Mark of Rodgort fire damage requirement.\n** This allows you to use to use Zealous or Vampiric bowstrings along with fire damage on a bow, which is an important benefit for buiilds focusing in attack skills that can deal multiple attacks.\n** However, beware that the skill's damage type change will also stop physical damage triggers such as Winnowing, Mark of Pain or Barbs from working when the effect is active.\n* The additional fire damage from this skill is affected by armor rating and dealt separately from the arrow damage.",
+      "text": "* 此技能可替代火焰弓弦，並滿足召喚火焰及／或洛葛特的印記對火焰傷害的要求。\n** 因此，弓可同時使用熱望或吸血弓弦並造成火焰傷害。對以能多次攻擊的攻擊技能為主的配技，這是一項重要優勢。\n** 但須注意，此技能改變傷害類型後，效果期間便無法觸發吹拂之風、痛苦印記或荊棘等需要物理傷害的效果。\n* 此技能的額外火焰傷害受護甲影響，並與箭矢傷害分開計算。",
+      "reason": "完整重審Kindle Arrows Notes。火焰弓弦替代與熱望／吸血弓弦共存是配技效益；傷害轉火後不能觸發物理傷害條件。額外火焰傷害受護甲影響且獨立於箭矢傷害。技能中文名逐一對照固定短模板；重複拼字不機械保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6581/variants/skill-version:gww:6581/notes/0",
+          "englishHash": "7b8fe5cbd446b83af3ee5ed0f2cdc78d60d0ffe157bd5a138acb3445f9f16f12",
+          "evidenceHash": "303f0d67838059479458dd9a9de067cf8c255291c133e395918a1ecc1d104ac3"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Life.\n* This spirit heals 120-180 health throughout its lifespan with 12 ranks (or higher) in Restoration Magic.\n** Effective when used with skills which reduces skill recharge time and/or destroys spirits to control the healing spike.\n** Life will heal for 60-90 health if refreshed every 10 seconds upon recharge (with Ritual Lord).\n* This spirit will also heal allied NPCs and members of allied parties, making it effective in large or multi party missions, especially with multiple minion masters since it also heals any allied minions.\nThis skill will create a spirit with an offensive appearance.",
+      "text": "* 此技能會召喚 Spirit of Life。\n* 復原魔法達第12階或以上時，此靈在完整壽命中可治療120–180點體力。\n** 搭配減少技能冷卻時間及／或摧毀靈的技能，可控制集中治療的時機。\n** 搭配祭祀之主，在冷卻完成後每10秒重新召喚時，生命會治療60–90點體力。\n* 此靈也會治療盟方NPC及其他友方隊伍的成員，因此適合大型或多隊伍任務。它也會治療所有友方僕從，多名僕從大師在場時尤其有效。\n來源異常註記：此技能召喚的靈具有攻擊型靈的外觀。",
+      "reason": "完整重審Life Notes。復原魔法12階以上、完整壽命120至180與每10秒重召60至90是不同時間條件。摧毀靈可控制集中治療，不是造成爆發傷害。party與ally分開，包含盟方NPC、其他隊伍及友方僕從。保留攻擊型外觀異常；靈英文名不憑技能名推導。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5888/variants/skill-version:gww:5888/notes/0",
+          "englishHash": "65c4f9576b5b8ecafd1d2600ae0f8eae5ebc4977a8af08d62cf829bfb1cd123e",
+          "evidenceHash": "084fe2f74851c99db28f4db17177688a6e124f0b0c6b8817beb48b7cf3f8eee3"
+        }
+      ]
+    },
+    {
+      "source": "*This skill also works with spellcasting weapons, not just bows and spears.\n*This skill inflicts the longest bleeding duration amongst all player-useable skills in the game for attribute ranks below 19. \n*Amongst the ranged attacks with an activation time of 0.5 second or less, Deft Strike has a short recharge time. This can make the skill somewhat useful for skills that trigger on attacks or attack skills, such as Nightmare Weapon or preparations.\nThis attack is not affected by Favourable Winds extra damage even when used wielding a bow, unlike similar flat armor ignoring damage attack skills like Needling Shot or Power Shot.",
+      "text": "* 此技能也可使用施法武器，不限於弓和長矛。\n* 屬性階低於19時，此技能造成的流血持續時間，是遊戲中所有玩家可用技能中最長的。\n* 在啟動時間為0.5秒或以下的遠程攻擊中，Deft Strike 的冷卻時間較短。因此，可搭配由攻擊或攻擊技能觸發的效果，例如夢魘武裝或準備技能。\n來源異常註記：即使持弓使用，此攻擊也不會獲得 Favourable Winds 的額外傷害。這點與刺針射擊或強力之箭等同樣造成固定、無視護甲傷害的攻擊技能不同。",
+      "reason": "完整重審Deft Strike Notes。spellcasting weapons為施法武器；19是屬性階比較界線，0.5秒是啟動時間上限。區分攻擊與攻擊技能觸發；保留Favourable Winds對此技能無加傷、對其他兩技不同的異常。缺中文身份者保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63082/variants/skill-version:gww:63082/notes/0",
+          "englishHash": "88bb952d915e42f62866041677b9999d4db95688da7e0b89ccfe3a7ae915531d",
+          "evidenceHash": "b42c4d97ce8ef3fd988f7025079a15555cf1e3c7f40b2a958473dc49867dbd93"
+        }
+      ]
+    },
+    {
+      "source": "* Whirlwind Attack is a single attack that can hit multiple foes. \n** When wielding a scythe, each target will only be hit once.\n* The foes hit by this skill are those adjacent to the user, not the target.\n** This attack will fail to hit kiting opponents, including the target, if they have moved away by the time the attack would have connected.\n* The 1 second recharge prevents the skill from being easily spammed, since it will not benefit from the adrenaline it generates.\n**Echo can overcome this with six adjacent foes, or with three adjacent foes when under an effect that doubles adrenaline gain such as \"For Great Justice!\".",
+      "text": "* Whirlwind Attack 是一次可命中多個敵人的單次攻擊。\n** 使用鐮刀時，每個目標也只會被命中一次。\n* 此技能命中的是使用者身旁的敵人，範圍中心不是指定目標。\n** 若敵人在攻擊命中前已跑離範圍，此攻擊便無法命中，包括原本指定的目標。\n* 1秒冷卻使此技能不易反覆連用，因為它無法受益於自身產生的怒氣。\n** 搭配回音可克服此限制，條件是身旁有六名敵人；若同時有「為了正義！」等使怒氣獲得量加倍的效果，則只需三名身旁敵人。",
+      "reason": "完整重審Whirlwind Attack Notes。單次多目標不使鐮刀對同敵重複命中；範圍中心為使用者，指定敵人跑離也會失手。保留1秒冷卻不能利用自身怒氣與回音六敵、加倍怒氣三敵條件。中文來源17181拼作Whirwind Attack，缺正確英文身份，本輪技能名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41097/variants/skill-version:gww:41097/notes/0",
+          "englishHash": "5368c354829af4a79d0a9b89d9aac46bb30aabca4434c21c1a94be7b90c42f2e",
+          "evidenceHash": "af20a5a01cfb28c0597299faf01dc49172ab613b621bc58d839a2a4c2ab73512"
+        }
+      ]
+    },
+    {
+      "source": "* Damage caused by this skill is applied before the healing takes effect. This is important for healing skills targeting yourself as it is possible to die from using such skills when having low health.\n* This skill affects only skills that directly heal. It does not affect Divine Favor healing, health gain due to life stealing or Vigorous Spirit's effect, the additional healing due to Divine Boon, health regeneration and similar effects.\n** This skill will only damage foes of the caster, therefore skills such as Healing Ring which heal foes who are hexed by this, will not trigger the damage back to your ally or yourself.",
+      "text": "* 此技能的傷害先於治療生效。使用以自身為目標的治療技能時，必須留意此順序：體力過低時，可能因使用治療技能而死亡。\n* 此技能只影響直接治療的技能。神恩的治療、偷取生命或精力充沛效果造成的體力獲得、神之恩賜的額外治療、體力再生及類似效果，都不受影響。\n** 此技能只傷害施法者的敵人。因此，若自己或盟友以治療光環等技能，治療受到此降咒的敵人，不會將傷害觸發回自己或盟友身上。",
+      "reason": "完整重審Soul Bind Notes。先傷害後治療可導致低體力自療死亡；直接治療與神恩、體力獲得、額外治療、再生分開。只傷施法者敵人；自己或盟友治療敵方降咒目標不觸發反傷。不能把所有回血都譯為治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4310/variants/skill-version:gww:4310/notes/0",
+          "englishHash": "9f2ebbef0e39aa8aa99ac7aafb58cdcde61b83bcd1b477fa3dfaa89718486aa3",
+          "evidenceHash": "b9eeee87266703a1fa6fe66c3281135d8087bd743841c91acde28b757754f015"
+        }
+      ]
+    },
+    {
+      "source": "* Works well with scythes or attack skills that can deal multiple attacks.\n* Heroes will only cast Brutal Weapon on party members who are engaged in combat and are wielding a martial weapon. Heroes will not take the enchantment conditional into consideration, and will not cast Brutal Weapon on an ally outside of their party.\n* Excellent for Rangers, Warriors, and Paragons, as they have no enchantments of their own to prevent Brutal Weapon's bonus.\n* Dervishes are able to work around Brutal Weapon's enchantment restriction, since all teardowns trigger before the scythe attack hits, thereby granting Brutal Weapon's bonus.",
+      "text": "* 適合搭配鐮刀或能多次攻擊的攻擊技能。\n* 英雄只會對正在戰鬥且持有武技武器的同隊成員施放殘暴武裝。英雄不會考慮目標須無加持的條件，也不會對隊伍以外的盟友施放殘暴武裝。\n* 特別適合遊俠、戰士及聖言者，因為這些職業自身沒有會阻止殘暴武裝加成的加持。\n* 神喚使可避開殘暴武裝的加持限制，因為消耗加持的效果都先於鐮刀攻擊命中觸發，因而能獲得殘暴武裝的加成。",
+      "reason": "完整重審Brutal Weapon Notes。英雄只選戰鬥中、持武技武器的同隊成員，忽略無加持條件，排除隊外盟友。Ranger／Warrior／Paragon／Dervish沿用遊俠、戰士、聖言者、神喚使。消耗加持先於鐮刀命中，並非所有加持自動失效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6360/variants/skill-version:gww:6360/notes/0",
+          "englishHash": "e1fa3f0ea013e9b3c9e1abf8f0b4fae73b9d4439607d4f1cfab01aebcd7086c7",
+          "evidenceHash": "568a0f38cffe4aec81a469629ef8b69c8bed0f86ea362dd4024f4b4cd182d2c5"
+        }
+      ]
+    },
+    {
+      "source": "*This is a core skill, but Guild Wars Eye of the North is required to obtain the skill.\n*At rank 14 Fast Casting, Time Ward can be maintained constantly without the need for external recharge time modifiers. \n**At rank 12 Fast Casting, Time Ward is self sustaining provided the initial casting is affected by an additional recharge reduction (or a previous cast at 14+ Fast Casting). \n\n* The AI cannot detect a ward's presence. Although remaining inside the ward would be favourable, even flagged NPC allies will leave the ward's area of effect whilst taking damage or targeting an enemy beyond their spell and attack range.",
+      "text": "* 此技能屬於核心技能，但取得時需要 Guild Wars Eye of the North。\n* 快速施法達第14階時，不需額外冷卻時間修正效果，也可持續維持 Time Ward。\n** 快速施法為第12階時，只要首次施放獲得額外的冷卻縮減，或前一次施放時快速施法達第14階以上，此技能便可自行持續維持。\n\n* AI無法偵測結界。即使留在結界內較有利，已插旗定位的盟方NPC仍會在受傷，或以超出其施法及攻擊距離的敵人為目標時，離開結界範圍。",
+      "reason": "完整重審Time Ward Notes。核心分類與Eye of the North取得需求不同。快速施法14階可直接維持；12階須首次額外縮冷卻或先前14階以上施放。AI不識結界，插旗不保證停留；受傷與目標超距是離開條件。第79輪其他字段暫緩不因此解除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313296/variants/skill-version:gww:313296/notes/0",
+          "englishHash": "267432895dd50a9179fd3fa8540431c3c00bb2ce71292d30a16f990e19544efe",
+          "evidenceHash": "b5a5b6499f5612879c912bcbb240ec1f55dbeb7935a86c6f73f9660007da5e20"
+        }
+      ]
+    },
+    {
+      "source": "*This attack skill causes the attack to deal lightning damage as opposed to only the bonus damage being lightning damage as stated by the skill description.\n**Conjure Lightning's bonus damage will trigger for this attack.\n*Spear of Lightning and Lightning Javelin are the only two skills that uses this line-shaped area of effect. \n**Using the skill counts as an attack only against the target (the listed lightning damage is added to the spear's base damage, and the attack is affected by blocking, blind, weapon spells, and other effects). All other enemies are dealt the listed lightning damage as a separate instance.",
+      "text": "* 此攻擊技能會使整次攻擊造成閃電傷害，而非如技能說明所述，只有額外傷害是閃電傷害。\n** 此攻擊會觸發召喚閃電的額外傷害。\n* 閃電之矛與閃電標槍是僅有的兩個使用此線形範圍的技能。\n** 使用此技能時，只有對指定目標才算攻擊：列出的閃電傷害會加到長矛的基本傷害上，並受格擋、目盲、武裝魔法及其他效果影響。其他敵人只會受到列出的閃電傷害，且各自獨立計算。",
+      "reason": "完整重審Spear of Lightning Notes。整次攻擊轉閃電並觸發召喚閃電。指定目標有基本長矛傷害、加傷與攻擊判定；沿線其他敵人只有獨立列出的閃電傷害。不能把攻擊相關效果擴及所有線形目標。兩技能身份固定中文核對。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15256/variants/skill-version:gww:15256/notes/0",
+          "englishHash": "b4b6f8dd04987e3b0fc53de77f854d4cbf69dc6a16581c23281d21de44399926",
+          "evidenceHash": "2584a1f955a6029ebb02617dde96d861ec8745b986e50954ce270c8a08b765dd"
+        }
+      ]
+    },
+    {
+      "source": "* The health property is checked after the damage is dealt.\n* This is the only off-hand attack that must follow a dual attack. As a result, it is very effective if you plan to use multiple dual skills since all dual attack skills except for Exhausting Assault must follow an off-hand attack.\n** Can be rotated with Death Blossom for constant area of effect damage.\n** Combines well with Horns of the Ox to keep lone, tough foes (such as many Dungeon end bosses) locked down. \n* Watari the Infinite is an ally, but getting him killed by enemies during the Redemption for the Lost quest allows you to capture the skill.",
+      "text": "* 體力條件在造成傷害之後判定。\n* 此技能是唯一必須接續雙重攻擊的副手攻擊。若打算使用多個雙重攻擊，便特別有效，因為除了衰竭突襲之外，所有雙重攻擊都必須接續副手攻擊。\n** 可與死神之花交替使用，持續造成範圍傷害。\n** 適合搭配牛角衝擊，持續壓制落單且強悍的敵人，例如許多地下城的最終頭目。\n* Watari the Infinite 是盟友，但在 Redemption for the Lost 任務中讓他被敵人殺死後，即可捕捉此技能。",
+      "reason": "完整重審Moebius Strike Notes。體力門檻於傷害後判定；雙重攻擊至副手攻擊的特殊連段與衰竭突襲例外均保留。交替使用死神之花、牛角衝擊壓制落單敵人。Watari雖是盟友，被敵人殺死後是捕捉技能，不是單純取得。NPC與任務缺本輪中文身份保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4405/variants/skill-version:gww:4405/notes/0",
+          "englishHash": "dec896479e46ec68f90d319dad38ee47626dc07ce754ad768eb120e127dbbb54",
+          "evidenceHash": "6c1cfb1fabbe65838b76339e5a645500a9006ef3d254797d068bffa5e760d212"
+        }
+      ]
+    },
+    {
+      "source": "* In Nightfall this skill becomes unlocked after recruiting either Margrid the Sly or Acolyte Jin, then it can be learned using a skill tome.\n* The arrow leaves the bow 0.25 seconds into this skill's activation, as attack skills hit halfway through their stated activation time.\n* This skill has a 0.75 second aftercast delay.\n* Skills will not be disabled if they are easily interrupted (including Dazed) or interrupted by an effect such as Choking Gas or Spinal Shivers, as those trigger before Distracting Shot takes effect.\n* Distracting Shot will not disable a skill that is prevented from being interrupted.",
+      "text": "* 在 Nightfall 中，招募 Margrid the Sly 或 Acolyte Jin 後便會解鎖此技能，之後可使用技能書學習。\n* 啟動此技能0.25秒後，箭矢便會離弓，因為攻擊技能會在標示啟動時間的一半時命中。\n* 此技能有0.75秒施放後搖。\n* 若技能容易被中斷，包含暈眩造成的情況，或先被窒息毒氣、刺骨惡寒等效果中斷，便不會被停用，因為這些效果會在震暈之箭生效前觸發。\n* 若技能受到防止中斷的效果保護，震暈之箭不會將其停用。",
+      "reason": "完整重審Distracting Shot Notes。Nightfall招募任一英雄先解鎖，再用技能書學習。0.25秒離弓與0.75秒後搖分開；易中斷、暈眩及窒息毒氣／刺骨惡寒會先觸發，不授予本技停用。防止中斷亦不停用。窒息毒氣固定模板獨立核對，避免與其他毒氣技能誤名。英雄英文保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6516/variants/skill-version:gww:6516/notes/0",
+          "englishHash": "fe38b16329e2d3c9ff9590b0e40a263289fb0d93a0b1203f515d47108f4e564c",
+          "evidenceHash": "8210b522da279327f88a79aec928ac3afb3e535a77d0aec2682476af596b2d5f"
+        }
+      ]
+    },
+    {
+      "source": "Unlike most skills that increase the rate of adrenaline gain by a multiplier, this increases all non-multiplier sources of adrenaline, not just the basic 1 strike from making an attack.\n*Focused Anger will not stack with other skills to bring your total adrenaline gain above 100%; however, if you have more than 100% gain from Focused Anger, you will still gain that amount.\n*Because adrenal gain is done on a point system, with some units smaller than a strike, it can often be difficult to tell how much impact this skill will make when charging adrenaline skills. \n*Commonly used as the elite for Imbagons.",
+      "text": "來源異常註記：多數以倍率提高怒氣獲得速度的技能，只增加攻擊取得的基本1次成功命中量；此技能則會增強所有非倍率形式的怒氣來源。\n* Focused Anger 不會與其他技能疊加，使總怒氣增益超過100%；但若 Focused Anger 本身提供超過100%的增益，仍可獲得該增益量。\n* 怒氣以點數計算，其中有些單位小於一次成功命中量，因此往往難以判斷此技能對怒氣技能蓄積的實際影響。\n* 常作為 Imbagon 配技的精英技能。",
+      "reason": "完整重審Focused Anger Notes。保留來源異常：增強所有非倍率怒氣來源，不僅基本1次成功命中量。其他技能不可疊高於100%，本技能自身超100%仍保留。怒氣點數含小於一次成功命中量的單位；不把100%誤譯為固定總獲得量。Imbagon保留英文。第88輪其他怒氣倍率暫緩保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4510/variants/skill-version:gww:4510/notes/0",
+          "englishHash": "a9e54580c2493432dfb7dc72d704a6f4d00ff87468dcb8a8e2c4003cca51cd01",
+          "evidenceHash": "4c2f28b50407ed143f39ae14553435b535b57009afb9d21bac5c9c753f115bfe"
+        }
+      ]
+    },
+    {
+      "source": "*This Form uses female ranger animations, regardless of your character's gender or profession.\n*All actions (including skill activations, attacks, and movement) will be canceled when this form ends.\n*Take note of when this form will end and watch your health. The extra health granted by this form is taken away when it ends, potentially lowering your health to negative values; this won't kill you outright, but taking any damage or degeneration, or even being healed or receiving regeneration that does not immediately raise your health above zero will.\n*The hero M.O.X. has a unique model for this form.",
+      "text": "* 無論角色性別或職業，此型態都使用女性遊俠的動作。\n* 此型態結束時，所有動作都會取消，包括技能啟動、攻擊及移動。\n* 留意型態結束時間及自身體力。此型態提供的額外體力會在結束時移除，可能使體力降至負值。這不會立即致死，但之後受到任何傷害或體力衰減便會死亡。即使受到治療或體力再生，只要未立即將體力提高到大於 0，也會死亡。\n* 英雄 M.O.X. 在此型態下有專用模型。",
+      "reason": "完整重審Avatar of Melandru PvP Notes；父技能2218與版本274757分開綁定。結束取消所有動作。額外體力移除可至負值但不即死；後續傷害、衰減，甚至不足以立即超過0的治療或再生都會致死，補回現譯漏掉的死亡結論。保留女性遊俠動作及M.O.X.模型。 第375輪：英文要求治療或再生後體力嚴格高於零。改用「大於 0」避免包含零。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:274757/notes/0",
+          "englishHash": "190f965645fd65feb326ef9374c8ecb1b39d34cd715996e70fcd338bcc556de8",
+          "evidenceHash": "bcf9010c42de577233ae415bb6477ab2c639d0d48790e5f571917178513665c6"
+        }
+      ]
+    },
+    {
+      "source": "* Only skills which directly target the foe cause Glimmering Mark to end; the hex is unaffected by skills that might impact the target through area of effect.\n* Blindness is applied before the attack skill hits.\n* Blindness is applied if an attack skill is being activated when Glimmering Mark does damage. Carefully timed or quick attack skills can be activated between two damage packets of Glimmering Mark, avoiding the Blindness effect.\nThe concise description fails to specify the duration of the Blind condition\nUnlike most area damage over time skills, Glimmering Mark does not cause AI to scatter.",
+      "text": "* 只有直接指定此敵人為目標的技能，才會使閃光印記結束；透過範圍效果波及目標的技能不會影響此降咒。\n* 目盲會在攻擊技能命中前施加。\n* 閃光印記造成傷害時，若敵人正在啟動攻擊技能，便會受到目盲。只要精準掌握時機，或使用啟動快速的攻擊技能，便可在閃光印記兩次傷害之間啟動，避開目盲效果。\n來源錯誤註記：簡短說明未列出目盲病症的持續時間。\n來源異常註記：不同於多數持續範圍傷害技能，閃光印記不會使AI散開。",
+      "reason": "完整重審Glimmering Mark Notes。直接指定敵人才結束降咒，範圍波及不結束；目盲先於命中，但須在傷害脈衝時正在啟動攻擊技能。保留兩次傷害間啟動可避目盲、簡述漏目盲時間及AI不散開的來源註記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1813/variants/skill-version:gww:1813/notes/0",
+          "englishHash": "bd8d40568815a2a01d49d6900562b48bbd9eb19c49ca378170604d0b0a4c79cc",
+          "evidenceHash": "21ed62574d661fd93f9bde97a4e8d3e920569f132a889dbab5fde1996f15d8d0"
+        }
+      ]
+    }
+  ]
+}

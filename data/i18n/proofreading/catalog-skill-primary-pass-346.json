@@ -1,0 +1,782 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Elite Skill. For 15 seconds, whenever you attack with a sword, all adjacent foes take 10…30…35 slashing damage.",
+      "text": "精英技能。持續 15 秒，每當你用劍攻擊時，所有相鄰敵人受到 10…30…35 點砍擊傷害。",
+      "reason": "核對主版本的 10…30…35 數列，劍攻擊觸發並傷害所有相鄰敵人。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:4/description",
+          "englishHash": "9bb6cdf2f2a7267645c4230aaf45898ffcbe4007c0d598a295cd7723d5692b46",
+          "evidenceHash": "681e31a6ef2c594c430552733c1337f27277afb0585eb57aa6e2308593cc8842"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:4/skill/description",
+          "englishHash": "9bb6cdf2f2a7267645c4230aaf45898ffcbe4007c0d598a295cd7723d5692b46",
+          "evidenceHash": "681e31a6ef2c594c430552733c1337f27277afb0585eb57aa6e2308593cc8842"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3282/variants/skill-version:gww:3282/description",
+          "englishHash": "9bb6cdf2f2a7267645c4230aaf45898ffcbe4007c0d598a295cd7723d5692b46",
+          "evidenceHash": "681e31a6ef2c594c430552733c1337f27277afb0585eb57aa6e2308593cc8842"
+        }
+      ]
+    },
+    {
+      "source": "Elite Signet. Transfer all negative conditions with 100…180…200% of their remaining durations from yourself to target foe. (50% failure chance with Curses 4 or less.)",
+      "text": "精英紋章。將自身所有負面病症轉移至目標敵人，轉移後的持續時間為原剩餘時間的 100…180…200%。失敗機率為 50%，只在詛咒屬性為 4 或以下時適用。",
+      "reason": "將持續時間百分比綁到原本剩餘時間。失敗機率與屬性門檻均依原文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:18/description",
+          "englishHash": "1d812352524a3e58120672a00da7658b5c659953c9d42a294943921039b7ddec",
+          "evidenceHash": "f6919e6a20b4bc56e96545ac7b82468ab4c7c73d11e9b180857a61fc7e6eee22"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:18/skill/description",
+          "englishHash": "1d812352524a3e58120672a00da7658b5c659953c9d42a294943921039b7ddec",
+          "evidenceHash": "f6919e6a20b4bc56e96545ac7b82468ab4c7c73d11e9b180857a61fc7e6eee22"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4055/variants/skill-version:gww:4055/description",
+          "englishHash": "1d812352524a3e58120672a00da7658b5c659953c9d42a294943921039b7ddec",
+          "evidenceHash": "f6919e6a20b4bc56e96545ac7b82468ab4c7c73d11e9b180857a61fc7e6eee22"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. For 20…32…35 seconds, your Preparations recharge 50% faster and last 30…246…300% longer.",
+      "text": "精英態勢。持續 20…32…35 秒，你的準備技能冷卻速度提高 50%，持續時間延長 30…246…300%。",
+      "reason": "分開冷卻速度與持續時間倍率。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:154/description",
+          "englishHash": "e0e6ae1396bdf450741077fe77e89a98e2a0b7863160b896d0a4519858819ce2",
+          "evidenceHash": "25db7a3dc8b164e4c1f7e0e1c3759583a008aa3795c6e8457cf5158163788e66"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:154/skill/description",
+          "englishHash": "e0e6ae1396bdf450741077fe77e89a98e2a0b7863160b896d0a4519858819ce2",
+          "evidenceHash": "25db7a3dc8b164e4c1f7e0e1c3759583a008aa3795c6e8457cf5158163788e66"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4086/variants/skill-version:gww:4086/description",
+          "englishHash": "e0e6ae1396bdf450741077fe77e89a98e2a0b7863160b896d0a4519858819ce2",
+          "evidenceHash": "25db7a3dc8b164e4c1f7e0e1c3759583a008aa3795c6e8457cf5158163788e66"
+        }
+      ]
+    },
+    {
+      "source": "Elite Bow Attack. If Punishing Shot hits, you strike for +10…18…20 damage and your target is interrupted.",
+      "text": "精英弓術技能。此攻擊命中時，額外造成 +10…18…20 點傷害，並中斷目標的動作。",
+      "reason": "傷害與中斷均以命中為條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:156/description",
+          "englishHash": "01834597a0e1070855c6819758ce26a0385e9f15ec8d5b5f716383370c1c653b",
+          "evidenceHash": "2d8e0e6bd661cf0493b75bf186e3930fd4ced89fdc1d6a52948fe2226bc726b1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:156/skill/description",
+          "englishHash": "01834597a0e1070855c6819758ce26a0385e9f15ec8d5b5f716383370c1c653b",
+          "evidenceHash": "2d8e0e6bd661cf0493b75bf186e3930fd4ced89fdc1d6a52948fe2226bc726b1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2412/variants/skill-version:gww:2412/description",
+          "englishHash": "01834597a0e1070855c6819758ce26a0385e9f15ec8d5b5f716383370c1c653b",
+          "evidenceHash": "2d8e0e6bd661cf0493b75bf186e3930fd4ced89fdc1d6a52948fe2226bc726b1"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 10…22…25 seconds, whenever target foe attacks or uses a skill, Spiteful Spirit deals 15…39…45 shadow damage to that foe and all adjacent allies of that foe.",
+      "text": "精英降咒魔法。持續 10…22…25 秒。目標敵人每次攻擊或使用技能時，對其與其所有相鄰盟友造成 15…39…45 點暗影傷害。",
+      "reason": "同樣以攻擊或使用技能觸發，範圍是目標敵人與其所有相鄰盟友。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:178/description",
+          "englishHash": "b474ab24416f49821b34e5984c220d9deef83613bc5aec16c3a4d9d32ea025c6",
+          "evidenceHash": "f848c527d5175509b2a319835edcbf3fdc25cb53c336b175e143ff5d8b997a93"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:178/skill/description",
+          "englishHash": "b474ab24416f49821b34e5984c220d9deef83613bc5aec16c3a4d9d32ea025c6",
+          "evidenceHash": "f848c527d5175509b2a319835edcbf3fdc25cb53c336b175e143ff5d8b997a93"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4776/variants/skill-version:gww:4776/description",
+          "englishHash": "b474ab24416f49821b34e5984c220d9deef83613bc5aec16c3a4d9d32ea025c6",
+          "evidenceHash": "f848c527d5175509b2a319835edcbf3fdc25cb53c336b175e143ff5d8b997a93"
+        }
+      ]
+    },
+    {
+      "source": "Elite Glyph. For 15 seconds, your next spell instantly recharges.",
+      "text": "精英符號。接下來 15 秒內，你施放的下一個魔法立即完成冷卻。",
+      "reason": "此效果作用於下一個魔法，完成冷卻只指該魔法。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:200/description",
+          "englishHash": "8b99fe5bfd642fb1a72a25d6c4747685f8039735acfd984bfcfb77cdc0520e13",
+          "evidenceHash": "eb5d9025b79b34687cbdcf35e1149601aed0ba0bdb40fbf994550905c3c87f96"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:200/skill/description",
+          "englishHash": "8b99fe5bfd642fb1a72a25d6c4747685f8039735acfd984bfcfb77cdc0520e13",
+          "evidenceHash": "eb5d9025b79b34687cbdcf35e1149601aed0ba0bdb40fbf994550905c3c87f96"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4237/variants/skill-version:gww:4237/description",
+          "englishHash": "8b99fe5bfd642fb1a72a25d6c4747685f8039735acfd984bfcfb77cdc0520e13",
+          "evidenceHash": "eb5d9025b79b34687cbdcf35e1149601aed0ba0bdb40fbf994550905c3c87f96"
+        }
+      ]
+    },
+    {
+      "source": "Elite Axe Attack. Attack target foe and adjacent foes. Each attack that hits deals +10…34…40 damage.",
+      "text": "精英斧術技能。攻擊目標敵人及其相鄰敵人。每次命中的攻擊都額外造成 +10…34…40 點傷害。",
+      "reason": "各別命中才各別造成額外傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:201/description",
+          "englishHash": "9aef0b950d512cb2d08d02d080651d8f5e892cf99dad9622f388c34f1ed0460c",
+          "evidenceHash": "734e78599ef7a2c3e74580ed1b5506c47336027419c7146bf082ee2f89837a3b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:201/skill/description",
+          "englishHash": "9aef0b950d512cb2d08d02d080651d8f5e892cf99dad9622f388c34f1ed0460c",
+          "evidenceHash": "734e78599ef7a2c3e74580ed1b5506c47336027419c7146bf082ee2f89837a3b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4239/variants/skill-version:gww:4239/description",
+          "englishHash": "9aef0b950d512cb2d08d02d080651d8f5e892cf99dad9622f388c34f1ed0460c",
+          "evidenceHash": "734e78599ef7a2c3e74580ed1b5506c47336027419c7146bf082ee2f89837a3b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 2…5…6 seconds, all of target foe's attributes are set to 0.",
+      "text": "精英降咒魔法。持續 2…5…6 秒，目標敵人的所有屬性皆設為 0。",
+      "reason": "所有屬性屬於單一目標敵人。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:240/description",
+          "englishHash": "0ce77f707e2f457ce11e92d42c390ccaf0ccdaa71aea06f019bf028fe57d30a4",
+          "evidenceHash": "2d4a910cb439a8428a833803d899969c152bc26baff78e3df428235f9223a8b3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:240/skill/description",
+          "englishHash": "0ce77f707e2f457ce11e92d42c390ccaf0ccdaa71aea06f019bf028fe57d30a4",
+          "evidenceHash": "2d4a910cb439a8428a833803d899969c152bc26baff78e3df428235f9223a8b3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4315/variants/skill-version:gww:4315/description",
+          "englishHash": "0ce77f707e2f457ce11e92d42c390ccaf0ccdaa71aea06f019bf028fe57d30a4",
+          "evidenceHash": "2d4a910cb439a8428a833803d899969c152bc26baff78e3df428235f9223a8b3"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 1…8…10 seconds, spells cast by the target foe and all adjacent foes take 100% longer to cast. Spells targeting these foes that are cast by you or your allies take 50% less time to cast.",
+      "text": "精英降咒魔法。持續 1…8…10 秒，目標及其所有相鄰敵人的魔法施放時間延長 100%。你和盟友對這些敵人施放魔法時，施放時間縮短 50%。",
+      "reason": "第一句是敵方施法延時，第二句是己方和盟友對該受影響敵方施法縮時。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:244/description",
+          "englishHash": "5d1d3820eb5d7c75fc1600dd1599712aee027382fb452ad20f0602b617ea5e3e",
+          "evidenceHash": "048326f5b85d27f6af50b6d300f05ddc055b1ee13520bcf3280fa9b961ac2243"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:244/skill/description",
+          "englishHash": "5d1d3820eb5d7c75fc1600dd1599712aee027382fb452ad20f0602b617ea5e3e",
+          "evidenceHash": "048326f5b85d27f6af50b6d300f05ddc055b1ee13520bcf3280fa9b961ac2243"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1523/variants/skill-version:gww:1523/description",
+          "englishHash": "5d1d3820eb5d7c75fc1600dd1599712aee027382fb452ad20f0602b617ea5e3e",
+          "evidenceHash": "048326f5b85d27f6af50b6d300f05ddc055b1ee13520bcf3280fa9b961ac2243"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 10…30…35 seconds, you have an additional 50% chance to double strike while using daggers.",
+      "text": "精英加持魔法。持續 10…30…35 秒，你使用匕首時，雙重打擊機率額外增加 50%。",
+      "reason": "保留額外機率和使用匕首條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:262/description",
+          "englishHash": "fc54c667c8d453f96bd97fbceece88999ad4aa4b1b574990bd717922c42ab58f",
+          "evidenceHash": "61c4bd632a401ed1c5fdda634dd13dbf26740e17dbf0e182e34db88ef10330b3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:262/skill/description",
+          "englishHash": "fc54c667c8d453f96bd97fbceece88999ad4aa4b1b574990bd717922c42ab58f",
+          "evidenceHash": "61c4bd632a401ed1c5fdda634dd13dbf26740e17dbf0e182e34db88ef10330b3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4403/variants/skill-version:gww:4403/description",
+          "englishHash": "fc54c667c8d453f96bd97fbceece88999ad4aa4b1b574990bd717922c42ab58f",
+          "evidenceHash": "61c4bd632a401ed1c5fdda634dd13dbf26740e17dbf0e182e34db88ef10330b3"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. Target touched foe takes 10…54…65 damage and is Crippled for 1…4…5 seconds. This skill counts as an off-hand attack.",
+      "text": "精英技能。觸碰的目標敵人受到 10…54…65 點傷害，並殘廢 1…4…5 秒。此技能視為副手攻擊。",
+      "reason": "傷害和殘廢施加給同一觸碰目標，並保留連段分類。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:263/description",
+          "englishHash": "507284946ddaf1a0e78e61f25b7a6f4c57eb2c449b5fd006d761dece94f60098",
+          "evidenceHash": "595a697fa63bb54740628d3a941802b242880cb4498f3cdd4c71d34cf0091c03"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:263/skill/description",
+          "englishHash": "507284946ddaf1a0e78e61f25b7a6f4c57eb2c449b5fd006d761dece94f60098",
+          "evidenceHash": "595a697fa63bb54740628d3a941802b242880cb4498f3cdd4c71d34cf0091c03"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3625/variants/skill-version:gww:3625/description",
+          "englishHash": "507284946ddaf1a0e78e61f25b7a6f4c57eb2c449b5fd006d761dece94f60098",
+          "evidenceHash": "595a697fa63bb54740628d3a941802b242880cb4498f3cdd4c71d34cf0091c03"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. All of your spells are disabled for 15 seconds. For 1…5…6 seconds, target touched foe cannot cast spells.",
+      "text": "精英降咒魔法。你的所有魔法會停用 15 秒。接下來 1…5…6 秒內，觸碰的目標敵人無法施放魔法。",
+      "reason": "施法者的停用時間與目標無法施法的時間分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:269/description",
+          "englishHash": "67ebd47e563cb0627ac0bf89bfec486922f727fc9eb51c63c6820445b745bb08",
+          "evidenceHash": "247d64eb597737b7dbbb12f909fc4d352ba010015a8e6e5418604f5872e01ed6"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:269/skill/description",
+          "englishHash": "67ebd47e563cb0627ac0bf89bfec486922f727fc9eb51c63c6820445b745bb08",
+          "evidenceHash": "247d64eb597737b7dbbb12f909fc4d352ba010015a8e6e5418604f5872e01ed6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4410/variants/skill-version:gww:4410/description",
+          "englishHash": "67ebd47e563cb0627ac0bf89bfec486922f727fc9eb51c63c6820445b745bb08",
+          "evidenceHash": "247d64eb597737b7dbbb12f909fc4d352ba010015a8e6e5418604f5872e01ed6"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 5…17…20 seconds, target foe deals 5…41…50 less damage with attacks and all of your attacks against that foe have an additional 50% chance of being a critical hit.",
+      "text": "精英降咒魔法。持續 5…17…20 秒，目標敵人的攻擊傷害減少 5…41…50 點。你的所有攻擊對該敵人的致命一擊機率額外增加 50%。",
+      "reason": "減傷施於目標敵人所做的攻擊，額外致命一擊機率限定自己攻擊該目標。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:270/description",
+          "englishHash": "5f53b8ab24d74aa664e83319c5f763cfa6b5ee3a52016894749452764d23b2f3",
+          "evidenceHash": "b6dfe5c6372fccead3ad04056cd11b4212208d3a650954a8c48c91a0c63e524c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:270/skill/description",
+          "englishHash": "5f53b8ab24d74aa664e83319c5f763cfa6b5ee3a52016894749452764d23b2f3",
+          "evidenceHash": "b6dfe5c6372fccead3ad04056cd11b4212208d3a650954a8c48c91a0c63e524c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4417/variants/skill-version:gww:4417/description",
+          "englishHash": "5f53b8ab24d74aa664e83319c5f763cfa6b5ee3a52016894749452764d23b2f3",
+          "evidenceHash": "b6dfe5c6372fccead3ad04056cd11b4212208d3a650954a8c48c91a0c63e524c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 3…8…9 seconds, target foe cannot be the target of enchantments.",
+      "text": "精英降咒魔法。持續 3…8…9 秒，目標敵人無法成為加持的目標。",
+      "reason": "準確保留加持的目標限制。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:274/description",
+          "englishHash": "20d9f40059e5315e8b7cee2fcee6a3df5d9ab02300628b81f6ca1c3c9beb7916",
+          "evidenceHash": "d2b0e1142200c7dcfd09d5ff4b2c44d6c62c83fbad1830756dcdb9f83d051d6e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:274/skill/description",
+          "englishHash": "20d9f40059e5315e8b7cee2fcee6a3df5d9ab02300628b81f6ca1c3c9beb7916",
+          "evidenceHash": "d2b0e1142200c7dcfd09d5ff4b2c44d6c62c83fbad1830756dcdb9f83d051d6e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4423/variants/skill-version:gww:4423/description",
+          "englishHash": "20d9f40059e5315e8b7cee2fcee6a3df5d9ab02300628b81f6ca1c3c9beb7916",
+          "evidenceHash": "d2b0e1142200c7dcfd09d5ff4b2c44d6c62c83fbad1830756dcdb9f83d051d6e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. For 3…17…20 seconds, your weapon attributes are increased by +1…12…15 and you attack 33% faster. PvE Skill",
+      "text": "精英態勢。持續 3…17…20 秒，你的武器屬性提高 +1…12…15，攻擊速度提高 33%。PvE 技能。",
+      "reason": "武器屬性與攻速獨立，保留 PvE 標記。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:344/description",
+          "englishHash": "10d2cd9d9d0ca33d538a52f8d01d5ca74c7fa0e6096103470e90204ab970ca4e",
+          "evidenceHash": "4bae49ec2883969520b43d4bef463529cc8493895b46a25182850e14983d61a4"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:344/skill/description",
+          "englishHash": "10d2cd9d9d0ca33d538a52f8d01d5ca74c7fa0e6096103470e90204ab970ca4e",
+          "evidenceHash": "4bae49ec2883969520b43d4bef463529cc8493895b46a25182850e14983d61a4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313298/variants/skill-version:gww:313298/description",
+          "englishHash": "10d2cd9d9d0ca33d538a52f8d01d5ca74c7fa0e6096103470e90204ab970ca4e",
+          "evidenceHash": "4bae49ec2883969520b43d4bef463529cc8493895b46a25182850e14983d61a4"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. Shadow Step to target foe. For 5…17…20 seconds that foe's attributes are reduced by 1…4…5 and your attributes are increased by 1…4…5. This skill counts as a Lead Attack. PvE Skill",
+      "text": "精英技能。以暗影步移到目標敵人身旁。持續 5…17…20 秒，該敵人的屬性降低 1…4…5，你的屬性提高 1…4…5。此技能視為引導攻擊。PvE 技能。",
+      "reason": "明確保留暗影步目標、敵方屬性降低、自己的屬性提高與攻擊分類。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:345/description",
+          "englishHash": "50dfd437ce9c3d543abed881d71c4bfe9fe9476cf9a704f3e0bc0b10b62f52c9",
+          "evidenceHash": "847daea865a5dfb69c101be1f520aec985237119836fd2900f23c37fb203de63"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:345/skill/description",
+          "englishHash": "50dfd437ce9c3d543abed881d71c4bfe9fe9476cf9a704f3e0bc0b10b62f52c9",
+          "evidenceHash": "847daea865a5dfb69c101be1f520aec985237119836fd2900f23c37fb203de63"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313303/variants/skill-version:gww:313303/description",
+          "englishHash": "50dfd437ce9c3d543abed881d71c4bfe9fe9476cf9a704f3e0bc0b10b62f52c9",
+          "evidenceHash": "847daea865a5dfb69c101be1f520aec985237119836fd2900f23c37fb203de63"
+        }
+      ]
+    },
+    {
+      "source": "Elite Skill. Target touched foe takes 40…88…100 damage. You are Dazed for 10 seconds.",
+      "text": "精英技能。觸碰的目標敵人受到 40…88…100 點傷害。你暈眩 10 秒。",
+      "reason": "目標受到傷害，暈眩施加給自己。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:34/description",
+          "englishHash": "f1e1f173eab8cfd5d646ab5e51ec4c87f72ba90adddb8783d81e2627f3f93a6a",
+          "evidenceHash": "72cbcaef8a2d8e35587c84dc1d828b99054c29d0e83713c647758f3a785e9d63"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:34/skill/description",
+          "englishHash": "f1e1f173eab8cfd5d646ab5e51ec4c87f72ba90adddb8783d81e2627f3f93a6a",
+          "evidenceHash": "72cbcaef8a2d8e35587c84dc1d828b99054c29d0e83713c647758f3a785e9d63"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4261/variants/skill-version:gww:4261/description",
+          "englishHash": "f1e1f173eab8cfd5d646ab5e51ec4c87f72ba90adddb8783d81e2627f3f93a6a",
+          "evidenceHash": "72cbcaef8a2d8e35587c84dc1d828b99054c29d0e83713c647758f3a785e9d63"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. For 1…16…20 seconds, you attack 33% faster and your Marksmanship attribute is increased by 2.",
+      "text": "精英態勢。持續 1…16…20 秒，攻擊速度提高 33%，弓術屬性提高 2。",
+      "reason": "分開攻擊速度百分比和弓術屬性點數。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:43/description",
+          "englishHash": "7785e9326694940dab6f5ba73157cbc5c38c2c38c93a2d6813be447c29547ce1",
+          "evidenceHash": "375318922cf65e2435b82e4e107622db52064f054f54c9bb0eeff4e8c6fee0e8"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:43/skill/description",
+          "englishHash": "7785e9326694940dab6f5ba73157cbc5c38c2c38c93a2d6813be447c29547ce1",
+          "evidenceHash": "375318922cf65e2435b82e4e107622db52064f054f54c9bb0eeff4e8c6fee0e8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4275/variants/skill-version:gww:4275/description",
+          "englishHash": "7785e9326694940dab6f5ba73157cbc5c38c2c38c93a2d6813be447c29547ce1",
+          "evidenceHash": "375318922cf65e2435b82e4e107622db52064f054f54c9bb0eeff4e8c6fee0e8"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Target foe and up to two other foes near your target are struck for 10…74…90 lightning damage. This spell has 25% armor penetration.",
+      "text": "精英咒文魔法。對目標及其附近最多兩名其他敵人造成 10…74…90 點閃電傷害。此魔法具備 25% 護甲穿透。",
+      "reason": "上限是兩名額外敵人，並保留原文的附近範圍與護甲穿透。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:82/description",
+          "englishHash": "e7722215b396e6ee80b4e7b2ee5eafebc1229d5b2b9567cbce18197b71f88fbb",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:82/skill/description",
+          "englishHash": "e7722215b396e6ee80b4e7b2ee5eafebc1229d5b2b9567cbce18197b71f88fbb",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1936/variants/skill-version:gww:1936/description",
+          "englishHash": "e7722215b396e6ee80b4e7b2ee5eafebc1229d5b2b9567cbce18197b71f88fbb",
+          "evidenceHash": "384173a0de589f1a1827998d263931d230d286a7e0006393e788da64e887f84f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Target foe and all nearby foes are struck with Searing Flames. Foes already on fire when this skill is cast are struck for 10…82…100 fire damage. Foes not already on fire begin Burning for 1…6…7 seconds.",
+      "text": "精英咒文魔法。目標敵人及其附近的所有敵人受到 Searing Flames 的效果。施放時已在燃燒的敵人受到 10…82…100 點火焰傷害，其餘敵人則燃燒 1…6…7 秒。",
+      "reason": "保留施放時既有燃燒與未燃燒的兩條分支。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:89/description",
+          "englishHash": "27416e622098414ac2671a2014cd0b755a89ffdc1b7f34bf73785bb30e5a2e55",
+          "evidenceHash": "84318c15579198f8177e73c5678be8297af740d16ffd8af7527087a26528ffe2"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:89/skill/description",
+          "englishHash": "27416e622098414ac2671a2014cd0b755a89ffdc1b7f34bf73785bb30e5a2e55",
+          "evidenceHash": "84318c15579198f8177e73c5678be8297af740d16ffd8af7527087a26528ffe2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3058/variants/skill-version:gww:3058/description",
+          "englishHash": "27416e622098414ac2671a2014cd0b755a89ffdc1b7f34bf73785bb30e5a2e55",
+          "evidenceHash": "84318c15579198f8177e73c5678be8297af740d16ffd8af7527087a26528ffe2"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. For the next 20 seconds while wielding daggers, you attack 5…17…20% faster and have a +5…29…35% chance to land a critical hit.",
+      "text": "精英態勢。接下來 20 秒內，使用匕首時，攻擊速度提高 5…17…20%，致命一擊機率增加 +5…29…35%。",
+      "reason": "攻速和致命一擊機率均受使用匕首條件約束。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:93/description",
+          "englishHash": "689699d94493b70bec59b984f16dec91c7a3e2ebc835d2a573016d44fda97899",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:93/skill/description",
+          "englishHash": "689699d94493b70bec59b984f16dec91c7a3e2ebc835d2a573016d44fda97899",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4432/variants/skill-version:gww:4432/description",
+          "englishHash": "689699d94493b70bec59b984f16dec91c7a3e2ebc835d2a573016d44fda97899",
+          "evidenceHash": "a1f9606390f7d76c85915b2ea33b68cfd53931ef1426b2fd42962202580eeb1c"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. Shadow Step to target other ally. When you stop maintaining this Enchantment, you return to your original location.",
+      "text": "精英加持魔法。以暗影步移到指定的其他盟友身旁。停止維持此加持時，你回到原位。",
+      "reason": "目標不得為自己，回歸取決於停止維持。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:99/description",
+          "englishHash": "f5da9026c04b7ff6b134b7eedcce4e6e65d689fb0d826ef4fdcae3e9b43a82d4",
+          "evidenceHash": "7c955462417b297521107efd4221efab2b3bae82d45140126fa0b80d6ba6854e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:99/skill/description",
+          "englishHash": "f5da9026c04b7ff6b134b7eedcce4e6e65d689fb0d826ef4fdcae3e9b43a82d4",
+          "evidenceHash": "7c955462417b297521107efd4221efab2b3bae82d45140126fa0b80d6ba6854e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4442/variants/skill-version:gww:4442/description",
+          "englishHash": "f5da9026c04b7ff6b134b7eedcce4e6e65d689fb0d826ef4fdcae3e9b43a82d4",
+          "evidenceHash": "7c955462417b297521107efd4221efab2b3bae82d45140126fa0b80d6ba6854e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Signet. For 5…17…20 seconds, all spirits you control within earshot attack 33% faster and deal 5…9…10 additional damage.",
+      "text": "精英紋章。持續 5…17…20 秒，你控制且在音量所及範圍內的所有精魂，攻擊速度提高 33%，並額外造成 5…9…10 點傷害。",
+      "reason": "範圍、控制權、攻速與額外傷害全數保留。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:105/description",
+          "englishHash": "6609e25d969b8684c9f8d75ac8ad146b6e21e8693d5db8934a769158dc08f28d",
+          "evidenceHash": "ac945e4780676914217c7115c8ffc2e02dd6bd64139423d52169a44de5c98e79"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:105/skill/description",
+          "englishHash": "6609e25d969b8684c9f8d75ac8ad146b6e21e8693d5db8934a769158dc08f28d",
+          "evidenceHash": "ac945e4780676914217c7115c8ffc2e02dd6bd64139423d52169a44de5c98e79"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4347/variants/skill-version:gww:4347/description",
+          "englishHash": "6609e25d969b8684c9f8d75ac8ad146b6e21e8693d5db8934a769158dc08f28d",
+          "evidenceHash": "ac945e4780676914217c7115c8ffc2e02dd6bd64139423d52169a44de5c98e79"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 15…51…60 seconds, your attacks deal 5…29…35 more damage while under the effects of a weapon spell.",
+      "text": "精英加持魔法。持續 15…51…60 秒，你受到武裝魔法影響時，攻擊額外造成 5…29…35 點傷害。",
+      "reason": "在加持期間仍須受到武裝魔法影響，攻擊才增加傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:109/description",
+          "englishHash": "0f5084e7f7022ca6a2dcb70bdf86822fc79b4359df6290fa5db54c06ae4ad5cd",
+          "evidenceHash": "ebec2e39d52315fd2b7210de184f73c4e3bb194b670945cc74bdcfa67f2261a4"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:109/skill/description",
+          "englishHash": "0f5084e7f7022ca6a2dcb70bdf86822fc79b4359df6290fa5db54c06ae4ad5cd",
+          "evidenceHash": "ebec2e39d52315fd2b7210de184f73c4e3bb194b670945cc74bdcfa67f2261a4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4213/variants/skill-version:gww:4213/description",
+          "englishHash": "0f5084e7f7022ca6a2dcb70bdf86822fc79b4359df6290fa5db54c06ae4ad5cd",
+          "evidenceHash": "ebec2e39d52315fd2b7210de184f73c4e3bb194b670945cc74bdcfa67f2261a4"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 15 seconds, whenever you attack a foe with your scythe, you deal 10…22…25 slashing damage to all adjacent foes.",
+      "text": "精英加持魔法。持續 15 秒，你每次以鐮刀攻擊敵人時，對所有相鄰敵人造成 10…22…25 點砍擊傷害。",
+      "reason": "條件是以鐮刀攻擊，傷害作用對象為相鄰敵人。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:127/description",
+          "englishHash": "ed28eaefa51df9258bef6fe24ce2eb7f7f34cd619cb7da6a1b0d5d8ecc9eecbe",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:127/skill/description",
+          "englishHash": "ed28eaefa51df9258bef6fe24ce2eb7f7f34cd619cb7da6a1b0d5d8ecc9eecbe",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4539/variants/skill-version:gww:4539/description",
+          "englishHash": "ed28eaefa51df9258bef6fe24ce2eb7f7f34cd619cb7da6a1b0d5d8ecc9eecbe",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 5…9…10 seconds, you cannot be the target of spells, and you cannot cast spells.",
+      "text": "精英加持魔法。持續 5…9…10 秒，你無法成為魔法的目標，也無法施放魔法。",
+      "reason": "雙向限制分別保留。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:135/description",
+          "englishHash": "306d1cd79169060c28a406bac6b3ac0a598a41aebb94efb975872978c1403ba0",
+          "evidenceHash": "42e2cb5789fe73a3d088f4773577f94fe4c65464dcf7c80603bda723ef54c38f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:135/skill/description",
+          "englishHash": "306d1cd79169060c28a406bac6b3ac0a598a41aebb94efb975872978c1403ba0",
+          "evidenceHash": "42e2cb5789fe73a3d088f4773577f94fe4c65464dcf7c80603bda723ef54c38f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4549/variants/skill-version:gww:4549/description",
+          "englishHash": "306d1cd79169060c28a406bac6b3ac0a598a41aebb94efb975872978c1403ba0",
+          "evidenceHash": "42e2cb5789fe73a3d088f4773577f94fe4c65464dcf7c80603bda723ef54c38f"
+        }
+      ]
+    },
+    {
+      "source": "Skill. If target foe is suffering from a condition or hex, that foe suffers 60…90 damage.",
+      "text": "技能。目標敵人若受到病症或降咒影響，便受到 60…90 點傷害。",
+      "reason": "任一病症或降咒即滿足條件。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:375/description",
+          "englishHash": "b0ad3504a1ff68008f87c62f7f6f86ad99eff16b0f80ec30ea6c1b6c6f759ced",
+          "evidenceHash": "b253f55a7f1676624db8afc53e48393b60e509e4ad99bbe38ac4f566c6870520"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:375/skill/description",
+          "englishHash": "b0ad3504a1ff68008f87c62f7f6f86ad99eff16b0f80ec30ea6c1b6c6f759ced",
+          "evidenceHash": "b253f55a7f1676624db8afc53e48393b60e509e4ad99bbe38ac4f566c6870520"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41103/variants/skill-version:gww:41103/description",
+          "englishHash": "b0ad3504a1ff68008f87c62f7f6f86ad99eff16b0f80ec30ea6c1b6c6f759ced",
+          "evidenceHash": "b253f55a7f1676624db8afc53e48393b60e509e4ad99bbe38ac4f566c6870520"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Attack target and adjacent foes. Each attack that hits deals +13…20 damage.",
+      "text": "近身攻擊技能。攻擊目標及相鄰敵人。每次命中的攻擊都額外造成 +13…20 點傷害。",
+      "reason": "保留相鄰範圍與每次命中的獨立額外傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:379/description",
+          "englishHash": "6c6e63a158cea9277ce9d230b81d5ed1a7c3a468c6afcbf8cfee12bb03368970",
+          "evidenceHash": "af20a5a01cfb28c0597299faf01dc49172ab613b621bc58d839a2a4c2ab73512"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:379/skill/description",
+          "englishHash": "6c6e63a158cea9277ce9d230b81d5ed1a7c3a468c6afcbf8cfee12bb03368970",
+          "evidenceHash": "af20a5a01cfb28c0597299faf01dc49172ab613b621bc58d839a2a4c2ab73512"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41097/variants/skill-version:gww:41097/description",
+          "englishHash": "6c6e63a158cea9277ce9d230b81d5ed1a7c3a468c6afcbf8cfee12bb03368970",
+          "evidenceHash": "af20a5a01cfb28c0597299faf01dc49172ab613b621bc58d839a2a4c2ab73512"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For 6…10 seconds, every time target foe deals damage that foe takes 100…140% of the damage it causes (maximum 80 damage).",
+      "text": "降咒魔法。持續 6…10 秒，目標敵人每次造成傷害，都受到相當於其造成傷害 100…140% 的傷害，最高 80 點。",
+      "reason": "反傷按每次傷害觸發，有單次上限。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:301/description",
+          "englishHash": "91a92b7a2dbda5c3c4afdc1ef36915c6948e8dbd36c2726963d8061599997f56",
+          "evidenceHash": "90e4740a5e1254078f3920c2f4f2ffb19d408629483afb2160fdcad924bfad17"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:301/skill/description",
+          "englishHash": "91a92b7a2dbda5c3c4afdc1ef36915c6948e8dbd36c2726963d8061599997f56",
+          "evidenceHash": "90e4740a5e1254078f3920c2f4f2ffb19d408629483afb2160fdcad924bfad17"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58305/variants/skill-version:gww:58305/description",
+          "englishHash": "91a92b7a2dbda5c3c4afdc1ef36915c6948e8dbd36c2726963d8061599997f56",
+          "evidenceHash": "90e4740a5e1254078f3920c2f4f2ffb19d408629483afb2160fdcad924bfad17"
+        }
+      ]
+    },
+    {
+      "source": "Spell. All foes in the area are struck for 55…80 holy damage. The location of hidden objects are briefly indicated on your Compass. Any hidden objects in the area are revealed.",
+      "text": "咒文魔法。範圍內所有敵人受到 55…80 點神聖傷害。隱藏物件的位置會短暫標在指南針上，範圍內的所有隱藏物件也會顯現。",
+      "reason": "位置標示短暫，物件顯現屬獨立效果。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:317/description",
+          "englishHash": "ec80ef3135966d8175b12af98209195fef6558df6afdf4b208ddf7c91687cd64",
+          "evidenceHash": "918357d5440cf2844f44e0188e4ae88c60a16328b14007617c65effaf754deae"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:317/skill/description",
+          "englishHash": "ec80ef3135966d8175b12af98209195fef6558df6afdf4b208ddf7c91687cd64",
+          "evidenceHash": "918357d5440cf2844f44e0188e4ae88c60a16328b14007617c65effaf754deae"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:18427/variants/skill-version:gww:18427/description",
+          "englishHash": "ec80ef3135966d8175b12af98209195fef6558df6afdf4b208ddf7c91687cd64",
+          "evidenceHash": "918357d5440cf2844f44e0188e4ae88c60a16328b14007617c65effaf754deae"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Create a Snow Storm at target foe's location. For 5 seconds, foes adjacent to that location are struck for 30…40 cold damage each second.",
+      "text": "咒文魔法。在目標敵人所在位置形成一場暴風雪。持續 5 秒，該位置相鄰敵人每秒受到 30…40 點冰冷傷害。",
+      "reason": "固定施放位置，保留相鄰範圍、持續時間與每秒傷害。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:318/description",
+          "englishHash": "445183a8f74b758baf40f7ab14f9d7450de134d7e743ce5184caba2b80ea7fb7",
+          "evidenceHash": "29e1748f383c354aafd0b5c7f2eed5b9578bb763f2d74dcc3a219c39f0afae56"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:318/skill/description",
+          "englishHash": "445183a8f74b758baf40f7ab14f9d7450de134d7e743ce5184caba2b80ea7fb7",
+          "evidenceHash": "29e1748f383c354aafd0b5c7f2eed5b9578bb763f2d74dcc3a219c39f0afae56"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:65949/variants/skill-version:gww:65949/description",
+          "englishHash": "445183a8f74b758baf40f7ab14f9d7450de134d7e743ce5184caba2b80ea7fb7",
+          "evidenceHash": "29e1748f383c354aafd0b5c7f2eed5b9578bb763f2d74dcc3a219c39f0afae56"
+        }
+      ]
+    }
+  ]
+}

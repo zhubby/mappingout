@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Spell. Cause an Eruption at target foe's location. Each second for 5 seconds, foes near this location are struck for 10…34…40 earth damage and are Blinded for 10 seconds.",
+      "text": "咒文魔法。在目標敵人的位置引發火山爆發。接下來5秒，每秒對該位置附近的敵人造成10…34…40點土系傷害，並施加10秒盲目。",
+      "reason": "Eruption固定在目標所在位置，持續期間逐秒傷害並施加盲目；不是每次持續5秒，也不跟隨目標移動。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14073/variants/skill-version:gww:14073/description",
+          "englishHash": "ae40979d3e6d103c5c0b658b3f394f2f68aa0eae482ad717dc1fc4fdaf4c34ce",
+          "evidenceHash": "5572707dfa84337c86e55e9d2b96a874db9a6af7e51759705ed0ea6ceb38df30"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Must follow a dual attack. Target foe is struck for 25…85…100 earth damage and suffers from a Deep Wound for 5…17…20 seconds.",
+      "text": "技能。須接續雙重攻擊。對目標敵人造成25…85…100點土系傷害，並施加持續5…17…20秒的重傷。",
+      "reason": "Impale保留雙重攻擊前提與重傷期限；Notes指出先傷害後重傷，沒有新增擊殺或命中例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16307/variants/skill-version:gww:16307/description",
+          "englishHash": "e360203a7ecd40aefd6e4e6595b91508cdb47b3eefbb4d7a9e1d4e32b78782be",
+          "evidenceHash": "fec9a64ef65532c167b38d66fc77efc6a1586987a453ad33d4228cbb792f3c98"
+        }
+      ]
+    },
+    {
+      "source": "Stance. For 30…78…90 seconds, whenever you take earth damage, the damage is reduced by 26…45…50% and you gain 2 Energy.",
+      "text": "態勢。持續30…78…90秒。每當你承受土系傷害，該傷害降低26…45…50%，並獲得2點能量。",
+      "reason": "Mantra of Earth降低承受的土系傷害並回能；不是降低自己造成的傷害。與已審效果標籤對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1657/variants/skill-version:gww:1657/description",
+          "englishHash": "d5358deba6ed9b587a6597ba9448f31d87dfbf9e7106454fc0ff9d78cf359aad",
+          "evidenceHash": "a2c57a1c4b0fa5786cbe4eb328b8aed002b085c114235d0f856052232d22f75d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Create a sandstorm at your location that lasts 3 seconds. Each second, foes nearby this location take 10…34…40 earth damage. Attacking foes take an additional 10…18…20 damage. If you are enchanted when you cast this spell, it lasts twice as long.",
+      "text": "咒文魔法。在你的位置製造持續3秒的沙暴。每秒對該位置附近的敵人造成10…34…40點土系傷害，正在攻擊的敵人另受10…18…20點傷害。若施法時你身上有加持，沙暴的持續時間加倍。",
+      "reason": "Mystic Sandstorm以施法時的加持決定期限加倍；沙暴固定在初始位置，攻擊中敵人追加傷害，不是對敵人發動攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1386/variants/skill-version:gww:1386/description",
+          "englishHash": "d64e330eec731637042fc2c9abb03531739bca6f6131c7618c1504aba617f610",
+          "evidenceHash": "15969e72fe5ff36ba1ed0b689acfbd5862b7541d15c119367e49bc9d017f70b9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Create a Sandstorm at target foe's location. For 10 seconds, nearby foes are struck for 20…36…40 earth damage each second and attacking foes are struck for an additional 10…26…30 earth damage each second.",
+      "text": "精英咒文魔法。在目標敵人所在位置創造沙塵暴。持續 10 秒，每秒對附近敵人造成 20…36…40 點土系傷害；正在攻擊的敵人每秒另外受到 10…26…30 點土系傷害。",
+      "reason": "Sandstorm沿用catalog已審完整正文；兩個舊owner原位保持，只為skills新增owner。基本與攻擊中敵人加傷都逐秒計算；Notes指出加傷不是獨立傷害包。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4336/variants/skill-version:gww:4336/description",
+          "englishHash": "b2d55767d66541b4eed2ca4e79f1fce4aafd9290fa0a234a58b0c95330cbe063",
+          "evidenceHash": "e277c3606a737c1d3174eae9d1bb46789b0820ed0740ea2487fa8dc2816d2c96"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Send out a large stone, striking target foe for 45…93…105 earth damage if it hits. If Stoning hits a foe suffering from Weakness, that foe is knocked down.",
+      "text": "咒文魔法。發射一塊大石頭，命中時對目標敵人造成45…93…105點土系傷害。若石箭命中患有虛弱的敵人，將其擊倒。",
+      "reason": "Stoning沿用核定名稱石箭；保留投射物命中與虛弱擊倒前提，不因名稱外觀另造譯名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14394/variants/skill-version:gww:14394/description",
+          "englishHash": "9bcbd4211da61c334295387323b8a951da9e4bf8dcd199add803c702387fcaa7",
+          "evidenceHash": "7589d61eaec76d63bf4668b6ff159253c36c4403805761698220d88d7e15e508"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…34…40 earth damage each second (5 seconds). Hits foes near target's initial location. Causes knock-down to foes moving faster than normal.",
+      "text": "咒文魔法。每秒造成10…34…40點土系傷害（持續5秒），命中目標初始位置附近的敵人。移動速度高於正常速度的敵人受此傷害時會被擊倒。",
+      "reason": "Churning Earth擊倒速度高於正常的敵人；不能簡化成任何移動中敵人。範圍固定於目標初始位置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12301/variants/skill-version:gww:12301/conciseDescription",
+          "englishHash": "cd9c00fb689fe3a0792a9de359c75529cdb9d4ac3d810d3308eb2778b566b369",
+          "evidenceHash": "21ee3dc0eb4130e0cfe5798916e6ea54b9d16337b6cfa2d529694def547b769b"
+        }
+      ]
+    },
+    {
+      "source": "Half Range Spell. Projectile: deals 15…51…60 earth damage. Inflicts Crippled condition (3…13…15 seconds) if target foe is moving.",
+      "text": "咒文魔法，施放距離為一般的一半。投射物：造成15…51…60點土系傷害。若目標敵人正在移動，施加持續3…13…15秒的殘廢。",
+      "reason": "Crippling Dagger的half range修飾法術施放距離，不是武器攻擊距離。保留移動前提及現有殘廢字形。 第108輪依zh-TW-editorial的Crippled用詞統一為「殘廢」；只改字形，條件、數值與既有語義保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14609/variants/skill-version:gww:14609/conciseDescription",
+          "englishHash": "ef295fab9f86a7edaacf0120ba45db3b47f6eb25a8fb5fafe7bad1d74d34c1c7",
+          "evidenceHash": "d2aaf63c31a95e8a31ee56ab00c660fcbad49b5b46fa968f30eb52b6a6de90b9"
+        }
+      ]
+    },
+    {
+      "source": "Half Range Spell. Three projectiles: each deals 5…29…35 earth damage. Counts as a lead attack.",
+      "text": "咒文魔法，施放距離為一般的一半。三枚投射物各造成5…29…35點土系傷害，並視為引導攻擊。",
+      "reason": "Dancing Daggers分別計算三枚投射物傷害；沿用已審Lead Attack為引導攻擊，不改成三次攻擊或武器攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14731/variants/skill-version:gww:14731/conciseDescription",
+          "englishHash": "22ccb7fcea6c0e47df4eeb9a0c9cf658b7d28b015fe514ef6c3459f40a927b4a",
+          "evidenceHash": "24cc7b0267719757bc7c61807596f0c8924bed416eea759478b9e430dbc97aa0"
+        }
+      ]
+    },
+    {
+      "source": "Half Range Spell. Projectile: deals 10…30…35 earth damage. Interrupts a skill.",
+      "text": "咒文魔法，施放距離為一般的一半。投射物：造成10…30…35點土系傷害，並中斷一項技能。",
+      "reason": "Disrupting Dagger保留投射物、半施放距離與技能中斷；沒有新增Distracting Shot才有的停用期限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16293/variants/skill-version:gww:16293/conciseDescription",
+          "englishHash": "eacfb0bd3afee1bacf185cb3140b4f34254fe267c477f69728f407fb4242f75c",
+          "evidenceHash": "c042c0d4f57a613f58c5073836cbb647174c48754621842e252b6b8427bc5836"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 26…85…100 earth damage. Causes knock-down. Also hits foes near this foe.",
+      "text": "咒文魔法。對目標及其附近的敵人造成26…85…100點土系傷害，並將其擊倒。",
+      "reason": "Dragon’s Stomp簡述包含目標及附近敵人；與Earthquake是重複技能，但各來源身份分開，不授予未選定正文owner。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13623/variants/skill-version:gww:13623/conciseDescription",
+          "englishHash": "4ef1ff178a38b58b7e1011b8a8fe8ce5f3fc632b5809f1390da2ebf733facceb",
+          "evidenceHash": "8b175b6eab72a2525cdddb0b34f4329014e17eb2ab23c2abbfc9a9bdc1c6cf3e"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 26…85…100 earth damage. Also hits foes near target. Causes knock-down.",
+      "text": "咒文魔法。對目標及其附近的敵人造成26…85…100點土系傷害，並將其擊倒。",
+      "reason": "Earthquake簡述保留附近範圍與擊倒；不把Hero Usage的三敵人施法偏好添加成玩家技能前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13640/variants/skill-version:gww:13640/conciseDescription",
+          "englishHash": "54d354742d3655e3b25f72fd6fc85790f8000149a714abaaa39629fbe4a7d739",
+          "evidenceHash": "134498fe3126b3f05d3499e5089c413ed516af61e35e41d783a59a6c1f5bbc3c"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Projectile: deals 10…70…85 earth damage and inflicts Weakness condition (5…13…15 seconds).",
+      "text": "咒文魔法。投射物：造成10…70…85點土系傷害，並施加持續5…13…15秒的虛弱。",
+      "reason": "Ebon Hawk簡述保留投射物及虛弱病症；Notes指出虛弱先於傷害計算，未把虛弱誤作普通數值削弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14067/variants/skill-version:gww:14067/conciseDescription",
+          "englishHash": "f662940f41d4524ce5b88a74f107d0eaf6002c59cc71017bf76eaf7284dfc22c",
+          "evidenceHash": "75531ab4b9dc8c074132dd2c0ed9b3a765d0b0d9a479969eeb7e80543cd879d8"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…34…40 earth damage each second (5 seconds). Hits foes near target's initial location. Inflicts Blindness condition (10 seconds).",
+      "text": "咒文魔法。每秒造成10…34…40點土系傷害（持續5秒），命中目標初始位置附近的敵人，並施加10秒盲目。",
+      "reason": "Eruption簡述分開逐秒傷害窗口與盲目期限；固定初始位置，Blind沿用已審盲目術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14073/variants/skill-version:gww:14073/conciseDescription",
+          "englishHash": "ced0c2c79deb0d1408c143944400f47c6243965b9dc16ac9accb7abf5e1c7b2c",
+          "evidenceHash": "5572707dfa84337c86e55e9d2b96a874db9a6af7e51759705ed0ea6ceb38df30"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Projectile: deals 5…41…50 earth damage. You gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage if target foe is Weakened.",
+      "text": "咒文魔法。投射物：造成5…41…50點土系傷害。若目標敵人患有虛弱，你獲得5點能量，另加1點能量（能量儲存每2級）。",
+      "reason": "Glowstone條件回能是固定5點加上每2級能量儲存的1點；與土系魔法傷害成長分開。原成長表4.5與正文公式差異不另批准或重算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16242/variants/skill-version:gww:16242/conciseDescription",
+          "englishHash": "9beba62ef985b7b6921a8c8f94242e4b787aabeab376f88d0caa1b9e84d13b8d",
+          "evidenceHash": "bf3099a9fe3fb981a2f74b7e5df8967de759ff0d2440e1f8f71ae7a79b859330"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Deals 25…85…100 earth damage. Inflicts Deep Wound condition (5…17…20 seconds). Must follow a dual attack.",
+      "text": "技能。造成25…85…100點土系傷害，並施加持續5…17…20秒的重傷。須接續雙重攻擊。",
+      "reason": "Impale簡述保留雙重攻擊前提、土系傷害與重傷期限；不是匕首攻擊技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16307/variants/skill-version:gww:16307/conciseDescription",
+          "englishHash": "15013d9d6d351be8990ecf6200cc76f6a94573572b4a47af7e2c78a13acf3cc2",
+          "evidenceHash": "fec9a64ef65532c167b38d66fc77efc6a1586987a453ad33d4228cbb792f3c98"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (30…78…90 seconds.) Reduces earth damage you take by 26…45…50%. You gain 2 Energy when you take earth damage.",
+      "text": "態勢。（持續30…78…90秒。）你承受的土系傷害降低26…45…50%。每當你承受土系傷害，獲得2點能量。",
+      "reason": "Mantra of Earth簡述將減傷方向由自己造成傷害改回承受傷害；保留每次土系受傷回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1657/variants/skill-version:gww:1657/conciseDescription",
+          "englishHash": "c11283f0596d350e07dbe94f2b826ffdcbd835b0f2abc61b5a69a672d689fed6",
+          "evidenceHash": "a2c57a1c4b0fa5786cbe4eb328b8aed002b085c114235d0f856052232d22f75d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. (3 seconds.) Deals 10…34…40 earth damage each second. Deals an additional 10…18…20 damage to attacking foes. Hits foes nearby your initial location. Lasts twice as long if you are enchanted.",
+      "text": "咒文魔法。（持續3秒。）每秒造成10…34…40點土系傷害，對正在攻擊的敵人另造成10…18…20點傷害。命中你初始位置附近的敵人；若你身上有加持，持續時間加倍。",
+      "reason": "Mystic Sandstorm簡述的attacking foes是正在攻擊的敵人，enchanted是身上有加持；施法時判定由完整正文核對。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1386/variants/skill-version:gww:1386/conciseDescription",
+          "englishHash": "7cc40285dd4f1dda1a940e05481c3d192db7e5d0f2bc408a5bba22881549c46a",
+          "evidenceHash": "15969e72fe5ff36ba1ed0b689acfbd5862b7541d15c119367e49bc9d017f70b9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 20…36…40 earth damage each second (10 seconds). Hits foes near target foe's initial location. Hits attacking foes for 10…26…30 more earth damage each second.",
+      "text": "精英咒文魔法。每秒造成20…36…40點土系傷害（持續10秒），命中目標敵人初始位置附近的敵人。正在攻擊的敵人每秒另受10…26…30點土系傷害。",
+      "reason": "Sandstorm兩包簡述同文閉包一起校對；保留初始位置及逐秒額外傷害，不將攻擊中敵人誤譯成攻擊敵人。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:83/skill/conciseDescription",
+          "englishHash": "e4f9d4b5285fc8182d8c92f95c2504af2bed6c7e08c563e466f8ed20da35ffa2",
+          "evidenceHash": "e277c3606a737c1d3174eae9d1bb46789b0820ed0740ea2487fa8dc2816d2c96"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4336/variants/skill-version:gww:4336/conciseDescription",
+          "englishHash": "e4f9d4b5285fc8182d8c92f95c2504af2bed6c7e08c563e466f8ed20da35ffa2",
+          "evidenceHash": "e277c3606a737c1d3174eae9d1bb46789b0820ed0740ea2487fa8dc2816d2c96"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Projectile: deals 45…93…105 earth damage. Causes knock-down if target foe is Weakened.",
+      "text": "咒文魔法。投射物：造成45…93…105點土系傷害；若目標敵人患有虛弱，將其擊倒。",
+      "reason": "Stoning簡述保留投射物與虛弱病症前提；Weakened不是泛指能力被削弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14394/variants/skill-version:gww:14394/conciseDescription",
+          "englishHash": "5d1cabfaae3a4e251eefa97c1970b31c2596d58f28416403e96a6e3209ac3050",
+          "evidenceHash": "7589d61eaec76d63bf4668b6ff159253c36c4403805761698220d88d7e15e508"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Deals 10…34…40 earth damage each second (5 seconds) and causes knock-down to attacking foes. Hits foes near target's initial location.",
+      "text": "精英咒文魔法。每秒造成10…34…40點土系傷害（持續5秒），並擊倒正在攻擊的敵人。命中目標初始位置附近的敵人。",
+      "reason": "Unsteady Ground兩包簡述同文閉包一起校對；擊倒要求正在攻擊，與Churning Earth的高於正常速度條件分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:254/skill/conciseDescription",
+          "englishHash": "a086a9709d424af2b83bd5836a4b4ef3c2439ca146183fe1d05f242cb9296097",
+          "evidenceHash": "906fd13ec14dc217a103d5a9b6d04af1f4a7f2831e3d044353ca93a2ba13d942"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4326/variants/skill-version:gww:4326/conciseDescription",
+          "englishHash": "a086a9709d424af2b83bd5836a4b4ef3c2439ca146183fe1d05f242cb9296097",
+          "evidenceHash": "906fd13ec14dc217a103d5a9b6d04af1f4a7f2831e3d044353ca93a2ba13d942"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Cause an Eruption at target foe's location. Each second for 5 seconds, foes near this location are struck for [[MO:growth:0:var1]] earth damage and are Blinded for 10 seconds.",
+      "text": "咒文魔法。在目標敵人的位置引發火山爆發。接下來5秒，每秒對該位置附近的敵人造成[[MO:growth:0:var1]]點土系傷害，並施加10秒盲目。",
+      "reason": "Eruption動態模板逐項保留原MO槽位；五秒傷害窗口與十秒盲目期限分開，投影與靜態正文對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14073/variants/skill-version:gww:14073/descriptionTemplate",
+          "englishHash": "a515692774d0ca7c356d1384c2a4a4161dfadca1aa8b33b139fed38c57fce752",
+          "evidenceHash": "5572707dfa84337c86e55e9d2b96a874db9a6af7e51759705ed0ea6ceb38df30"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Must follow a dual attack. Target foe is struck for [[MO:growth:0:var1]] earth damage and suffers from a Deep Wound for [[MO:growth:0:var2]] seconds.",
+      "text": "技能。須接續雙重攻擊。對目標敵人造成[[MO:growth:0:var1]]點土系傷害，並施加持續[[MO:growth:0:var2]]秒的重傷。",
+      "reason": "Impale模板的傷害與重傷期限分別保留原MO槽位；保留雙重攻擊前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16307/variants/skill-version:gww:16307/descriptionTemplate",
+          "englishHash": "cf5442fb1346e97a1d2e0ff11570802b97308172d18eedf14027416af27fd625",
+          "evidenceHash": "fec9a64ef65532c167b38d66fc77efc6a1586987a453ad33d4228cbb792f3c98"
+        }
+      ]
+    },
+    {
+      "source": "Stance. For [[MO:growth:0:var1]] seconds, whenever you take earth damage, the damage is reduced by [[MO:growth:0:var2]] and you gain 2 Energy.",
+      "text": "態勢。持續[[MO:growth:0:var1]]秒。每當你承受土系傷害，該傷害降低[[MO:growth:0:var2]]，並獲得2點能量。",
+      "reason": "Mantra of Earth模板保留期限與含百分比投影的原槽位；不額外添加第二個百分號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1657/variants/skill-version:gww:1657/descriptionTemplate",
+          "englishHash": "199bd487a0bb9e98428523dfff6adc3a11666a27337694ace1e4a8f05144b70a",
+          "evidenceHash": "a2c57a1c4b0fa5786cbe4eb328b8aed002b085c114235d0f856052232d22f75d"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Create a sandstorm at your location that lasts 3 seconds. Each second, foes nearby this location take [[MO:growth:0:var1]] earth damage. Attacking foes take an additional [[MO:growth:0:var2]] damage. If you are enchanted when you cast this spell, it lasts twice as long.",
+      "text": "咒文魔法。在你的位置製造持續3秒的沙暴。每秒對該位置附近的敵人造成[[MO:growth:0:var1]]點土系傷害，正在攻擊的敵人另受[[MO:growth:0:var2]]點傷害。若施法時你身上有加持，沙暴的持續時間加倍。",
+      "reason": "Mystic Sandstorm模板分開基本與條件傷害槽位，保留施法時加持與固定初始位置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1386/variants/skill-version:gww:1386/descriptionTemplate",
+          "englishHash": "c7cb2ee111e8c3f826b8200d024cc20873e7a55df69027ab115c36101acf2184",
+          "evidenceHash": "15969e72fe5ff36ba1ed0b689acfbd5862b7541d15c119367e49bc9d017f70b9"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Create a Sandstorm at target foe's location. For 10 seconds, nearby foes are struck for [[MO:growth:0:var1]] earth damage each second and attacking foes are struck for an additional [[MO:growth:0:var2]] earth damage each second.",
+      "text": "精英咒文魔法。在目標敵人所在位置創造沙塵暴。持續10秒，每秒對附近敵人造成[[MO:growth:0:var1]]點土系傷害；正在攻擊的敵人每秒另受[[MO:growth:0:var2]]點土系傷害。",
+      "reason": "Sandstorm模板逐秒基本與額外傷害各保留原槽位；兩個catalog舊owner不遷移或重審。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4336/variants/skill-version:gww:4336/descriptionTemplate",
+          "englishHash": "54e9622cb87e3d4bc43aaa36d39a965c570b45558cfb9f4aed9160d8eb56e152",
+          "evidenceHash": "e277c3606a737c1d3174eae9d1bb46789b0820ed0740ea2487fa8dc2816d2c96"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Send out a large stone, striking target foe for [[MO:growth:0:var1]] earth damage if it hits. If Stoning hits a foe suffering from Weakness, that foe is knocked down.",
+      "text": "咒文魔法。發射一塊大石頭，命中時對目標敵人造成[[MO:growth:0:var1]]點土系傷害。若石箭命中患有虛弱的敵人，將其擊倒。",
+      "reason": "Stoning模板保留原傷害槽位、命中與虛弱擊倒前提；名稱沿用核定石箭。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14394/variants/skill-version:gww:14394/descriptionTemplate",
+          "englishHash": "ea6c73af9dd990634402e63b2349539ba6f162e7c19a61f3871acc5b900b9932",
+          "evidenceHash": "7589d61eaec76d63bf4668b6ff159253c36c4403805761698220d88d7e15e508"
+        }
+      ]
+    },
+    {
+      "source": "*When the skill activates it will make a bell sound once per projectile.\nThe daggers will randomly trigger -2 physical damage mods on shields even though they cause earth damage.",
+      "text": "*技能啟用時，每枚投射物各發出一次鈴聲。\n這些匕首雖造成土系傷害，仍會隨機觸發護盾上的「-2物理傷害」詞綴。",
+      "reason": "Dancing Daggers合併Notes字段完整翻譯兩段；鈴聲按啟用時每枚投射物計算，保留隨機觸發及-2符號，不將bug改寫成正常傷害類型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14731/variants/skill-version:gww:14731/notes/0",
+          "englishHash": "69ed0fb0f19412dc53b65c3b2b9cde6228900a15999011ca8d0b4fa19d98c9b1",
+          "evidenceHash": "24cc7b0267719757bc7c61807596f0c8924bed416eea759478b9e430dbc97aa0"
+        }
+      ]
+    },
+    {
+      "source": "bug: The daggers will randomly trigger -2 physical damage mods on shields even though they cause earth damage.",
+      "text": "錯誤：這些匕首雖造成土系傷害，仍會隨機觸發護盾上的「-2物理傷害」詞綴。",
+      "reason": "Dancing Daggers獨立bug字段保留錯誤標記、隨機觸發、護盾與-2符號；與合併Notes同文並存，不刪除來源字段。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14731/variants/skill-version:gww:14731/notes/1",
+          "englishHash": "f9d5dea8b64bdb17e1c14299383e2d74fd40fc884f6810d293d40c38e2f0fa40",
+          "evidenceHash": "24cc7b0267719757bc7c61807596f0c8924bed416eea759478b9e430dbc97aa0"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill does not convert damage but instead forces the damage type of all dealt damage to be earth damage. For example when applying Winter on top of stone striker, physical damage is not converted into earth damage, since winter has no effect on it - it still considers the damage to be of physical type. This is irrespective of which damage converting skill is used first.",
+      "text": "錯誤：此技能不會真正轉換傷害，而是強制將所有造成傷害的類型設為土系。例如，在石之打擊之上施加寒冬時，物理傷害不會轉換成土系傷害，因為寒冬對它不起作用，仍將該傷害視為物理類型。不論先使用哪一個傷害轉換技能，結果都相同。",
+      "reason": "Stone Striker完整bug保留來源所述強制類型與物理判定差異及施放順序無關；沿用石之打擊與寒冬名稱，不批准未選定且待verify的anomaly，也不宣稱遊戲內核驗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16244/variants/skill-version:gww:16244/notes/2",
+          "englishHash": "72496349fbbb6eccced47d778f147db837951b6ff26483ec6c92b1fe862757fe",
+          "evidenceHash": "b9077c465162c148ba331a672d08cb349eb79c95aeca0c2b2b7fe1ef76643407"
+        }
+      ]
+    }
+  ]
+}

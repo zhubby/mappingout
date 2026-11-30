@@ -1,0 +1,787 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Combines well with both long-lasting and spammable enchantments, e.g. flash enchantment, Orders builds, or several Wind Prayers skills that rely on multiple enchantments (e.g. Mystic Healing and Dwayna's Touch).\n* This spell counts the number of enchantments you have before you finish casting your current spell. For example, if your only enchantment is Arcane Zeal, casting Featherfoot Grace only returns 2 energy.",
+      "text": "* 可搭配持續時間長或可頻繁施放的加持。例子包括閃現加持、命令系配裝，以及治癒秘法和薇娜之觸等依賴多項加持的風之祈禱技能。\n* 此魔法會在你完成當前魔法的施放前計算身上的加持數。例如，身上只有神秘熱忱時，施放羽步姿態只會返還 2 點能量。",
+      "reason": "Arcane Zeal 4541/r2737290。區分加持頻率、施放完成前的計數與例子的回能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4541/variants/skill-version:gww:4541/notes/0",
+          "englishHash": "0c5ba6c9bee21aa371e9e0dbd8e22fa298152ab58f76975506a7203a56ea5197",
+          "evidenceHash": "305470305619baec2078ed9b4684a41dfea3ef73157650b4c8e100bee5777915"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill currently only grants 1 energy per enchantment",
+      "text": "錯誤：目前每項加持只會使此技能給予 1 點能量。",
+      "reason": "Arcane Zeal 4541/r2737290。保留目前行為和每項加持的能量值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4541/variants/skill-version:gww:4541/notes/1",
+          "englishHash": "a26118150b614ef6fc151e659a63ea705546245d4011434df8e1c8f11a1ba855",
+          "evidenceHash": "305470305619baec2078ed9b4684a41dfea3ef73157650b4c8e100bee5777915"
+        }
+      ]
+    },
+    {
+      "source": "*Incoming damage is reduced with this skill before Protective Spirit reduces damage.\n*This skill is on the restricted list for Codex Arena.",
+      "text": "* 此技能會先減少所受傷害，精神守護之後才套用減傷。\n* 此技能列入 Codex 競技場的限制清單。",
+      "reason": "Armor of Sanctity 1362/r2719933。保留減傷時序和競技場限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1362/variants/skill-version:gww:1362/notes/0",
+          "englishHash": "d98640d860ad4e05635f00f3ef230ce58c7fc4535b5dcccea98f540dca1fd32b",
+          "evidenceHash": "c0b353a2188b9ea29cd3cc0d1ba8aab2202cb61392546eec9e8358131b45ea32"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: With skills that remove \"all enchantments\" (such as Contemplation of Purity), an instance of this skill's damage will trigger for each Dervish enchantment except for Eternal Aura, Shield of Force, Grenth's Aura, or Vow of Revolution. By contrast, there is no restriction on which Dervish enchantments will trigger damage if a specific number of enchantments is removed (such as by Rend Enchantments or Dervish teardowns), as long as they cover Aura of Holy Might (plus Aura of Holy Might itself).",
+      "text": "異常：純淨的冥想等移除「所有加持」的技能，會讓 Aura of Holy Might 對每項被移除的神喚使加持各觸發一次傷害。Eternal Aura、Shield of Force、Grenth's Aura 及 Vow of Revolution 這四項例外。若用粉碎加持或神喚使的加持移除技能只移除指定數量，任何覆蓋在 Aura of Holy Might 上方的神喚使加持都會觸發傷害，移除 Aura of Holy Might 本身也會觸發。",
+      "reason": "Aura of Holy Might 41148/r2739490。全移除與指定數量分開。保留四個例外、覆蓋次序和自身觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41148/variants/skill-version:gww:41148/notes/1",
+          "englishHash": "2ddad1940c52642cf9485e37a1318dac1cd477bfd3b94edecae9d7fc5298a631",
+          "evidenceHash": "0377964a9165feb760690888b10ead414180ab7f6a4d2ac83de5d85d103602d6"
+        }
+      ]
+    },
+    {
+      "source": "*All actions (including skill activations, attacks, and movement) will be canceled when this form ends.\n*The +20 Armor reduces incoming physical damage by roughly 29%. \n*This form uses male warrior animations, regardless of your character's gender or profession.\n*The hero M.O.X. has a unique model for this form.\n*The Zaishen Tonic has a chance to turn you into this form (see Avatar of Balthazar Form).",
+      "text": "* 此型態結束時，啟動技能、攻擊、移動等所有動作都會取消。\n* +20 護甲可將所受物理傷害減少約 29%。\n* 此型態使用男性戰士的動畫，不受角色的性別或職業影響。\n* 英雄 M.O.X. 在此型態下使用獨有模型。\n* Zaishen Tonic 有機會使你變成此型態。見 Avatar of Balthazar Form。",
+      "reason": "Avatar of Balthazar 2216/r2693176。保留解形時序、物理減傷數字、動畫性別與模型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2216/variants/skill-version:gww:2216/notes/0",
+          "englishHash": "eafe5262c46a08c1c9a8e6a21a609085c26261cc94b5342823880352cd41db87",
+          "evidenceHash": "e2181ea143e162274f64ce86882c2f406f9335a2b053e31565845e266c9482c2"
+        }
+      ]
+    },
+    {
+      "source": "*This skill will remove existing Disease when applied, although this is not stated in its description. This is similar to other skills that provide immunity to a condition, except for Frigid Armor.\n*The life stealing occurs before the attack, but still requires a successful hit.\n*All actions (including skill activations, attacks, and movement) will be canceled when this form ends.\n*This form uses male necromancer animations, regardless of your character's gender or profession.\n*The hero M.O.X. has a unique model for this form. If you look closely, you can see a skull in his chest.",
+      "text": "* 技能說明未提及，施加此技能時也會移除既有的疾病。多數提供病症免疫的技能有類似行為，冰凍護甲例外。\n* 偷取體力在攻擊前結算，但仍以成功命中為條件。\n* 此型態結束時，啟動技能、攻擊、移動等所有動作都會取消。\n* 此型態使用男性死靈法師的動畫，不受角色的性別或職業影響。\n* 英雄 M.O.X. 在此型態下使用獨有模型。仔細看可在他的胸口看到一個頭骨。",
+      "reason": "Avatar of Grenth 2024/r2723117。病症移除、偷取體力時序及命中前提，保留變身細節。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2024/variants/skill-version:gww:2024/notes/0",
+          "englishHash": "dfbc4a39b7156760ed795761c27df01e95a355ef40b61a10a6aa264767aa1997",
+          "evidenceHash": "a43597372b17593cfa16d278ba2096a2792c0e6584563c1b2030a2c8c6883b24"
+        }
+      ]
+    },
+    {
+      "source": "*All actions (including skill activations, attacks, and movement) will be canceled when this form ends.\n*This form uses female mesmer animations, regardless of your character's gender or profession.\n*The hero M.O.X. has a unique model for this form.",
+      "text": "* 此型態結束時，啟動技能、攻擊、移動等所有動作都會取消。\n* 此型態使用女性幻術師的動畫，不受角色的性別或職業影響。\n* 英雄 M.O.X. 在此型態下使用獨有模型。",
+      "reason": "Avatar of Lyssa 2217/r2664510。保留三種動作、動畫及模型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2217/variants/skill-version:gww:2217/notes/0",
+          "englishHash": "66eca53cf4c83653eac2fd8c458bd97b0acaf55151905bcbfa22bae2ae0b3bcb",
+          "evidenceHash": "42c7c25e38f8f2d6c85c833f02899d40d1fdad4ef69b059c199e9cf14c5b1ef8"
+        }
+      ]
+    },
+    {
+      "source": "* This skill replaces your base attack damage with the stated armor ignoring holy damage; only that amount is doubled versus summoned creatures. Other sources of bonus damage (such as Strength of Honor) are still added, but will not be doubled.\n* Minions take quadruple the listed damage from this skill, since holy damage is already doubled against undead creatures.",
+      "text": "* 此技能以說明所列的無視護甲神聖傷害取代基礎攻擊傷害。對召喚生物，只有這部分傷害加倍。榮耀之力等其他來源的額外傷害仍會加入，但維持原值。\n* 神聖傷害對不死生物本身就會加倍，因此僕從會受到此技能所列傷害的四倍。",
+      "reason": "Banishing Strike 13414/r2737766。區分基礎替換、其他來源加成與不死召喚生物加倍疊加。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13414/variants/skill-version:gww:13414/notes/0",
+          "englishHash": "62089ee66186adc7d37e3d17b4017a8b62f1506cfa1ef372c776194695736b60",
+          "evidenceHash": "09489dc793e75aaae104113e6951a66604f83f2d03feb11daf01c2676a2960f8"
+        }
+      ]
+    },
+    {
+      "source": "*Crippled is applied to each foe hit, despite what the concise description suggests.",
+      "text": "* 每名被命中的敵人都會受到殘廢，簡述未明確說明這點。",
+      "reason": "Crippling Victory 51899/r2664517。每名命中者各受病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51899/variants/skill-version:gww:51899/notes/0",
+          "englishHash": "be24532aea9bea5e67d6b3393664c3bcf015e92af2ebaddc0102d6bd52b1366c",
+          "evidenceHash": "5925778c2b21e790988c357b8b2396a45d9d1f081960cfafdb9d08202002f4c8"
+        }
+      ]
+    },
+    {
+      "source": "* Eremite's Attack is a single attack that can hit multiple foes.\n** Each target will only be hit once.\n* The foes hit by this skill are those adjacent to the user, not the target.\n** This attacks will fail to hit kiting opponents, including the target, if they have moved away by the time the attack would have connected.\nThe full description is incorrect: a Dervish enchantment is removed even if this attack fails to hit.",
+      "text": "* 隱士攻擊只發動一次攻擊，但可命中多名敵人。\n** 每個目標只會受擊一次。\n* 受擊敵人與使用者相鄰。\n** 敵人若在攻擊原本應命中的時刻已經跑開，就不會受擊，目標也一樣。\n完整說明有誤，即使攻擊未命中，也會移除一項神喚使加持。",
+      "reason": "Eremite's Attack 13454/r2733225。保留攻擊與命中數、相鄰中心、跑位時點及移除條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13454/variants/skill-version:gww:13454/notes/0",
+          "englishHash": "207b984e62efc6d4721b1b97e41efb48c0eecd6099bbc000aaa7e4e52e15a88a",
+          "evidenceHash": "6cbb6abb2bf69eb27e3e1245d998c1661cc5920c99bd783a09ef4a4bd968b9e6"
+        }
+      ]
+    },
+    {
+      "source": "bug: The full description is incorrect: a Dervish enchantment is removed even if this attack fails to hit.",
+      "text": "錯誤：完整說明有誤，即使攻擊未命中，也會移除一項神喚使加持。",
+      "reason": "Eremite's Attack 13454/r2733225。移除不依賴命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13454/variants/skill-version:gww:13454/notes/1",
+          "englishHash": "ded8ffec848bf776bb35e1524fa870d4752f2ff6c6baab397ef67dc3e0b55534",
+          "evidenceHash": "6cbb6abb2bf69eb27e3e1245d998c1661cc5920c99bd783a09ef4a4bd968b9e6"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes use this skill when below 50% energy, with at least one foe in earshot.\nHeroes don't use this skill unless enchanted.",
+      "text": "* 英雄在能量低於 50%，且音量所及範圍內至少有一名敵人時會使用此技能。\n英雄也須受到加持，才會使用此技能。",
+      "reason": "Eremite's Zeal 12845/r2720650。能量、敵人距離及加持是三項條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12845/variants/skill-version:gww:12845/notes/0",
+          "englishHash": "b0ec8afbeed793b881cfa193c074393a20aa659a79911c0b447f4576239d5722",
+          "evidenceHash": "954205e2a11b9cad8b7fe9a8957b45be8658ebd21ba9c6f4065aad6664af51fa"
+        }
+      ]
+    },
+    {
+      "source": "bug: Heroes don't use this skill unless enchanted.",
+      "text": "錯誤：英雄須受到加持，才會使用此技能。",
+      "reason": "Eremite's Zeal 12845/r2720650。保留英雄加持前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12845/variants/skill-version:gww:12845/notes/1",
+          "englishHash": "18b4abb62e3dede525be59db856cdd7e768c47bf31c8a1e1a2f9c703ea43210b",
+          "evidenceHash": "954205e2a11b9cad8b7fe9a8957b45be8658ebd21ba9c6f4065aad6664af51fa"
+        }
+      ]
+    },
+    {
+      "source": "*Has no duration (this is one of the few skills that last indefinitely without an upkeep).\n*If ended by the caster's death, this skill also resurrects the caster.\n*Unlike Lively Was Naomei, Eternal Aura revives instantly and is the only skill that can prevent a wipe. \n*Equipping enchantment removal skills or teardown skills that do not rely on combat will allow the user to resurrect on command.\nThis enchantment can be cast while under the effects of Frozen Soil.",
+      "text": "* 此技能沒有持續時間限制，屬於少數無需維持即可無限期生效的技能。\n* 若因施術者死亡而結束，也會復活施術者。\n* 與復活者娜歐梅不同，Eternal Aura 會立即復活隊員，也是唯一可防止全滅的技能。\n* 裝備無需進入戰鬥即可使用的加持移除技能，可以主動觸發復活。\n受凍土影響時仍可施放此加持。",
+      "reason": "Eternal Aura 41124/r2664529。保持無維持成本、施術者死亡、立即生效與凍土例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41124/variants/skill-version:gww:41124/notes/0",
+          "englishHash": "9bde583c05621cb0f38c60008044f52cb807ceadcb0d01efea572449c7bfa2a1",
+          "evidenceHash": "cdc884cd8f71cd0a329868685f9bb576d582380874a9dee5b3dc4069d11bcc26"
+        }
+      ]
+    },
+    {
+      "source": "bug: This enchantment can be cast while under the effects of Frozen Soil.",
+      "text": "錯誤：受凍土影響時仍可施放此加持。",
+      "reason": "Eternal Aura 41124/r2664529。主語是施放加持，維持原句精度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41124/variants/skill-version:gww:41124/notes/1",
+          "englishHash": "ebf913562744e4a005a4464ccc6aaab54dda8de877de15060f9aa371d210325c",
+          "evidenceHash": "cdc884cd8f71cd0a329868685f9bb576d582380874a9dee5b3dc4069d11bcc26"
+        }
+      ]
+    },
+    {
+      "source": "* This skill actually extends the next Dervish enchantment that is applied to you, no matter who cast it or how it was applied.\n** It will extend Vow of Piety and Vow of Revolution when these enchantments reapply themselves.\n** It will extend another ally's Watchful Intervention that targets you.\n** It won't extend your Watchful Intervention that targets another ally.\nThe visual indicator of the maximum duration on the skill icon of Vow of Piety and Vow of Revolution in the skill monitor is not full after renewal if they were extended before.",
+      "text": "* 下一項施加到你身上的神喚使加持會延長，不論由誰施放或如何施加。\n** 虔誠誓言與 Vow of Revolution 重新施加自身時，也會獲得延長。\n** 其他盟友對你施放的警戒干涉會延長。\n** 你對其他盟友施放的警戒干涉不會延長。\n若虔誠誓言或 Vow of Revolution 先前已延長，重新施加後，技能監視器圖示上的最長持續時間指示不會顯示為滿。",
+      "reason": "Extend Enchantments 12826/r2732812。保留作用對象、重施、施法者差異及介面指示。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12826/variants/skill-version:gww:12826/notes/0",
+          "englishHash": "a4eeca08c4cac17b6b381230b40e7ed51296bfe45717cb05047c1eb264a93996",
+          "evidenceHash": "4538f1187cce4a913044c287628d8b116fecacc4d6ab708078b2ef1edad8408f"
+        }
+      ]
+    },
+    {
+      "source": "bug: The visual indicator of the maximum duration on the skill icon of Vow of Piety and Vow of Revolution in the skill monitor is not full after renewal if they were extended before.",
+      "text": "錯誤：若虔誠誓言或 Vow of Revolution 先前已延長，重新施加後，技能監視器圖示上的最長持續時間指示不會顯示為滿。",
+      "reason": "Extend Enchantments 12826/r2732812。異常發生於畫面指示，保留曾延長的條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12826/variants/skill-version:gww:12826/notes/1",
+          "englishHash": "f1d23f7ea0d018beff83f2b1c33a92435a3eddc0aa6d6b4386f9ddf2e50255a2",
+          "evidenceHash": "4538f1187cce4a913044c287628d8b116fecacc4d6ab708078b2ef1edad8408f"
+        }
+      ]
+    },
+    {
+      "source": "*Has no duration (this is one of the few skills that last indefinitely without an upkeep).\nContrary to the concise description, this skill causes healing and not health gain. It also fails to mention that the healing is an end effect.",
+      "text": "* 此技能沒有持續時間限制，屬於少數無需維持即可無限期生效的技能。\n簡述寫的是取得體力，但此技能實際造成治療。簡述也未提到治療是在加持結束時觸發。",
+      "reason": "Faithful Intervention 12820/r2684179。區分治療事件與體力增加，保留結束時點。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12820/variants/skill-version:gww:12820/notes/0",
+          "englishHash": "7101f9a4b6824eafcbca7d7a3dade4c6987d16a15bff30525e27915af07c2f19",
+          "evidenceHash": "0c8fbc427f88111edc592154852a33b78ddd8cad67fb739935857afc0d9b4247"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the concise description, this skill causes healing and not health gain. It also fails to mention that the healing is an end effect.",
+      "text": "錯誤：簡述寫的是取得體力，但此技能實際造成治療。簡述也未提到治療是在加持結束時觸發。",
+      "reason": "Faithful Intervention 12820/r2684179。保留兩項簡述缺漏。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12820/variants/skill-version:gww:12820/notes/1",
+          "englishHash": "538fa7e67d6ae017777ec7a59429659b1f9f44e5e69b52ed6927adf0bf226115",
+          "evidenceHash": "0c8fbc427f88111edc592154852a33b78ddd8cad67fb739935857afc0d9b4247"
+        }
+      ]
+    },
+    {
+      "source": "The recharge effect will occur if you attack more than one foe; thus, this skill will recharge even if you miss or are blocked.",
+      "text": "攻擊多於一名敵人便會觸發冷卻效果。即使未命中或被格擋，此技能仍會完成冷卻。",
+      "reason": "Farmer's Scythe 51904/r2733279。按攻擊對象計數，保留未命中與格擋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51904/variants/skill-version:gww:51904/notes/0",
+          "englishHash": "8084a5fb8829aa6f1f6a833848d304500c6e370f8c086729b2bdfb5e17b15d9b",
+          "evidenceHash": "bb1654f0c614fe87d54d80f6a04d0f14f00b9443c39c9cdf2ca4e65a5b51d1b6"
+        }
+      ]
+    },
+    {
+      "source": "bug: The recharge effect will occur if you attack more than one foe; thus, this skill will recharge even if you miss or are blocked.",
+      "text": "錯誤：攻擊多於一名敵人便會觸發冷卻效果。即使未命中或被格擋，此技能仍會完成冷卻。",
+      "reason": "Farmer's Scythe 51904/r2733279。保留異常標記及冷卻條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51904/variants/skill-version:gww:51904/notes/1",
+          "englishHash": "6dc59fc0913a2f5f6fca7133bc7e961cadda32c26565b2142074f9935a99a18b",
+          "evidenceHash": "bb1654f0c614fe87d54d80f6a04d0f14f00b9443c39c9cdf2ca4e65a5b51d1b6"
+        }
+      ]
+    },
+    {
+      "source": "The recharge effect will occur if you attack more than one foe; thus, this skill will recharge even if you miss or are blocked.",
+      "text": "攻擊多於一名敵人便會觸發冷卻效果。即使未命中或被格擋，此技能仍會完成冷卻。",
+      "reason": "Farmer's Scythe (PvP) 320381/r2733326。PvP 固定頁保留相同條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51904/variants/skill-version:gww:320381/notes/0",
+          "englishHash": "8084a5fb8829aa6f1f6a833848d304500c6e370f8c086729b2bdfb5e17b15d9b",
+          "evidenceHash": "c57e2af8c9482e71e73c9b14ac58b9d6c39cb66191ea072e9658dd8197828b02"
+        }
+      ]
+    },
+    {
+      "source": "bug: The recharge effect will occur if you attack more than one foe; thus, this skill will recharge even if you miss or are blocked.",
+      "text": "錯誤：攻擊多於一名敵人便會觸發冷卻效果。即使未命中或被格擋，此技能仍會完成冷卻。",
+      "reason": "Farmer's Scythe (PvP) 320381/r2733326。PvP 固定頁保留相同異常標記及條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51904/variants/skill-version:gww:320381/notes/1",
+          "englishHash": "6dc59fc0913a2f5f6fca7133bc7e961cadda32c26565b2142074f9935a99a18b",
+          "evidenceHash": "c57e2af8c9482e71e73c9b14ac58b9d6c39cb66191ea072e9658dd8197828b02"
+        }
+      ]
+    },
+    {
+      "source": "bug: If a ranged weapon is swapped for a scythe after the attack was made and before the projectile hit, Grenth's Aura will count this projectile hit as a scythe hit.",
+      "text": "錯誤：用遠程武器發動攻擊後，若在投射物命中前換成鐮刀，Grenth's Aura 會把該次命中算作鐮刀命中。",
+      "reason": "Grenth's Aura 51909/r2664533。保留換武器窗口與命中歸類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51909/variants/skill-version:gww:51909/notes/1",
+          "englishHash": "4faa8c766ca9984edec2bed4e938aa5282b0958af318ac3c3867939994543bd6",
+          "evidenceHash": "0b270e9dfbd420cb387d23da3376cba1e53870d4aa4b7031950b5814d14b57fc"
+        }
+      ]
+    },
+    {
+      "source": "* The condition removal works regardless of whether foes are nearby or not. However, conditions are not transferred if the enchantment ends due to the caster's death.\n* Transferred conditions' durations are affected by their appropriate weapon mods.",
+      "text": "* 無論附近是否有敵人，都會移除病症。若此加持因施法者死亡而結束，病症不會轉移。\n* 轉移後的病症持續時間仍受相應武器強化影響。",
+      "reason": "Grenth's Fingers 14084/r2719894。區分移除、死亡時不轉移及持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14084/variants/skill-version:gww:14084/notes/0",
+          "englishHash": "8aa0360a62023d6abc93183033fb50a826e2ee0272843b17c1e7ba989dbea599",
+          "evidenceHash": "59eddc7e56f259f61dbbf11c2b31b1a500fbdaba0b29feb7010bf21911712f1b"
+        }
+      ]
+    },
+    {
+      "source": "For the purposes of this skill, a single scythe auto-attack or a single-targeted skill (such as Pious Assault, Twin Moon Sweep, or Triple Shot) counts as one attack in total (even if it hits multiple enemies or multiple times), but attack skills that explicitly strike multiple foes (such as Eremite's Attack or Volley) count as one attack per foe.",
+      "text": "就此技能而言，使用鐮刀進行一次普通攻擊，或施展一次單目標技能，例如神性突襲、雙月掃蕩或 Triple Shot，總共只算一次攻擊，即使命中多名敵人或命中多次。對隱士攻擊或 Volley 等明確打擊多名敵人的攻擊技能，每名敵人各算一次攻擊。",
+      "reason": "Guiding Hands 14380/r2739196。區分普通攻擊、單目標技能、多目標技能和命中次數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14380/variants/skill-version:gww:14380/notes/0",
+          "englishHash": "acab1c098483b165ee300648a884e652d954441ae46c0d858489712a8ff7b730",
+          "evidenceHash": "44810ff7cf7a4a0e6a206b0582b8abbd389c5ab86605fed6861087b6ed750812"
+        }
+      ]
+    },
+    {
+      "source": "* The concise description does not state how long foes are crippled for.",
+      "text": "* 簡述未列出敵人殘廢的持續時間。",
+      "reason": "Harrier's Grasp 14381/r2738591。缺漏的是持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:14381/notes/0",
+          "englishHash": "ce441d9eb5d281cfe9ac549aaefd74538f5c52ca46ee4adb91170ede19968b5f",
+          "evidenceHash": "45393f86279857454595b9e0785368c9dafd61899033913691adaed288d80e96"
+        }
+      ]
+    },
+    {
+      "source": "* An effective spell against spikes; however, its energy cost and recharge time can be considered too high to serve as your main heal.",
+      "text": "* 此魔法適合應對集中爆發傷害。若作為主要治療手段，能量消耗和冷卻時間都可能過高。",
+      "reason": "Imbue Health 6710/r2732890。保留適用場景與兩種成本限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6710/variants/skill-version:gww:6710/notes/0",
+          "englishHash": "e86cd11b4c406d7ad39cb4d221397666a4adbe8d84c170c622ebe2bdf444e0cc",
+          "evidenceHash": "a3f54fe1f450177f0768b0e5544ed4d2b09880de685c111161b0e44ac78bc666"
+        }
+      ]
+    },
+    {
+      "source": "*This skill can be queued to prevent quarterknocking on oneself.",
+      "text": "* 可將此技能排入佇列，防止自己在起身瞬間被再次擊倒。",
+      "reason": "Lyssa's Haste (PvP) 278539/r2726535。quarterknocking 指短起身窗口内連續擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14384/variants/skill-version:gww:278539/notes/0",
+          "englishHash": "c6fb4108f747eb8006e5f9e82659fda6d287dfee317d49731637a7cb622580d3",
+          "evidenceHash": "82cedb3f5eb1f261668221dffca389e58baf9ea8ab0dde906604b2f226235f14"
+        }
+      ]
+    },
+    {
+      "source": "* Meditation will not trigger itself when it ends.\n* Consider combining with Pious Renewal and fast recharging teardowns (like Eremite's Attack and Pious Assault) for great energy management.",
+      "text": "* Meditation 結束時不會自行觸發。\n* 可搭配神性修補，以及隱士攻擊和神性突襲等冷卻較短的加持移除技能，以調節能量消耗。",
+      "reason": "Meditation 12855/r2726552。保留自己不觸發及三個搭配技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12855/variants/skill-version:gww:12855/notes/0",
+          "englishHash": "58385395460076a17b52f1e49025ac31edb744bca00e70c16b0b4d4b14811962",
+          "evidenceHash": "211a842d378cc661d162eac0ac7139191600d32d2c4df5b15d58ce659052b24d"
+        }
+      ]
+    },
+    {
+      "source": "* Consider bringing this skill as a secondary Dervish on a profession that uses few enchantments, such as Warriors, Rangers and Paragons.",
+      "text": "* 若以神喚使為副職業，且主職業很少使用加持，例如戰士、遊俠或聖言者，可考慮攜帶此技能。",
+      "reason": "Natural Healing 14387/r2720984。保留副職業限制和三個職業例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14387/variants/skill-version:gww:14387/notes/0",
+          "englishHash": "623b077fc5631905076c1d817d4548ba5b12163a3fbfc55872221d2db9639002",
+          "evidenceHash": "5c35037166e582bb393b72e27f31e581af7ac3d02320e8b2cf7c0b7a6d619903"
+        }
+      ]
+    },
+    {
+      "source": "* The full description is incorrect: a Dervish enchantment is removed even if this attack fails to hit.\nAs long as the user is under the effects of a Dervish enchantment when attempting to activate this skill, Pious Assault will recharge in 3 seconds, regardless of other effects (such as Diversion or Shield Bash).",
+      "text": "* 完整說明有誤，即使攻擊未命中，也會移除一項神喚使加持。\n只要你嘗試啟動此技能時受到神喚使加持，神性突襲便會在 3 秒後完成冷卻，不受牽制或盾擊等其他效果影響。",
+      "reason": "Pious Assault 12253/r2733230。保留未命中仍移除、嘗試啟動時點及固定冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12253/variants/skill-version:gww:12253/notes/0",
+          "englishHash": "6d238510355325b1e7ae7f36a57a8fa98c5ca8c8636c46bc978baa89c420bf58",
+          "evidenceHash": "564596ababf5e82c2eb15910f60463c32f734d01c0645a3d14010e56eef0ecfb"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: As long as the user is under the effects of a Dervish enchantment when attempting to activate this skill, Pious Assault will recharge in 3 seconds, regardless of other effects (such as Diversion or Shield Bash).",
+      "text": "異常：只要你嘗試啟動此技能時受到神喚使加持，神性突襲便會在 3 秒後完成冷卻，不受牽制或盾擊等其他效果影響。",
+      "reason": "Pious Assault 12253/r2733230。保留單獨異常備註的時間與例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12253/variants/skill-version:gww:12253/notes/1",
+          "englishHash": "6a6e5bdbaac14a8ecd33be568662874d44894f766a216e32a24a2101874895fb",
+          "evidenceHash": "564596ababf5e82c2eb15910f60463c32f734d01c0645a3d14010e56eef0ecfb"
+        }
+      ]
+    },
+    {
+      "source": "* Pious Concentration will negate at least one interrupt, even if you have no enchantments.\n* Although this negates the interrupt part of Power Block, if PB hits a skill that'll still be disabled which means the skill is going to fail channeling at the last moment.",
+      "text": "* 即使身上沒有加持，Pious Concentration 仍會抵銷至少一次中斷。\n* 此技能可抵銷強力封鎖的中斷部分。若技能被強力封鎖命中，仍會遭停用，正在施展的技能會在最後一刻失敗。",
+      "reason": "Pious Concentration 1390/r2684196。區分防中斷、停用及施放末刻失敗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1390/variants/skill-version:gww:1390/notes/0",
+          "englishHash": "6bf51c2ba7c0fb2de182e40e24483dd79ee0874b45127b71b3fcf74ef212ee73",
+          "evidenceHash": "bc1559442e4796c46d368007359a2bd3fab3baf8c355678ca08ec03618c78d64"
+        }
+      ]
+    },
+    {
+      "source": "* Hero AI will use this without regard for long-term beneficial enchantments like Intimidating Aura.",
+      "text": "* 英雄 AI 使用此技能時，不會考慮威嚇靈氣等長時間有益加持。",
+      "reason": "Pious Fury 51901/r2645528。保留英雄行為和加持例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51901/variants/skill-version:gww:51901/notes/0",
+          "englishHash": "ad57cebda0ee48f915ccb6f6c562f346b3d102f8af7c070873486a2490dae70e",
+          "evidenceHash": "f9aefdd077b0c2b0acf98bb54de33e6419f2d4da21df58583eda2aaafccca107"
+        }
+      ]
+    },
+    {
+      "source": "If your Mysticism is at 0, the skill will still remove an enchantment but only give 25% move speed instead of 50%.\n* Pious Haste's conditional speed boost is enough to allow a character to pass through and trigger a trap without being affected.\n* This skill increases average speed by 4.17...25...29.17% if used while enchanted with a Dervish enchantment every time it recharges.\n** This stance can be maintained indefinitely under Dwarven Stability.\n* Consider combining with Zealous Renewal.",
+      "text": "秘法為 0 時，此技能仍會移除一項加持，但移速只增加 25%，達不到 50%。\n* Pious Haste 的條件式移速加成足以讓角色穿過陷阱並觸發它，同時避開陷阱效果。\n* 若每次冷卻完成時身上都有神喚使加持，並立即使用此技能，平均移速會增加 4.17...25...29.17%。\n** 在 Dwarven Stability 影響下，此態勢可無限期維持。\n* 可搭配狂熱復原。",
+      "reason": "Pious Haste 12825/r2657522。保留零屬性分支、陷阱、百分比數列及兩個搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/notes/0",
+          "englishHash": "67d59e4346ebec0f6168b7cad2f5206a6e5576df73e1809ad353573e19cf2749",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        }
+      ]
+    },
+    {
+      "source": "bug: If your Mysticism is at 0, the skill will still remove an enchantment but only give 25% move speed instead of 50%.",
+      "text": "錯誤：秘法為 0 時，此技能仍會移除一項加持，但移速只增加 25%，達不到 50%。",
+      "reason": "Pious Haste 12825/r2657522。保留秘法門檻及兩個移速值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/notes/1",
+          "englishHash": "1002fb8c4c1dfbe8e01241b1cf73929a939f39d45a1f32a02ded2108e39fe712",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        }
+      ]
+    },
+    {
+      "source": "* When combined with Grenth's Fingers, this skill potentially becomes an all-purpose self-heal.",
+      "text": "* 搭配古蘭斯之指時，此技能可以作為泛用的自我治療手段。",
+      "reason": "Pious Restoration 14390/r2738416。保留組合與治療對象。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14390/variants/skill-version:gww:14390/notes/0",
+          "englishHash": "d2a9e03bf3100b80e31d6cc2c03fafdc2feb8035609c4950963655a6cc330293",
+          "evidenceHash": "bd635877f31499ede22a749ec60f47bf4696177e9cd50f6e0faa5ff2f1441230"
+        }
+      ]
+    },
+    {
+      "source": "Despite the phrasing of the full description, the energy gain occurs even if the attack fails to hit (as correctly noted in the concise description).",
+      "text": "完整說明的措辭容易讓人誤認需要命中。即使攻擊未命中，仍會獲得能量，簡述正確地說明了這點。",
+      "reason": "Radiant Scythe 51916/r2645542。保留完整說明與簡述差異、回能不依命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51916/variants/skill-version:gww:51916/notes/0",
+          "englishHash": "df48274003ca561cc82e68bd9bd3f66547c19f75cc85d1db40e7f45356cc139a",
+          "evidenceHash": "95b7fa9a380fe891c3ce3c9ce5d0981663645a930b388d7f0f4d0f75ea61eccb"
+        }
+      ]
+    },
+    {
+      "source": "bug: Despite the phrasing of the full description, the energy gain occurs even if the attack fails to hit (as correctly noted in the concise description).",
+      "text": "錯誤：完整說明的措辭容易讓人誤認需要命中。即使攻擊未命中，仍會獲得能量，簡述正確地說明了這點。",
+      "reason": "Radiant Scythe 51916/r2645542。保留異常標記和回能條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51916/variants/skill-version:gww:51916/notes/1",
+          "englishHash": "1a68290402571173ef15a997d37744df6d946437da0756edc1b47256db5bb3c1",
+          "evidenceHash": "95b7fa9a380fe891c3ce3c9ce5d0981663645a930b388d7f0f4d0f75ea61eccb"
+        }
+      ]
+    },
+    {
+      "source": "* The holy damage is applied only to adjacent foes (not to the target).\n* This skill is extremely effective with Fragility and skills that inflict conditions (such as Apply Poison or Sneak Attack).\nThe holy damage is dealt to other foes adjacent to yourself, not adjacent to the target.",
+      "text": "* 神聖傷害只會作用於相鄰敵人，主要目標不受此傷害。\n* 可搭配脆弱，以及塗毒或 Sneak Attack 等施加病症的技能。\n神聖傷害作用於與你相鄰的其他敵人，範圍以你為中心。",
+      "reason": "Reap Impurities 14070/r2733227。分開主要目標與相鄰其他敵人，保留病症技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14070/variants/skill-version:gww:14070/notes/0",
+          "englishHash": "41a71fa0f6523de44e23efa712023fa5c1f59e4ae4e823afe2e581fe8d1fe575",
+          "evidenceHash": "7df18a89935fb812c497e84081f0934fe3009547c60c6dc3aba139e358d21485"
+        }
+      ]
+    },
+    {
+      "source": "bug: The holy damage is dealt to other foes adjacent to yourself, not adjacent to the target.",
+      "text": "錯誤：神聖傷害作用於與你相鄰的其他敵人，範圍以你為中心。",
+      "reason": "Reap Impurities 14070/r2733227。保留範圍中心。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14070/variants/skill-version:gww:14070/notes/1",
+          "englishHash": "71e995d219883e7149d8e77075c8ce76093db4e121def6443689af3b603a40cb",
+          "evidenceHash": "7df18a89935fb812c497e84081f0934fe3009547c60c6dc3aba139e358d21485"
+        }
+      ]
+    },
+    {
+      "source": "The cold damage dealt by this skill is armor-ignoring.\n\nThe full description fails to mention that this spell has a touch range (the concise description is correct).",
+      "text": "此技能造成的冰凍傷害無視護甲。\n\n完整說明未列出此魔法的施放距離是接觸範圍，簡述有正確說明。",
+      "reason": "Rending Touch 14399/r2735877。保留傷害類型、護甲關係和接觸距離。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14399/variants/skill-version:gww:14399/notes/0",
+          "englishHash": "8229bb3af445bb8382b19790822c66f6e0632931b184fe1326410f08dc78bc52",
+          "evidenceHash": "2a1b72c44ef4dade2d39d1095b1822c0d8f931f18ec3237fad7fa2f04632be5c"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The cold damage dealt by this skill is armor-ignoring.",
+      "text": "異常：此技能造成的冰凍傷害無視護甲。",
+      "reason": "Rending Touch 14399/r2735877。保留冰凍傷害及護甲關係。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14399/variants/skill-version:gww:14399/notes/1",
+          "englishHash": "438cc70be2a7cb0113d3674fb783727f01b72693e7bfa5bbd287477fbf106e1e",
+          "evidenceHash": "2a1b72c44ef4dade2d39d1095b1822c0d8f931f18ec3237fad7fa2f04632be5c"
+        }
+      ]
+    },
+    {
+      "source": "bug: The full description fails to mention that this spell has a touch range (the concise description is correct).",
+      "text": "錯誤：完整說明未列出此魔法的施放距離是接觸範圍，簡述有正確說明。",
+      "reason": "Rending Touch 14399/r2735877。保留完整與簡述差異及接觸距離。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14399/variants/skill-version:gww:14399/notes/2",
+          "englishHash": "5fccb00b1ed7ff48e94d516f6bb2add42cd8e0eadf0c0736d1db0c4a01901df8",
+          "evidenceHash": "2a1b72c44ef4dade2d39d1095b1822c0d8f931f18ec3237fad7fa2f04632be5c"
+        }
+      ]
+    },
+    {
+      "source": "*Queue this skill while knocked down to avoid being quarterknocked.",
+      "text": "* 被擊倒時可將此技能排入佇列，避免在起身瞬間再次被擊倒。",
+      "reason": "Shield of Force 51894/r2664559。保持倒地時排隊及短起身窗口。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51894/variants/skill-version:gww:51894/notes/0",
+          "englishHash": "6279c5b44be221d38a283b8ec7eb5008ef061916a0b0e6d3ae77b975b39a82c4",
+          "evidenceHash": "335b6de1d1947b1e11682dd594c08c0d54b9318f13e7245a065dfa6733361766"
+        }
+      ]
+    },
+    {
+      "source": "bug: The counter does not reset if the signet is recast before the original duration ends.",
+      "text": "錯誤：若在原效果結束前重新施放此紋章，計數器不會重設。",
+      "reason": "Signet of Mystic Speed 51897/r2711468。保留重施時間與計數器。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51897/variants/skill-version:gww:51897/notes/1",
+          "englishHash": "a300b80ac20879cef7abaa3404b502f6dfe3cb06c42ba4d41ccc8a5f7ad9133b",
+          "evidenceHash": "62c6c33dde734c3444ddcac2af67ecc3ea70dfc9101296a22d701b84bdcf432a"
+        }
+      ]
+    },
+    {
+      "source": "* Using with Vital Boon or Faithful Intervention can provide a large healing boost.\n* Can be combined with Pious Renewal to create quickly recharging skill chain for healing and managing energy.\nAs long as the user is under the effects of a Dervish enchantment when attempting to activate this skill, Signet of Pious Light will recharge in 5 seconds, regardless of other effects.",
+      "text": "* 搭配生命恩賜或堅定干涉，可大幅提高治療量。\n* 搭配神性修補，可組成冷卻時間短的技能連段，用於治療及調節能量。\n只要你嘗試啟動此技能時受到神喚使加持，Signet of Pious Light 便會在 5 秒後完成冷卻，不受其他效果影響。",
+      "reason": "Signet of Pious Light 12234/r2684206。保留治療與能量用途，固定冷卻依啟動時加持判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12234/variants/skill-version:gww:12234/notes/0",
+          "englishHash": "96c29d423ae4c265340bce771ce8026d70351b2784dd853839b61aee38e4e231",
+          "evidenceHash": "1defb2ec21a772072226c2d8d671f3fee40555305b635a7c46345890d35db9b3"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: As long as the user is under the effects of a Dervish enchantment when attempting to activate this skill, Signet of Pious Light will recharge in 5 seconds, regardless of other effects.",
+      "text": "異常：只要你嘗試啟動此技能時受到神喚使加持，Signet of Pious Light 便會在 5 秒後完成冷卻，不受其他效果影響。",
+      "reason": "Signet of Pious Light 12234/r2684206。保留加持時點和五秒固定冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12234/variants/skill-version:gww:12234/notes/1",
+          "englishHash": "32c6522b98f9db594ea5dd8243a822f3c6cd0a24566d5d20fb7f612fbc302595",
+          "evidenceHash": "1defb2ec21a772072226c2d8d671f3fee40555305b635a7c46345890d35db9b3"
+        }
+      ]
+    },
+    {
+      "source": "* Can be combined with Pious Renewal to create a quickly recharging skill chain for AoE snares.",
+      "text": "* 搭配神性修補，可組成冷卻時間短的技能連段，對範圍內的敵人施加移速降低效果。",
+      "reason": "Signet of Pious Restraint 51906/r2739042。保留技能連段與範圍減速。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51906/variants/skill-version:gww:51906/notes/0",
+          "englishHash": "52022d34e7032f28a0f30a76124c04e4e8a668b8722a536694300ef42fe104a5",
+          "evidenceHash": "e63ec0b282acb6c87ef6b8ecda3c3a3fe54a6db0d0904f8b60830e9aa6d26898"
+        }
+      ]
+    },
+    {
+      "source": "*Twin Moon Sweep always attacks only once, even when an enchantment is removed. However, it hits twice in the latter case.\n*Melee weapons with a Vampiric mod, Vow of Strength, Hundred Blades, Order of the Vampire, Conjure Flame/Frost/Lightning, etc. synergize well with Twin Moon Sweep because the effect triggers twice.\n*Unlike Dual attacks, both attacks from this skill hit simultaneously, meaning both hits will connect even through skills such as Shield Bash or Shield of Judgment.\nThe concise description incorrectly states the target is attacked twice, instead of hit twice.",
+      "text": "* 雙月掃蕩一律只發動一次攻擊。若移除一項加持，該攻擊會命中兩次。\n* 帶吸血強化的近戰武器、力量誓約、快速劍、吸血鬼命令、召喚火焰、召喚冰霜與召喚閃電等效果都適合搭配雙月掃蕩，因為它們會觸發兩次。\n* 此技能的兩次命中會同時發生，與雙重攻擊的行為不同。即使受到盾擊或審判之盾等技能影響，兩次也都會命中。\n簡述誤寫成攻擊目標兩次。實際為同一次攻擊命中兩次。",
+      "reason": "Twin Moon Sweep 14072/r2684209。區分攻擊事件和命中事件，保留移除加持門檻及同時結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:14072/notes/0",
+          "englishHash": "54adf9064f4dd32856008e17f3a957287b5178c491d540be21f7478aa38813bb",
+          "evidenceHash": "5de678f85b8f87023eaedb9ec9b923df961efb3533cd19d8026b1021933c5880"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The concise description incorrectly states the target is attacked twice, instead of hit twice.",
+      "text": "異常：簡述誤寫成攻擊目標兩次。實際為同一次攻擊命中兩次。",
+      "reason": "Twin Moon Sweep 14072/r2684209。保留一次攻擊與兩次命中區別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14072/variants/skill-version:gww:14072/notes/1",
+          "englishHash": "facc1235a96d7e8bc95004d8aec926b3d18fb90d78ecf9f08c326d90c814ffb6",
+          "evidenceHash": "5de678f85b8f87023eaedb9ec9b923df961efb3533cd19d8026b1021933c5880"
+        }
+      ]
+    },
+    {
+      "source": "* Though the full skill description says \"target foe\", if this hits more than one foe with less health than you, you also gain health for each additional foe.",
+      "text": "* 雖然完整說明寫的是「目標敵人」，若此技能命中多名體力低於你的敵人，每名額外符合條件的敵人也會讓你獲得體力。",
+      "reason": "Victorious Sweep 11234/r2733228。由每個命中敵人個別檢查體力比較。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11234/variants/skill-version:gww:11234/notes/0",
+          "englishHash": "38fe69e4c7e1f1f8dcba25fc987214630bb183726c75a013e1324da89fbb34eb",
+          "evidenceHash": "d5229e1390ccdee4bbe98ac886ab57cad2c8b86f5391eec470ea003f89650440"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes health gain and not healing.",
+      "text": "錯誤：技能說明寫的是治療，實際會直接增加體力。",
+      "reason": "Vital Boon 11225/r2733233。辨別體力增加及治療事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11225/variants/skill-version:gww:11225/notes/1",
+          "englishHash": "1fbe2249031d8494c54099d896cb1c6ca329665a0eebac0749f075ea7fcdbb93",
+          "evidenceHash": "a35c3bf3910ab1dcd231af23eb46cab28e19c15dc4ca1e1da353ac044fabc5ad"
+        }
+      ]
+    },
+    {
+      "source": "See: Guide to playing as a dervish#Builds and team roles\n*The skill reapplies itself before new enchantments are applied, so those will cover Vow of Revolution.\n*This skill enables the dervish to play a support role in PvE using its secondary profession (i.e. Orders build); either defensively with Ritualist's Restoration Magic skills or Monk's Protection Prayers skills, or offensively with Necromancer's Blood Magic skills.",
+      "text": "參閱 Guide to playing as a dervish#Builds and team roles。\n* 此技能會先重新施加自身，再施加新的加持，因此新加持會覆蓋在 Vow of Revolution 上。\n* 此技能可讓神喚使在 PvE 透過副職業擔任支援，例如命令系配裝。防禦可用祭祀者的復原魔法或僧侶的防護祈禱。進攻可用死靈法師的血魔法。",
+      "reason": "Vow of Revolution 313306/r2733324。保留原導覽錨點、重施順序與各副職業支援方向。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313306/variants/skill-version:gww:313306/notes/0",
+          "englishHash": "d089ed809304efe06f7f9b9b7396a89f0cec634c6078793a3fdf9104f4baceff",
+          "evidenceHash": "44d0ae5ccd80f0327f0c6b7c80456c523496f878944bc6bf3f71fd02a491707c"
+        }
+      ]
+    },
+    {
+      "source": "* This enchantment also prevents allied spells.\n* Heroes will attempt to maintain this enchantment at all times.",
+      "text": "* 此加持也會阻止盟友對你施放的魔法。\n* 英雄會嘗試一直維持此加持。",
+      "reason": "Vow of Silence 4549/r2721018。保留盟方魔法阻止和英雄行為。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4549/variants/skill-version:gww:4549/notes/0",
+          "englishHash": "aed31c941d1411d7cc727795675667b7f9edc6bb32418658e16f336aab201138",
+          "evidenceHash": "42e2cb5789fe73a3d088f4773577f94fe4c65464dcf7c80603bda723ef54c38f"
+        }
+      ]
+    },
+    {
+      "source": "*This is the only Dervish enchantment spell that can target another ally.",
+      "text": "* 這是唯一可以指定其他盟友為目標的神喚使加持魔法。",
+      "reason": "Watchful Intervention 12409/r2686651。唯一性限於神喚使加持魔法。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12409/variants/skill-version:gww:12409/notes/0",
+          "englishHash": "99f16340632e4a9c641520bb62e697457de414a5ce1bbc8843b528b0720f7de9",
+          "evidenceHash": "1375f29db35a82192c97ee7cfc0f91eff7ac62111cfc062b7b72a829d57a241a"
+        }
+      ]
+    },
+    {
+      "source": "*Bleeding covers deep wound.\nDespite the full description, a Dervish enchantment is removed even if this attack fails to hit.",
+      "text": "* 流血覆蓋重傷。\n即使攻擊未命中，也會移除一項神喚使加持。這與完整說明有差異。",
+      "reason": "Wounding Strike 4551/r2733239。保留病症覆蓋與未命中仍移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:4551/notes/0",
+          "englishHash": "c4c02eddcb698b65a6d780f71c9e737be4420e63de61f59d9f44a0f0741bfb1a",
+          "evidenceHash": "accd7304f494295af5e2f067a58f9986fc0be9094ef19a694d8fe2b4c522c990"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Despite the full description, a Dervish enchantment is removed even if this attack fails to hit.",
+      "text": "異常：即使攻擊未命中，也會移除一項神喚使加持。這與完整說明有差異。",
+      "reason": "Wounding Strike 4551/r2733239。保留加持移除不依賴命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:4551/notes/1",
+          "englishHash": "d2a2aacd424cd1b39d0ab5f40be69be63767666cc3ade6339328cb5ce55bd9b0",
+          "evidenceHash": "accd7304f494295af5e2f067a58f9986fc0be9094ef19a694d8fe2b4c522c990"
+        }
+      ]
+    },
+    {
+      "source": "*Primary PvP-only Dervishes will be able to use this skill, even if it is not unlocked on your account.",
+      "text": "* PvP 專用角色只要以神喚使為主職業，即使帳號尚未解鎖，也可以使用此技能。",
+      "reason": "Wounding Strike (PvP) 280169/r2676419。保留主職業、PvP 專用及帳號解鎖條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4551/variants/skill-version:gww:280169/notes/0",
+          "englishHash": "a8e0ff762c2a5e7b1d36b6618d033f311ac2ab1132e59fa7834a26f4ecef8b25",
+          "evidenceHash": "b72647e0b5cabd2ac2f81cbb5ea027d7f0c8312d65c219a46930fe0bcd57d9ca"
+        }
+      ]
+    }
+  ]
+}

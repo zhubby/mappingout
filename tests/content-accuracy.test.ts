@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定 Wiki 事实、双语资料和翻译审校规则。
- * [OUTPUT]: 验证事实、数值、worker 校验、聚合进度与资源超时。
+ * [OUTPUT]: 验证 NPC 简述、PvP 属性来源、数值、worker 校验、聚合进度与资源超时。
  * [POS]: 资料准确性回归；防止译文覆盖事实或沿用失效审校。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -36,12 +36,33 @@ describe('English Wiki authority',()=>{
     expect(source.references).toEqual([reference]);
     expect(englishSource({records:[{id:'legacy',description:'無法確認的舊說明'}]},'catalog',{key:'records/legacy/description',path:['records',0,'description'],source:'無法確認的舊說明'})).toBeUndefined();
   });
+  it.each([
+    {profession:0,boss:false,expected:'NPC · Guild hall'},
+    {profession:0,boss:true,expected:'Boss · Guild hall'},
+    {profession:1,boss:false,expected:'Warrior NPC · Guild hall'},
+    {profession:1,boss:true,expected:'Warrior boss · Guild hall'}
+  ])('describes an NPC with profession $profession and boss $boss without treating no profession as no NPC',({profession,boss,expected})=>{
+    const reference={title:'NPC source',pageid:1,revid:123};
+    const data={records:[{id:'npc:1',description:'舊說明',npc:{profession,boss,areas:['Guild hall'],reference},wiki:reference}]};
+    const field=contentFields(data,'catalog').find(f=>f.key==='records/npc:1/description')!;
+    expect(englishSource(data,'catalog',field)).toEqual({text:expected,kind:'wiki-facts',references:[reference],englishHash:hash(expected)});
+  });
   it('cites the PvP revision for PvP fields and preserves unresolved identities',()=>{
     const data={records:[{id:'skill:1',skill:{reference:{title:'Skill',pageid:1,revid:10},pvp:{description:'PvP effect 15%.',reference:{title:'Skill (PvP)',pageid:2,revid:20}}}}]};
     const field=contentFields(data,'catalog').find(f=>f.key.includes('/pvp/description'))!;
     expect(englishSource(data,'catalog',field).references).toEqual([{title:'Skill (PvP)',pageid:2,revid:20}]);
     const unresolved={records:[{id:'green:1',kind:'green',name:'火之刃',englishName:"Hierophant's Chest",wiki:{identityStatus:'unresolved'}}]};
     expect(englishSource(unresolved,'catalog',contentFields(unresolved,'catalog')[0]).text).toBe('Unresolved legacy item');
+  });
+  it('resolves top-level, PvE and PvP attributes from their own skill version',()=>{
+    const pve={title:'Skill',pageid:1,revid:10},pvp={title:'Skill (PvP)',pageid:2,revid:20};
+    const data={records:[{id:'skill:1',attribute:'舊屬性',skill:{attribute:'Strength',reference:pve,pvp:{attribute:'Tactics',reference:pvp}}}]};
+    const fields=contentFields(data,'catalog').filter(field=>field.key.endsWith('/attribute'));
+    expect(fields).toHaveLength(3);
+    for(const field of fields){
+      const isPvp=field.key.includes('/pvp/');
+      expect(englishSource(data,'catalog',field)).toEqual({text:isPvp?'Tactics':'Strength',kind:'wiki-text',references:[isPvp?pvp:pve],englishHash:hash(isPvp?'Tactics':'Strength')});
+    }
   });
   it('binds skill note dependencies without expanding description evidence',()=>{
     const reference={title:'Skill (PvP)',pageid:1,revid:10};
@@ -204,14 +225,27 @@ describe.each([['HTTP without subtle', {}], ['no Crypto API', undefined]])('cont
 });
 
 describe('numeric and semantic regressions',()=>{
+  it('reads an English level compound as a level while preserving signed values',()=>{
+    expect(numericIssues('Four level-10 (lvl 20 in Hard Mode) Seal Guards', '四名等級 10 的封印守衛（困難模式為等級 20）')).toEqual([]);
+    expect(numericIssues('Four level-10 (lvl 20 in Hard Mode) Seal Guards', '四名等級 -10 的封印守衛（困難模式為等級 20）')).toContain('quantity-or-unit');
+    expect(numericSignature('at level -10, the Energy adjustment is −2')).toEqual(['-10','-2']);
+  });
   it('preserves signed progressions, percentages, ranges, multiplicity and order',()=>{
     expect(numericSignature('+10…34…40 damage, -2 Energy, 75%, 11–22 damage')).toEqual(['+10...34...40','-2','75%','11-22']);
+    expect(numericSignature('Health + 20, Energy − 1, Damage + 20%')).toEqual(['+20','-1','+20%']);
+    expect(numericIssues('Damage + 20%','傷害 +20%')).toEqual([]);
+    expect(numericIssues('Damage + 20%','傷害 -20%')).toContain('quantity-or-unit');
     expect(numericIssues('75% chance','75 機率')).toContain('quantity-or-unit');
     expect(numericIssues('10 damage, 2 seconds','2 點傷害，10 秒')).toContain('quantity-order');
     expect(numericIssues('33%','33%%')).toContain('corrupt-token');
     // Identical digits cannot distinguish "less damage" from "damage taken".
     expect(numericIssues('25% less damage','受到 25% 傷害')).toEqual([]);
     expect(translationReviewMatches({englishHash:hash('25% less damage'),evidenceHash:'a'},'受到 25% 傷害',undefined)).toBe(false);
+  });
+  it('compares dates across English and Traditional Chinese formats',()=>{
+    expect(numericIssues('First offered on 13th May 2009.','首次開放於 2009 年 5 月 13 日。')).toEqual([]);
+    expect(numericIssues('First offered on April 25, 2009.','首次開放於2009年4月25日。')).toEqual([]);
+    expect(numericIssues('First offered on April 25, 2009.','首次開放於 2009 年 5 月 25 日。')).toContain('quantity-or-unit');
   });
   it('keeps damage reduction and the separate adrenaline/energy effects explicit',()=>{
     const catalog=read('public/data/catalog.json'),zh=read('public/data/i18n/zh-TW/catalog.json').fields;
@@ -232,7 +266,7 @@ describe('numeric and semantic regressions',()=>{
       expect(baseline.fields[key].references).toContainEqual(expect.objectContaining({revid:row.skill.pvp.reference.revid}));
     }
     const row=variants.find((r:any)=>r.englishName==='Wanderlust');
-    expect(zh[`records/${row.id}/skill/pvp/description`]).toContain('將敵人擊倒，且精魂失去 70…54…50 點體力');
+    expect(zh[`records/${row.id}/skill/pvp/description`]).toMatch(/精靈的攻擊命中靜止的敵人[^。]*敵人[^。]*擊倒[^。]*精靈失去 70…54…50 點體力/);
   });
   it('renders sacrifices with one percent sign and removes the obsolete Winds warning',()=>{
     const catalog=read('public/data/catalog.json'),zh=read('public/data/i18n/zh-TW/catalog.json').fields;

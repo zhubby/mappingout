@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖地图资料、剧情概览、固定 Wiki 来源与翻译说明。
- * [OUTPUT]: 展示来源原文、事实说明及逐篇章任务攻略入口。
+ * [OUTPUT]: 展示來源原文、NPC 同盟地點與掉落條件、事實說明及任務攻略入口。
  * [POS]: 地图详情与剧情弹窗的来源边界。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -29,6 +29,8 @@ export function WikiDetails({ entry }: { entry: Entry }) {
     {entry.skill?.pvp && <section className="detail-section"><h3>{t("PvP 版本 · 英文原文")}</h3><p className="description">{entry.skill.pvp.description}</p><p className="detail-stat">{t("能量 ")}{entry.skill.pvp.energy} {t(" · 怒气 ")}{entry.skill.pvp.adrenaline} {t(" · 施放 ")}{entry.skill.pvp.activation} {t(" 秒 · 冷却 ")}{entry.skill.pvp.recharge} {t(" 秒")}</p><SourceLink reference={entry.skill.pvp.reference}/></section>}
     {!!entry.skill?.warnings.length && <details className="detail-section wiki-disclosure"><summary>{t("Wiki 的异常与机制备注（")}{entry.skill.warnings.length}）</summary>{entry.skill.warnings.map((warning, i) => <p key={i}>{warning.text}</p>)}</details>}
     {entry.npc?.notes && <details className="detail-section wiki-disclosure"><summary>{t("NPC 来源备注（英文）")}</summary><p>{entry.npc.notes}</p></details>}
+    {entry.npc?.allianceLocationsText && <details className="detail-section wiki-disclosure"><summary>{t("同盟限定所在地")}</summary><p className="npc-alliance-locations">{entry.npc.allianceLocationsText}</p></details>}
+    {entry.npc?.dropConditionsText && <details className="detail-section wiki-disclosure"><summary>{t("获取条件（英文）")}</summary><p className="npc-drop-conditions">{entry.npc.dropConditionsText}</p></details>}
     {entry.npc?.skillsText && <details className="detail-section wiki-disclosure"><summary>{t("完整技能与出现条件（英文）")}</summary><p className="npc-skill-source">{entry.npc.skillsText}</p></details>}
     <details className="detail-section wiki-provenance wiki-disclosure"><summary>{t("Wiki 核对来源")}</summary><SourceLink reference={entry.wiki}/>{entry.wiki.references?.map(reference => <SourceLink key={reference.pageid} reference={reference}/>)}<p>{t("核对范围：")}{entry.wiki.fields.map(field => fieldNames[field] || field).join('、')}{t("。地图坐标沿用旧资料，尚未逐点核验。")}</p></details>
     {entry.legacy && <details className="detail-section wiki-disclosure"><summary>{t("查看旧版资料原文")}</summary><strong>{entry.legacy.name}</strong><p>{entry.legacy.description}</p>{entry.legacy.details.map((line, i) => <p key={i}>{line}</p>)}</details>}

@@ -1,7 +1,7 @@
 /**
  * [INPUT]: 依赖人工审查输入、固定快照与对象事实解析。
- * [OUTPUT]: 编译对象校订、剧情指南与审查报告。
- * [POS]: 审查输入的编译边界；来源或身份变化时拒绝沿用。
+ * [OUTPUT]: 编译对象校订、已证差异与未知披露和审查报告。
+ * [POS]: 绑定身份与独立显示评估；显示未知不替代身份门禁。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
 import fs from 'node:fs/promises';
@@ -12,7 +12,7 @@ import { collectorTableFacts, collectorTables, assertCollectorIdentity } from '.
 import { plainText, section } from '../lib/wikitext.mjs';
 import { skillFacts } from '../lib/skill-facts.mjs';
 import { assertBossEvidence } from '../lib/boss-evidence.mjs';
-import { legacyWeaponProfile, matchingWeaponProfile } from '../lib/weapon-evidence.mjs';
+import { legacyWeaponProfile, matchingWeaponProfile, reviewedWeaponAssessment } from '../lib/weapon-evidence.mjs';
 import { questFacts, questPages, chestFacts } from '../lib/source-facts.mjs';
 import { locationFacts } from '../lib/location-facts.mjs';
 
@@ -114,6 +114,7 @@ for (const value of additionalItems) {
   const facts = variants.length ? itemFamilyFacts(variants) : itemFacts(page);
   const mismatches = facts.classification === 'unique-weapon' ? matchingWeaponProfile(legacyWeaponProfile(record), facts) : [];
   if (!record || record.kind !== 'green' || (record.legacy || record).name !== value.name || record.campaign !== value.campaign || JSON.stringify(legacyWeaponProfile(record)) !== JSON.stringify(value.profile) || JSON.stringify(mismatches) !== JSON.stringify(value.mismatches) || facts.classification !== value.classification) throw new Error(`Additional item identity changed: ${value.id}`);
+  const assessment = facts.classification === 'unique-weapon' ? reviewedWeaponAssessment(record, facts, value.assessment) : { confirmedDifferences: [], unknowns: [] };
   const sources = [];
   const resolve = title => { for (let i = 0; i < 10 && index.aliases[title]; i++) title = index.aliases[title]; return title; };
   for (const source of value.sources) {
@@ -129,7 +130,7 @@ for (const value of additionalItems) {
   const notes = plainText(section(page.wikitext, 'Notes') || section(page.wikitext, 'Note'));
   patch(value.id, 'green', page, {
     description: `${typeLabels[facts.classification]} · ${facts.type}${facts.attribute ? ` · ${facts.attribute}` : ''}。获取条件与属性按 Wiki 英文资料展示。`,
-    details: [...(facts.classification === 'variable-weapon' ? ['此条为随机属性装备外观，没有一套固定需求与词缀；旧版列出的数字不能视为掉落保证。'] : []), ...(mismatches.length ? ['旧版类型或需求记录有误 / 不完整；以下以当前 Wiki 为准，旧数字保留在折叠资料中。'] : []), ...facts.stats, ...(facts.versions || []).flatMap(table => ['版本表（英文）：', ...table.map(row => row.join(' · '))]), ...(facts.introduction ? [`物品说明（英文）：${facts.introduction}`] : []), ...(facts.acquisitionText ? [`获取方式（英文）：${facts.acquisitionText}`] : []), ...(notes ? [`Wiki 备注（英文）：${notes}`] : [])],
+    details: [...(facts.classification === 'variable-weapon' ? ['此条为随机属性装备外观，没有一套固定需求与词缀；旧版列出的数字不能视为掉落保证。'] : []), ...(assessment.confirmedDifferences.length ? ['旧记录的类型或需求与固定 Wiki 不同或未列完整；以下列出固定 Wiki 资料，旧记录保留在来源披露中。'] : []), ...(assessment.unknowns.length ? ['旧记录的类型或需求尚未完整核对；以下列出固定 Wiki 资料，未知项目不代表旧记录有误。'] : []), ...facts.stats, ...(facts.versions || []).flatMap(table => ['版本表（英文）：', ...table.map(row => row.join(' · '))]), ...(facts.introduction ? [`物品说明（英文）：${facts.introduction}`] : []), ...(facts.acquisitionText ? [`获取方式（英文）：${facts.acquisitionText}`] : []), ...(notes ? [`Wiki 备注（英文）：${notes}`] : [])],
     item: { ...facts, sources }
   }, ['物品身份', '物品 / 独特武器 / 随机装备分类', '当前类型和属性', ...(['unique-weapon', 'weapon-family'].includes(facts.classification) ? ['当前需求与加成'] : []), 'Wiki 所列获取说明'], [...sources, ...variants.slice(1).map(reference)]);
 }

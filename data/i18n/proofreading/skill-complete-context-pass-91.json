@@ -1,0 +1,979 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "When the portal ends, foes in the area are Diseased for 12…20 seconds",
+      "text": "傳送門結束時，區域範圍內的敵人罹患疾病，持續 12…20 秒。",
+      "reason": "正文用portal，簡述標為Ward結束；沿用所選原句傳送門，不改寫技能類型或授予機制確認。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58306/variants/skill-version:gww:58306/effects/growth:0:var2/condition",
+          "englishHash": "8be796646d76247fcec255a8259c9c87c78971ee27c50e820e94cf1468f3c453",
+          "evidenceHash": "3e36928ab061e37def19dac0cf5f40fc73bed7fd2ec9e56a93e60733cce78b3c"
+        }
+      ]
+    },
+    {
+      "source": "When this Spirit dies, all foes in the area take 1…8…10 damage for each second the Spirit was alive (maximum of 150 damage)",
+      "text": "此靈死亡時，對區域內所有敵人造成傷害；每存活一秒計 1…8…10 點，每名敵人最多受到 150 點傷害",
+      "reason": "完整保留既有owner；PvP存活秒數決定死亡時一次傷害，150為每名敵人上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2823/variants/skill-version:gww:207855/effects/fixed:4/condition",
+          "englishHash": "45dd1ed6c51541b44162384686c6ffddc1863ae7f4f60e640dfec09b9491f1f5",
+          "evidenceHash": "372fd9fd7cfa5d2dce6e3ce1a3e1385eebb3a74e7324753126097686a4e1a769"
+        }
+      ]
+    },
+    {
+      "source": "When this Spirit dies, all foes in the area take 5…21…25 damage for each second the Spirit was alive (maximum 150 damage)",
+      "text": "此靈死亡時，對區域範圍內所有敵人造成傷害；每存活一秒計 5…21…25 點，每名敵人最多受到 150 點傷害。",
+      "reason": "PvE死亡時一次結算，不是存活時每秒造成傷害；Notes羅盤範圍與無視護甲閃電傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2823/variants/skill-version:gww:2823/effects/growth:0:var2/condition",
+          "englishHash": "bdac9ca4f74c40ae8c371e2cc495ecdd775aaa3d74983b873732b21c684eefb1",
+          "evidenceHash": "3aac91269082a921d8e9ae0b2aae9bf3eab7688d8f10effb5ce5bbe68daa340f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2823/variants/skill-version:gww:2823/effects/fixed:3/condition",
+          "englishHash": "bdac9ca4f74c40ae8c371e2cc495ecdd775aaa3d74983b873732b21c684eefb1",
+          "evidenceHash": "3aac91269082a921d8e9ae0b2aae9bf3eab7688d8f10effb5ce5bbe68daa340f"
+        }
+      ]
+    },
+    {
+      "source": "When this enchantment ends, all party members in the area are resurrected with 40…50% Health and 20…30% Energy",
+      "text": "此加持結束時，區域範圍內所有隊伍成員以 40…50% 體力及 20…30% 能量復活。",
+      "reason": "兩資源比例分開；Notes施法者死亡亦復活、即刻觸發及Frozen Soil異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41124/variants/skill-version:gww:41124/effects/growth:0:var1/condition",
+          "englishHash": "79c3558459b9e761d47719056fec4a2618cff6eb11d3c1e6c67acf3c8ee98200",
+          "evidenceHash": "cdc884cd8f71cd0a329868685f9bb576d582380874a9dee5b3dc4069d11bcc26"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41124/variants/skill-version:gww:41124/effects/growth:0:var2/condition",
+          "englishHash": "79c3558459b9e761d47719056fec4a2618cff6eb11d3c1e6c67acf3c8ee98200",
+          "evidenceHash": "cdc884cd8f71cd0a329868685f9bb576d582380874a9dee5b3dc4069d11bcc26"
+        }
+      ]
+    },
+    {
+      "source": "When this enchantment ends, you are healed for 75…175…200 Health",
+      "text": "此加持結束時，為你恢復 75…175…200 點體力。",
+      "reason": "沿用正文的治療；Notes指出實際為體力獲得且重施不觸發，差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11225/variants/skill-version:gww:11225/effects/growth:0:var2/condition",
+          "englishHash": "16ddadd5b75981d5ba4a5d22567aeb6a38c8d256d943ec3baddfc2f58261e6e9",
+          "evidenceHash": "a35c3bf3910ab1dcd231af23eb46cab28e19c15dc4ca1e1da353ac044fabc5ad"
+        }
+      ]
+    },
+    {
+      "source": "When this enchantment ends, you transfer 1…2…2 conditions to all nearby foes",
+      "text": "此加持結束時，將你身上的 1…2…2 項病症轉移到附近所有敵人。",
+      "reason": "病症從使用者轉出；Notes無附近敵人仍移除、死亡結束不轉移及武器延時保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14084/variants/skill-version:gww:14084/effects/growth:0:var2/condition",
+          "englishHash": "b3f1318fd367213831469d5ccc7bb0f21d916357c77599c80016cdef4db590fc",
+          "evidenceHash": "59eddc7e56f259f61dbbf11c2b31b1a500fbdaba0b29feb7010bf21911712f1b"
+        }
+      ]
+    },
+    {
+      "source": "When this hex is applied, these foes take 10…42…50 damage if you are within earshot of a spirit or corpse",
+      "text": "施加此降咒時，若你位於靈或遺體的音量所及範圍內，這些敵人受到 10…42…50 點傷害。",
+      "reason": "hex為降咒；範圍條件限定施法者與靈或遺體，Notes未施加降咒仍傷害的界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3143/variants/skill-version:gww:3143/effects/growth:0:var3/condition",
+          "englishHash": "bf91060031096e66ac5ab09f553ef6de78c3114a2a43198c3ecc159f28944bd0",
+          "evidenceHash": "2248a06caa808cbca54442b7c07ee68a0855e307031d4d5389dac9aa02410ad1"
+        }
+      ]
+    },
+    {
+      "source": "When this skill ends, all foes adjacent to target ally are struck for 5…89…110 lightning damage",
+      "text": "此技能結束時，與目標盟友相鄰的所有敵人受到 5…89…110 點閃電傷害。",
+      "reason": "範圍以盟友為中心且為相鄰；Notes目標死亡提早觸發及可對盟方靈使用保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2810/variants/skill-version:gww:2810/effects/growth:0:var1/condition",
+          "englishHash": "fbff19a66b7c9386dc62fb430cb769f8e0df0d71ffc1e7ba9507145ccd8b032c",
+          "evidenceHash": "feccbc360a027c47b5f65db867d0fd083fc21fa149ba98c81f0c6a4c1ea7e433"
+        }
+      ]
+    },
+    {
+      "source": "When this spirit dies, all non-spirit allies within its range are healed for 1…6…7 Health for each second this spirit was alive",
+      "text": "此靈死亡時，為其範圍內所有非靈盟友恢復體力；此靈每存活一秒，恢復量增加 1…6…7 點。",
+      "reason": "死亡時一次治療，存活秒數是倍率；PvE與PvP等級不同，不改變此句治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5888/variants/skill-version:gww:5888/effects/growth:0:var2/condition",
+          "englishHash": "8b5cd31dfbac60edbbcf20d3eebcf5e9a68cdee7e67a3a5568b2c52f0d0fee9f",
+          "evidenceHash": "084fe2f74851c99db28f4db17177688a6e124f0b0c6b8817beb48b7cf3f8eee3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5888/variants/skill-version:gww:208132/effects/growth:0:var2/condition",
+          "englishHash": "8b5cd31dfbac60edbbcf20d3eebcf5e9a68cdee7e67a3a5568b2c52f0d0fee9f",
+          "evidenceHash": "f580625cffba04d943c6830ad45351fdaf61103cf62513a065bffe5d5668a8eb"
+        }
+      ]
+    },
+    {
+      "source": "When this spirit dies, all non-spirit creatures within its range that have less than 90% Health begin Bleeding for 5…21…25 seconds",
+      "text": "此靈死亡時，其範圍內體力低於 90% 的所有非靈生物陷入流血，持續 5…21…25 秒。",
+      "reason": "包括敵我生物且排除靈；90%是體力門檻，不是時間比例，病症期限分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2834/variants/skill-version:gww:2834/effects/fixed:4/label",
+          "englishHash": "8ff7326f4adbe5a3ee6a726bf2208e112b86abb391bf9925b2bb5046eeb0d4d0",
+          "evidenceHash": "9dc612b6812443ec306d731633e459ea1b1ef3b0a9ad3d4309658ed451aa06f1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2834/variants/skill-version:gww:2834/effects/growth:0:var2/condition",
+          "englishHash": "8ff7326f4adbe5a3ee6a726bf2208e112b86abb391bf9925b2bb5046eeb0d4d0",
+          "evidenceHash": "9dc612b6812443ec306d731633e459ea1b1ef3b0a9ad3d4309658ed451aa06f1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2834/variants/skill-version:gww:2834/effects/fixed:4/condition",
+          "englishHash": "8ff7326f4adbe5a3ee6a726bf2208e112b86abb391bf9925b2bb5046eeb0d4d0",
+          "evidenceHash": "9dc612b6812443ec306d731633e459ea1b1ef3b0a9ad3d4309658ed451aa06f1"
+        }
+      ]
+    },
+    {
+      "source": "When this spirit dies, all party members in the area are resurrected with 5…41…50% Health and zero Energy",
+      "text": "此靈死亡時，區域範圍內所有隊伍成員以 5…41…50% 體力及零能量復活。",
+      "reason": "PvE與PvP同文；區域範圍不擴大為整個靈範圍，Notes團滅不觸發復活保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6337/variants/skill-version:gww:6337/effects/growth:0:var2/condition",
+          "englishHash": "d80fc9a466e78f7fc8bb7d287508b363b2388b53abc595d6e0455a53add358a2",
+          "evidenceHash": "6c9d05d2ccc65d24bb32b61448441374f50635f8042ca61134ff587ed7aa2324"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6337/variants/skill-version:gww:207631/effects/growth:0:var2/condition",
+          "englishHash": "d80fc9a466e78f7fc8bb7d287508b363b2388b53abc595d6e0455a53add358a2",
+          "evidenceHash": "65e63c4cdc0054ea932ef7780ab74c4572e3af8b0c4d86eab74cf99f30c1ea20"
+        }
+      ]
+    },
+    {
+      "source": "When you cast this enchantment, you are relieved of Cripple and 1 other condition",
+      "text": "施放此加持時，移除你身上的殘廢及另外 1 項病症。",
+      "reason": "初始移除與後續對移動敵人施加殘廢分開；兩版本攻擊類型差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:14381/effects/fixed:3/label",
+          "englishHash": "c671c73e00b72b8e936c1aaf6c7f9fec4134c1ccf268d828503ed0c480261ef3",
+          "evidenceHash": "45393f86279857454595b9e0785368c9dafd61899033913691adaed288d80e96"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:321799/effects/fixed:3/label",
+          "englishHash": "c671c73e00b72b8e936c1aaf6c7f9fec4134c1ccf268d828503ed0c480261ef3",
+          "evidenceHash": "2a57478ba823c51dc56e706c1f18eccb2b23d3ff8abaebc23cb340844afa3629"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:14381/effects/fixed:3/condition",
+          "englishHash": "c671c73e00b72b8e936c1aaf6c7f9fec4134c1ccf268d828503ed0c480261ef3",
+          "evidenceHash": "45393f86279857454595b9e0785368c9dafd61899033913691adaed288d80e96"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:321799/effects/fixed:3/condition",
+          "englishHash": "c671c73e00b72b8e936c1aaf6c7f9fec4134c1ccf268d828503ed0c480261ef3",
+          "evidenceHash": "2a57478ba823c51dc56e706c1f18eccb2b23d3ff8abaebc23cb340844afa3629"
+        }
+      ]
+    },
+    {
+      "source": "When you cast this spell, all foes adjacent to you and your target take 15…59…70 cold damage",
+      "text": "施放此魔法時，與你相鄰或與你的目標相鄰的所有敵人受到 15…59…70 點冰凍傷害。",
+      "reason": "兩個中心各有範圍，不是兩者交集；Notes對自己施放造成兩段傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1921/variants/skill-version:gww:1921/effects/growth:0:var2/condition",
+          "englishHash": "7073765cb3ac64cd490d4656245e63208d383e7c0d998221e20f37d17dc969ee",
+          "evidenceHash": "20d3c41963668d1f13f6d07efef601fb43b1c9d2befda6d48076081f774d9ad3"
+        }
+      ]
+    },
+    {
+      "source": "When you cast this spell, all foes near you and your target take 15…59…70 earth damage and are Weakened for 5…17…20 seconds",
+      "text": "施放此魔法時，你和你的目標附近的所有敵人受到 15…59…70 點土系傷害，並受到虛弱影響，持續 5…17…20 秒",
+      "reason": "完整保留既有owner；雙中心與Notes對自己施放造成兩段傷害保持，不把附近改為相鄰。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4337/variants/skill-version:gww:4337/effects/growth:0:var3/condition",
+          "englishHash": "813989dd4001ed4d804110fe39890f35396623ee3aad47df9feef6013c617c28",
+          "evidenceHash": "2731d1a6c684ad9bdd4f3c68ed0b80da3bf00a11b3c78377b9384a6af47e64da"
+        }
+      ]
+    },
+    {
+      "source": "When you drop her ashes, all allies within earshot lose 1…3…4 conditions",
+      "text": "放下她的骨灰時，移除音量所及範圍內所有盟友身上的 1…3…4 項病症。",
+      "reason": "移除的是每名盟友的病症；放下觸發與持有時消退加速分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51885/variants/skill-version:gww:51885/effects/growth:0:var3/condition",
+          "englishHash": "1b3599e4be562988ea3e2c714a48851b1258067266b2523ae5193d4fbb562ca7",
+          "evidenceHash": "8ab87e35ed78472427023f43373641378df50292b45426d619da82bf1feefda0"
+        }
+      ]
+    },
+    {
+      "source": "When you drop her ashes, all foes in the area are struck for 15…71…85 lightning damage",
+      "text": "放下她的骨灰時，區域範圍內所有敵人受到 15…71…85 點閃電傷害。",
+      "reason": "PvE與PvP同文；Notes各自20%及10%穿透也套用於放下傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:3064/effects/growth:0:var2/condition",
+          "englishHash": "a999c730d750fd56bba50a24664488ffb8e543d5c328b2bcac552c79438f00ba",
+          "evidenceHash": "25aba6773c69ec2e8d68fecd9e98117c77ffc9c202c8bc86d8f785ecae774873"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:243841/effects/growth:0:var2/condition",
+          "englishHash": "a999c730d750fd56bba50a24664488ffb8e543d5c328b2bcac552c79438f00ba",
+          "evidenceHash": "3b1e37956ad770d1e21fad64f25d541bb3292373d269fc09434841a62eb5ee79"
+        }
+      ]
+    },
+    {
+      "source": "When you drop her ashes, all party members in the area are resurrected with 15…63…75% Health and zero Energy",
+      "text": "放下她的骨灰時，區域範圍內所有隊伍成員以 15…63…75% 體力及零能量復活。",
+      "reason": "不是撒灰即刻治療；Notes三秒延遲、死亡放下及最後隊員死亡仍團滅保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5887/variants/skill-version:gww:5887/effects/growth:0:var1/condition",
+          "englishHash": "8372326235c0fbb1f035bba1e966811964c6ff2802b48327d2b8480a4c317f22",
+          "evidenceHash": "d17f6ab5e150b3221d3672f43fde782f1c95490fc2e5594bcb65d11cf74e4ce6"
+        }
+      ]
+    },
+    {
+      "source": "When you drop her ashes, you steal 5…41…50 Health from all nearby foes",
+      "text": "放下她的骨灰時，從附近每名敵人身上竊取 5…41…50 點體力。",
+      "reason": "每名敵人各自竊取；不是全體共用總量或一般傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4344/variants/skill-version:gww:4344/effects/growth:0:var2/condition",
+          "englishHash": "cc3698a72f3bfd87247d7fa2d42dde9cadf8adfe3d412599d5b3102d08fa238f",
+          "evidenceHash": "61de2cba32c19230fbd2ed0a68d2fb541b592982945b9d0c499ad7fb31317e77"
+        }
+      ]
+    },
+    {
+      "source": "When you drop his ashes, all foes in the area are struck for 15…63…75 damage and knocked down",
+      "text": "放下他的骨灰時，區域範圍內所有敵人受到 15…63…75 點傷害，並被擊倒。",
+      "reason": "傷害與擊倒同時限定區域敵人；骨灰持有期限屬於前句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3140/variants/skill-version:gww:3140/effects/growth:0:var2/condition",
+          "englishHash": "a258ef2398a67e9804227f3a5b4c9f78fe687a4865c839355fbcf9944ffbeec8",
+          "evidenceHash": "6a32a5b8d462204666d09988574e7a0c851bc7437c527c9c1c90d777b477c2cf"
+        }
+      ]
+    },
+    {
+      "source": "When you drop his ashes, all nearby foes are Blinded for 3…7…8 seconds",
+      "text": "放下他的骨灰時，附近所有敵人陷入盲目，持續 3…7…8 秒。",
+      "reason": "放下觸發病症；Notes AI不主動接近與不判斷是否已盲目保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5893/variants/skill-version:gww:5893/effects/growth:0:var2/condition",
+          "englishHash": "459cafb92a664202703e071b2766d60366869f543308e72bc23cfafffe2d2b41",
+          "evidenceHash": "5b343b0a011920643075ddb6141137dce2d978a598e2d4ddb7d8883557cdf3f8"
+        }
+      ]
+    },
+    {
+      "source": "When you drop his ashes, all nearby foes are struck for 15…71…85 lightning damage",
+      "text": "放下他的骨灰時，附近所有敵人受到 15…71…85 點閃電傷害。",
+      "reason": "附近與Glaive區域範圍分開；Notes此傷害亦受10%護甲穿透保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2822/variants/skill-version:gww:2822/effects/growth:0:var2/condition",
+          "englishHash": "274a7f6a6aa4f7504e813207678f2f3f54dba7d78fb01ab887752b83e4b7926a",
+          "evidenceHash": "b9f736a33599a8296e36512e22e566ed04557ec3429a5119230d5ff1529b32f2"
+        }
+      ]
+    },
+    {
+      "source": "Whenever a foe strikes you in combat while you are holding Khanhei's ashes, you steal 10…38…45 Health from that foe",
+      "text": "持有 Khanhei 的骨灰期間，每當敵人在戰鬥中以攻擊命中你時，便從該敵人身上竊取 10…38…45 點體力。",
+      "reason": "缺中文姓名證據保留Khanhei；命中才觸發，不將未命中或一般魔法傷害視為攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2978/variants/skill-version:gww:2978/effects/growth:0:var2/condition",
+          "englishHash": "8dfe79ab9632306ed00dc88760212251c9b7e73768662305c1b4711f69094481",
+          "evidenceHash": "497f39fd90b45554003c248d6e4f3661618c74d15016dc9d4330c1c4cc6eb125"
+        }
+      ]
+    },
+    {
+      "source": "Whenever a non-spirit creature in its range reaches 0 Energy, that creature takes 20…60…70 damage",
+      "text": "每當此靈範圍內的非靈生物能量降至 0 時，該生物受到 20…60…70 點傷害。",
+      "reason": "敵我皆含且排除靈；Notes須先至少一點能量再降至零，非零能量狀態持續傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4274/variants/skill-version:gww:4274/effects/growth:0:var2/condition",
+          "englishHash": "185baa4c350a111ea5169d4ee02ded6d95878df03007ac48952eee21639fcb4a",
+          "evidenceHash": "4d86ae0a57103452f8b2a7b64eb8871660109547ad1b00bb2b8d7578c1aaa6a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4274/variants/skill-version:gww:4274/effects/fixed:3/condition",
+          "englishHash": "185baa4c350a111ea5169d4ee02ded6d95878df03007ac48952eee21639fcb4a",
+          "evidenceHash": "4d86ae0a57103452f8b2a7b64eb8871660109547ad1b00bb2b8d7578c1aaa6a0"
+        }
+      ]
+    },
+    {
+      "source": "Whenever an ally hits one of them with an attack, that ally gains 5…17…20 Health",
+      "text": "每當盟友以攻擊命中其中一名敵人時，該盟友獲得 5…17…20 點體力。",
+      "reason": "其中一名承接受降咒敵人，不是盟友攻擊盟友；體力獲得與死亡時治療分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1734/variants/skill-version:gww:1734/effects/growth:0:var2/condition",
+          "englishHash": "b29f6b179198903d861f6af7b2d2e5ef0074f2efca71a955f1ab69edfa619a42",
+          "evidenceHash": "ff92708979681313618398cbc011eb065a0bea1f5bf391cc5994840be59b9c26"
+        }
+      ]
+    },
+    {
+      "source": "Whenever that ally is struck by an attack, that ally's attacker becomes Blinded for 5 seconds",
+      "text": "每當該盟友被攻擊命中時，攻擊者陷入盲目，持續 5 秒。",
+      "reason": "命中才觸發；Notes攻擊後施加與達盲目次數後武器魔法結束保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2979/variants/skill-version:gww:2979/effects/fixed:2/condition",
+          "englishHash": "dd01b696883ac95628845e4470bad6b7af404646395f82db3e5642ec3048b1a3",
+          "evidenceHash": "bc23054e42b003aadc522a9fdacf36f006df9c7b2554b2671b496113cfc1ac1e"
+        }
+      ]
+    },
+    {
+      "source": "Whenever this spirit's attack hits a stationary foe, that foe is knocked down and the spirit loses 70…54…50 Health",
+      "text": "每當此靈的攻擊命中靜止敵人時，該敵人被擊倒，且此靈失去 70…54…50 點體力。",
+      "reason": "靈支付體力，敵人被擊倒；體力損失不是承傷，Notes零傷害仍觸發傷害效果保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3959/variants/skill-version:gww:3959/effects/growth:0:var2/condition",
+          "englishHash": "c111d64d6b8380530486e2f75e909f6d630e88de86aafdf58c27fe3fd3f5bb86",
+          "evidenceHash": "62e681adf0f8441c7d9e50b816fc7d6571fbc5dd18ef6829e3c6bf863589656c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3959/variants/skill-version:gww:207633/effects/growth:0:var2/condition",
+          "englishHash": "c111d64d6b8380530486e2f75e909f6d630e88de86aafdf58c27fe3fd3f5bb86",
+          "evidenceHash": "aa891a88f56c2619df8fcad51db980865d24371d493c1bd1b3a8fc5a4f192b9b"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you block a melee attack this way, the attacker suffers 5…29…35 damage",
+      "text": "每當你以此方式格擋近戰攻擊時，攻擊者受到 5…29…35 點傷害。",
+      "reason": "限定近戰格擋的反傷；不把前句所有攻擊格擋機率縮限為近戰。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4079/variants/skill-version:gww:4079/effects/growth:0:var2/condition",
+          "englishHash": "4b496d4ceda27560ea430def4cb045197802543ff4ee45221785f953871a1776",
+          "evidenceHash": "6cfaa84c2fd4bb3211b37d825dada840a6b3c19c183c1b0f621264e8ac36dcc2"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you block a projectile in this way, adjacent foes take 5…10…11 damage",
+      "text": "每當你以此方式格擋投射物時，相鄰敵人受到 5…10…11 點傷害。",
+      "reason": "相鄰以使用者為中心；Notes其他格擋來源也能觸發的正文差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6525/variants/skill-version:gww:6525/effects/growth:0:var2/condition",
+          "englishHash": "6413457f9ecaabdf2e1bd823a0b48c494e8fe8f9822ce12ee9aa1dccece20811",
+          "evidenceHash": "5a9f604e7127faf9e6b09b06029de53f820249f7c6eafa064cb595f037485580"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you block an attack this way, you lose 2 Energy or Distortion ends",
+      "text": "每當你以此方式格擋攻擊時，失去 2 點能量，否則迴避頌歌結束。",
+      "reason": "能量由使用者付出；Notes不足能量仍先格擋一次再結束保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1560/variants/skill-version:gww:1560/effects/fixed:2/condition",
+          "englishHash": "56ef78c902e427333079572182b3a783823084f23568e953f5a245882a64ea09",
+          "evidenceHash": "d6468c827b907d22d4537413782b02479374cbc9250a1fded0e9b0d07dee05e3"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you cast a spell, Kinetic Armor is renewed for 12 seconds",
+      "text": "每當你施放魔法時，魔動護甲續期為 12 秒。",
+      "reason": "續期重設期限，不是額外增加12秒；Notes續期時加持延時修正保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3053/variants/skill-version:gww:3053/effects/fixed:2/condition",
+          "englishHash": "a94af0cc92e2a8a54a6c68150d79646bcd3473d543dc7c0f6c7a9eb2b566c5ad",
+          "evidenceHash": "a658e2d26b14315dcc2c3dd7b61cbb410c54d1d76113bb778d78232e1293e612"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you lose a Dervish enchantment you lose 2 conditions",
+      "text": "每當你失去一項神喚使加持時，移除你身上的 2 項病症。",
+      "reason": "PvP只移除自身病症；神喚使與祭祀者分開，形態結束副作用屬於Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:274757/effects/fixed:3/label",
+          "englishHash": "105f824ce00ad3f8c8b2ef067cc51e2bcf38e3088cca6b0079b9253ac6bad73b",
+          "evidenceHash": "bcf9010c42de577233ae415bb6477ab2c639d0d48790e5f571917178513665c6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:274757/effects/fixed:3/condition",
+          "englishHash": "105f824ce00ad3f8c8b2ef067cc51e2bcf38e3088cca6b0079b9253ac6bad73b",
+          "evidenceHash": "bcf9010c42de577233ae415bb6477ab2c639d0d48790e5f571917178513665c6"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you lose a Dervish enchantment, all party members in earshot lose 1 condition",
+      "text": "每當你失去一項神喚使加持時，移除音量所及範圍內所有隊伍成員身上的 1 項病症。",
+      "reason": "PvE群體移除；隊伍成員不是黨員，不套用PvP自身兩項移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:2218/effects/fixed:3/label",
+          "englishHash": "819b7e772dc04c33eb47bd9918c4d90816658d8a25bb85a138499bb7639d5c61",
+          "evidenceHash": "097d2ae6e93fa54826a8a4dbc692af0757ada32cc62577b038ad753b869da41b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:2218/effects/fixed:3/condition",
+          "englishHash": "819b7e772dc04c33eb47bd9918c4d90816658d8a25bb85a138499bb7639d5c61",
+          "evidenceHash": "097d2ae6e93fa54826a8a4dbc692af0757ada32cc62577b038ad753b869da41b"
+        }
+      ]
+    },
+    {
+      "source": "Whenever you lose a Dervish enchantment, steal 1 Energy from all nearby foes",
+      "text": "每當你失去一項神喚使加持時，從附近每名敵人身上竊取 1 點能量。",
+      "reason": "竊取能量由使用者獲得；沒有先後比較詞，不把附近擴大為相鄰或整個區域。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2217/variants/skill-version:gww:2217/effects/fixed:2/condition",
+          "englishHash": "7b32b42c734fee1f9b7227d103add7993d17d021c714955f54915d4d8e33e4d2",
+          "evidenceHash": "42c7c25e38f8f2d6c85c833f02899d40d1fdad4ef69b059c199e9cf14c5b1ef8"
+        }
+      ]
+    },
+    {
+      "source": "While hexed, they attack 25% faster but have a 50% chance to miss with attacks",
+      "text": "受到此降咒影響期間，這些敵人的攻擊速度提高 25%，但攻擊有 50% 機率未命中。",
+      "reason": "受降咒者為敵人，不是施法者；Notes機率乘算與困難模式加速保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14864/variants/skill-version:gww:14864/effects/fixed:1/label",
+          "englishHash": "66bc98e6cd01ce40b5952e9054271af5de1d42e10e4eba0bed928688f8635a2a",
+          "evidenceHash": "9369a09a540de178a43725c32e7785df4e515da18418c7c3d9cde19b8ad15a77"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14864/variants/skill-version:gww:14864/effects/fixed:2/label",
+          "englishHash": "66bc98e6cd01ce40b5952e9054271af5de1d42e10e4eba0bed928688f8635a2a",
+          "evidenceHash": "9369a09a540de178a43725c32e7785df4e515da18418c7c3d9cde19b8ad15a77"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14864/variants/skill-version:gww:14864/effects/fixed:1/condition",
+          "englishHash": "66bc98e6cd01ce40b5952e9054271af5de1d42e10e4eba0bed928688f8635a2a",
+          "evidenceHash": "9369a09a540de178a43725c32e7785df4e515da18418c7c3d9cde19b8ad15a77"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14864/variants/skill-version:gww:14864/effects/fixed:2/condition",
+          "englishHash": "66bc98e6cd01ce40b5952e9054271af5de1d42e10e4eba0bed928688f8635a2a",
+          "evidenceHash": "9369a09a540de178a43725c32e7785df4e515da18418c7c3d9cde19b8ad15a77"
+        }
+      ]
+    },
+    {
+      "source": "While hexed, those foes have a 50% chance to miss with attacks",
+      "text": "受到此降咒影響期間，這些敵人的攻擊有 50% 機率未命中。",
+      "reason": "miss為未命中，不是錯過攻擊時機；不轉寫為格擋或盲目病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16254/variants/skill-version:gww:16254/effects/fixed:1/label",
+          "englishHash": "7a356b91d584918ec9650e3c6d07794c5d6d73ec8f4c66f6d673c3e074fed683",
+          "evidenceHash": "a174ece610fcf9d1e0e2f6fd8a5aa1fcacc2f11b58511bc87627c577fc1fb7a4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16254/variants/skill-version:gww:16254/effects/fixed:1/condition",
+          "englishHash": "7a356b91d584918ec9650e3c6d07794c5d6d73ec8f4c66f6d673c3e074fed683",
+          "evidenceHash": "a174ece610fcf9d1e0e2f6fd8a5aa1fcacc2f11b58511bc87627c577fc1fb7a4"
+        }
+      ]
+    },
+    {
+      "source": "While under the effects of an enchantment, that foe's movement is reduced by 90%",
+      "text": "該敵人受到加持影響時，移動速度降低 90%。",
+      "reason": "加持屬於敵人；90%取代前句66%減速，不改為降至原速90%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4343/variants/skill-version:gww:4343/effects/fixed:2/label",
+          "englishHash": "36671cba19e7399a8f5894160b1acc85c9ab24fdb53883643dd43393f19c3692",
+          "evidenceHash": "9896c2ea7de248c9f7d3a940025ed359dcc00b0aaa21b188f9bf5f15a564026e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4343/variants/skill-version:gww:4343/effects/fixed:2/condition",
+          "englishHash": "36671cba19e7399a8f5894160b1acc85c9ab24fdb53883643dd43393f19c3692",
+          "evidenceHash": "9896c2ea7de248c9f7d3a940025ed359dcc00b0aaa21b188f9bf5f15a564026e"
+        }
+      ]
+    },
+    {
+      "source": "While you hold her ashes, all Ritualist skills have 10% armor penetration",
+      "text": "持有她的骨灰期間，你的所有祭祀者技能具有 10% 護甲穿透。",
+      "reason": "PvP穿透為10%；簡述確認只影響使用者技能，不擴大為全體祭祀者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:243841/effects/fixed:2/label",
+          "englishHash": "449fc896e95be43bdd258a5e715b13fdc6801357db800a9883b82b04eec124de",
+          "evidenceHash": "3b1e37956ad770d1e21fad64f25d541bb3292373d269fc09434841a62eb5ee79"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:243841/effects/fixed:2/condition",
+          "englishHash": "449fc896e95be43bdd258a5e715b13fdc6801357db800a9883b82b04eec124de",
+          "evidenceHash": "3b1e37956ad770d1e21fad64f25d541bb3292373d269fc09434841a62eb5ee79"
+        }
+      ]
+    },
+    {
+      "source": "While you hold her ashes, all Ritualist skills have 20% armor penetration",
+      "text": "持有她的骨灰期間，你的所有祭祀者技能具有 20% 護甲穿透。",
+      "reason": "PvE穿透為20%；Notes放下傷害亦適用，職業與其他魔法分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:3064/effects/fixed:2/label",
+          "englishHash": "041d8cc1ce735d7f9e400880d5dc18b9104d6a4853801d2a75e7d37b6db32181",
+          "evidenceHash": "25aba6773c69ec2e8d68fecd9e98117c77ffc9c202c8bc86d8f785ecae774873"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3064/variants/skill-version:gww:3064/effects/fixed:2/condition",
+          "englishHash": "041d8cc1ce735d7f9e400880d5dc18b9104d6a4853801d2a75e7d37b6db32181",
+          "evidenceHash": "25aba6773c69ec2e8d68fecd9e98117c77ffc9c202c8bc86d8f785ecae774873"
+        }
+      ]
+    },
+    {
+      "source": "While you hold her ashes, conditions on you expire 10…42…50% faster",
+      "text": "持有她的骨灰期間，你身上的病症消退速度提高 10…42…50%。",
+      "reason": "expire faster保留消退加速，不換算為期限直接縮短；Notes與Recovery疊加保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51885/variants/skill-version:gww:51885/effects/growth:0:var2/condition",
+          "englishHash": "c9ac3cbd7d2b2d76d84bf2ad9b4e66928620b26b1e60f3e896aca542fbd47866",
+          "evidenceHash": "8ab87e35ed78472427023f43373641378df50292b45426d619da82bf1feefda0"
+        }
+      ]
+    },
+    {
+      "source": "While you hold her ashes, you cannot lose more than 20% of your max Health from a single hit",
+      "text": "持有她的骨灰期間，你因單次命中失去的體力不會超過最大體力的 20%。",
+      "reason": "20%為使用者最大體力基數的單次上限，不是承傷降低20%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4344/variants/skill-version:gww:4344/effects/fixed:2/label",
+          "englishHash": "ddee8c3964ed88acad9f21f08f76875177beda90ee9c682773558ba340b0fbf1",
+          "evidenceHash": "61de2cba32c19230fbd2ed0a68d2fb541b592982945b9d0c499ad7fb31317e77"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4344/variants/skill-version:gww:4344/effects/fixed:2/condition",
+          "englishHash": "ddee8c3964ed88acad9f21f08f76875177beda90ee9c682773558ba340b0fbf1",
+          "evidenceHash": "61de2cba32c19230fbd2ed0a68d2fb541b592982945b9d0c499ad7fb31317e77"
+        }
+      ]
+    },
+    {
+      "source": "While you hold her ashes, your spells and binding rituals cost -5…41…50% of the base Energy to cast",
+      "text": "持有她的骨灰期間，你施放魔法與縛靈儀式的基礎能量消耗降低（-5…41…50%）。",
+      "reason": "負號是相對基礎消耗的減少量，不是負消耗或剩餘消耗比例；Notes成本表與捨入保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5084/variants/skill-version:gww:5084/effects/growth:0:var1/condition",
+          "englishHash": "0f628d4081dfe37ab277b873d9cdf3978c69bbb4379aa46110682d1f5b187631",
+          "evidenceHash": "22e7b4b21e1252ea18d75253c1be1deff96ee8c5c276abcc52965ae70f4c7720"
+        }
+      ]
+    },
+    {
+      "source": "While you hold his ashes, all Ritualist skills have 10% armor penetration",
+      "text": "持有他的骨灰期間，你的所有祭祀者技能具有 10% 護甲穿透。",
+      "reason": "使用者的祭祀者技能受益；Notes放下傷害亦適用10%穿透保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2822/variants/skill-version:gww:2822/effects/fixed:2/label",
+          "englishHash": "0c1674727483b921e5918e0af1a81f49ababca8b824e8349915bc7ffda4b435c",
+          "evidenceHash": "b9f736a33599a8296e36512e22e566ed04557ec3429a5119230d5ff1529b32f2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2822/variants/skill-version:gww:2822/effects/fixed:2/condition",
+          "englishHash": "0c1674727483b921e5918e0af1a81f49ababca8b824e8349915bc7ffda4b435c",
+          "evidenceHash": "b9f736a33599a8296e36512e22e566ed04557ec3429a5119230d5ff1529b32f2"
+        }
+      ]
+    },
+    {
+      "source": "While you hold his ashes, you gain +15 armor and +30 maximum Energy",
+      "text": "持有他的骨灰期間，你獲得 +15 點護甲及 +30 點最大能量。",
+      "reason": "最大能量不是回復目前能量；Notes放下時目前與最大能量同降及可負值保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1040/variants/skill-version:gww:1040/effects/fixed:1/label",
+          "englishHash": "9f6187e0cc40826cd6852f4a8038ec5b3957141a491fe3a20a03ae7685c6f6b9",
+          "evidenceHash": "1558ec086100ca49bfce2f16492c8589d3422fa278bc8fc8b22a80dbcb4a53d5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1040/variants/skill-version:gww:1040/effects/fixed:2/label",
+          "englishHash": "9f6187e0cc40826cd6852f4a8038ec5b3957141a491fe3a20a03ae7685c6f6b9",
+          "evidenceHash": "1558ec086100ca49bfce2f16492c8589d3422fa278bc8fc8b22a80dbcb4a53d5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1040/variants/skill-version:gww:1040/effects/fixed:1/condition",
+          "englishHash": "9f6187e0cc40826cd6852f4a8038ec5b3957141a491fe3a20a03ae7685c6f6b9",
+          "evidenceHash": "1558ec086100ca49bfce2f16492c8589d3422fa278bc8fc8b22a80dbcb4a53d5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1040/variants/skill-version:gww:1040/effects/fixed:2/condition",
+          "englishHash": "9f6187e0cc40826cd6852f4a8038ec5b3957141a491fe3a20a03ae7685c6f6b9",
+          "evidenceHash": "1558ec086100ca49bfce2f16492c8589d3422fa278bc8fc8b22a80dbcb4a53d5"
+        }
+      ]
+    },
+    {
+      "source": "While you hold his ashes, you have +10…22…25 armor and cannot be interrupted",
+      "text": "持有他的骨灰期間，你具有 +10…22…25 點護甲，且無法被中斷。",
+      "reason": "無法中斷限定持有期間，不改為持有技能本身無法中斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4217/variants/skill-version:gww:4217/effects/growth:0:var2/condition",
+          "englishHash": "d9dc994da2a6b6250b58f4a322d967e5ad96da4a7136bd8a8c7f2bbcc11d7745",
+          "evidenceHash": "145df8a3befe572ff21d980f8a51d3b42f54555d7ed3b84b326558fff89c5c7b"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, Monk enchantments you cast last 10…30…35% longer",
+      "text": "維持此加持期間，你施放的僧侶加持持續時間延長 10…30…35%。",
+      "reason": "限使用者施放且限僧侶；Notes與武器延時效果的次序及逐次捨入保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2897/variants/skill-version:gww:2897/effects/growth:0:var1/condition",
+          "englishHash": "fe09eac0a720dfd3928c41ce58dda8b1e9eb6aa7f6e9d2bf1d9790db2bc29564",
+          "evidenceHash": "7c67b88a5a88d6a97aa451993e248555df6a6f972b50760473f017ff3819ea42"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, conditions expire 5…41…50% faster on target ally",
+      "text": "維持此加持期間，目標盟友身上的病症消退速度提高 5…41…50%。",
+      "reason": "保留expire faster，不推算期限減半；結束時移除病症屬於後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51895/variants/skill-version:gww:51895/effects/growth:0:var1/condition",
+          "englishHash": "d803ee0522b365fb4e64437fe82bd2e90912f4362b596d5dcf9be7877f8e5822",
+          "evidenceHash": "c29279d174548b845790b639d83198c4558f26c0795c86108958ea309c1284ff"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, damage dealt to target other ally is reduced by 20…44…50%",
+      "text": "維持此加持期間，自身以外的目標盟友所受傷害降低 20…44…50%。",
+      "reason": "other ally排除自己；降低的是承傷，不是盟友輸出，使用者體力門檻屬於後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4106/variants/skill-version:gww:4106/effects/growth:0:var1/condition",
+          "englishHash": "6bb7c549acf1debe9cfbf29337df70f833b863ad4f862b89aebc4963c050399b",
+          "evidenceHash": "38e4cfcd378a77559090092ad25eb4ec065d342aca0a1ad8e856fe02f091ae76"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally cannot lose more than 5% max Health due to damage from a single attack or spell",
+      "text": "維持此加持期間，目標盟友因單次攻擊或魔法傷害失去的體力，不會超過其最大體力的 5%。",
+      "reason": "5%為受保護盟友的最大體力基數；不把上限譯為傷害減幅，後句能量代價保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13793/variants/skill-version:gww:13793/effects/fixed:1/label",
+          "englishHash": "63fe9a652409df92037eddf20a95e5ad2576d2b6395af6db50cc9933d7221a4f",
+          "evidenceHash": "1edf6300ea90d690726cadcfd5e3214d7d9250c1a3174d42acd4b66fe37fc474"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13793/variants/skill-version:gww:13793/effects/fixed:1/condition",
+          "englishHash": "63fe9a652409df92037eddf20a95e5ad2576d2b6395af6db50cc9933d7221a4f",
+          "evidenceHash": "1edf6300ea90d690726cadcfd5e3214d7d9250c1a3174d42acd4b66fe37fc474"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally deals 1…4…5 more damage in melee",
+      "text": "維持此加持期間，目標盟友的近戰傷害增加 1…4…5 點。",
+      "reason": "PvP加值獨立，不套用PvE成長；受益者為目標盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13890/variants/skill-version:gww:202637/effects/growth:0:var1/condition",
+          "englishHash": "c5e52a12ad425e2178f1606c01fa3c0479780c75219d3d09a358a3e4f91fd136",
+          "evidenceHash": "52882ade952218073ed94f55e846f993e7c351ddbb97a2c3bcac707b704dc969"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally deals 30% less damage with attacks, but gains 14…43…50% more Health when healed",
+      "text": "維持此加持期間，目標盟友的攻擊傷害降低 30%，但接受治療時恢復的體力增加 14…43…50%。",
+      "reason": "正文的攻擊減傷與受治療增量分開；Notes只降低武器基礎傷害、不影響竊取等非治療保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13880/variants/skill-version:gww:13880/effects/fixed:1/label",
+          "englishHash": "5cac62f80157548d0df83644179e53a864a73daebd2426ffdd70e8d50e622c1d",
+          "evidenceHash": "2b1b5a22dfba4bd8895d30cfca2040b5f2d23f541c50b70a6e72a8cd0ef68992"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13880/variants/skill-version:gww:13880/effects/growth:0:var1/condition",
+          "englishHash": "5cac62f80157548d0df83644179e53a864a73daebd2426ffdd70e8d50e622c1d",
+          "evidenceHash": "2b1b5a22dfba4bd8895d30cfca2040b5f2d23f541c50b70a6e72a8cd0ef68992"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13880/variants/skill-version:gww:13880/effects/fixed:1/condition",
+          "englishHash": "5cac62f80157548d0df83644179e53a864a73daebd2426ffdd70e8d50e622c1d",
+          "evidenceHash": "2b1b5a22dfba4bd8895d30cfca2040b5f2d23f541c50b70a6e72a8cd0ef68992"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally deals 5…21…25 more damage in melee",
+      "text": "維持此加持期間，目標盟友的近戰傷害增加 5…21…25 點。",
+      "reason": "PvE加值獨立；Notes加傷無視護甲與多人維持不疊加保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13890/variants/skill-version:gww:13890/effects/growth:0:var1/condition",
+          "englishHash": "427b4b78b90c2cf0cabe80fedd5fc54fc1a5a5ecb504503e38d467a525a639a3",
+          "evidenceHash": "fb7032f3bba12cfb5f33540001daf2eec3f233fcc32cd1bdc365f7c49adda4b9"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally gains +1…3…4 Health regeneration",
+      "text": "維持此加持期間，目標盟友獲得 +1…3…4 格體力再生。",
+      "reason": "再生是格數，不是立即治療點數；Notes用治療敘述再生的差異不反寫正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1202/variants/skill-version:gww:1202/effects/growth:0:var1/condition",
+          "englishHash": "a7092559820aa204634184ceb7ab59466c7fcf338932e597d2ee8b9e3170e72b",
+          "evidenceHash": "ddbf79449fbabf47700cb6f7972d0513d42e5c94e11b48dbc7e91610464ff327"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally gains +2 Health regeneration",
+      "text": "維持此加持期間，目標盟友獲得 +2 格體力再生。",
+      "reason": "固定再生格數與結束時治療分開；不是每秒直接恢復兩點體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2914/variants/skill-version:gww:2914/effects/fixed:1/condition",
+          "englishHash": "e80a9f6c11bce57faac094eeb260e94ba21c2e2be9d1f2f1b61014acca5c6407",
+          "evidenceHash": "888d8b31b282fb24e2f47e07e5c58fb7fc2f5acdd69c7e08b475aefd45200237"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally gains adrenaline and 1 Energy after taking damage",
+      "text": "維持此加持期間，目標盟友受到傷害後，獲得怒氣及 1 點能量。",
+      "reason": "兩資源由受傷盟友獲得，不是施法者；Notes怒氣點數與零傷害封包仍回能量保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5891/variants/skill-version:gww:5891/effects/fixed:1/condition",
+          "englishHash": "0fda675bd046d856f7522aec5824875dda248cffded0c580b13937ae3b29d6dd",
+          "evidenceHash": "155570b1952c794fa824e098137c2101580c9bb677b34393bffeb4e6b9adfde2"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, target ally has +40…168…200 maximum Health",
+      "text": "維持此加持期間，目標盟友的最大體力增加 +40…168…200 點。",
+      "reason": "最大體力加值不是直接治療；加號與成長數值保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13756/variants/skill-version:gww:13756/effects/growth:0:var1/condition",
+          "englishHash": "c1ad1de7efa52c7fd9e9509b63259ec541609031bc8d23504a3a4584cbd8c667",
+          "evidenceHash": "db4914e99a78efafe3c7f20da1d5d46d56ad67ba276fdeb2b6046a2abc2a0821"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, whenever target ally hits a foe, you gain 2…14…17 Health",
+      "text": "維持此加持期間，每當目標盟友命中敵人，你獲得 2…14…17 點體力。",
+      "reason": "攻擊者是盟友，體力由使用者獲得；Health gain不改為治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2949/variants/skill-version:gww:2949/effects/growth:0:var1/condition",
+          "englishHash": "5f8211536e7febeafafcd3287d5382bd47f96ccdd48816999f79038d5010041e",
+          "evidenceHash": "33aac4882e10b83a4b21ee6894bdbd34b5352f189325b49eee973c994a8164f6"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, whenever target ally takes physical or elemental damage, you gain 1 Energy",
+      "text": "維持此加持期間，每當目標盟友受到物理或元素傷害，你獲得 1 點能量。",
+      "reason": "受傷者與回能量者分開；傷害類型限定物理或元素，Notes未承傷不觸發保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2777/variants/skill-version:gww:2777/effects/fixed:0/condition",
+          "englishHash": "473943aa5bf992aba2392ef2be2d4961c2768240ec48326c5e465e4ef05032f5",
+          "evidenceHash": "522aeee44220270f2a745eed5c9670eaad7d3200318a3854f0538372de8e5ccd"
+        }
+      ]
+    },
+    {
+      "source": "While you maintain this enchantment, your Healing Prayers spells heal for 20% less Health, but cost -1…3…4 Energy",
+      "text": "維持此加持期間，你的治療祈禱魔法治療量降低 20%，但能量消耗降低（-1…3…4 點）。",
+      "reason": "負號表示消耗減量，不是總消耗；Notes不降低神恩且Patient Spirit為加持例外保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2935/variants/skill-version:gww:2935/effects/fixed:1/label",
+          "englishHash": "c4355cf366762f363b5b500d8027a901b47136586e72a80abef522a50d2e21ca",
+          "evidenceHash": "c677f358d3f3fa5c2e5beb53548db46019ecd10c07acd01cf7c2ecb187b4a114"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2935/variants/skill-version:gww:2935/effects/growth:0:var1/condition",
+          "englishHash": "c4355cf366762f363b5b500d8027a901b47136586e72a80abef522a50d2e21ca",
+          "evidenceHash": "c677f358d3f3fa5c2e5beb53548db46019ecd10c07acd01cf7c2ecb187b4a114"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2935/variants/skill-version:gww:2935/effects/fixed:1/condition",
+          "englishHash": "c4355cf366762f363b5b500d8027a901b47136586e72a80abef522a50d2e21ca",
+          "evidenceHash": "c677f358d3f3fa5c2e5beb53548db46019ecd10c07acd01cf7c2ecb187b4a114"
+        }
+      ]
+    },
+    {
+      "source": "You are healed for 50…98…110 Health, and gain 0…2…3 strikes of adrenaline",
+      "text": "為你恢復 50…98…110 點體力，並使你獲得 0…2…3 格怒氣。",
+      "reason": "治療量與怒氣格數分開；Notes本技能不受自身產生怒氣回充保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15783/variants/skill-version:gww:15783/effects/growth:0:var1/condition",
+          "englishHash": "3855d8e65f20a6220047d0f94ac83974e434b8f4f2cd8c21a711af56ae3dd35e",
+          "evidenceHash": "8d8cde3420992c480515c91f115e8ff5f39b41a1d83861bf8d58c674b17f5b2a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15783/variants/skill-version:gww:15783/effects/growth:0:var2/condition",
+          "englishHash": "3855d8e65f20a6220047d0f94ac83974e434b8f4f2cd8c21a711af56ae3dd35e",
+          "evidenceHash": "8d8cde3420992c480515c91f115e8ff5f39b41a1d83861bf8d58c674b17f5b2a"
+        }
+      ]
+    },
+    {
+      "source": "You are immune to Disease, and inflict Disease on all adjacent foes for 3 seconds whenever you lose a Dervish enchantment",
+      "text": "你免疫疾病；每當你失去一項神喚使加持時，使所有相鄰敵人罹患疾病，持續 3 秒。",
+      "reason": "免疫在形態期間持續，不以失去加持為前提；失去加持只觸發敵方疾病，Notes初始移除既有疾病保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2024/variants/skill-version:gww:2024/effects/fixed:2/condition",
+          "englishHash": "03fd8c0df7436694cdf9fdd4cf82e294580f50594a6df6571851f1c14facf291",
+          "evidenceHash": "a43597372b17593cfa16d278ba2096a2792c0e6584563c1b2030a2c8c6883b24"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* Shezel will not spawn if the Search for Survivors is active.\n* There is Buried Treasure on the island where Shezel is located.",
+      "text": "* 當The Search for Survivors任務處於進行中時，Shezel不會出現。\n* Shezel所在的島上有一處Buried Treasure。",
+      "reason": "不出現以指定任務進行中為條件。寶藏位於Shezel所在的島上，不補上開啟方式或固定獎勵。缺直接中文身份的任務與寶藏保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:3d64f3a77cf34dc2/npc/notes",
+          "englishHash": "5b9ed3ba5ff0f58a029e60e78a1cf7c99340526995056d0581a015443a0b828a",
+          "evidenceHash": "b9f54a745b862b1e5c3e9174c162b159c3f949f936efd042cc0749da82b8e757"
+        }
+      ]
+    },
+    {
+      "source": "*If Briahn is accompanied by a Kournan Bowman, his group will trail Spirits of Infuriating Heat behind. Attacking one will cause the entire group to rush back toward you until the spirit dies.",
+      "text": "* 若Briahn有Kournan Bowman同行，他的敵群就會將Spirits of Infuriating Heat留在後方。攻擊其中一隻靈，會使整個敵群朝你衝回來，直到那隻靈死亡為止。",
+      "reason": "前提是有指定弓手同行，不改成固定總有靈。被攻擊的是其中一隻靈，朝玩家衝回來的是整個敵群；結束條件是那隻靈死亡，不改成頭目死亡。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:b9f3604a5a087be5/npc/notes",
+          "englishHash": "43bbc8408a89e57f9ecaf0eb68186ce141953271dae59d09887bfbcc23a531b9",
+          "evidenceHash": "1469d9b1ae0c776becb082bffd1f64253d643612d85b2fce8ac71c3e94b76436"
+        }
+      ]
+    },
+    {
+      "source": "* This boss will not appear in Resplendent Makuun during the quest The Search for Survivors.\n* Even though he is a Paragon, he attacks in melee.",
+      "text": "* The Search for Survivors任務期間，這名頭目不會出現在Resplendent Makuun。\n* 雖然他是聖言者，卻以近戰方式攻擊。",
+      "reason": "任務期間的缺席限定Resplendent Makuun，不補上其他區域是否出現。聖言者職業與近戰攻擊同時成立，不把職業改成戰士或擅加武器種類。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:a1509c983e308dcd/npc/notes",
+          "englishHash": "6f9bf363b80a2236621efa4b2e5c7ec8b90a23f576f2b43dede8fbd6d4c5f3af",
+          "evidenceHash": "6d74c3a54fea87f656fc51797e479abd1be5aef66741b47c5d435c561c87eb70"
+        }
+      ]
+    },
+    {
+      "source": "* Will not spawn until the quest Brains or Brawn is completed\n* Bansheh, Gatherer of Branches may not spawn if the quests Worst. Performance. Ever., or Deactivating N.O.X. are active.\n* In hard mode, Expert's Dexterity does not increase its Marksmanship rank by two (i.e. 20 to 22), since attributes are capped at rank 20.\nSometimes Bansheh, Gatherer of Branches will not spawn even if the above quests are not active.",
+      "text": "* 完成Brains or Brawn任務之前，這名頭目不會出現。\n* 若Worst. Performance. Ever.或Deactivating N.O.X.任務處於進行中，Bansheh, Gatherer of Branches可能不會出現。\n* 在困難模式中，「專精者靈巧」不會讓牠的弓術精通提高兩階（即從20階提高至22階），因為屬性階級的上限為20。\n即使上述任務都未處於進行中，Bansheh, Gatherer of Branches有時仍不會出現。",
+      "reason": "完成Brains or Brawn是必要條件，不保證完成後每次出現。另兩任務進行中只是可能缺席；即使不在進行中仍有來源記載的缺席情況。兩階、20至22與20上限各有不同角色。中文技能頁只支援名稱，不導入舊技能效果。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:03a2d2f3fc4e61f6/npc/notes",
+          "englishHash": "42c551a442a632c20b7abf627d6ba195267625e8913d9739e98221bce6720656",
+          "evidenceHash": "33996151e8cb04198c00b0c53f9e81a77b73897292b03c559d85f0ae53201913"
+        }
+      ]
+    },
+    {
+      "source": "* This boss does not spawn until after completion of the quest Extinction.\n* The group this boss is tied to is particularly dangerous due to the high number of resurrection skills they carry, including the boss and at least one Skree Singer with \"We Shall Return!\".\nThis boss has been observed to throw shields.",
+      "text": "* 完成Extinction任務之後，這名頭目才會出現。\n* 這名頭目所屬的敵群特別危險，因為他們攜帶大量復活技能；其中頭目與至少一名Skree Singer擁有「我們將重返！」。\n曾有人觀察到這名頭目投擲盾牌。",
+      "reason": "完成任務是出現的前置條件。大量復活技能屬於整個敵群，指定戰嚎由頭目與至少一名Skree Singer攜帶，不改成固定只有一名。投擲盾牌保留觀察記載，不據此修改裝備資料。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:63a3c26bd5f00811/npc/notes",
+          "englishHash": "4c04d6989c6b8e71d5873d22c939b0b46f67c2980dfa00ac3e8b1dbd9881a353",
+          "evidenceHash": "b9b21f886c609eb0eeedddfecc459df3e1820e02d84ede559a62f61044c33c51"
+        }
+      ]
+    },
+    {
+      "source": "*When Scratcher and her group are killed, another group of elite skree will spawn and begin to attack you. However, after just one of these skree is killed, the rest will flee to the Resplendent Makuun portal and disappear.",
+      "text": "* Scratcher與她的敵群被殺死後，另一群精英skree便會出現並開始攻擊你。不過，只要殺死這批skree中的一隻，其餘就會逃往通向Resplendent Makuun的傳送門並消失。",
+      "reason": "先殺死Scratcher與原敵群，才會出現另一群精英skree。只殺死其中一隻的條件指向新敵群；其餘會逃往指定傳送門並消失，不改成必須殺光新敵群。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:02c8105da0e372d0/npc/notes",
+          "englishHash": "78d0a5d93d152aa679e4b7e1475d32786c80cc879bf9a11379bd50237b4533b9",
+          "evidenceHash": "9995d818ce1a47f3061de066f1365246313c7adf4be943c4b7458e29219c68ca"
+        }
+      ]
+    },
+    {
+      "source": "* Frozen Soil is particularly useful against this boss as members of his group carry multiple hard res skills including Renew Life and \"We Shall Return!\".",
+      "text": "* 「凍土」對付這名頭目特別有效，因為他的敵群成員攜帶多項hard res類型的復活技能，包括「更新生命」和「我們將重返！」。",
+      "reason": "凍土的建議與敵群攜帶多項復活技能的原因綁定。hard res保留固定英文類型，不據此補入各技能當前回充或使用次數。兩項技能示例完整保留，不把敵群每個成員都說成攜帶兩項。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:8719ae2bb53df419/npc/notes",
+          "englishHash": "7d24fcd46cffcb8218005ba5015733d52208c078b78ba2391be41a5b69ffab6c",
+          "evidenceHash": "68cbc827067a36a285d9523d4485ed379457d6b3b619ee7d4d1a5ae1d6b5922e"
+        }
+      ]
+    },
+    {
+      "source": "A Dervish boss named Marobeh Sharptail strangely drops Eshekibeh's Scythe. The names are likely unintentionally swapped.",
+      "text": "名為Marobeh Sharptail的神喚使頭目，竟會掉落Eshekibeh's Scythe。這些名稱很可能是不小心對調了。",
+      "reason": "掉落敘述的主體是另一名神喚使頭目Marobeh Sharptail，物品是Eshekibeh's Scythe。名稱對調保留很可能與非故意的推測，不替來源決定應修改人物名稱或物品名稱。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:4a6858fdb31ddc35/npc/notes",
+          "englishHash": "ead8cafd16fbed244e7869d6fcf791e0b68155e912c8d97d6d32783036b0ee83",
+          "evidenceHash": "bcb1ddeb8ec9632d291aaec4fb38c9ce656f4904ec4b548346327e8ed5af1fc7"
+        }
+      ]
+    },
+    {
+      "source": "* This boss does not spawn in the Nightfallen Garden.",
+      "text": "* 這名頭目不會在Nightfallen Garden出現。",
+      "reason": "不出現限定Nightfallen Garden，不改成所有區域均不存在。地名缺直接中文身份而保留英文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:569bdd1773274e39/npc/notes",
+          "englishHash": "2d9547cfee0a712432f9fe8e5698664712e6cf7735bc062b584856e4e4872317",
+          "evidenceHash": "cecb7597eae84ad9cb84cdee60630e4dfa2382f6ff1c3b8af36cf90a10afbdc4"
+        }
+      ]
+    },
+    {
+      "source": "\"Heardheart\" may be an unintentional typo of \"Hardheart\" which would make more sense for this necromancer boss.",
+      "text": "「Heardheart」可能是將「Hardheart」不小心拼錯的結果；後者對這名死靈法師頭目而言較為合理。",
+      "reason": "可能是拼字錯誤而非已證實的改名，不修改人物名稱字段。兩種英文拼法逐字保留，較合理是固定來源的評論，不補上命名原因。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:d1ec28e8bc19e269/npc/notes",
+          "englishHash": "15ae65a77b27391a8f86853f8cbf6d9b04a281f5f1dc29bc9411acface4f7afb",
+          "evidenceHash": "ddc256145e8e958b3bb6e7d10e23584ba34e2d7b5fcd185b8f8341a1fa470842"
+        }
+      ]
+    },
+    {
+      "source": "* The djinn does not actually drop an essence that needs to be picked up. Killing it will immediately update the quest.",
+      "text": "* 這隻巨靈怪實際上不會掉落需要撿取的精華。殺死牠就會立即更新任務。",
+      "reason": "不會掉落的是需要實際撿取的精華，不改成無法完成任務。任務在擊殺後立即更新，不要求觸碰掉落物或回報NPC。中文巨靈怪只以固定身份行支援。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:4609aa6149ad97dc/npc/notes",
+          "englishHash": "a2148963d12e022ec15b8e80bc82690c65bf24a65f9e85fdbd511bee89dde15d",
+          "evidenceHash": "1394ff4a69d700fad1563ed94a63bc23da8778e35a5e628f5a40ba749dd8cc4e"
+        }
+      ]
+    },
+    {
+      "source": "A necromancer boss named Eshekibeh Longneck strangely drops Marobeh's Chill. The names are likely unintentionally swapped.",
+      "text": "名為Eshekibeh Longneck的死靈法師頭目，竟會掉落Marobeh's Chill。這些名稱很可能是不小心對調了。",
+      "reason": "掉落敘述的主體是另一名死靈法師頭目Eshekibeh Longneck，物品是Marobeh's Chill。與另一頁的神喚使和鐮刀敘述互相對照；不將名稱很可能對調的來源推測升格為確定修正。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:332d0f1d8cfb7823/npc/notes",
+          "englishHash": "c10f7e870506194fd19d221afe789e7e54ed8e5c3eb9c7179c9fddf7f3ba40a3",
+          "evidenceHash": "2da7e09b4477ea7db0d8e83d4c7809833b8586cc58cd2aed0890021b453cc7a8"
+        }
+      ]
+    }
+  ]
+}

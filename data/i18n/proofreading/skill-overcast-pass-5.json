@@ -160,32 +160,6 @@
       ]
     },
     {
-      "source": "Spell. Target foe is struck for 10…26…30 lightning damage and has Cracked Armor for 5…17…20 seconds. This spell has 25% armor penetration. If you are Overcast, this spell strikes adjacent foes.",
-      "text": "咒文魔法。對目標敵人造成 10…26…30 點閃電傷害，並使其護甲破損 5…17…20 秒。此魔法具有 25% 護甲穿透。若你處於過載狀態，也命中目標的相鄰敵人。",
-      "reason": "核對閃電傷害、護甲破損與護甲穿透；過載時擴及目標的相鄰敵人。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/description",
-          "englishHash": "0b794b56654040636289dcfb4d3fff3b119e845335eaa3abb92f471820ce13ad",
-          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
-        }
-      ]
-    },
-    {
-      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] lightning damage and has Cracked Armor for [[MO:growth:0:var2]] seconds. This spell has 25% armor penetration. If you are Overcast, this spell strikes adjacent foes.",
-      "text": "咒文魔法。對目標敵人造成 [[MO:growth:0:var1]] 點閃電傷害，並使其護甲破損 [[MO:growth:0:var2]] 秒。此魔法具有 25% 護甲穿透。若你處於過載狀態，也命中目標的相鄰敵人。",
-      "reason": "核對閃電傷害、護甲破損與護甲穿透；過載時擴及目標的相鄰敵人。 動態模板逐詞對照正文，保留效果身份、次數與單位。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/descriptionTemplate",
-          "englishHash": "974b8b2cb113d523dde2187151f854aefddb55522a72e3dddbabaaf02bb3b8f6",
-          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
-        }
-      ]
-    },
-    {
       "source": "Enchantment Spell. While you maintain this enchantment, reduce overcast at a rate of 1…2…2 per second. You and all adjacent foes are afflicted with burning while this enchantment is active.",
       "text": "加持魔法。維持此加持期間，每秒減少 1…2…2 點過載。此加持生效時，你與所有相鄰敵人都陷入燃燒狀態。",
       "reason": "核對維持加持時每秒減少過載；燃燒同時影響自己與所有相鄰敵人。",
@@ -296,20 +270,20 @@
       ]
     },
     {
-      "source": "For ◆ seconds, all spells cast by the target foe cause 10 Overcast",
-      "text": "持續 ◆ 秒，目標敵人施放的所有魔法都會使其累積 10 點過載",
-      "reason": "核對遮蔽時間的效果條件，保留過載代價與固定 10 點。",
+      "source": "For 1…8…10 seconds, all spells cast by the target foe cause 10 Overcast",
+      "text": "持續 1…8…10 秒，目標敵人施放的所有魔法都會使其累積 10 點過載",
+      "reason": "核對遮蔽時間的效果條件，保留過載代價與固定 10 點。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1516/variants/skill-version:gww:1516/effects/fixed:1/condition",
-          "englishHash": "e51baa992c186ff245cfdcf839fd0e3ce1696f05fc0b3708b0b934fed3b3183d",
+          "englishHash": "698143327a9f4c5ac2854069f0bf11bddc6b19b2c55ada886c788a1c6d67b52a",
           "evidenceHash": "6fd50bd7dd5b3380c9440b81f3d28fde0212554ee5a57743891259fc6286e662"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1516/variants/skill-version:gww:1516/effects/fixed:1/label",
-          "englishHash": "e51baa992c186ff245cfdcf839fd0e3ce1696f05fc0b3708b0b934fed3b3183d",
+          "englishHash": "698143327a9f4c5ac2854069f0bf11bddc6b19b2c55ada886c788a1c6d67b52a",
           "evidenceHash": "6fd50bd7dd5b3380c9440b81f3d28fde0212554ee5a57743891259fc6286e662"
         }
       ]
@@ -341,20 +315,20 @@
       ]
     },
     {
-      "source": "For ◆ seconds you have a 50% chance to block while attacking",
-      "text": "持續 ◆ 秒，攻擊時具有 50% 格擋機率",
-      "reason": "核對遮蔽時間的格擋條件，保留攻擊中限制。",
+      "source": "For 3…9…10 seconds you have a 50% chance to block while attacking",
+      "text": "持續 3…9…10 秒，攻擊時具有 50% 格擋機率",
+      "reason": "核對遮蔽時間的格擋條件，保留攻擊中限制。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:14075/variants/skill-version:gww:14075/effects/fixed:2/condition",
-          "englishHash": "f30fd7792fc05bf37be2c17575709c12c7c1716debe1f1bfc7d919d2994713c3",
+          "englishHash": "6cee2dc66e55b4f61886ec78a23db945fea50211cde834e425ba96bc73f34c61",
           "evidenceHash": "091fe8783a04ebc69d41de5975a3804f9ae47245f35dfe6d24da8926f162b888"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:14075/variants/skill-version:gww:14075/effects/fixed:2/label",
-          "englishHash": "f30fd7792fc05bf37be2c17575709c12c7c1716debe1f1bfc7d919d2994713c3",
+          "englishHash": "6cee2dc66e55b4f61886ec78a23db945fea50211cde834e425ba96bc73f34c61",
           "evidenceHash": "091fe8783a04ebc69d41de5975a3804f9ae47245f35dfe6d24da8926f162b888"
         }
       ]
@@ -482,26 +456,26 @@
       ]
     },
     {
-      "source": "For 10 seconds, you gain +10 armor if you have a condition and gain ◆ Health regen for each condition you are suffering from",
-      "text": "持續 10 秒，身上有病症時獲得 +10 護甲；每承受一項病症，獲得 ◆ 體力再生",
-      "reason": "核對遮蔽再生數值的條件，保留病症與護甲關係。",
+      "source": "For 10 seconds, you gain +10 armor if you have a condition and gain 1…3…3 Health regen for each condition you are suffering from",
+      "text": "持續 10 秒，身上有病症時獲得 +10 護甲；每承受一項病症，獲得 1…3…3 體力再生",
+      "reason": "核對遮蔽再生數值的條件，保留病症與護甲關係。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1374/variants/skill-version:gww:1374/effects/fixed:2/condition",
-          "englishHash": "1614d8efc90e1726a8376afb784d59f7698dd3b861160c342c0a961c6c658bf0",
+          "englishHash": "227ca632b3bb7c22e561abaf26c35719924b908d6c22b7c1ebb30883b6ebc309",
           "evidenceHash": "92010dcf9d2366bd5f3a000670c9f2fb9b652e234ac52b218e0178eca031cfaa"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1374/variants/skill-version:gww:1374/effects/fixed:3/condition",
-          "englishHash": "1614d8efc90e1726a8376afb784d59f7698dd3b861160c342c0a961c6c658bf0",
+          "englishHash": "227ca632b3bb7c22e561abaf26c35719924b908d6c22b7c1ebb30883b6ebc309",
           "evidenceHash": "92010dcf9d2366bd5f3a000670c9f2fb9b652e234ac52b218e0178eca031cfaa"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1374/variants/skill-version:gww:1374/effects/fixed:3/label",
-          "englishHash": "1614d8efc90e1726a8376afb784d59f7698dd3b861160c342c0a961c6c658bf0",
+          "englishHash": "227ca632b3bb7c22e561abaf26c35719924b908d6c22b7c1ebb30883b6ebc309",
           "evidenceHash": "92010dcf9d2366bd5f3a000670c9f2fb9b652e234ac52b218e0178eca031cfaa"
         }
       ]
@@ -616,14 +590,14 @@
       ]
     },
     {
-      "source": "For 30 seconds, if you are wielding an earth weapon, your melee attacks deal ◆ earth damage",
-      "text": "持續 30 秒，持用土系武器時，近身攻擊額外造成 ◆ 點土系傷害",
-      "reason": "核對遮蔽傷害的條件，仍保留土系武器與近身攻擊限制。",
+      "source": "For 30 seconds, if you are wielding an earth weapon, your melee attacks deal +3…25…30 earth damage",
+      "text": "持續 30 秒，持用土系武器時，近身攻擊額外造成 +3…25…30 點土系傷害",
+      "reason": "核對遮蔽傷害的條件，仍保留土系武器與近身攻擊限制。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1380/variants/skill-version:gww:1380/effects/fixed:2/condition",
-          "englishHash": "5790065751e6f36c2d28ebfcc9b6c13badc31833c1473dc9b7fac8b7adcd3a53",
+          "englishHash": "b8e15e1ab6cc18f2a86c7141e737f690fb5d2b22d02087d7418bd522130ce196",
           "evidenceHash": "9a1f249dcc9681ab6f8a2e020488f359a1940d64af94a14738cccfd17016bf2b"
         }
       ]
@@ -687,8 +661,8 @@
     },
     {
       "source": "This spirit dies after 30…198…240 seconds",
-      "text": "此精靈在 30…198…240 秒後死亡",
-      "reason": "核對數值表示精靈壽命，統一精靈用詞。",
+      "text": "此靈會在 30…198…240 秒後死亡。",
+      "reason": "將「精靈」更正為「靈」。只核對30…198…240秒壽命；其餘效果、來源修訂與綁定保持。",
       "bindings": [
         {
           "dataset": "skills",
@@ -763,32 +737,39 @@
       ]
     },
     {
-      "source": "For ◆ seconds, you cannot be knocked down and move 25% faster",
-      "text": "持續 ◆ 秒，無法被擊倒，移動速度提高 25%",
-      "reason": "核對遮蔽時間的免擊倒與移速條件。",
+      "source": "For 4…9…10 seconds, you cannot be knocked down and move 25% faster",
+      "text": "持續 4…9…10 秒，無法被擊倒，移動速度提高 25%",
+      "reason": "核對遮蔽時間的免擊倒與移速條件。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1381/variants/skill-version:gww:1381/effects/fixed:1/condition",
-          "englishHash": "cde9a9e1b286fdb241a670550e393d31ffc279ba1cfd373fd48d68375915540c",
+          "englishHash": "6ea1619702f7aa684a74ff7925d06e50c1e77834996384ebcd06310b6b2984d9",
           "evidenceHash": "6f0382d1a41a3449edf419e9caaadbcfe5d5179b1cc0401dfce9b924c608f977"
-        },
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:1381/variants/skill-version:gww:321764/effects/fixed:1/condition",
-          "englishHash": "cde9a9e1b286fdb241a670550e393d31ffc279ba1cfd373fd48d68375915540c",
-          "evidenceHash": "64a74df40d95a6ff6925241ed640e4c575b87fd638cf9b7934be689bd201d290"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1381/variants/skill-version:gww:1381/effects/fixed:1/label",
-          "englishHash": "cde9a9e1b286fdb241a670550e393d31ffc279ba1cfd373fd48d68375915540c",
+          "englishHash": "6ea1619702f7aa684a74ff7925d06e50c1e77834996384ebcd06310b6b2984d9",
           "evidenceHash": "6f0382d1a41a3449edf419e9caaadbcfe5d5179b1cc0401dfce9b924c608f977"
+        }
+      ]
+    },
+    {
+      "source": "For 2…7…8 seconds, you cannot be knocked down and move 25% faster",
+      "text": "持續 2…7…8 秒，無法被擊倒，移動速度提高 25%",
+      "reason": "核對遮蔽時間的免擊倒與移速條件。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1381/variants/skill-version:gww:321764/effects/fixed:1/condition",
+          "englishHash": "a9cd5361ad68633cc55848e5a0431ecb3342074f428cb893d4cebff30d970afd",
+          "evidenceHash": "64a74df40d95a6ff6925241ed640e4c575b87fd638cf9b7934be689bd201d290"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1381/variants/skill-version:gww:321764/effects/fixed:1/label",
-          "englishHash": "cde9a9e1b286fdb241a670550e393d31ffc279ba1cfd373fd48d68375915540c",
+          "englishHash": "a9cd5361ad68633cc55848e5a0431ecb3342074f428cb893d4cebff30d970afd",
           "evidenceHash": "64a74df40d95a6ff6925241ed640e4c575b87fd638cf9b7934be689bd201d290"
         }
       ]
@@ -910,14 +891,14 @@
       ]
     },
     {
-      "source": "If you are Overcast, you gain ◆ Health regeneration for 5 seconds",
-      "text": "若你處於過載狀態，獲得 ◆ 體力再生，持續 5 秒",
-      "reason": "核對遮蔽再生數值的過載條件，保留固定 5 秒。",
+      "source": "If you are Overcast, you gain +1…3…4 Health regeneration for 5 seconds",
+      "text": "若你處於過載狀態，獲得 +1…3…4 體力再生，持續 5 秒",
+      "reason": "核對遮蔽再生數值的過載條件，保留固定 5 秒。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:14131/variants/skill-version:gww:14131/effects/fixed:2/condition",
-          "englishHash": "4125a8a2dac5708a597e50c65a395c690cd11249ae25bb42292da4d9ad6e0d95",
+          "englishHash": "7e55ebaa1b54851600ade63e372ed2bf743a1958e40b85af8e68e0d289582e39",
           "evidenceHash": "006a0aedbae8087d780b5ca1e98b1c0fd2cb525bfbe05fc7b83dfd398e4f8047"
         }
       ]
@@ -936,20 +917,20 @@
       ]
     },
     {
-      "source": "For ◆ seconds, you have +15 armor",
-      "text": "持續 ◆ 秒，獲得 +15 護甲",
-      "reason": "核對遮蔽時間的護甲條件，保留加號。",
+      "source": "For 8…14…15 seconds, you have +15 armor",
+      "text": "持續 8…14…15 秒，獲得 +15 護甲",
+      "reason": "核對遮蔽時間的護甲條件，保留加號。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:15151/variants/skill-version:gww:15151/effects/fixed:1/condition",
-          "englishHash": "118633e0d2afead52a80e9e311665625c9d5ec4f32b3b8b6af63907f3aac240a",
+          "englishHash": "f9f4ca3da5361546c2ec4feafb7341a84813a3febd1395c2580743aeccdfd8b3",
           "evidenceHash": "efad42a73cb3e93f937c41f5286c0ba74fbd322ca59d75e5854b8911151c5564"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:15151/variants/skill-version:gww:15151/effects/fixed:1/label",
-          "englishHash": "118633e0d2afead52a80e9e311665625c9d5ec4f32b3b8b6af63907f3aac240a",
+          "englishHash": "f9f4ca3da5361546c2ec4feafb7341a84813a3febd1395c2580743aeccdfd8b3",
           "evidenceHash": "efad42a73cb3e93f937c41f5286c0ba74fbd322ca59d75e5854b8911151c5564"
         }
       ]
@@ -999,14 +980,14 @@
       ]
     },
     {
-      "source": "For 5 seconds, foes adjacent to the location where this spell was cast are struck for ◆ fire damage each second",
-      "text": "持續 5 秒，每秒對施放位置的相鄰敵人造成 ◆ 點火焰傷害",
-      "reason": "核對 Lava Font 遮蔽傷害的效果條件，範圍仍為相鄰。",
+      "source": "For 5 seconds, foes adjacent to the location where this spell was cast are struck for 5…41…50 fire damage each second",
+      "text": "持續 5 秒，每秒對施放位置的相鄰敵人造成 5…41…50 點火焰傷害",
+      "reason": "核對 Lava Font 遮蔽傷害的效果條件，範圍仍為相鄰。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:13710/variants/skill-version:gww:13710/effects/fixed:1/condition",
-          "englishHash": "666e7511440c53ea35ec4c8799d2e8ed8252050055f7ce263f95eaf62490a1c3",
+          "englishHash": "5ca697d52aea9ed54e00197c63bb5cdc725e3b0c3d7a79371f8eefaf0420669c",
           "evidenceHash": "5a653cc8871e69b6ab400d489c99bc41cd981a2213a77f452fd453daf8ffd68e"
         }
       ]
@@ -1127,38 +1108,38 @@
       ]
     },
     {
-      "source": "For 20 seconds, you have a 40% chance to block and an extra ◆ for each additional enchantment (max 80%)",
-      "text": "持續 20 秒，具有 40% 格擋機率；每多一項加持，額外提高 ◆，最高為 80%",
-      "reason": "核對遮蔽格擋增幅的條件，保留基礎機率與上限。",
+      "source": "For 20 seconds, you have a 40% chance to block and an extra 4…9…10% for each additional enchantment (max 80%)",
+      "text": "持續 20 秒，具有 40% 格擋機率；每多一項加持，額外提高 4…9…10%，最高為 80%",
+      "reason": "核對遮蔽格擋增幅的條件，保留基礎機率與上限。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1384/variants/skill-version:gww:1384/effects/fixed:2/condition",
-          "englishHash": "0dc9503c6f9cb44a3ccd07eb0651395a4eb1cdd48148cf8d3462655614e3e07b",
+          "englishHash": "c766db1a764aac5ad29c5c33abd6a2f5f56f5259f36484eaf70cb48d6ee38f09",
           "evidenceHash": "b001325cd292c925b856b548324f8c418790e335da7f51525355c07efab02e40"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1384/variants/skill-version:gww:1384/effects/fixed:3/condition",
-          "englishHash": "0dc9503c6f9cb44a3ccd07eb0651395a4eb1cdd48148cf8d3462655614e3e07b",
+          "englishHash": "c766db1a764aac5ad29c5c33abd6a2f5f56f5259f36484eaf70cb48d6ee38f09",
           "evidenceHash": "b001325cd292c925b856b548324f8c418790e335da7f51525355c07efab02e40"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1384/variants/skill-version:gww:1384/effects/fixed:4/condition",
-          "englishHash": "0dc9503c6f9cb44a3ccd07eb0651395a4eb1cdd48148cf8d3462655614e3e07b",
+          "englishHash": "c766db1a764aac5ad29c5c33abd6a2f5f56f5259f36484eaf70cb48d6ee38f09",
           "evidenceHash": "b001325cd292c925b856b548324f8c418790e335da7f51525355c07efab02e40"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1384/variants/skill-version:gww:1384/effects/fixed:3/label",
-          "englishHash": "0dc9503c6f9cb44a3ccd07eb0651395a4eb1cdd48148cf8d3462655614e3e07b",
+          "englishHash": "c766db1a764aac5ad29c5c33abd6a2f5f56f5259f36484eaf70cb48d6ee38f09",
           "evidenceHash": "b001325cd292c925b856b548324f8c418790e335da7f51525355c07efab02e40"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1384/variants/skill-version:gww:1384/effects/fixed:4/label",
-          "englishHash": "0dc9503c6f9cb44a3ccd07eb0651395a4eb1cdd48148cf8d3462655614e3e07b",
+          "englishHash": "c766db1a764aac5ad29c5c33abd6a2f5f56f5259f36484eaf70cb48d6ee38f09",
           "evidenceHash": "b001325cd292c925b856b548324f8c418790e335da7f51525355c07efab02e40"
         }
       ]
@@ -1344,14 +1325,14 @@
       ]
     },
     {
-      "source": "For 30 seconds, the next ◆ times you hit with a scythe, all other adjacent foes take ◆ earth damage",
-      "text": "持續 30 秒，接下來 ◆ 次用鐮刀命中時，對其他所有相鄰敵人造成 ◆ 點土系傷害",
-      "reason": "逐項核對兩個遮蔽數值分別為命中次數與傷害，保留相鄰範圍。",
+      "source": "For 30 seconds, the next 1…4…5 times you hit with a scythe, all other adjacent foes take 10…50…60 earth damage",
+      "text": "持續 30 秒，接下來 1…4…5 次用鐮刀命中時，對其他所有相鄰敵人造成 10…50…60 點土系傷害",
+      "reason": "逐項核對兩個遮蔽數值分別為命中次數與傷害，保留相鄰範圍。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1396/variants/skill-version:gww:1396/effects/fixed:2/condition",
-          "englishHash": "e7a94845a9b51773b10cb0218584b00adeac74439521c2fba17ece7bd9e428c1",
+          "englishHash": "91abc109d2ea6d045b691c3b34035250d68d9457d1172cb5393f083fdfa94231",
           "evidenceHash": "411bb99797619f9631af922a9a17af8955e133aab015c8c39b1a9b705b8adb61"
         }
       ]
@@ -1372,25 +1353,6 @@
           "key": "skills/skill:gww:4334/variants/skill-version:gww:4334/effects/fixed:1/condition",
           "englishHash": "cdd61a249d71bb9de5af11b60497ca4252d0090a6d7b3ed4ec50092c234ef523",
           "evidenceHash": "53e2d777c267f2d6b98580d25c565a482227a844130caf51d6f14d5e9306f975"
-        }
-      ]
-    },
-    {
-      "source": "Target foe is struck for 10…26…30 lightning damage and has Cracked Armor for 5…17…20 seconds",
-      "text": "對目標敵人造成 10…26…30 點閃電傷害，並使其護甲破損 5…17…20 秒",
-      "reason": "核對護甲破損是病症，傷害與時間分別保留。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/effects/growth:0:var1/condition",
-          "englishHash": "e7dc3015934fb1c45a400936b61d7975dda9a45f3d9f3931df82128330c0ea95",
-          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
-        },
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/effects/growth:0:var2/condition",
-          "englishHash": "e7dc3015934fb1c45a400936b61d7975dda9a45f3d9f3931df82128330c0ea95",
-          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
         }
       ]
     },
@@ -1421,14 +1383,14 @@
       ]
     },
     {
-      "source": "If you are Overcast, that foe is hexed with Smoldering Embers for 3 seconds and takes ◆ additional fire damage each second",
-      "text": "若你處於過載狀態，對該敵人施加陰燒餘燼降咒，持續 3 秒，每秒額外造成 ◆ 點火焰傷害",
-      "reason": "核對遮蔽傷害的過載條件與每秒頻率，保留固定中文技能身份。",
+      "source": "If you are Overcast, that foe is hexed with Smoldering Embers for 3 seconds and takes 5…21…25 additional fire damage each second",
+      "text": "若你處於過載狀態，對該敵人施加陰燒餘燼降咒，持續 3 秒，每秒額外造成 5…21…25 點火焰傷害",
+      "reason": "核對遮蔽傷害的過載條件與每秒頻率，保留固定中文技能身份。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:16250/variants/skill-version:gww:16250/effects/fixed:2/condition",
-          "englishHash": "6b0af488c5874d6f6c426222bb340ea1d83f255c02079d45f6a79d9c3e05c814",
+          "englishHash": "c8b8c884a92db1dfcaf770399dce3016e3b420264c5b9dcb3ce48d02cadfe38e",
           "evidenceHash": "3808e5122f4e9153e8ed92801680f2d4087780503e711a9023d388dee4355a8d"
         }
       ]
@@ -1443,25 +1405,6 @@
           "key": "skills/skill:gww:321740/variants/skill-version:gww:321740/effects/growth:0:var1/condition",
           "englishHash": "47cb438f8dbe851713606563cb49e12487b928d1f5289129b94722ca95883148",
           "evidenceHash": "3b393b41448df96a9000f7eeb60ab68f968667c1dd31b8de017b292c38e2acd4"
-        },
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:321740/variants/skill-version:gww:321740/effects/growth:0:var2/condition",
-          "englishHash": "47cb438f8dbe851713606563cb49e12487b928d1f5289129b94722ca95883148",
-          "evidenceHash": "3b393b41448df96a9000f7eeb60ab68f968667c1dd31b8de017b292c38e2acd4"
-        }
-      ]
-    },
-    {
-      "source": "When this enchantment ends, all nearby foes have Cracked Armor for 1…8…10 seconds",
-      "text": "此加持結束時，使所有附近敵人護甲破損 1…8…10 秒",
-      "reason": "核對護甲破損在加持結束時施加，範圍為附近。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/effects/growth:0:var2/condition",
-          "englishHash": "35b0d7a3b7883c37f7f4a946eab8a0a09c73d95f10e7676778d08edf15b9b892",
-          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
         }
       ]
     },
@@ -1511,20 +1454,20 @@
       ]
     },
     {
-      "source": "For ◆ seconds, you are enchanted with Swirling Aura and have ◆ Health regeneration and a 50% chance to block projectiles",
-      "text": "持續 ◆ 秒，受到旋渦靈氣加持，獲得 ◆ 體力再生與 50% 投射物格擋機率",
-      "reason": "核對兩個遮蔽數值分別表示時間與再生，保留投射物限制。",
+      "source": "For 3…6…7 seconds, you are enchanted with Swirling Aura and have 1…5…6 Health regeneration and a 50% chance to block projectiles",
+      "text": "持續 3…6…7 秒，受到旋渦靈氣加持，獲得 1…5…6 體力再生與 50% 投射物格擋機率",
+      "reason": "核對兩個遮蔽數值分別表示時間與再生，保留投射物限制。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:16268/variants/skill-version:gww:16268/effects/fixed:2/condition",
-          "englishHash": "9dbfa1a84a10264894b35b9e07fdb773f7c6b9ddfa7bd61eb5fe87e2ede1c92c",
+          "englishHash": "d2c76e13e6f87a4253d531f61444559c913e33a2c5cb6bfd9d0bfb63e4d11902",
           "evidenceHash": "6139e68c485fa2f5335908b11a68ca999000169d63dfd4cf76c37833650d7b28"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:16268/variants/skill-version:gww:16268/effects/fixed:2/label",
-          "englishHash": "9dbfa1a84a10264894b35b9e07fdb773f7c6b9ddfa7bd61eb5fe87e2ede1c92c",
+          "englishHash": "d2c76e13e6f87a4253d531f61444559c913e33a2c5cb6bfd9d0bfb63e4d11902",
           "evidenceHash": "6139e68c485fa2f5335908b11a68ca999000169d63dfd4cf76c37833650d7b28"
         }
       ]
@@ -1601,20 +1544,20 @@
       ]
     },
     {
-      "source": "For ◆ seconds, you have -1 Energy regeneration, and gain 1 Energy whenever you hit a foe",
-      "text": "持續 ◆ 秒，獲得 -1 能量再生，每次命中敵人時獲得 1 點能量",
-      "reason": "核對遮蔽時間的負再生與命中回能條件，保留負號。",
+      "source": "For 5…21…25 seconds, you have -1 Energy regeneration, and gain 1 Energy whenever you hit a foe",
+      "text": "持續 5…21…25 秒，獲得 -1 能量再生，每次命中敵人時獲得 1 點能量",
+      "reason": "核對遮蔽時間的負再生與命中回能條件，保留負號。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:12822/variants/skill-version:gww:12822/effects/fixed:3/condition",
-          "englishHash": "dd83ee9d4554198994612a2173a3323ce14483f52eee2f25608a70eb77d772a9",
+          "englishHash": "3651e5fcb421614f4ef4ef3f5039c89ac7bbb8069e83fbf61906f6a5ba720daf",
           "evidenceHash": "637a6a9030677a442b9141be4dcc00205a190758befb8e59cbb39c553bde80f6"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:12822/variants/skill-version:gww:12822/effects/fixed:4/condition",
-          "englishHash": "dd83ee9d4554198994612a2173a3323ce14483f52eee2f25608a70eb77d772a9",
+          "englishHash": "3651e5fcb421614f4ef4ef3f5039c89ac7bbb8069e83fbf61906f6a5ba720daf",
           "evidenceHash": "637a6a9030677a442b9141be4dcc00205a190758befb8e59cbb39c553bde80f6"
         }
       ]
@@ -2366,25 +2309,6 @@
       ]
     },
     {
-      "source": "Cracked Armor duration",
-      "text": "護甲破損持續時間",
-      "reason": "核對 Cracked Armor 病症身份與時間。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/effects/growth:0:var2/label",
-          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
-          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
-        },
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:12256/variants/skill-version:gww:12256/effects/growth:0:var2/label",
-          "englishHash": "df74d9d0c5922aea1a4e5609ac19ca4f4bf8509bf96afc9780e3961c6454e975",
-          "evidenceHash": "eb4eb3e9fe09e3568dfc2cb74bf3d081a45d0c71d6ac0bb1b2dadbebf7d52687"
-        }
-      ]
-    },
-    {
       "source": "Fire damage each second",
       "text": "每秒火焰傷害",
       "reason": "核對傷害每秒發生。",
@@ -2433,19 +2357,6 @@
           "key": "skills/skill:gww:12255/variants/skill-version:gww:12255/effects/growth:0:var3/label",
           "englishHash": "9f2fb860cb5f67d835125bede8b9227f1a21967e45a97370d8488cd42f3de327",
           "evidenceHash": "c5f3cf28b3252905cc5020afbe1fec7e67b3933f5da55d9fcc00635a8b73f610"
-        }
-      ]
-    },
-    {
-      "source": "Energy",
-      "text": "能量",
-      "reason": "核對能量數值標籤。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:12822/variants/skill-version:gww:12822/effects/fixed:3/label",
-          "englishHash": "f2fcd3f7dccadd194c4c5a54a5102c9559487743ac236a6236301e4418d0dd7c",
-          "evidenceHash": "637a6a9030677a442b9141be4dcc00205a190758befb8e59cbb39c553bde80f6"
         }
       ]
     },
@@ -2797,19 +2708,6 @@
           "key": "skills/skill:gww:16263/variants/skill-version:gww:16263/notes/0",
           "englishHash": "2510243e6209c30bbac19d13e7fa81045e0c1fbfe215c60c5fef8af01b13bcea",
           "evidenceHash": "1ce334f31e6e42e72519f9d79e6985be6b77c053ad1364e6cbfa5aa6758ba29e"
-        }
-      ]
-    },
-    {
-      "source": "* Like Lightning Hammer, Cracked Armor is applied after calculating damage.",
-      "text": "* 與閃電之鎚相同，先計算傷害，之後才施加護甲破損。",
-      "reason": "核對傷害計算與施加病症的先後順序。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:51868/variants/skill-version:gww:51868/notes/0",
-          "englishHash": "df9072e78717f47083f962e8858346e6350c9d7340d7a9b3eef3e80c596e0568",
-          "evidenceHash": "4778c7b8f9027f44905af97cc49cac34557dd90825f772bc66650ffee5e520ec"
         }
       ]
     },

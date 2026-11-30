@@ -1,0 +1,592 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Spell. Deals 5…21…25 damage and causes 0…2…2 Energy loss each second (10 seconds). Hits foes adjacent to target's initial location.",
+      "text": "咒文魔法。每秒造成 5…21…25 點傷害並使敵人失去 0…2…2 點能量，持續 10 秒。影響與目標初始位置相鄰的敵人。",
+      "reason": "Chaos Storm 1468/r2695839。兩項數值均逐秒生效，保留初始位置。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1468/variants/skill-version:gww:1468/conciseDescription",
+          "englishHash": "2b85463e4a16b78f142713c5e6713a069b8c4f47a7ba94e90ee15b9f21a34dd7",
+          "evidenceHash": "372367a5476bbd039d2dfae5ed2ba8354785de6e91bba44c4b5ea939b7815ef0"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Your animal companion will travel with you whenever you have Charm Animal equipped. Failure unless Beast Mastery 8 or higher.",
+      "text": "技能。裝備馴服動物時，你的動物夥伴會隨行。野獸支配須達 8 級。",
+      "reason": "Charm Animal (Codex) 227503/r2672259。保留 Codex 版的配備條件和屬性門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1490/variants/skill-version:gww:227503/conciseDescription",
+          "englishHash": "3dfb24ccb01e6f8fcbd64d5c4329fc2d6dc9118e9f5a2aa6b5d683400fea3ba7",
+          "evidenceHash": "1fe8de9e193f6f230d09ffa00f66ca0e2ff183e252ddc7212de44a6bd74f1c83"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…37…44 cold damage to foes in the area around your target; removes 1…2…2 enchantments from these foes. You are Poisoned (10 seconds).",
+      "text": "咒文魔法。對目標周圍區域內的敵人造成 10…37…44 點冰冷傷害，並移除這些敵人的 1…2…2 項加持。你會中毒 10 秒。",
+      "reason": "Chilblains 15400/r2695847。目標周圍敵人受到傷害和移除加持，施法者自身中毒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15400/variants/skill-version:gww:15400/conciseDescription",
+          "englishHash": "ea71a4a9c246c5d26ed7673c22d583033f8f312d2d234bb991569909fa370695",
+          "evidenceHash": "0b40ad9da55bc2e653103dc5ba4fb9ffb7b0dbe2e32090b0bb1e2ab582b81dc9"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. Deals +3…13…15 damage. Deals 10…26…30 cold damage to each foe hit who has less Health than you and foes adjacent to those targets.",
+      "text": "鐮刀攻擊。額外造成 +3…13…15 點傷害。對每個被命中且體力低於你的敵人，及與該敵人相鄰的敵人，造成 10…26…30 點冰冷傷害。",
+      "reason": "Chilling Victory 6698/r2733240。各命中目標分別比較體力與計算相鄰範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6698/variants/skill-version:gww:6698/conciseDescription",
+          "englishHash": "02dc6cc20dac05e74073b2f3a603ef06e7eda33bb27503f69a06d080d81c6970",
+          "evidenceHash": "0ade1b22b09adf2c758fa8fc45a1527bcd37ece5daae5c2edceac594d6d6f928"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (10 seconds.) The next water hex on target foe lasts 25…85…100% longer. Initial effect: 30…54…60 cold damage. Also strikes adjacent.",
+      "text": "降咒魔法。接下來 10 秒內，施加於目標敵人的下一項水系降咒持續時間延長 25…85…100%。初始效果造成 30…54…60 點冰冷傷害，也會命中相鄰敵人。",
+      "reason": "Chilling Winds 1797/r2732804。按簡述保留水系降咒條件與相鄰傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1797/variants/skill-version:gww:1797/conciseDescription",
+          "englishHash": "10794555ba892eb3246d0baf390420830dafe0a40baff1284a8c37b812c79809",
+          "evidenceHash": "d292094f313f147752ae1f6caa023e9d0a47002c6df127b70bcfd48e5b96d3c7"
+        }
+      ]
+    },
+    {
+      "source": "Preparation. (1…10…12 seconds.) +1…7…8 damage. Spreads Choking Gas to foes adjacent to target. Choking Gas interrupts spells.",
+      "text": "準備技能。持續 1…10…12 秒，箭矢額外造成 +1…7…8 點傷害。命中時向目標相鄰敵人散布窒息毒氣。窒息毒氣會中斷魔法施放。",
+      "reason": "Choking Gas 6534/r2733131。額外傷害隨箭矢，散布位置以命中目標為中心。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6534/variants/skill-version:gww:6534/conciseDescription",
+          "englishHash": "8dc81647239c4ed7d1b0ef72bc51927322846d83cb00f189c8c0781995c3b538",
+          "evidenceHash": "90a7704d5cfd3e430f300fd2e9a1fd4b49d5f51363191f3cd6252bddb43ce734"
+        }
+      ]
+    },
+    {
+      "source": "Chant. (10 seconds.) Allies in earshot are healed for 30…78…90 with their next shout or chant.",
+      "text": "聖歌。接下來 10 秒內，音量所及範圍內的盟友使用下一個戰嚎或聖歌時，恢復 30…78…90 點體力。",
+      "reason": "Chorus of Restoration 15236/r2684134。只由盟友下一次使用戰嚎或聖歌觸發治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15236/variants/skill-version:gww:15236/conciseDescription",
+          "englishHash": "56efeda5f283d0a311c273ff0e2f0fca8e0310b475bd4996ecaa900fae392c8d",
+          "evidenceHash": "1b0828cc015b289f22754bc767b1608b5503bf20f981867b429023aadf4fc2a9"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (4 seconds.) Also hexes adjacent foes. Interrupts next attack. Interruption effect: deals 10…66…80 damage.",
+      "text": "降咒魔法。持續 4 秒，也對相鄰敵人施加降咒。受降咒的敵人下一次攻擊會被中斷，中斷時受到 10…66…80 點傷害。",
+      "reason": "Clumsiness 1556/r2731214。每個受降咒的敵人分別判定下一次攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1556/variants/skill-version:gww:1556/conciseDescription",
+          "englishHash": "6af2627c5ca06f1d43ee1089ffa039691e74c5f701c4a2d6fd2f23b55849eb24",
+          "evidenceHash": "e740e1a4ffd764c50abb04c600a5fb2d9c8a8db03c1b333b78f1ed092ab402f8"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Your pet gains 40…104…120 Health. Resurrects your pet (10…48…58% Health.) If you have Comfort Animal equipped, your animal companion will travel with you.",
+      "text": "技能。你的寵物獲得 40…104…120 點體力。若寵物已死亡，會以 10…48…58% 體力復活。裝備此技能時，你的動物夥伴會隨行。",
+      "reason": "Comfort Animal 1258/r2738417。完整說明確認復活限於寵物已死亡。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:1258/conciseDescription",
+          "englishHash": "87ed8d2e229c0bd5379682454c088502ba81b9ada6af7a7c69d932039fc20b80",
+          "evidenceHash": "704fe9abd256916305763bc021942f3db197e10a9c0d270b6a11c744482056a6"
+        }
+      ]
+    },
+    {
+      "source": "Skill. Your pet gains 40…104…120 Health. Resurrects your pet (10…48…58% Health.) If you have Comfort Animal equipped, your animal companion will travel with you.",
+      "text": "技能。你的寵物獲得 40…104…120 點體力。若寵物已死亡，會以 10…48…58% 體力復活。裝備此技能時，你的動物夥伴會隨行。",
+      "reason": "Comfort Animal (PvP) 215068/r2738418。PvP 固定頁列出相同的體力、復活與隨行條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:215068/conciseDescription",
+          "englishHash": "87ed8d2e229c0bd5379682454c088502ba81b9ada6af7a7c69d932039fc20b80",
+          "evidenceHash": "8e3ce4861b8b473ae1210aeaee5ff80ac4126cc1b7f545482a3e857d69c0eb28"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Interrupt a skill. Interruption effect: disables interrupted skill (+5…11…12 seconds) for target foe and all foes in the area.",
+      "text": "咒文魔法。中斷一項技能。中斷時，目標敵人及區域內所有敵人的該項技能均停用 +5…11…12 秒。",
+      "reason": "Complicate 1472/r2733173。被中斷的技能才會對所有受影響敵人停用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1472/variants/skill-version:gww:1472/conciseDescription",
+          "englishHash": "3e1533537fcc6c63783f554934f30d1f413e4e3d1ab6c2af595845982a2a5041",
+          "evidenceHash": "cbfd90427636e467a126cc67407bbae6ee218000573987d58eaefe489f9a45e3"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Interrupts a spell. Interruption effect: inflicts Dazed condition (5…17…20 seconds). Hits for only 1…13…16 damage.",
+      "text": "弓術技能。中斷魔法施放。中斷成功時，使目標暈眩 5…17…20 秒。命中時僅造成 1…13…16 點傷害。",
+      "reason": "Concussion Shot 1944/r2732550。暈眩由中斷觸發，攻擊傷害獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1944/variants/skill-version:gww:1944/conciseDescription",
+          "englishHash": "506ea0427edfc51b75840fd17dc1de8f45fc5ff95b2e9387ef0ca6082b82dfe2",
+          "evidenceHash": "c7a6b73ce2981f600479cc9b4116baf6dc7f5efb47c10b673485309a20b4fad8"
+        }
+      ]
+    },
+    {
+      "source": "Nature Ritual. Creates a level 1…8…10 spirit (30…198…240 second lifespan). All arrows deal fire damage for creatures in range. Does not affect spirits.",
+      "text": "自然儀式。創造一個 1…8…10 級精魂，存活 30…198…240 秒。其範圍內的生物射出的箭矢都造成火焰傷害。對精魂無效。",
+      "reason": "Conflagration 6535/r2739628。保留精魂等級、存活時間、範圍與排除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6535/variants/skill-version:gww:6535/conciseDescription",
+          "englishHash": "b54380c0218baaf89f1587afa1889a2eff7f2d8c1c0074f8b24b1bb1ce028cb6",
+          "evidenceHash": "0e6531ebd865b16a0e6b76142965819a79779f53f394305ef02114c3973bf21c"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (2…8…10 seconds). Target foe takes twice as long to activate non-attack skills.",
+      "text": "降咒魔法。持續 2…8…10 秒，目標敵人啟動非攻擊技能所需的時間加倍。",
+      "reason": "Confusing Images 51853/r2720971。延長時間限於非攻擊技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51853/variants/skill-version:gww:51853/conciseDescription",
+          "englishHash": "b5bffb36db4d80426c0d0141b042a9a165e09792cd9b5b381c9c8b2f8a609bec",
+          "evidenceHash": "1c4fa594a53c7a7ecafb68220169cb1802f8e565119d066f275b28eed6ece00f"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (60 seconds.) Your attacks hit for +5…17…20 fire damage. No effect unless your weapon deals fire damage.",
+      "text": "加持魔法。持續 60 秒，你的攻擊命中時額外造成 +5…17…20 點火焰傷害。須使用會造成火焰傷害的武器才有效。",
+      "reason": "Conjure Flame 10804/r2738692。附加傷害與武器的傷害類型一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10804/variants/skill-version:gww:10804/conciseDescription",
+          "englishHash": "d1048c874065962749bbbfdc5eb3bbcbc18b041d3bd2f5d71a7edcbed89e760e",
+          "evidenceHash": "a7e33eed50ab3beac8b4c5636c695b37edea56e1eaee8220697e61939799e8f5"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (60 seconds.) Your attacks hit for +5…17…20 cold damage. No effect unless your weapon deals cold damage.",
+      "text": "加持魔法。持續 60 秒，你的攻擊命中時額外造成 +5…17…20 點冰冷傷害。須使用會造成冰冷傷害的武器才有效。",
+      "reason": "Conjure Frost 14856/r2738693。附加傷害與武器的傷害類型一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14856/variants/skill-version:gww:14856/conciseDescription",
+          "englishHash": "4f98df00e65d0fb969e85ffc4733b497d6a3917b43e9b63cce2c3592ed0e35d7",
+          "evidenceHash": "5b187af54a61d43acc608075326b9a78a8bc0f9efb1c54a09f0e6e139dcbb0ce"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (60 seconds.) Your attacks hit for +5…17…20 lightning damage. No effect unless your weapon deals lightning damage.",
+      "text": "加持魔法。持續 60 秒，你的攻擊命中時額外造成 +5…17…20 點閃電傷害。須使用會造成閃電傷害的武器才有效。",
+      "reason": "Conjure Lightning 1801/r2738694。附加傷害與武器的傷害類型一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1801/variants/skill-version:gww:1801/conciseDescription",
+          "englishHash": "c65e9dd2521aa8e3caa5dace607ef8d8e4ba353fb17bd49dcfdecdc0a6802183",
+          "evidenceHash": "de81267b0360997ee0b2d79138b67f703d873f50d90d3d1c38bc47a9975a379b"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (2…13…16 seconds.) Causes -8 Health degeneration.",
+      "text": "降咒魔法。持續 2…13…16 秒，造成 -8 體力衰減。",
+      "reason": "Conjure Nightmare 1557/r2683794。保留持續時間和負號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1557/variants/skill-version:gww:1557/conciseDescription",
+          "englishHash": "9d0d42709e23e396e0cd58ee59a30f2f17aa8fdf7914cd6fd8dd31b306bd9791",
+          "evidenceHash": "a0fea26bfe6727344a3772e7bb078a7aa5013838cc093ee8db823fc169dbd177"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (4…15…18 seconds.) Causes -5 Health degeneration.",
+      "text": "降咒魔法。持續 4…15…18 秒，造成 -5 體力衰減。",
+      "reason": "Conjure Phantasm 1563/r2731216。保留持續時間和負號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1563/variants/skill-version:gww:1563/conciseDescription",
+          "englishHash": "0bfb8ef4c5cdc95862ab876e96e7ef4b7bb5005df9bdda42e18ae1a623ca3bb2",
+          "evidenceHash": "08813e66520d28e9416e084bfe1842dc3646c38185f5e20d392d742cb4433b11"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Teleport to a corpse's location. You gain 25…85…100 Health and 5…17…20 Energy. Exploits a fresh corpse.",
+      "text": "咒文魔法。傳送至屍體所在位置。你獲得 25…85…100 點體力及 5…17…20 點能量。消耗一具新鮮屍體。",
+      "reason": "Consume Corpse 10964/r2731040。保留傳送目的地、資源和屍體消耗。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:10964/variants/skill-version:gww:10964/conciseDescription",
+          "englishHash": "2c8f841aeb30620f05ef07d061ac0ef4fc099458bcc9adb5ce52933fe8e3f408",
+          "evidenceHash": "cad471d1698b4ead0a887d44b48a5bbc01b3d3a7bf42f49074628f930a9491c1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes all hexes; +10 armor for each Necromancer hex removed (8…18…20 seconds). Cannot self-target.",
+      "text": "咒文魔法。移除所有降咒。每移除一項死靈法師降咒，護甲提高 +10，持續 8…18…20 秒。無法以自己為目標。",
+      "reason": "Convert Hexes 1216/r2693703。清除所有降咒，護甲加成只計死靈法師降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1216/variants/skill-version:gww:1216/conciseDescription",
+          "englishHash": "b760d2d7ca275433f3c8fa3992d95dcab0aa2830478ef7cd3296e3808034be00",
+          "evidenceHash": "cfb1cd9ab0f8b8b0d693d822dd43eb1e3006c7c3b0b601a5d807f46e43b9cca9"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. Causes knock-down if target foe is attacking.",
+      "text": "鎚術技能。若目標敵人正在攻擊，將其擊倒。",
+      "reason": "Counter Blow 6726/r2734840。擊倒由目標正在攻擊的狀態觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6726/variants/skill-version:gww:6726/conciseDescription",
+          "englishHash": "ed91e2220dfb4e9ec0ff483a8f9cfc30f6da9f51f052db3633c9ce8b371867d6",
+          "evidenceHash": "0951fc501d5b6a7d71fd20de3dd8136dc17ec09742b2aa44392b9008d0489143"
+        }
+      ]
+    },
+    {
+      "source": "Melee Attack. Deals +5…29…35 damage. You gain 2…5…6 Energy if target foe is attacking.",
+      "text": "近身攻擊技能。額外造成 +5…29…35 點傷害。若目標敵人正在攻擊，你獲得 2…5…6 點能量。",
+      "reason": "Counterattack 13521/r2734841。攻擊前提只決定能量取得。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13521/variants/skill-version:gww:13521/conciseDescription",
+          "englishHash": "25daab41bd457df97c23823ff888afe6720f2a7507c3acfbda9fb6dc179618bb",
+          "evidenceHash": "0fedf3b22e9fd01e373079c8e8f487f7f2893c6bc4b7b3386bc1f877659b3fe8"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. (3…10…12 seconds.) Inflicts Cripple condition. Deals +3…13…15 damage to moving foes.",
+      "text": "鐮刀攻擊。使目標殘廢 3…10…12 秒。對移動中的敵人額外造成 +3…13…15 點傷害。",
+      "reason": "Crippling Sweep 12240/r2733238。移動是額外傷害條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12240/variants/skill-version:gww:12240/conciseDescription",
+          "englishHash": "ccde19e67369812cb6367c143482028774fc8aef14f17b8761395c2ef39541b0",
+          "evidenceHash": "9ddb9f750cee21d727462442712672650b09b37bf3de20877f48f973fb851f17"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. Deals +5…17…20 damage. Interrupts an action if you land a critical hit.",
+      "text": "斧術技能。額外造成 +5…17…20 點傷害。若你造成致命一擊，中斷目標的動作。",
+      "reason": "Critical Chop 7825/r2733212。中斷由致命一擊觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7825/variants/skill-version:gww:7825/conciseDescription",
+          "englishHash": "abe83e3c4d5daa67832fe5c6bd9d10460709b85188f388171ffa88ddbf4770c1",
+          "evidenceHash": "2c9005dc59ea6b451bc1ed7f1316a900f6d4caf79da6ea1d4be3f49d7000bb5c"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (4…9…10 seconds.) You have a 75% chance to block. Renewal: every time you land a critical hit.",
+      "text": "加持魔法。持續 4…9…10 秒，你有 75% 機率格擋。每當你造成致命一擊時，效果更新。",
+      "reason": "Critical Defenses 14581/r2693537。區分格擋機率與更新事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14581/variants/skill-version:gww:14581/conciseDescription",
+          "englishHash": "6285056231dde43a929777170fc9bc1ba10116530d7dad286f90df7171e6de2e",
+          "evidenceHash": "ae2fd1403c70b33b2d7d5d7a15f9c2bb66a171a0f314c0615f1e3b779bc17f41"
+        }
+      ]
+    },
+    {
+      "source": "Dual Attack. Deals +10…26…30 damage. Automatic critical hit. You gain 1…3…3 Energy. Must follow an off-hand attack.",
+      "text": "雙重攻擊。額外造成 +10…26…30 點傷害。必定造成致命一擊。你獲得 1…3…3 點能量。須接在副手攻擊之後。",
+      "reason": "Critical Strike 14598/r2733183。保留連段限制與致命一擊、能量效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14598/variants/skill-version:gww:14598/conciseDescription",
+          "englishHash": "051a87be289236540eb05b02a9b5c66fec49cb9be0b3f31c6dfce225a24fa858",
+          "evidenceHash": "11520cf037cd3bd7e6cc01840e4bc1bb83d084f46387d7258c5253e144c6e782"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. Deals +5…17…20 damage. Unblockable if target foe is near any of your allies.",
+      "text": "弓術技能。額外造成 +5…17…20 點傷害。若目標敵人附近有你的盟友，此攻擊無法被格擋。",
+      "reason": "Crossfire 1233/r2733223。不可格擋由敵人與己方盟友的距離判定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1233/variants/skill-version:gww:1233/conciseDescription",
+          "englishHash": "d85450ca3595a99fc5b8b369fa3837ebcf4821f14eb6048af19a145d8a7278f7",
+          "evidenceHash": "812024eb01deac89a37f44081c29aed2989f3a4b5b7d8408d00a8fa246e69bf2"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. Attack all adjacent foes for +1…16…20 damage.",
+      "text": "鎚術技能。攻擊所有相鄰敵人，額外造成 +1…16…20 點傷害。",
+      "reason": "Crude Swing 13068/r2733110。保留相鄰敵人範圍和加值傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13068/variants/skill-version:gww:13068/conciseDescription",
+          "englishHash": "d474e0a12a934718fc56707c5e123121118aa1d7220f7eca69edec5ad018f843",
+          "evidenceHash": "ea1b7741fffed32023b6dcbb2d1e51cee48f04e2a5ad2886117fb28e5f05a053"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. (15…51…60 seconds.) Your Ritualist skills have 10% armor penetration. Drop effect: deals 15…71…85 lightning damage to all nearby foes.",
+      "text": "物品魔法。持續 15…51…60 秒，你的祭祀者技能具備 10% 護甲穿透。放下灰燼時，對附近所有敵人造成 15…71…85 點閃電傷害。",
+      "reason": "Cruel Was Daoshen 2822/r2712288。穿透限祭祀者技能，放下物品觸發閃電傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2822/variants/skill-version:gww:2822/conciseDescription",
+          "englishHash": "03c6fa58d16c43432b07e2d5a866d6b6fcbc0865d593d26be3b4f127a1d00aa2",
+          "evidenceHash": "b9f736a33599a8296e36512e22e566ed04557ec3429a5119230d5ff1529b32f2"
+        }
+      ]
+    },
+    {
+      "source": "Hammer Attack. Deals +1…16…20 damage. Inflicts Deep Wound condition if target foe is knocked-down (5…17…20 seconds).",
+      "text": "鎚術技能。額外造成 +1…16…20 點傷害。若目標敵人已被擊倒，使其重傷 5…17…20 秒。",
+      "reason": "Crushing Blow 6696/r2733109。倒地前提只約束重傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6696/variants/skill-version:gww:6696/conciseDescription",
+          "englishHash": "9ba5ae8cd30128bccb56798a753fe65f4bf149db2981785785e5d5bec16c5126",
+          "evidenceHash": "d5edfe01fac30ab2fd77023dfa8694a5138279800b4fcbb6ccb63590d713d00e"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe is using a skill, that foe and all foes in the area are interrupted. Foe suffers 15…63…75 damage and foes in the area take 75% of that damage.",
+      "text": "咒文魔法。若目標敵人正在使用技能，中斷該敵人和區域內所有敵人。對目標造成 15…63…75 點傷害，並對區域內其他敵人造成相當於該傷害 75% 的傷害。",
+      "reason": "Cry of Frustration 1473/r2731226。逐項按簡述保留觸發、區域中斷及主次傷害比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1473/variants/skill-version:gww:1473/conciseDescription",
+          "englishHash": "00eb69ea243262d91af9b72a6705b5bbdfea0ccc78174939373fcf1335525367",
+          "evidenceHash": "6e05c3de5a01c5692a5f3b275d15594144377838784ac32b446669b924a746da"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 10…58…70 damage to all foes adjacent to you. Those foes lose all conditions and take 5…13…15 damage for each condition removed.",
+      "text": "咒文魔法。對所有與你相鄰的敵人造成 10…58…70 點傷害。這些敵人失去所有病症，每失去一項病症便受到 5…13…15 點傷害。",
+      "reason": "Crystal Wave 14814/r2702494。初始傷害與每個敵人的移除病症傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14814/variants/skill-version:gww:14814/conciseDescription",
+          "englishHash": "fc384a40883798761c453e562a7eaae3bee150b7cbf2f04f5dd783c6b8234cc3",
+          "evidenceHash": "e29effc7d7c8108ee54ffe5bced6e73be804faf22b0aef3cd519dad48399f141"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. Deals +4…10…12 damage to all foes adjacent to you.",
+      "text": "斧術技能。對所有與你相鄰的敵人額外造成 +4…10…12 點傷害。",
+      "reason": "Cyclone Axe 5227/r2734848。相鄰範圍以使用者為中心。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5227/variants/skill-version:gww:5227/conciseDescription",
+          "englishHash": "b1b391b050d542873a67bb805879ab502a78c37b357341acdf74ca1bda7883c4",
+          "evidenceHash": "639de6d5b72d1c5614cd74a70f2c1ae4a7dc3bf78dd802588d2ac568b0988a00"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (30 seconds). Deals 5…41…50 damage to adjacent foes whenever target ally sacrifices Health. Damage cost: you lose 5…17…20 Health.",
+      "text": "加持魔法。持續 30 秒，每當目標盟友犧牲體力，對其相鄰敵人造成 5…41…50 點傷害。每次造成此傷害時，你失去 5…17…20 點體力。",
+      "reason": "Dark Aura 14343/r2733679。目標盟友犧牲後觸發，失去體力的是施法者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14343/variants/skill-version:gww:14343/conciseDescription",
+          "englishHash": "d499d4ea3b45402572d3d2944e5297f2e169df4bd5cc273b85aa6f5f7cac598d",
+          "evidenceHash": "42352a3ee5b70fc8f119ac833ba575b52a12d9e9dd04d135e6c100f6894b1f3f"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (30…54…60 seconds.) Transfers 75% of incoming damage from you to your nearest servant.",
+      "text": "加持魔法。持續 30…54…60 秒，將你受到的傷害的 75% 轉移給距離你最近的僕從。",
+      "reason": "Dark Bond 1743/r2695707。保留轉移比例及最近的僕從。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1743/variants/skill-version:gww:1743/conciseDescription",
+          "englishHash": "f8f3902c4b11bb60b8ff301f05dcb51a9b4d0a04392b93b39b84c17dba6e4c01",
+          "evidenceHash": "83b9ca09d74ce89d11c717497c8cf2a5d7463c93b0a6d9c61328e68c9189accd"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5…13…15 seconds.) You move 25% faster and take half damage. Ends if you hit with an attack.",
+      "text": "態勢。持續 5…13…15 秒，你的移動速度提高 25%，受到的傷害減半。你的攻擊命中時，此態勢結束。",
+      "reason": "Dark Escape 6705/r2683966。前兩項效果在態勢期間生效，命中才提前終止。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6705/variants/skill-version:gww:6705/conciseDescription",
+          "englishHash": "728edc8b9363f0bae103c71a4c26b0c9c629abe869d5af66a0da748cbb232c08",
+          "evidenceHash": "24e2901be674781f19c2c84e1a75466c61be3f786286de8b0ba6e6f9a91c988c"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 20…52…60 damage.",
+      "text": "咒文魔法。造成 20…52…60 點傷害。",
+      "reason": "Dark Pact 1745/r2738925。保留簡述所列傷害數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1745/variants/skill-version:gww:1745/conciseDescription",
+          "englishHash": "628891e9c67984ed539472e456d1217478a3e77c28dd24a44237c8f61d1b0c93",
+          "evidenceHash": "c1696856cc29c5f487e3c6f7cf699d04a569caac297b7c370652c5e0bea37073"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. Shadow Step to target foe. This foe moves 33% slower (1…5…6 seconds).",
+      "text": "降咒魔法。以暗影步移到目標敵人身旁。該敵人的移動速度降低 33%，持續 1…5…6 秒。",
+      "reason": "Dark Prison 14763/r2683967。移動目的地與敵方減速分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14763/variants/skill-version:gww:14763/conciseDescription",
+          "englishHash": "be6bfa99addee6f8ac22009c60ffa2999da19472a99e88e84510bb5bfcef0c8b",
+          "evidenceHash": "14a01f95c40f0733789a2e5f30f57d8a503accd28ae9001b5b0a320d6b400d2a"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (10…30…35 seconds.) Your half-ranged spells cast 5…41…50% faster and recharge 5…49…60% faster.",
+      "text": "加持魔法。持續 10…30…35 秒，你的半射程魔法施放速度提高 5…41…50%，冷卻速度提高 5…49…60%。",
+      "reason": "Deadly Haste 14599/r2732885。兩項百分比分別對應施放和冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14599/variants/skill-version:gww:14599/conciseDescription",
+          "englishHash": "484ca2b6c3c9ea7f65b91c042d01fa65552ae1394c99c7f21f05873c73fe8cb9",
+          "evidenceHash": "7b3bbae24d21677e133c7c39fc00d43e60a0634acbb6cbcaab1eec1df67fa825"
+        }
+      ]
+    },
+    {
+      "source": "Stance. (5…13…15 seconds.) Your Assassin skills activate and recharge 33% faster. Disables your attack skills (10 seconds).",
+      "text": "態勢。持續 5…13…15 秒，你的刺客技能啟動和冷卻速度提高 33%。你的攻擊技能會停用 10 秒。",
+      "reason": "Deadly Paradox 14766/r2684024。分開態勢時長、刺客技能加速和攻擊技能停用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14766/variants/skill-version:gww:14766/conciseDescription",
+          "englishHash": "f522e31fff63b9e5625da1e3076501e5f3736babf2fdff1a02384106df4f6296",
+          "evidenceHash": "e8567f43e549553c6e85c4deb31df30adba81528b8acbf3c719333ae93300fac"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (8 seconds). You block the next melee attack and your attacker takes 15…75…90 damage. Inflicts Bleeding condition. (3…21…25 seconds). No effect unless you have a sword equipped.",
+      "text": "技能。接下來 8 秒內，格擋下一次近身攻擊，使攻擊者受到 15…75…90 點傷害，並流血 3…21…25 秒。必須裝備劍才有效。",
+      "reason": "Deadly Riposte 16232/r2695818。格擋觸發的傷害與流血作用於攻擊者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16232/variants/skill-version:gww:16232/conciseDescription",
+          "englishHash": "40ca30dac29d46ba699813df9f19fa3bded9a84481bc98441c54a7aa5ed275cb",
+          "evidenceHash": "d8afb72e01875c2be17a7c0e0585231adc05de113d8a2bf7748aaabc08030615"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (30 seconds.) Deals 26…85…100 damage and inflicts Poisoned condition (15 seconds) on adjacent foes if target ally dies.",
+      "text": "加持魔法。接下來 30 秒內，若目標盟友死亡，對其相鄰敵人造成 26…85…100 點傷害，並使這些敵人中毒 15 秒。",
+      "reason": "Death Nova 16177/r2718867。死亡是相鄰傷害和中毒的觸發條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16177/variants/skill-version:gww:16177/conciseDescription",
+          "englishHash": "9c8cdb978e3da5ae6ababe30ae4f92ac4dfbaa5d71d2a33b7b58338f14b52f2b",
+          "evidenceHash": "f7c9c4c78cfb5ea5e9ae640591a8af8ce08c1c07fe440c3fb2f8cd6c34feca4f"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Resurrects target party member with your current Health and 15…83…100% maximum Energy. For 120 seconds, you die the next time this party member dies.",
+      "text": "紋章。復活目標隊伍成員，使其具有等同你現有體力的體力，以及能量上限的 15…83…100%。接下來 120 秒內，若該隊伍成員再次死亡，你也會死亡。",
+      "reason": "Death Pact Signet 5038/r2732809。復活資源分開，施放者死亡限於 120 秒內的下一次。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5038/variants/skill-version:gww:5038/conciseDescription",
+          "englishHash": "b82e2a8929d72d00e6b2476f0676f99b6c6225f6a2b170b8e24cc6ec1777fbee",
+          "evidenceHash": "7d6cca1a2505412ad13bbee6f4e49d73c6cbecb9e535350979a10f78744b78a1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. You Shadow Step to target foe. You are healed for 65…173…200 if this foe has more Health than you.",
+      "text": "咒文魔法。以暗影步移到目標敵人身旁。若該敵人的體力高於你，恢復 65…173…200 點體力。",
+      "reason": "Death's Charge 14744/r2719809。治療以敵方體力高於施法者為前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14744/variants/skill-version:gww:14744/conciseDescription",
+          "englishHash": "9a9c2dfe8d27f9ca7c2474d16edb77511c3d673a3a79bdd189f1b5105b81c46d",
+          "evidenceHash": "ea43ea7131e016c7725902282567d4bbc4382df05f82d9b39643f83aeaca6c05"
+        }
+      ]
+    }
+  ]
+}

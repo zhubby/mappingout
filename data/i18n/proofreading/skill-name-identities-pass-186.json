@@ -1,0 +1,2005 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Signet of Capture",
+      "text": "捕捉紋章",
+      "reason": "固定英文頁1005、修訂2710463；id字面3、職業None、類型Signet。中文固定來源對應捕捉紋章。6字段逐欄核對；3個quest-reward-skill-name、1個quest-walkthrough-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定英文無profession及attribute；PvE-only Signet與中文一行模板只證名稱，不批准捕捉流程。三個Reward名稱與And a Hero Shall Lead Them的其他任務獎勵表格分開；不把表格解讀成該任務直接獎勵。",
+      "bindings": [
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:16668/sections/rewards-1/blocks/rewards-1-4/text",
+          "englishHash": "3364c3b3a8b29516eea4c18c5edd09d6cb2a807906325fe5d8b1fd4544ee23e0",
+          "evidenceHash": "eb1bb020ce1b722b81c220752f064f9235457ff87fbfc2e75a321f4f05bd7734"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:25276/sections/rewards-1/blocks/rewards-1-3/text",
+          "englishHash": "3364c3b3a8b29516eea4c18c5edd09d6cb2a807906325fe5d8b1fd4544ee23e0",
+          "evidenceHash": "2711e702339b1db45d2128faf816abc20ab9e52c9220229141c50e62573b3e56"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:17655/sections/rewards-1/blocks/rewards-1-2/text",
+          "englishHash": "3364c3b3a8b29516eea4c18c5edd09d6cb2a807906325fe5d8b1fd4544ee23e0",
+          "evidenceHash": "6b9fc45aa96ec251117c51d12618647e440b862d9aedb51a1d87cd2c97f38077"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:18597/sections/walkthrough-1/blocks/walkthrough-1-5-3/cells/14/4",
+          "englishHash": "3364c3b3a8b29516eea4c18c5edd09d6cb2a807906325fe5d8b1fd4544ee23e0",
+          "evidenceHash": "2904dbfbfb9a922c37f631c0d434a4bc873aa94fd1847b9593dc7e8f4d6add20"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1005/name",
+          "englishHash": "3364c3b3a8b29516eea4c18c5edd09d6cb2a807906325fe5d8b1fd4544ee23e0",
+          "evidenceHash": "f2161cd4ca42d9e49e1cc2067bde0a5f633877ec133deb5b2382ab26d040759c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1005/variants/skill-version:gww:1005/name",
+          "englishHash": "3364c3b3a8b29516eea4c18c5edd09d6cb2a807906325fe5d8b1fd4544ee23e0",
+          "evidenceHash": "f2161cd4ca42d9e49e1cc2067bde0a5f633877ec133deb5b2382ab26d040759c"
+        }
+      ]
+    },
+    {
+      "source": "Signet of Lost Souls",
+      "text": "失魂紋章",
+      "reason": "固定英文頁7056、修訂2690910；id字面1365、職業Necromancer、類型Signet。中文固定來源對應失魂紋章。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Soul Reaping、Signet；目標低於50%才獲體力及能量，中文一行模板只證名稱。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:11eefba06f8b9f53/npc/skills/2",
+          "englishHash": "0ee8b02c2b60f9fdf34054e280337cb89eb80eab2ff12be983d5335771f6f0de",
+          "evidenceHash": "2363161d0451625ecae368ae5329e0b80e89c90cffc6114f7efe45d6869284fb"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:495b27e9925c2b41/npc/skills/2",
+          "englishHash": "0ee8b02c2b60f9fdf34054e280337cb89eb80eab2ff12be983d5335771f6f0de",
+          "evidenceHash": "b88f74b90439e5a1e1a74a305c58afa56f00084609f2b82426432da6ed66ada1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:65ffdfc5ee45426a/npc/skills/2",
+          "englishHash": "0ee8b02c2b60f9fdf34054e280337cb89eb80eab2ff12be983d5335771f6f0de",
+          "evidenceHash": "7eee9e79e1af42743a583e715240506acea0b355def8d7c2c67542d948e746eb"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:7eb06b8036c18f54/npc/skills/2",
+          "englishHash": "0ee8b02c2b60f9fdf34054e280337cb89eb80eab2ff12be983d5335771f6f0de",
+          "evidenceHash": "7854f123a75cf77f7b12a5598c92ad1f63262e6b03e6518746c2d2c87f8ee3cd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7056/name",
+          "englishHash": "0ee8b02c2b60f9fdf34054e280337cb89eb80eab2ff12be983d5335771f6f0de",
+          "evidenceHash": "9302a1a3150c57db8f63898d50ed7ebb78ec75da0b9a5eefc10f3aa09498e585"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7056/variants/skill-version:gww:7056/name",
+          "englishHash": "0ee8b02c2b60f9fdf34054e280337cb89eb80eab2ff12be983d5335771f6f0de",
+          "evidenceHash": "9302a1a3150c57db8f63898d50ed7ebb78ec75da0b9a5eefc10f3aa09498e585"
+        }
+      ]
+    },
+    {
+      "source": "Signet of Suffering",
+      "text": "苦難紋章",
+      "reason": "固定英文頁4319、修訂2735647；id字面1364、職業Necromancer、類型Signet。中文固定來源對應苦難紋章。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。中文舊施展2、回充20不替代英文無施展欄及回充4；自身流血與下一個對敵死靈技能流血另審。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:65/name",
+          "englishHash": "083cc60ad28c860a33aa71b77eacfb450809f70c5941832c8b504889d1d33cb8",
+          "evidenceHash": "bf2873e7ee453d566176a360aa63f243bac63d5bb859b0092147d02f485dcc68"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:65/skill/title",
+          "englishHash": "083cc60ad28c860a33aa71b77eacfb450809f70c5941832c8b504889d1d33cb8",
+          "evidenceHash": "bf2873e7ee453d566176a360aa63f243bac63d5bb859b0092147d02f485dcc68"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:c9b9dccf65ed54b1/npc/skills/2",
+          "englishHash": "083cc60ad28c860a33aa71b77eacfb450809f70c5941832c8b504889d1d33cb8",
+          "evidenceHash": "c1b805eca896b4cee2b74c41ea1a4fb7a4e97513d3ccf6564ee89d28d30915cc"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:0f712e8f5c319b16/npc/skills/2",
+          "englishHash": "083cc60ad28c860a33aa71b77eacfb450809f70c5941832c8b504889d1d33cb8",
+          "evidenceHash": "c1dc4af2aa65494958e24d2ac6d931079090ee4ed346448fd25aa48c28a9396f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4319/name",
+          "englishHash": "083cc60ad28c860a33aa71b77eacfb450809f70c5941832c8b504889d1d33cb8",
+          "evidenceHash": "bf2873e7ee453d566176a360aa63f243bac63d5bb859b0092147d02f485dcc68"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4319/variants/skill-version:gww:4319/name",
+          "englishHash": "083cc60ad28c860a33aa71b77eacfb450809f70c5941832c8b504889d1d33cb8",
+          "evidenceHash": "bf2873e7ee453d566176a360aa63f243bac63d5bb859b0092147d02f485dcc68"
+        }
+      ]
+    },
+    {
+      "source": "Soldier's Fury",
+      "text": "士兵的狂暴",
+      "reason": "固定英文頁4511、修訂2706293；id字面1773、職業Paragon、類型Echo。中文固定來源對應士兵的狂暴。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Paragon、Leadership、Echo；受chant或shout才加攻速及怒氣，不能按名稱改成Stance。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:118/name",
+          "englishHash": "264f0ac318e73f43083669413f2e1741919620de063f448f688686bad8135cd3",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:118/skill/title",
+          "englishHash": "264f0ac318e73f43083669413f2e1741919620de063f448f688686bad8135cd3",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:8f79dde74ada7e77/npc/skills/5",
+          "englishHash": "264f0ac318e73f43083669413f2e1741919620de063f448f688686bad8135cd3",
+          "evidenceHash": "efa6dc88416a5c803d4b43367e41efedde45d45ac30ba127dd61b9246a06ec97"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:cfacd9f0b2c3f1fd/npc/skills/5",
+          "englishHash": "264f0ac318e73f43083669413f2e1741919620de063f448f688686bad8135cd3",
+          "evidenceHash": "6cdd65610456f7c7f9e2c663691b8cef380acd4112ead7a68e9e5157d4294b34"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4511/name",
+          "englishHash": "264f0ac318e73f43083669413f2e1741919620de063f448f688686bad8135cd3",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4511/variants/skill-version:gww:4511/name",
+          "englishHash": "264f0ac318e73f43083669413f2e1741919620de063f448f688686bad8135cd3",
+          "evidenceHash": "ac57d17781471fbbe375e9ff85e2fa47257ce24fdd80a5bef6e74c7beb5c5564"
+        }
+      ]
+    },
+    {
+      "source": "Soldier's Stance",
+      "text": "士兵態勢",
+      "reason": "固定英文頁1694、修訂2739566；id字面1698、職業Warrior、類型Stance。中文固定來源對應士兵態勢。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Warrior、Tactics、Stance；中文舊1至5秒及缺格擋不替代英文5至15秒及75%格擋。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:38/name",
+          "englishHash": "7738943699707d6ec7a745ff1c86ef33363bc9e64b8718bccfecd64feb907d63",
+          "evidenceHash": "d700fbaf00ced28b909d2377beef0fa733944c35dca2c918add64e2ebb10e433"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:38/skill/title",
+          "englishHash": "7738943699707d6ec7a745ff1c86ef33363bc9e64b8718bccfecd64feb907d63",
+          "evidenceHash": "d700fbaf00ced28b909d2377beef0fa733944c35dca2c918add64e2ebb10e433"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:d54977e994778b92/npc/skills/3",
+          "englishHash": "7738943699707d6ec7a745ff1c86ef33363bc9e64b8718bccfecd64feb907d63",
+          "evidenceHash": "e4caec6f12e6b90634da455c0742497c750e8e7cef1cc5c73a942f7eb32d7851"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:fec99ff451ce5d65/npc/skills/3",
+          "englishHash": "7738943699707d6ec7a745ff1c86ef33363bc9e64b8718bccfecd64feb907d63",
+          "evidenceHash": "9e108bd04ae4b1c37ada8e074d574eddf8b0cd6bba2efbc4e6273e446c45a2b4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1694/name",
+          "englishHash": "7738943699707d6ec7a745ff1c86ef33363bc9e64b8718bccfecd64feb907d63",
+          "evidenceHash": "d700fbaf00ced28b909d2377beef0fa733944c35dca2c918add64e2ebb10e433"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1694/variants/skill-version:gww:1694/name",
+          "englishHash": "7738943699707d6ec7a745ff1c86ef33363bc9e64b8718bccfecd64feb907d63",
+          "evidenceHash": "d700fbaf00ced28b909d2377beef0fa733944c35dca2c918add64e2ebb10e433"
+        }
+      ]
+    },
+    {
+      "source": "Song of Purification",
+      "text": "淨化之歌",
+      "reason": "固定英文頁4525、修訂2730269；id字面1570、職業Paragon、類型Chant。中文固定來源對應淨化之歌。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Chant；中文舊怒氣5、技能次數1至3及回充2不替代英文怒氣3、施展2及1至6次。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:121/name",
+          "englishHash": "8eb463bcfc8bf2b2429a2a22c3085f7f960671958e68a883b22c2d2bd8859455",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:121/skill/title",
+          "englishHash": "8eb463bcfc8bf2b2429a2a22c3085f7f960671958e68a883b22c2d2bd8859455",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:a1509c983e308dcd/npc/skills/4",
+          "englishHash": "8eb463bcfc8bf2b2429a2a22c3085f7f960671958e68a883b22c2d2bd8859455",
+          "evidenceHash": "6d74c3a54fea87f656fc51797e479abd1be5aef66741b47c5d435c561c87eb70"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:a0442feb428e9dee/npc/skills/4",
+          "englishHash": "8eb463bcfc8bf2b2429a2a22c3085f7f960671958e68a883b22c2d2bd8859455",
+          "evidenceHash": "b4ab9c30f57ba81d1893e23cda182f9303ae3c6a077145be98f946cbc8922b9b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4525/name",
+          "englishHash": "8eb463bcfc8bf2b2429a2a22c3085f7f960671958e68a883b22c2d2bd8859455",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4525/variants/skill-version:gww:4525/name",
+          "englishHash": "8eb463bcfc8bf2b2429a2a22c3085f7f960671958e68a883b22c2d2bd8859455",
+          "evidenceHash": "78a334fa412e95c5f73c112a454b297070ddff05fcc8b2ee31ace2d615e884bd"
+        }
+      ]
+    },
+    {
+      "source": "Soothing",
+      "text": "緩和",
+      "reason": "固定英文頁6331、修訂2720900；id字面1266、職業Ritualist、類型Binding Ritual。中文固定來源對應緩和。6字段逐欄核對；3個npc-skill-name、1個quest-environment-related-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Communing、Binding Ritual；技能與Spirit of Soothing及Aspect of Soothing分開。The Deep的Related skill欄只指技能Soothing，不能改成Aspect of Soothing；Whispering在The Dragon Hunter生效時不出現。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:9e24691ef02f43dd/npc/skills/2",
+          "englishHash": "f9877826cf8bd46648a69f675f4d7c31fb03970ed2e44557f4bdaa5929a03689",
+          "evidenceHash": "2ddb73f5ab8a4b3c6b7ba24a2a0042f33279c24a79a35b2bf44997b149319fd1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:e2a85e5d3611fa5c/npc/skills/4",
+          "englishHash": "f9877826cf8bd46648a69f675f4d7c31fb03970ed2e44557f4bdaa5929a03689",
+          "evidenceHash": "55e18c1b67b33f5a090fd3d0869154c8a4b037aee534786cea31685ac7a6bce7"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:db0c99bc4b0958c1/npc/skills/5",
+          "englishHash": "f9877826cf8bd46648a69f675f4d7c31fb03970ed2e44557f4bdaa5929a03689",
+          "evidenceHash": "d09f7489b9fa7a9bfaa8b1d6aa1a202d3231d79f0b93bcd873566c4e46f78edf"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:33971/sections/environment-1/blocks/environment-1-2/cells/2/2",
+          "englishHash": "f9877826cf8bd46648a69f675f4d7c31fb03970ed2e44557f4bdaa5929a03689",
+          "evidenceHash": "d23f1442fb00e433b8af1727475886aa65685e311a660ca4c388af0c21122655"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6331/name",
+          "englishHash": "f9877826cf8bd46648a69f675f4d7c31fb03970ed2e44557f4bdaa5929a03689",
+          "evidenceHash": "724fce8be928c13331051b38a713f63d294c88318d06c09141c351d732eb07ff"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6331/variants/skill-version:gww:6331/name",
+          "englishHash": "f9877826cf8bd46648a69f675f4d7c31fb03970ed2e44557f4bdaa5929a03689",
+          "evidenceHash": "724fce8be928c13331051b38a713f63d294c88318d06c09141c351d732eb07ff"
+        }
+      ]
+    },
+    {
+      "source": "Soul Bind",
+      "text": "靈魂束縛",
+      "reason": "固定英文頁4310、修訂2661885；id字面901、職業Necromancer、類型Hex Spell。中文固定來源對應靈魂束縛。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Curses、Hex Spell；治療者承傷與受Smiting Prayers hex才結束另審。Necromancer’s Construct探索區與合作任務分開；探索區排除Redemption for the Lost。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:235/name",
+          "englishHash": "33046512329561525d33b457e9dd614d94729aba7714e4c3d3438797d3434633",
+          "evidenceHash": "b9eeee87266703a1fa6fe66c3281135d8087bd743841c91acde28b757754f015"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:235/skill/title",
+          "englishHash": "33046512329561525d33b457e9dd614d94729aba7714e4c3d3438797d3434633",
+          "evidenceHash": "b9eeee87266703a1fa6fe66c3281135d8087bd743841c91acde28b757754f015"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:503b82c217110184/npc/skills/2",
+          "englishHash": "33046512329561525d33b457e9dd614d94729aba7714e4c3d3438797d3434633",
+          "evidenceHash": "6784ac14ba9ea7a15c8ac4881b45d8574bedf2bb9631b9eebd8e6fd4ad5440e6"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:534de36ad5f204cc/npc/skills/2",
+          "englishHash": "33046512329561525d33b457e9dd614d94729aba7714e4c3d3438797d3434633",
+          "evidenceHash": "6784ac14ba9ea7a15c8ac4881b45d8574bedf2bb9631b9eebd8e6fd4ad5440e6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4310/name",
+          "englishHash": "33046512329561525d33b457e9dd614d94729aba7714e4c3d3438797d3434633",
+          "evidenceHash": "b9eeee87266703a1fa6fe66c3281135d8087bd743841c91acde28b757754f015"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4310/variants/skill-version:gww:4310/name",
+          "englishHash": "33046512329561525d33b457e9dd614d94729aba7714e4c3d3438797d3434633",
+          "evidenceHash": "b9eeee87266703a1fa6fe66c3281135d8087bd743841c91acde28b757754f015"
+        }
+      ]
+    },
+    {
+      "source": "Spear of Light",
+      "text": "光之標槍",
+      "reason": "固定英文頁13066、修訂2733194；id字面1130、職業Monk、類型Spell。中文固定來源對應光之標槍。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Monk、Smiting Prayers、Spell；名稱有標槍仍不是Spear Attack。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:143792fff7950d5a/npc/skills/2",
+          "englishHash": "27327b43fe34fbd858e2e116bd2d7e71a1a6a79c9fdfe47e1c455ad9de8181cc",
+          "evidenceHash": "87980d89368d61d1582d3bbdd7d9ec521467d3a83d88e5f70db6534a64e0bffd"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:16c76e9c7299762a/npc/skills/4",
+          "englishHash": "27327b43fe34fbd858e2e116bd2d7e71a1a6a79c9fdfe47e1c455ad9de8181cc",
+          "evidenceHash": "c76ad19cf2ffd79180ae928d9ea459ee5cb8d7393fc84396e5780de4dd13d5e3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:daa77acb11020a11/npc/skills/2",
+          "englishHash": "27327b43fe34fbd858e2e116bd2d7e71a1a6a79c9fdfe47e1c455ad9de8181cc",
+          "evidenceHash": "d01b235f38138bc84986b589c3d7e2c2fe7243ed7897b14394c28a44ceff5b65"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:cfb082a6fed97066/npc/skills/5",
+          "englishHash": "27327b43fe34fbd858e2e116bd2d7e71a1a6a79c9fdfe47e1c455ad9de8181cc",
+          "evidenceHash": "2244d38c519d801456a4404519e0ac24079174a6e460f1947b308f8b6f0c2432"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13066/name",
+          "englishHash": "27327b43fe34fbd858e2e116bd2d7e71a1a6a79c9fdfe47e1c455ad9de8181cc",
+          "evidenceHash": "de4c96543117ae5cdb68d61ff6624357afcdc0ae03c756b7e993232d04b65977"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13066/variants/skill-version:gww:13066/name",
+          "englishHash": "27327b43fe34fbd858e2e116bd2d7e71a1a6a79c9fdfe47e1c455ad9de8181cc",
+          "evidenceHash": "de4c96543117ae5cdb68d61ff6624357afcdc0ae03c756b7e993232d04b65977"
+        }
+      ]
+    },
+    {
+      "source": "Spear of Lightning",
+      "text": "閃電之矛",
+      "reason": "固定英文頁15256、修訂2739526；id字面1551、職業Paragon、類型Spear Attack。中文固定來源對應閃電之矛。6字段逐欄核對；3個npc-skill-name、1個quest-notes-cell-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Paragon、Spear Mastery、Spear Attack；直線穿過敵人與25%護甲穿透另審。Take the Shortcut只取Notes表格聖言者列，接受任務才解鎖；Shakor兩場景分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:56ec59677d278046/npc/skills/4",
+          "englishHash": "8702272085e4651d5b078bcacf92383e962d11a740e6be9a6ea05ef8c275c14a",
+          "evidenceHash": "15dc4d14830714e270e64283d3c322bffe014327efed9defb7326fae3da02857"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:84e3bab64bc2c499/npc/skills/4",
+          "englishHash": "8702272085e4651d5b078bcacf92383e962d11a740e6be9a6ea05ef8c275c14a",
+          "evidenceHash": "15dc4d14830714e270e64283d3c322bffe014327efed9defb7326fae3da02857"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:6e75211c9e79efb5/npc/skills/4",
+          "englishHash": "8702272085e4651d5b078bcacf92383e962d11a740e6be9a6ea05ef8c275c14a",
+          "evidenceHash": "ba26b2dc01f3c285c75fa8a49a06b08459c4959e289b601f47132c0ab3ff5439"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:2766/sections/notes-1/blocks/notes-1-3/cells/6/2",
+          "englishHash": "8702272085e4651d5b078bcacf92383e962d11a740e6be9a6ea05ef8c275c14a",
+          "evidenceHash": "139aae8aa1f6a212e5a6a23dc17da698c6906d92cead547133a08584a6473583"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15256/name",
+          "englishHash": "8702272085e4651d5b078bcacf92383e962d11a740e6be9a6ea05ef8c275c14a",
+          "evidenceHash": "2584a1f955a6029ebb02617dde96d861ec8745b986e50954ce270c8a08b765dd"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15256/variants/skill-version:gww:15256/name",
+          "englishHash": "8702272085e4651d5b078bcacf92383e962d11a740e6be9a6ea05ef8c275c14a",
+          "evidenceHash": "2584a1f955a6029ebb02617dde96d861ec8745b986e50954ce270c8a08b765dd"
+        }
+      ]
+    },
+    {
+      "source": "Spell Shield",
+      "text": "魔法盾",
+      "reason": "固定英文頁2911、修訂2726514；id字面957、職業Monk、類型Enchantment Spell。中文固定來源對應魔法盾。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Divine Favor、Enchantment Spell；施法期間敵方不能選自己與結束停用自身技能分開。Untouched Ancient Ky探索區與合作任務各自綁定。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:31aeb9a88455ab55/npc/skills/4",
+          "englishHash": "1dc21ee87158ad765bc78fbc5a980ac102288c4a678663d25bb9baea58318c91",
+          "evidenceHash": "1a30ae7aeb5bd1bf59f00acdaa1c9984a30abfa3fa2e2020c406d3d8882fd105"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:adb7aad31d9ebbd5/npc/skills/4",
+          "englishHash": "1dc21ee87158ad765bc78fbc5a980ac102288c4a678663d25bb9baea58318c91",
+          "evidenceHash": "376e6c8e70fe329bd60081ff6983c1e5ef291aa8cc2bdf032fb474c036f2e1a3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:e303315a04e1e706/npc/skills/4",
+          "englishHash": "1dc21ee87158ad765bc78fbc5a980ac102288c4a678663d25bb9baea58318c91",
+          "evidenceHash": "376e6c8e70fe329bd60081ff6983c1e5ef291aa8cc2bdf032fb474c036f2e1a3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:0b7e01e04ae9230d/npc/skills/4",
+          "englishHash": "1dc21ee87158ad765bc78fbc5a980ac102288c4a678663d25bb9baea58318c91",
+          "evidenceHash": "dbeb2433a9ae18dfd6ce0c8445d2be7c17374bc903dfe738e72fee2c93b2f409"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2911/name",
+          "englishHash": "1dc21ee87158ad765bc78fbc5a980ac102288c4a678663d25bb9baea58318c91",
+          "evidenceHash": "9c39d85665f911360836eea2dbcf353873819aa29c4f2ed20e0b677b738c9d40"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2911/variants/skill-version:gww:2911/name",
+          "englishHash": "1dc21ee87158ad765bc78fbc5a980ac102288c4a678663d25bb9baea58318c91",
+          "evidenceHash": "9c39d85665f911360836eea2dbcf353873819aa29c4f2ed20e0b677b738c9d40"
+        }
+      ]
+    },
+    {
+      "source": "Spirit Light",
+      "text": "縛靈之光",
+      "reason": "固定英文頁5108、修訂2692778；id字面915、職業Ritualist、類型Spell。中文固定來源對應縛靈之光。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Restoration Magic、Spell；附近有靈免17%體力犧牲，不是召喚靈。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:9e24691ef02f43dd/npc/skills/4",
+          "englishHash": "7fcbc273136ef7e42e5efd418b17ffe97783e0ed9b99ff0ef609335ca258cc08",
+          "evidenceHash": "2ddb73f5ab8a4b3c6b7ba24a2a0042f33279c24a79a35b2bf44997b149319fd1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:0a88e3d71f745369/npc/skills/4",
+          "englishHash": "7fcbc273136ef7e42e5efd418b17ffe97783e0ed9b99ff0ef609335ca258cc08",
+          "evidenceHash": "518241b5bfab74f33e8e41909a77c0fd98dcae908ac0cc95733973ecd5417695"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:fe3299d84f350164/npc/skills/2",
+          "englishHash": "7fcbc273136ef7e42e5efd418b17ffe97783e0ed9b99ff0ef609335ca258cc08",
+          "evidenceHash": "2834707e969a12d6916ae09d0825a32255ce3fec1268e310cd961d9c1b589c0c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:7608c2d8b04ffbe7/npc/skills/2",
+          "englishHash": "7fcbc273136ef7e42e5efd418b17ffe97783e0ed9b99ff0ef609335ca258cc08",
+          "evidenceHash": "e7d1891d456ea677ccccab4dd15bd2df37c707d44997a10891a00b8b9a1dcfe5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5108/name",
+          "englishHash": "7fcbc273136ef7e42e5efd418b17ffe97783e0ed9b99ff0ef609335ca258cc08",
+          "evidenceHash": "836d70bcfbcd02e6ba8159115c39ff4fe859e828365d3d27bb85c27041b9b892"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5108/variants/skill-version:gww:5108/name",
+          "englishHash": "7fcbc273136ef7e42e5efd418b17ffe97783e0ed9b99ff0ef609335ca258cc08",
+          "evidenceHash": "836d70bcfbcd02e6ba8159115c39ff4fe859e828365d3d27bb85c27041b9b892"
+        }
+      ]
+    },
+    {
+      "source": "Spirit Light Weapon",
+      "text": "靈光武裝",
+      "reason": "固定英文頁4221、修訂2732017；id字面1257、職業Ritualist、類型Weapon Spell。中文固定來源對應靈光武裝。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Weapon Spell；中文舊每秒1至15不替代英文5至25，Health gain與concise healing字面差異另審。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:283/name",
+          "englishHash": "9deb6cae4b48b6fdcd6f27b25189e78368c3c6a3a458afaba1091cc614a670f0",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:283/skill/title",
+          "englishHash": "9deb6cae4b48b6fdcd6f27b25189e78368c3c6a3a458afaba1091cc614a670f0",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:fe3299d84f350164/npc/skills/3",
+          "englishHash": "9deb6cae4b48b6fdcd6f27b25189e78368c3c6a3a458afaba1091cc614a670f0",
+          "evidenceHash": "2834707e969a12d6916ae09d0825a32255ce3fec1268e310cd961d9c1b589c0c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:bb923f3aa00f42f6/npc/skills/4",
+          "englishHash": "9deb6cae4b48b6fdcd6f27b25189e78368c3c6a3a458afaba1091cc614a670f0",
+          "evidenceHash": "ded459c3f1bd396072cbafdb48ac5b82accb00b189ee93dea27c2604a859bbce"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4221/name",
+          "englishHash": "9deb6cae4b48b6fdcd6f27b25189e78368c3c6a3a458afaba1091cc614a670f0",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4221/variants/skill-version:gww:4221/name",
+          "englishHash": "9deb6cae4b48b6fdcd6f27b25189e78368c3c6a3a458afaba1091cc614a670f0",
+          "evidenceHash": "cf4b1807c31bf3089bb6212cef5f47442454901d9e4c859a9f73ebec12cd4bd1"
+        }
+      ]
+    },
+    {
+      "source": "Spirit Rift",
+      "text": "生靈裂縫",
+      "reason": "固定英文頁8437、修訂2697473；id字面910、職業Ritualist、類型Spell。中文固定來源對應生靈裂縫。6字段逐欄核對；3個npc-skill-name、1個quest-early-benefit-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Channeling Magic、Spell，id910；與Spirit Rift (Togo)分開，初始位置延遲效果另審。Shackled Spirits只取祭祀者主職任務Early benefits，接受任務時授技，不當成Reward。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:c08c102348f36b52/npc/skills/1",
+          "englishHash": "319c8c5f2c9da43655d25fc6436753a38779682ab34f5350783789c294bacfef",
+          "evidenceHash": "05c336913abb34a0a9b7ac226cf162c701f2c5d9b557007fa24ebf957af6cef1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:f398220937bab4cf/npc/skills/0",
+          "englishHash": "319c8c5f2c9da43655d25fc6436753a38779682ab34f5350783789c294bacfef",
+          "evidenceHash": "8d93ff5e633dadea114ee1501181140a6ea64b904c83ed6138b5766f45bd54e1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:d7097b282f55612e/npc/skills/0",
+          "englishHash": "319c8c5f2c9da43655d25fc6436753a38779682ab34f5350783789c294bacfef",
+          "evidenceHash": "75f76d5272217d1fd93e729046d39876b3bcb797836701faba86a35a1cd83bec"
+        },
+        {
+          "dataset": "quests",
+          "key": "quests/quest:gww:25396/sections/benefits-1/blocks/benefits-1-3/text",
+          "englishHash": "319c8c5f2c9da43655d25fc6436753a38779682ab34f5350783789c294bacfef",
+          "evidenceHash": "6f7ccb89a58753b826077aac14b08daf7a16032dd0e043627fa5f39ec1b7d4fb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/name",
+          "englishHash": "319c8c5f2c9da43655d25fc6436753a38779682ab34f5350783789c294bacfef",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:8437/variants/skill-version:gww:8437/name",
+          "englishHash": "319c8c5f2c9da43655d25fc6436753a38779682ab34f5350783789c294bacfef",
+          "evidenceHash": "679548edc8f1ac7e4c179f8814563f627068c94701609b359e7834bb5cf65faf"
+        }
+      ]
+    },
+    {
+      "source": "Spoil Victor",
+      "text": "勝者的掠奪",
+      "reason": "固定英文頁1775、修訂2726257；id字面1066、職業Necromancer、類型Hex Spell。中文固定來源對應勝者的掠奪。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Blood Magic、Hex Spell；中文舊3至13秒及25至85不替代英文3至15及25至100，較低體力不默認百分比。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:232/name",
+          "englishHash": "08647010dc920f1a2589fd3d6de2ff47bdb1ab6afe179d56d83099e32087e149",
+          "evidenceHash": "9ebf0c414f0215c4811ec445b9dc1d1340deda0b98af2db37cd69157f4a2c21f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:232/skill/title",
+          "englishHash": "08647010dc920f1a2589fd3d6de2ff47bdb1ab6afe179d56d83099e32087e149",
+          "evidenceHash": "9ebf0c414f0215c4811ec445b9dc1d1340deda0b98af2db37cd69157f4a2c21f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:bfd177ae74971bbb/npc/skills/3",
+          "englishHash": "08647010dc920f1a2589fd3d6de2ff47bdb1ab6afe179d56d83099e32087e149",
+          "evidenceHash": "eb099ad59cbaede5f654083e481ca2c1748e9b5827cea36c5fa07e6fb936df3a"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:f2f87ff8f54ca63d/npc/skills/4",
+          "englishHash": "08647010dc920f1a2589fd3d6de2ff47bdb1ab6afe179d56d83099e32087e149",
+          "evidenceHash": "09fd89cfd17d45d7aa724aa07bab8615b37e49cf74077cb5e810de81bfa66a9d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1775/name",
+          "englishHash": "08647010dc920f1a2589fd3d6de2ff47bdb1ab6afe179d56d83099e32087e149",
+          "evidenceHash": "9ebf0c414f0215c4811ec445b9dc1d1340deda0b98af2db37cd69157f4a2c21f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1775/variants/skill-version:gww:1775/name",
+          "englishHash": "08647010dc920f1a2589fd3d6de2ff47bdb1ab6afe179d56d83099e32087e149",
+          "evidenceHash": "9ebf0c414f0215c4811ec445b9dc1d1340deda0b98af2db37cd69157f4a2c21f"
+        }
+      ]
+    },
+    {
+      "source": "Steady Stance",
+      "text": "堅定態勢",
+      "reason": "固定英文頁2035、修訂2726454；id字面1701、職業Warrior、類型Stance。中文固定來源對應堅定態勢。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Tactics、Stance；中文舊回充6及1至3怒氣能量不替代英文回充4、1至4怒氣及1至7能量。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:39/name",
+          "englishHash": "10e7656145283acff30523cbfceb464f9f9fb77294d41b49d52983e64dbeee58",
+          "evidenceHash": "23f99e347f3b535bfbd12d15468d1504ef6ce8c3bae30780015f961b8d44d007"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:39/skill/title",
+          "englishHash": "10e7656145283acff30523cbfceb464f9f9fb77294d41b49d52983e64dbeee58",
+          "evidenceHash": "23f99e347f3b535bfbd12d15468d1504ef6ce8c3bae30780015f961b8d44d007"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:4757ac3895ffd4ca/npc/skills/3",
+          "englishHash": "10e7656145283acff30523cbfceb464f9f9fb77294d41b49d52983e64dbeee58",
+          "evidenceHash": "8518372dd40e66244bd17a7a2c42683768132caa4449eeced72b446de40be942"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:b642258bd6755f0f/npc/skills/4",
+          "englishHash": "10e7656145283acff30523cbfceb464f9f9fb77294d41b49d52983e64dbeee58",
+          "evidenceHash": "f649f0963a61f029f2936471205ca70abc7e546b58bb710fda8850c2335c614c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2035/name",
+          "englishHash": "10e7656145283acff30523cbfceb464f9f9fb77294d41b49d52983e64dbeee58",
+          "evidenceHash": "23f99e347f3b535bfbd12d15468d1504ef6ce8c3bae30780015f961b8d44d007"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2035/variants/skill-version:gww:2035/name",
+          "englishHash": "10e7656145283acff30523cbfceb464f9f9fb77294d41b49d52983e64dbeee58",
+          "evidenceHash": "23f99e347f3b535bfbd12d15468d1504ef6ce8c3bae30780015f961b8d44d007"
+        }
+      ]
+    },
+    {
+      "source": "Stunning Strike",
+      "text": "震暈攻擊",
+      "reason": "固定英文頁4536、修訂2733256；id字面1602、職業Paragon、類型Spear Attack。中文固定來源對應震暈攻擊。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Spear Attack；已有病症才Dazed，中文一行模板只證名稱。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:124/name",
+          "englishHash": "7bd0eac37f05454b1644041d47f2a531a9e6ba63bbf015c23bcce9186b8dad99",
+          "evidenceHash": "ce0f7fc453cdaa2776394506a42a95f2d1a2795765cdfb5ee70014e42f1da6e9"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:124/skill/title",
+          "englishHash": "7bd0eac37f05454b1644041d47f2a531a9e6ba63bbf015c23bcce9186b8dad99",
+          "evidenceHash": "ce0f7fc453cdaa2776394506a42a95f2d1a2795765cdfb5ee70014e42f1da6e9"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:7353aef6c002d4e0/npc/skills/3",
+          "englishHash": "7bd0eac37f05454b1644041d47f2a531a9e6ba63bbf015c23bcce9186b8dad99",
+          "evidenceHash": "a0c0ab007cdaa93aee3bb900cec267ea8cfa97e3786eb352113e0e519c298cf4"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:be5dcb3486fb77c7/npc/skills/2",
+          "englishHash": "7bd0eac37f05454b1644041d47f2a531a9e6ba63bbf015c23bcce9186b8dad99",
+          "evidenceHash": "5a58e241e2896edda77a80040c0f74a795f788c5cc57f482f6d616060181ae5b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4536/name",
+          "englishHash": "7bd0eac37f05454b1644041d47f2a531a9e6ba63bbf015c23bcce9186b8dad99",
+          "evidenceHash": "ce0f7fc453cdaa2776394506a42a95f2d1a2795765cdfb5ee70014e42f1da6e9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4536/variants/skill-version:gww:4536/name",
+          "englishHash": "7bd0eac37f05454b1644041d47f2a531a9e6ba63bbf015c23bcce9186b8dad99",
+          "evidenceHash": "ce0f7fc453cdaa2776394506a42a95f2d1a2795765cdfb5ee70014e42f1da6e9"
+        }
+      ]
+    },
+    {
+      "source": "Sun and Moon Slash",
+      "text": "日月斬",
+      "reason": "固定英文頁14750、修訂2683933；id字面851、職業Warrior、類型Sword Attack。中文固定來源對應日月斬。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Sword Attack，兩次攻擊且unblockable；名稱與機制分開。Sword Ancient Kai探索區與合作任務各自綁定。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:e15a4b829608ce9d/npc/skills/3",
+          "englishHash": "9d29a03e839fca84771755b94967ed8366e1e02a7a92f1b4e08d519dd6817416",
+          "evidenceHash": "aab20b99cc9ce4b0148436090646b44c81a5598e62b1ece3ac3dcd7b72397b03"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:36d3390eaef95808/npc/skills/4",
+          "englishHash": "9d29a03e839fca84771755b94967ed8366e1e02a7a92f1b4e08d519dd6817416",
+          "evidenceHash": "f5f06cc296ecf19849b1eacb150cb56fe42960e32085c201640498e3e65275c0"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:308c2b827431b5e1/npc/skills/5",
+          "englishHash": "9d29a03e839fca84771755b94967ed8366e1e02a7a92f1b4e08d519dd6817416",
+          "evidenceHash": "c28c52abf604843992c84c2ef17adc47f1afe82297fc0f0ff95aa1a498a854a9"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:ba67a9f00d97a369/npc/skills/5",
+          "englishHash": "9d29a03e839fca84771755b94967ed8366e1e02a7a92f1b4e08d519dd6817416",
+          "evidenceHash": "c28c52abf604843992c84c2ef17adc47f1afe82297fc0f0ff95aa1a498a854a9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14750/name",
+          "englishHash": "9d29a03e839fca84771755b94967ed8366e1e02a7a92f1b4e08d519dd6817416",
+          "evidenceHash": "35bb770f0f4fd81262a847ac05f9e67f657882be63ed9fd8a613c11acda446e0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14750/variants/skill-version:gww:14750/name",
+          "englishHash": "9d29a03e839fca84771755b94967ed8366e1e02a7a92f1b4e08d519dd6817416",
+          "evidenceHash": "35bb770f0f4fd81262a847ac05f9e67f657882be63ed9fd8a613c11acda446e0"
+        }
+      ]
+    },
+    {
+      "source": "Taste of Pain",
+      "text": "苦痛滋味",
+      "reason": "固定英文頁16017、修訂2683695；id字面1069、職業Necromancer、類型Spell。中文固定來源對應苦痛滋味。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Death Magic、Spell；正文Health gain與concise Heals字面差異保留，低於50%門檻另審。Doomed Ancient Kkraz探索區與合作任務分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:b79e162553061bff/npc/skills/4",
+          "englishHash": "6056ba118568c253c80820b0af46316ec310428c57cb5a6bad441a031ce17b29",
+          "evidenceHash": "ee16a89a399ba99ee1ab8c3e41ce9790d75033cf54a618f3602c12bcee4d7f31"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:3b8e2a61d9c52308/npc/skills/2",
+          "englishHash": "6056ba118568c253c80820b0af46316ec310428c57cb5a6bad441a031ce17b29",
+          "evidenceHash": "2cf9b7078cab28918cfa3e2544ca74a532db38f94f5963cd9226d9be1dfd219d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:8c424e8ac2a4c988/npc/skills/2",
+          "englishHash": "6056ba118568c253c80820b0af46316ec310428c57cb5a6bad441a031ce17b29",
+          "evidenceHash": "e60d2e709dd1c2081069641daff99b896c85264bef354fa4c345eda65e04db74"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:1d83c29ccf9413ce/npc/skills/2",
+          "englishHash": "6056ba118568c253c80820b0af46316ec310428c57cb5a6bad441a031ce17b29",
+          "evidenceHash": "e60d2e709dd1c2081069641daff99b896c85264bef354fa4c345eda65e04db74"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16017/name",
+          "englishHash": "6056ba118568c253c80820b0af46316ec310428c57cb5a6bad441a031ce17b29",
+          "evidenceHash": "25b2259729b621b1278691818bcb04fd6d8a836155f89501f4bb9cdf15b0f44f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16017/variants/skill-version:gww:16017/name",
+          "englishHash": "6056ba118568c253c80820b0af46316ec310428c57cb5a6bad441a031ce17b29",
+          "evidenceHash": "25b2259729b621b1278691818bcb04fd6d8a836155f89501f4bb9cdf15b0f44f"
+        }
+      ]
+    },
+    {
+      "source": "Teinai's Wind",
+      "text": "邸內之風",
+      "reason": "固定英文頁2400、修訂2733191；id字面1081、職業Elementalist、類型Spell。中文固定來源對應邸內之風。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Air Magic、Spell，但造成cold damage；燃燒追加傷害與中斷另審。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:6bd9248d61219535/npc/skills/4",
+          "englishHash": "b3c67e309f0c9fc33c3e7c53b56c2907d3579b940aa9fd795e6824dbbfa3b9c0",
+          "evidenceHash": "0de02f84c54efdab172a9c0efacd25d4ebbac3588f91c675b98c209b34d5c1a6"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:4a74c1a24996ae34/npc/skills/4",
+          "englishHash": "b3c67e309f0c9fc33c3e7c53b56c2907d3579b940aa9fd795e6824dbbfa3b9c0",
+          "evidenceHash": "5b07d9cfc62a283b3786b8943840624d41ef5e86c16abc72938f4b606a13b6e1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:210e54514ec8e8c3/npc/skills/5",
+          "englishHash": "b3c67e309f0c9fc33c3e7c53b56c2907d3579b940aa9fd795e6824dbbfa3b9c0",
+          "evidenceHash": "8b0ee8a9636044e395f36500f116fde82f36b3ab933d2c2fe082a661eb550ece"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:8e3995aa96bdc27e/npc/skills/4",
+          "englishHash": "b3c67e309f0c9fc33c3e7c53b56c2907d3579b940aa9fd795e6824dbbfa3b9c0",
+          "evidenceHash": "95f58fc9cf47b401937dd597d347957c4758ff28dcd66105b570bfd1ebf5a9fe"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2400/name",
+          "englishHash": "b3c67e309f0c9fc33c3e7c53b56c2907d3579b940aa9fd795e6824dbbfa3b9c0",
+          "evidenceHash": "f8fe2ee2df7c53b9c13a897e58bf8356c4687b85666b6c5b72f10c97e744967f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2400/variants/skill-version:gww:2400/name",
+          "englishHash": "b3c67e309f0c9fc33c3e7c53b56c2907d3579b940aa9fd795e6824dbbfa3b9c0",
+          "evidenceHash": "f8fe2ee2df7c53b9c13a897e58bf8356c4687b85666b6c5b72f10c97e744967f"
+        }
+      ]
+    },
+    {
+      "source": "Temple Strike",
+      "text": "太陽穴狙殺",
+      "reason": "固定英文頁4406、修訂2692444；id字面988、職業Assassin、類型Off-Hand Attack。中文固定來源對應太陽穴狙殺。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Dagger Mastery、Off-Hand Attack；中文舊即刻攻擊稱呼不改類型，需接Lead另審。Assassin’s Construct的Silent Surf探索區與Sunjiang District合作任務分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:267/name",
+          "englishHash": "d69dbb4a708e635cb735600439e65b9a6fbb2edabd1175740848b8a848ca599f",
+          "evidenceHash": "e9bed779e8e6520392921ca7ed44af30ffd24788a4c2e7e5a1504fb024ac1f41"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:267/skill/title",
+          "englishHash": "d69dbb4a708e635cb735600439e65b9a6fbb2edabd1175740848b8a848ca599f",
+          "evidenceHash": "e9bed779e8e6520392921ca7ed44af30ffd24788a4c2e7e5a1504fb024ac1f41"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:88309cb63f41a3c4/npc/skills/3",
+          "englishHash": "d69dbb4a708e635cb735600439e65b9a6fbb2edabd1175740848b8a848ca599f",
+          "evidenceHash": "a3058de4c7fd237612da8293af99762e50c701f132474aaf2c56a12fe543e032"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:358845c62a3a6754/npc/skills/3",
+          "englishHash": "d69dbb4a708e635cb735600439e65b9a6fbb2edabd1175740848b8a848ca599f",
+          "evidenceHash": "a3058de4c7fd237612da8293af99762e50c701f132474aaf2c56a12fe543e032"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4406/name",
+          "englishHash": "d69dbb4a708e635cb735600439e65b9a6fbb2edabd1175740848b8a848ca599f",
+          "evidenceHash": "e9bed779e8e6520392921ca7ed44af30ffd24788a4c2e7e5a1504fb024ac1f41"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4406/variants/skill-version:gww:4406/name",
+          "englishHash": "d69dbb4a708e635cb735600439e65b9a6fbb2edabd1175740848b8a848ca599f",
+          "evidenceHash": "e9bed779e8e6520392921ca7ed44af30ffd24788a4c2e7e5a1504fb024ac1f41"
+        }
+      ]
+    },
+    {
+      "source": "Tranquil Was Tanasen",
+      "text": "沉靜者譚納辛",
+      "reason": "固定英文頁4217、修訂2733172；id字面913、職業Ritualist、類型Item Spell。中文固定來源對應沉靜者譚納辛。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Restoration Magic、Item Spell；中文舊能量10與回充20不替代英文5及15，骨灰技能與人物分開。Jade Brotherhood Ritualist只取一般Skills；During Winds of Change清單沒有此技能。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:284/name",
+          "englishHash": "87aca45ce63755c41fa29fb7327b37226b16390d8244800b7df1fd46157a3e4f",
+          "evidenceHash": "145df8a3befe572ff21d980f8a51d3b42f54555d7ed3b84b326558fff89c5c7b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:284/skill/title",
+          "englishHash": "87aca45ce63755c41fa29fb7327b37226b16390d8244800b7df1fd46157a3e4f",
+          "evidenceHash": "145df8a3befe572ff21d980f8a51d3b42f54555d7ed3b84b326558fff89c5c7b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:79de1cb6faf3d573/npc/skills/3",
+          "englishHash": "87aca45ce63755c41fa29fb7327b37226b16390d8244800b7df1fd46157a3e4f",
+          "evidenceHash": "092fbf31e06aa66a0d5d135d9cfb40300f2942ea12ade36e2b60c86a2cc8b9a1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:1545d0afd755fb6d/npc/skills/3",
+          "englishHash": "87aca45ce63755c41fa29fb7327b37226b16390d8244800b7df1fd46157a3e4f",
+          "evidenceHash": "f4492ba4b625e61f8947fa4e8f7a6dc44fae93b7406da24a1d20335302b35e41"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4217/name",
+          "englishHash": "87aca45ce63755c41fa29fb7327b37226b16390d8244800b7df1fd46157a3e4f",
+          "evidenceHash": "145df8a3befe572ff21d980f8a51d3b42f54555d7ed3b84b326558fff89c5c7b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4217/variants/skill-version:gww:4217/name",
+          "englishHash": "87aca45ce63755c41fa29fb7327b37226b16390d8244800b7df1fd46157a3e4f",
+          "evidenceHash": "145df8a3befe572ff21d980f8a51d3b42f54555d7ed3b84b326558fff89c5c7b"
+        }
+      ]
+    },
+    {
+      "source": "Vampiric Spirit",
+      "text": "吸血之靈",
+      "reason": "固定英文頁1781、修訂2733157；id字面819、職業Necromancer、類型Enchantment Spell。中文固定來源對應吸血之靈。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Blood Magic、Enchantment Spell；中文舊Death Magic、施展2及偷取5至50不替代英文Blood Magic、施展1及15至60。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:233/name",
+          "englishHash": "0b8dc79048757e9fa134084c9c3f249fc1ac0609a0842238aa3a80bffe038eb3",
+          "evidenceHash": "4ab593f8c5d62fd68e785b1220552b418ba05e69dd5d6ed3fd206d16ef675992"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:233/skill/title",
+          "englishHash": "0b8dc79048757e9fa134084c9c3f249fc1ac0609a0842238aa3a80bffe038eb3",
+          "evidenceHash": "4ab593f8c5d62fd68e785b1220552b418ba05e69dd5d6ed3fd206d16ef675992"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:80279ceb172b53a1/npc/skills/2",
+          "englishHash": "0b8dc79048757e9fa134084c9c3f249fc1ac0609a0842238aa3a80bffe038eb3",
+          "evidenceHash": "e35db7fac8a023d08f20f7ec2dba52fb5451163a53439e3b51462063e1f4970e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:fd0d12bcbb345965/npc/skills/2",
+          "englishHash": "0b8dc79048757e9fa134084c9c3f249fc1ac0609a0842238aa3a80bffe038eb3",
+          "evidenceHash": "f8bfb01ea19493362b8c8e3339b45eceeed3bc326e569c6de8139678c5171d50"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1781/name",
+          "englishHash": "0b8dc79048757e9fa134084c9c3f249fc1ac0609a0842238aa3a80bffe038eb3",
+          "evidenceHash": "4ab593f8c5d62fd68e785b1220552b418ba05e69dd5d6ed3fd206d16ef675992"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1781/variants/skill-version:gww:1781/name",
+          "englishHash": "0b8dc79048757e9fa134084c9c3f249fc1ac0609a0842238aa3a80bffe038eb3",
+          "evidenceHash": "4ab593f8c5d62fd68e785b1220552b418ba05e69dd5d6ed3fd206d16ef675992"
+        }
+      ]
+    },
+    {
+      "source": "Vampiric Swarm",
+      "text": "吸血蟲群",
+      "reason": "固定英文頁1782、修訂2683697；id字面1075、職業Necromancer、類型Spell。中文固定來源對應吸血蟲群。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Blood Magic、Spell；最多三敵偷取生命，中文一行模板只證名稱。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:918275df98cc07bd/npc/skills/3",
+          "englishHash": "d5cc42d95fb746712482109c56973931854fdb5d0ad27259d467904dd18bc6ac",
+          "evidenceHash": "2081d258da1d44996b73e5c0ef7104f5eb205853f775178c58a52a0bd1f8a8ef"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:80279ceb172b53a1/npc/skills/3",
+          "englishHash": "d5cc42d95fb746712482109c56973931854fdb5d0ad27259d467904dd18bc6ac",
+          "evidenceHash": "e35db7fac8a023d08f20f7ec2dba52fb5451163a53439e3b51462063e1f4970e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:fd0d12bcbb345965/npc/skills/3",
+          "englishHash": "d5cc42d95fb746712482109c56973931854fdb5d0ad27259d467904dd18bc6ac",
+          "evidenceHash": "f8bfb01ea19493362b8c8e3339b45eceeed3bc326e569c6de8139678c5171d50"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:65ffdfc5ee45426a/npc/skills/4",
+          "englishHash": "d5cc42d95fb746712482109c56973931854fdb5d0ad27259d467904dd18bc6ac",
+          "evidenceHash": "7eee9e79e1af42743a583e715240506acea0b355def8d7c2c67542d948e746eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1782/name",
+          "englishHash": "d5cc42d95fb746712482109c56973931854fdb5d0ad27259d467904dd18bc6ac",
+          "evidenceHash": "2c154225d6f6aff2d4d2eb563a7e864abfed5a3a2acd1c29791a15d26fa1e4ac"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1782/variants/skill-version:gww:1782/name",
+          "englishHash": "d5cc42d95fb746712482109c56973931854fdb5d0ad27259d467904dd18bc6ac",
+          "evidenceHash": "2c154225d6f6aff2d4d2eb563a7e864abfed5a3a2acd1c29791a15d26fa1e4ac"
+        }
+      ]
+    },
+    {
+      "source": "Veil of Thorns",
+      "text": "荊棘遮罩",
+      "reason": "固定英文頁12255、修訂2732877；id字面1757、職業Dervish、類型Flash Enchantment Spell。中文固定來源對應荊棘遮罩。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Earth Prayers、Flash Enchantment Spell；初始穿刺傷害與持續減少spell damage分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:a27a4791b6f735d7/npc/skills/3",
+          "englishHash": "5c57d244140338035dea82a556e123d7102b2496880af859ff6ff532e4881bb2",
+          "evidenceHash": "1cfc5f69910c249e5cc7c0b407e5dbfaad122a9d172a5e5505eac1f2b17914f8"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:16b95f781fe8454b/npc/skills/3",
+          "englishHash": "5c57d244140338035dea82a556e123d7102b2496880af859ff6ff532e4881bb2",
+          "evidenceHash": "6de121f76b29f6e9eaf093091645d05f43115d96db139e18ce936d3e8c8c8cb2"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:d10cdff4e388f8cb/npc/skills/3",
+          "englishHash": "5c57d244140338035dea82a556e123d7102b2496880af859ff6ff532e4881bb2",
+          "evidenceHash": "268b6237d449d332f58acbb1f5d64614e04fc4f65b9acc963af6a8fcea28c7c5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:568df4f042af6e92/npc/skills/4",
+          "englishHash": "5c57d244140338035dea82a556e123d7102b2496880af859ff6ff532e4881bb2",
+          "evidenceHash": "64ecac35552a78ed3bf1765152e1b9e2e02b80f1c822856e02ac82c434f569e5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12255/name",
+          "englishHash": "5c57d244140338035dea82a556e123d7102b2496880af859ff6ff532e4881bb2",
+          "evidenceHash": "c5f3cf28b3252905cc5020afbe1fec7e67b3933f5da55d9fcc00635a8b73f610"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12255/variants/skill-version:gww:12255/name",
+          "englishHash": "5c57d244140338035dea82a556e123d7102b2496880af859ff6ff532e4881bb2",
+          "evidenceHash": "c5f3cf28b3252905cc5020afbe1fec7e67b3933f5da55d9fcc00635a8b73f610"
+        }
+      ]
+    },
+    {
+      "source": "Vengeful Was Khanhei",
+      "text": "復仇者漢何",
+      "reason": "固定英文頁2978、修訂2732342；id字面790、職業Ritualist、類型Item Spell。中文固定來源對應復仇者漢何。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Restoration Magic、Item Spell；中文舊回充20與偷取5至35不替代英文15及10至45。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:285/name",
+          "englishHash": "e3847037d955ac70ae4ee6dc8375d2ad165c5826a0e9f3c6bc56ca036942e2c7",
+          "evidenceHash": "497f39fd90b45554003c248d6e4f3661618c74d15016dc9d4330c1c4cc6eb125"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:285/skill/title",
+          "englishHash": "e3847037d955ac70ae4ee6dc8375d2ad165c5826a0e9f3c6bc56ca036942e2c7",
+          "evidenceHash": "497f39fd90b45554003c248d6e4f3661618c74d15016dc9d4330c1c4cc6eb125"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:53008cf7a698fbcf/npc/skills/3",
+          "englishHash": "e3847037d955ac70ae4ee6dc8375d2ad165c5826a0e9f3c6bc56ca036942e2c7",
+          "evidenceHash": "75d4dacfa78c19288b262c1cd7369a2efc47e7b49d0f18cfd67e32825b077a0a"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:1e86846c2ebc8d86/npc/skills/3",
+          "englishHash": "e3847037d955ac70ae4ee6dc8375d2ad165c5826a0e9f3c6bc56ca036942e2c7",
+          "evidenceHash": "ed343e3ce5d6c14e7047f885972329c74a2395d1a50a1c83fe498b1d667dff8f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2978/name",
+          "englishHash": "e3847037d955ac70ae4ee6dc8375d2ad165c5826a0e9f3c6bc56ca036942e2c7",
+          "evidenceHash": "497f39fd90b45554003c248d6e4f3661618c74d15016dc9d4330c1c4cc6eb125"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2978/variants/skill-version:gww:2978/name",
+          "englishHash": "e3847037d955ac70ae4ee6dc8375d2ad165c5826a0e9f3c6bc56ca036942e2c7",
+          "evidenceHash": "497f39fd90b45554003c248d6e4f3661618c74d15016dc9d4330c1c4cc6eb125"
+        }
+      ]
+    },
+    {
+      "source": "Vile Miasma",
+      "text": "惡劣毒氣",
+      "reason": "固定英文頁16016、修訂2683698；id字面828、職業Necromancer、類型Hex Spell。中文固定來源對應惡劣毒氣。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Death Magic、Hex Spell；先cold damage，已有病症才施加降咒與體力衰減。The Afflicted Huan固定necromancer專頁，不混用ranger同名。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:9abf7f3894fe94f5/npc/skills/3",
+          "englishHash": "7d2cb31ad2b20164f7df773f243c20857a975d62d9dde546359a95e2c236800d",
+          "evidenceHash": "d9988c466b6cbda7ceaefd9d16436b17ef91fd3f1518b9496ea714226c87759c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:56640cefc63ebbee/npc/skills/3",
+          "englishHash": "7d2cb31ad2b20164f7df773f243c20857a975d62d9dde546359a95e2c236800d",
+          "evidenceHash": "329fdc312b8abebec9af4da751d9582189632c42cd56db33d8e7cc6a923d505b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:8b799f3ebec1c563/npc/skills/3",
+          "englishHash": "7d2cb31ad2b20164f7df773f243c20857a975d62d9dde546359a95e2c236800d",
+          "evidenceHash": "8d11074c6a3af8ea622c45034dab1ec1e186573f4d284cfa4e9b86c90b65d8a3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:e9b37e1775fbe5ca/npc/skills/3",
+          "englishHash": "7d2cb31ad2b20164f7df773f243c20857a975d62d9dde546359a95e2c236800d",
+          "evidenceHash": "0a9bca5ca4dcf211e130f674601a439cc4217307e41befbdeb959d93277cbcc8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16016/name",
+          "englishHash": "7d2cb31ad2b20164f7df773f243c20857a975d62d9dde546359a95e2c236800d",
+          "evidenceHash": "08a682a97445e89d182b5a68e8a657fe86c5696c59f4fd28ffa58c1ce2760bbe"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16016/variants/skill-version:gww:16016/name",
+          "englishHash": "7d2cb31ad2b20164f7df773f243c20857a975d62d9dde546359a95e2c236800d",
+          "evidenceHash": "08a682a97445e89d182b5a68e8a657fe86c5696c59f4fd28ffa58c1ce2760bbe"
+        }
+      ]
+    },
+    {
+      "source": "Vow of Strength",
+      "text": "力量誓約",
+      "reason": "固定英文頁4539、修訂2691165；id字面1759、職業Dervish、類型Enchantment Spell。中文固定來源對應力量誓約。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Earth Prayers、Enchantment Spell；中文穿刺傷害不替代英文slashing damage，攻擊觸發不改為命中觸發。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:127/name",
+          "englishHash": "e5e191b4f8947f591345c2ad3e207e07a7edca1701a801121f361e33077e1e54",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:127/skill/title",
+          "englishHash": "e5e191b4f8947f591345c2ad3e207e07a7edca1701a801121f361e33077e1e54",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:497591e09e3fe109/npc/skills/4",
+          "englishHash": "e5e191b4f8947f591345c2ad3e207e07a7edca1701a801121f361e33077e1e54",
+          "evidenceHash": "4594332b7846f1ec0f8566dc23c9ffa049ddbc031d7feb73275d9588d9e1f312"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:8f5b58487f4544ca/npc/skills/4",
+          "englishHash": "e5e191b4f8947f591345c2ad3e207e07a7edca1701a801121f361e33077e1e54",
+          "evidenceHash": "a1766ef22d620f703bb5dc4741b3dbed0aa9e64560660df328824808568e02aa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4539/name",
+          "englishHash": "e5e191b4f8947f591345c2ad3e207e07a7edca1701a801121f361e33077e1e54",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4539/variants/skill-version:gww:4539/name",
+          "englishHash": "e5e191b4f8947f591345c2ad3e207e07a7edca1701a801121f361e33077e1e54",
+          "evidenceHash": "dd013b847bcedaee96e73c88fc17593d084f1edf6f8cc6b8e405a795fef24e6b"
+        }
+      ]
+    },
+    {
+      "source": "Wastrel's Demise",
+      "text": "瓦斯崔之死",
+      "reason": "固定英文頁1513、修訂2738225；id字面1335、職業Mesmer、類型Hex Spell。中文固定來源對應瓦斯崔之死。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Domination Magic、Hex Spell；中文舊回充8及單次按裝備魔法加傷不替代英文回充4與5秒遞增傷害。Yammiron重複record各自綁定，固定來源只列The Mirror of Lyss，不推論同時出現數量。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:3f30c99f5f843eaa/npc/skills/4",
+          "englishHash": "5a4ee8191436bc46afa386f462f9d55bffabba2c36174875abb1707c7f2e50aa",
+          "evidenceHash": "3ebadd0178c79cf59ee23214e9d0d7a00a2a5f5265ed8786c116da10bcf691d4"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:c0c471d10efdce00/npc/skills/4",
+          "englishHash": "5a4ee8191436bc46afa386f462f9d55bffabba2c36174875abb1707c7f2e50aa",
+          "evidenceHash": "3ebadd0178c79cf59ee23214e9d0d7a00a2a5f5265ed8786c116da10bcf691d4"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:ebc9701d8b32c63a/npc/skills/4",
+          "englishHash": "5a4ee8191436bc46afa386f462f9d55bffabba2c36174875abb1707c7f2e50aa",
+          "evidenceHash": "48ace5053151451f0f8058c39f0840133863d1f026f7ca0fe365c806600cb43a"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:bc6415a81208298a/npc/skills/4",
+          "englishHash": "5a4ee8191436bc46afa386f462f9d55bffabba2c36174875abb1707c7f2e50aa",
+          "evidenceHash": "444687d2c916e0e7b9ae714431dbbbfca220c8b70b253e4d5d3e1c1017c57cb8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1513/name",
+          "englishHash": "5a4ee8191436bc46afa386f462f9d55bffabba2c36174875abb1707c7f2e50aa",
+          "evidenceHash": "49e25ee0167fd692cdea84643505a871b1c92c477132d03e509c5a392cdcef33"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1513/variants/skill-version:gww:1513/name",
+          "englishHash": "5a4ee8191436bc46afa386f462f9d55bffabba2c36174875abb1707c7f2e50aa",
+          "evidenceHash": "49e25ee0167fd692cdea84643505a871b1c92c477132d03e509c5a392cdcef33"
+        }
+      ]
+    },
+    {
+      "source": "Way of the Empty Palm",
+      "text": "無道",
+      "reason": "固定英文頁4419、修訂2736113；id字面987、職業Assassin、類型Enchantment Spell。中文固定來源對應無道。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Deadly Arts、Enchantment Spell；副手與雙重攻擊免能量及加快回充另審。The Halcyon Job期間Senkai取代Ilidus，兩者不能推成同時存在。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:271/name",
+          "englishHash": "00532c83eb93ade91c9d18a43b195e1b3d3422674fdec2a89a95819d19a3f0e0",
+          "evidenceHash": "bfe5d2c9106ac5e9432cb1bd51f0f09a1e400befb2a9463768fec3e1090caa20"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:271/skill/title",
+          "englishHash": "00532c83eb93ade91c9d18a43b195e1b3d3422674fdec2a89a95819d19a3f0e0",
+          "evidenceHash": "bfe5d2c9106ac5e9432cb1bd51f0f09a1e400befb2a9463768fec3e1090caa20"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:49a99e8cc6f194bd/npc/skills/5",
+          "englishHash": "00532c83eb93ade91c9d18a43b195e1b3d3422674fdec2a89a95819d19a3f0e0",
+          "evidenceHash": "d538e182724387a9ba53fefe2d788bfcad2237766cd8bd7184abc7d6c94ee0c9"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:6301d4a7964183b0/npc/skills/6",
+          "englishHash": "00532c83eb93ade91c9d18a43b195e1b3d3422674fdec2a89a95819d19a3f0e0",
+          "evidenceHash": "f5898110b44e0a3e31fe31990d191cbe740a9ce4063ec08457ed142dd2704d32"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4419/name",
+          "englishHash": "00532c83eb93ade91c9d18a43b195e1b3d3422674fdec2a89a95819d19a3f0e0",
+          "evidenceHash": "bfe5d2c9106ac5e9432cb1bd51f0f09a1e400befb2a9463768fec3e1090caa20"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4419/variants/skill-version:gww:4419/name",
+          "englishHash": "00532c83eb93ade91c9d18a43b195e1b3d3422674fdec2a89a95819d19a3f0e0",
+          "evidenceHash": "bfe5d2c9106ac5e9432cb1bd51f0f09a1e400befb2a9463768fec3e1090caa20"
+        }
+      ]
+    },
+    {
+      "source": "Weaken Knees",
+      "text": "削弱膝蓋",
+      "reason": "固定英文頁4312、修訂2726486；id字面822、職業Necromancer、類型Hex Spell。中文固定來源對應削弱膝蓋。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Curses、Hex Spell；中文舊回充10與移動傷害5至10不替代英文5及5至20。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:236/name",
+          "englishHash": "bfac93cf84c8b28c6826cf489031814d45ecc1cd7c504c870c5b15e90b10ee8c",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:236/skill/title",
+          "englishHash": "bfac93cf84c8b28c6826cf489031814d45ecc1cd7c504c870c5b15e90b10ee8c",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:82a3b5e685d03f53/npc/skills/4",
+          "englishHash": "bfac93cf84c8b28c6826cf489031814d45ecc1cd7c504c870c5b15e90b10ee8c",
+          "evidenceHash": "fd9a8622336169b88921117c4e31373c9a9866aed2db8fd2a4bf027944da3e8d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:f446be3b28f8d771/npc/skills/3",
+          "englishHash": "bfac93cf84c8b28c6826cf489031814d45ecc1cd7c504c870c5b15e90b10ee8c",
+          "evidenceHash": "8d7ec1be4220dc8fd91647028c7de6635f36d17d2524b8a1e10e692e71623cba"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4312/name",
+          "englishHash": "bfac93cf84c8b28c6826cf489031814d45ecc1cd7c504c870c5b15e90b10ee8c",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4312/variants/skill-version:gww:4312/name",
+          "englishHash": "bfac93cf84c8b28c6826cf489031814d45ecc1cd7c504c870c5b15e90b10ee8c",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        }
+      ]
+    },
+    {
+      "source": "Weapon of Fury",
+      "text": "狂暴武裝",
+      "reason": "固定英文頁4216、修訂2738733；id字面1749、職業Ritualist、類型Weapon Spell。中文固定來源對應狂暴武裝。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Channeling Magic、Weapon Spell；中文舊5至17秒及5至41%怒氣不替代英文5至20秒及100%。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:104/name",
+          "englishHash": "4be2a8990ca987b7f21ce6f5056c3e2cd60bb08ff8f60508bb1f6bff1e7120bc",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:104/skill/title",
+          "englishHash": "4be2a8990ca987b7f21ce6f5056c3e2cd60bb08ff8f60508bb1f6bff1e7120bc",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:f398220937bab4cf/npc/skills/1",
+          "englishHash": "4be2a8990ca987b7f21ce6f5056c3e2cd60bb08ff8f60508bb1f6bff1e7120bc",
+          "evidenceHash": "8d93ff5e633dadea114ee1501181140a6ea64b904c83ed6138b5766f45bd54e1"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:d7097b282f55612e/npc/skills/1",
+          "englishHash": "4be2a8990ca987b7f21ce6f5056c3e2cd60bb08ff8f60508bb1f6bff1e7120bc",
+          "evidenceHash": "75f76d5272217d1fd93e729046d39876b3bcb797836701faba86a35a1cd83bec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4216/name",
+          "englishHash": "4be2a8990ca987b7f21ce6f5056c3e2cd60bb08ff8f60508bb1f6bff1e7120bc",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4216/variants/skill-version:gww:4216/name",
+          "englishHash": "4be2a8990ca987b7f21ce6f5056c3e2cd60bb08ff8f60508bb1f6bff1e7120bc",
+          "evidenceHash": "197e6fefa516957fd4698283b36b6e3de319f8afdffc233e8c8d06ac9a103ea5"
+        }
+      ]
+    },
+    {
+      "source": "Well of Weariness",
+      "text": "疲倦之池",
+      "reason": "固定英文頁15420、修訂2726498；id字面818、職業Necromancer、類型Well Spell。中文固定來源對應疲倦之池。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Curses、Well Spell；利用屍體或犧牲66%體力的條件不因名稱一併批准。Doomed Ancient Kkraz探索區與合作任務分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:918275df98cc07bd/npc/skills/4",
+          "englishHash": "a3d0b3a5d286d986de6b3acc85c4c7ffbbc63e510e89e6eba89520b6e0e15976",
+          "evidenceHash": "2081d258da1d44996b73e5c0ef7104f5eb205853f775178c58a52a0bd1f8a8ef"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:3b8e2a61d9c52308/npc/skills/4",
+          "englishHash": "a3d0b3a5d286d986de6b3acc85c4c7ffbbc63e510e89e6eba89520b6e0e15976",
+          "evidenceHash": "2cf9b7078cab28918cfa3e2544ca74a532db38f94f5963cd9226d9be1dfd219d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:8c424e8ac2a4c988/npc/skills/4",
+          "englishHash": "a3d0b3a5d286d986de6b3acc85c4c7ffbbc63e510e89e6eba89520b6e0e15976",
+          "evidenceHash": "e60d2e709dd1c2081069641daff99b896c85264bef354fa4c345eda65e04db74"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:1d83c29ccf9413ce/npc/skills/4",
+          "englishHash": "a3d0b3a5d286d986de6b3acc85c4c7ffbbc63e510e89e6eba89520b6e0e15976",
+          "evidenceHash": "e60d2e709dd1c2081069641daff99b896c85264bef354fa4c345eda65e04db74"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15420/name",
+          "englishHash": "a3d0b3a5d286d986de6b3acc85c4c7ffbbc63e510e89e6eba89520b6e0e15976",
+          "evidenceHash": "bb73a1a95b60a31c7b0a60d70da9aa4f81ed462c20d484174baf095bf997fd8c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15420/variants/skill-version:gww:15420/name",
+          "englishHash": "a3d0b3a5d286d986de6b3acc85c4c7ffbbc63e510e89e6eba89520b6e0e15976",
+          "evidenceHash": "bb73a1a95b60a31c7b0a60d70da9aa4f81ed462c20d484174baf095bf997fd8c"
+        }
+      ]
+    },
+    {
+      "source": "Withdraw Hexes",
+      "text": "降咒退散",
+      "reason": "固定英文頁2916、修訂2727139；id字面942、職業Monk、類型Spell。中文固定來源對應降咒退散。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Divine Favor、Spell；中文舊15能量、每降咒20至5或8秒不替代英文5能量及2秒，低屬性失敗另審。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:223/name",
+          "englishHash": "04e6b56fd5b85121d346200acc6a8ab7c1d8070d7619f8c88803beefd780d9e0",
+          "evidenceHash": "e384f85676ce5b5104d35b96cee0c25304f06e6039f94ec847486b744a1195ff"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:223/skill/title",
+          "englishHash": "04e6b56fd5b85121d346200acc6a8ab7c1d8070d7619f8c88803beefd780d9e0",
+          "evidenceHash": "e384f85676ce5b5104d35b96cee0c25304f06e6039f94ec847486b744a1195ff"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:e9ab4f1443ab88d3/npc/skills/4",
+          "englishHash": "04e6b56fd5b85121d346200acc6a8ab7c1d8070d7619f8c88803beefd780d9e0",
+          "evidenceHash": "0e0e7d0cd0ca4234ddc07b5f4c5272f98ccdbe36feffd8bd922f15b7d3d670d7"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:046dfd2218131c07/npc/skills/5",
+          "englishHash": "04e6b56fd5b85121d346200acc6a8ab7c1d8070d7619f8c88803beefd780d9e0",
+          "evidenceHash": "a9cbe1e636c06f31288ae02b825cfc711b459a5c458d9d1163f63fde1a54d1aa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2916/name",
+          "englishHash": "04e6b56fd5b85121d346200acc6a8ab7c1d8070d7619f8c88803beefd780d9e0",
+          "evidenceHash": "e384f85676ce5b5104d35b96cee0c25304f06e6039f94ec847486b744a1195ff"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2916/variants/skill-version:gww:2916/name",
+          "englishHash": "04e6b56fd5b85121d346200acc6a8ab7c1d8070d7619f8c88803beefd780d9e0",
+          "evidenceHash": "e384f85676ce5b5104d35b96cee0c25304f06e6039f94ec847486b744a1195ff"
+        }
+      ]
+    },
+    {
+      "source": "Word of Censure",
+      "text": "譴責文字",
+      "reason": "固定英文頁2974、修訂2725883；id字面1129、職業Monk、類型Spell。中文固定來源對應譴責文字。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Smiting Prayers、Spell；中文舊15至75傷害及33%門檻不替代英文30至130及50%。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:229/name",
+          "englishHash": "ee1c25ba2d7eb5fbd99b8b1a1ef493315fcdefa9c2e0d192a17ee1de1e98022c",
+          "evidenceHash": "d929f539ab260d4b0f885f600fa704f7c4b17829b2b1a58a207cdb1c764ff850"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:229/skill/title",
+          "englishHash": "ee1c25ba2d7eb5fbd99b8b1a1ef493315fcdefa9c2e0d192a17ee1de1e98022c",
+          "evidenceHash": "d929f539ab260d4b0f885f600fa704f7c4b17829b2b1a58a207cdb1c764ff850"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:b64815afe84dc468/npc/skills/4",
+          "englishHash": "ee1c25ba2d7eb5fbd99b8b1a1ef493315fcdefa9c2e0d192a17ee1de1e98022c",
+          "evidenceHash": "ace32a41aaf6e3b7b0836396e681bf06e63fd7f9fd54adcdea2ac4aa97dd5c8e"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:aba42d8445b7e51c/npc/skills/4",
+          "englishHash": "ee1c25ba2d7eb5fbd99b8b1a1ef493315fcdefa9c2e0d192a17ee1de1e98022c",
+          "evidenceHash": "7b8bbebef4939e9516c60a294fd8f5ffd523eb6a48cbd8a8b5628d3d2113eef6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2974/name",
+          "englishHash": "ee1c25ba2d7eb5fbd99b8b1a1ef493315fcdefa9c2e0d192a17ee1de1e98022c",
+          "evidenceHash": "d929f539ab260d4b0f885f600fa704f7c4b17829b2b1a58a207cdb1c764ff850"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2974/variants/skill-version:gww:2974/name",
+          "englishHash": "ee1c25ba2d7eb5fbd99b8b1a1ef493315fcdefa9c2e0d192a17ee1de1e98022c",
+          "evidenceHash": "d929f539ab260d4b0f885f600fa704f7c4b17829b2b1a58a207cdb1c764ff850"
+        }
+      ]
+    },
+    {
+      "source": "Zealous Benediction",
+      "text": "狂熱祝福",
+      "reason": "固定英文頁1360、修訂2686644；id字面1687、職業Monk、類型Spell。中文固定來源對應狂熱祝福。6字段逐欄核對；2個catalog-skill-title、2個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Protection Prayers、Spell；不是Healing Prayers，低於50%才回7能量另審。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:57/name",
+          "englishHash": "98d482564b5f21e86a5d558c4b30bdab2ff99fd85e7df7a603deac903961a67d",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:57/skill/title",
+          "englishHash": "98d482564b5f21e86a5d558c4b30bdab2ff99fd85e7df7a603deac903961a67d",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:642c1c1b4a559143/npc/skills/3",
+          "englishHash": "98d482564b5f21e86a5d558c4b30bdab2ff99fd85e7df7a603deac903961a67d",
+          "evidenceHash": "0baa5ebf323615b4505599804f0eab76c6e95e0f23bcfdfddb33ad56f62f864c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:ef5bd75d237b1c21/npc/skills/3",
+          "englishHash": "98d482564b5f21e86a5d558c4b30bdab2ff99fd85e7df7a603deac903961a67d",
+          "evidenceHash": "134b00497cf2f5de534b93b597d416ee17d7dbacda9172d0722f15c068a719ca"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1360/name",
+          "englishHash": "98d482564b5f21e86a5d558c4b30bdab2ff99fd85e7df7a603deac903961a67d",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1360/variants/skill-version:gww:1360/name",
+          "englishHash": "98d482564b5f21e86a5d558c4b30bdab2ff99fd85e7df7a603deac903961a67d",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        }
+      ]
+    },
+    {
+      "source": "Zealous Renewal",
+      "text": "狂熱復原",
+      "reason": "固定英文頁12822、修訂2719784；id字面1763、職業Dervish、類型Flash Enchantment Spell。中文固定來源對應狂熱復原。6字段逐欄核對；4個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Mysticism、Flash Enchantment Spell；初始神聖傷害、負能量再生、命中回能及提早結束回能分開。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:332d0f1d8cfb7823/npc/skills/4",
+          "englishHash": "90218267551c6de615e54492e5b946e540c6631ea1605eacafc60e52a10adb05",
+          "evidenceHash": "2da7e09b4477ea7db0d8e83d4c7809833b8586cc58cd2aed0890021b453cc7a8"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:0e4136f05cf13dbd/npc/skills/5",
+          "englishHash": "90218267551c6de615e54492e5b946e540c6631ea1605eacafc60e52a10adb05",
+          "evidenceHash": "722ffe5bbf087f4ba92d122a8f172133928a8b2f5ceff0750e2dbd4453c1d266"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:0d9ed1592baf8eeb/npc/skills/5",
+          "englishHash": "90218267551c6de615e54492e5b946e540c6631ea1605eacafc60e52a10adb05",
+          "evidenceHash": "dd9e4d902bf7721b413a0deb098aa4ea97f014195909656ee1edb0f3c1eab3f5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:d0c12b704c0b7e54/npc/skills/5",
+          "englishHash": "90218267551c6de615e54492e5b946e540c6631ea1605eacafc60e52a10adb05",
+          "evidenceHash": "0cffad9e60dbe0fa66590e13b9c2d175e38a86c79ed44b30b46051c31ea21c8b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12822/name",
+          "englishHash": "90218267551c6de615e54492e5b946e540c6631ea1605eacafc60e52a10adb05",
+          "evidenceHash": "637a6a9030677a442b9141be4dcc00205a190758befb8e59cbb39c553bde80f6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12822/variants/skill-version:gww:12822/name",
+          "englishHash": "90218267551c6de615e54492e5b946e540c6631ea1605eacafc60e52a10adb05",
+          "evidenceHash": "637a6a9030677a442b9141be4dcc00205a190758befb8e59cbb39c553bde80f6"
+        }
+      ]
+    },
+    {
+      "source": "\"Brace Yourself!\"",
+      "text": "「鼓起勇氣！」",
+      "reason": "固定英文頁6414、修訂2731456；id字面1572、職業Paragon、類型Shout。中文固定來源對應「鼓起勇氣！」。5字段逐欄核對；3個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Command、Shout；不能選自己，替代下次擊倒與附近敵人傷害另審，PvP版本不納入。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:2ace7dd5713eb7e0/npc/skills/0",
+          "englishHash": "a37c4761c3ce7fc4576fca5d6cd44aa407d5583933db1f93bcbfa2087fb62873",
+          "evidenceHash": "2acb671eb7e1a30b242f569640c542f4d137cb6fbcd189abf40ac91d8d33f2e5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:b9f3604a5a087be5/npc/skills/0",
+          "englishHash": "a37c4761c3ce7fc4576fca5d6cd44aa407d5583933db1f93bcbfa2087fb62873",
+          "evidenceHash": "1469d9b1ae0c776becb082bffd1f64253d643612d85b2fce8ac71c3e94b76436"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:201e9650e924b59c/npc/skills/0",
+          "englishHash": "a37c4761c3ce7fc4576fca5d6cd44aa407d5583933db1f93bcbfa2087fb62873",
+          "evidenceHash": "9e7d081bd05c9c93e863fa949fa6feb2780b2a0d66eff5c6b0de87063d6df6a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6414/name",
+          "englishHash": "a37c4761c3ce7fc4576fca5d6cd44aa407d5583933db1f93bcbfa2087fb62873",
+          "evidenceHash": "fc3e638ff9571f00aeedce36cebbf2a01b64f5892ff9506095fd3919b2646d81"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6414/variants/skill-version:gww:6414/name",
+          "englishHash": "a37c4761c3ce7fc4576fca5d6cd44aa407d5583933db1f93bcbfa2087fb62873",
+          "evidenceHash": "fc3e638ff9571f00aeedce36cebbf2a01b64f5892ff9506095fd3919b2646d81"
+        }
+      ]
+    },
+    {
+      "source": "\"It's Just a Flesh Wound.\"",
+      "text": "「不過是皮肉傷」",
+      "reason": "固定英文頁4512、修訂2733924；id字面1599、職業Paragon、類型Shout。中文固定來源對應「不過是皮肉傷」。5字段逐欄核對；2個catalog-skill-title、1個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Motivation、Shout；中文舊加速1至8秒不替代英文1至10秒，不能選自己。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:119/name",
+          "englishHash": "e76433ea26242c3c1e8922a3d5c464eb73b473b498c3eb72972af79a96899b64",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:119/skill/title",
+          "englishHash": "e76433ea26242c3c1e8922a3d5c464eb73b473b498c3eb72972af79a96899b64",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:6e75211c9e79efb5/npc/skills/0",
+          "englishHash": "e76433ea26242c3c1e8922a3d5c464eb73b473b498c3eb72972af79a96899b64",
+          "evidenceHash": "ba26b2dc01f3c285c75fa8a49a06b08459c4959e289b601f47132c0ab3ff5439"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/name",
+          "englishHash": "e76433ea26242c3c1e8922a3d5c464eb73b473b498c3eb72972af79a96899b64",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4512/variants/skill-version:gww:4512/name",
+          "englishHash": "e76433ea26242c3c1e8922a3d5c464eb73b473b498c3eb72972af79a96899b64",
+          "evidenceHash": "a2be367bc69edfdfa000aa6be0f4eedbbc97f0a8a81d36c23291b9eb8748332c"
+        }
+      ]
+    },
+    {
+      "source": "\"The Power Is Yours!\"",
+      "text": "「力量在我！」",
+      "reason": "固定英文頁4520、修訂2732018；id字面1782、職業Paragon、類型Shout。中文固定來源對應「力量在我！」。5字段逐欄核對；2個catalog-skill-title、1個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Motivation、Shout；中文舊持續3秒及0至1能量再生不替代英文2至4秒及1至2。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:120/name",
+          "englishHash": "d765a494fb1f93cf28295376dd5834d84ab181a2d183c55ecb10a445d0d9cced",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:120/skill/title",
+          "englishHash": "d765a494fb1f93cf28295376dd5834d84ab181a2d183c55ecb10a445d0d9cced",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:8ccdfae2c8c8e060/npc/skills/0",
+          "englishHash": "d765a494fb1f93cf28295376dd5834d84ab181a2d183c55ecb10a445d0d9cced",
+          "evidenceHash": "8bc9a8788910f2e30586e1f9e95ac1843049bd9574d518c060b8dea504374f0d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4520/name",
+          "englishHash": "d765a494fb1f93cf28295376dd5834d84ab181a2d183c55ecb10a445d0d9cced",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4520/variants/skill-version:gww:4520/name",
+          "englishHash": "d765a494fb1f93cf28295376dd5834d84ab181a2d183c55ecb10a445d0d9cced",
+          "evidenceHash": "3477b142330b46ce5d762cbfd6d0eb81b0c2b6bc8850fcf9a210797f8c98dc61"
+        }
+      ]
+    },
+    {
+      "source": "\"They're on Fire!\"",
+      "text": "「他們著火了！」",
+      "reason": "固定英文頁14867、修訂2741800；id字面1597、職業Paragon、類型Shout。中文固定來源對應「他們著火了！」。5字段逐欄核對；3個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Leadership、Shout；聽距隊伍成員承受燃燒敵人的傷害減少，不是施加燃燒。Yoannh只在隊伍成員持有Proof of Triumph時出現，三個record不推成三隻同時存在。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:c32e328bc8568cff/npc/skills/5",
+          "englishHash": "da268f2cdc7ae10ac35362c3c9df181a1c74754786c5247863131fe46279662f",
+          "evidenceHash": "a71582028f4bf539bfba0796cc64cdae58153f208d5cc728c6b69db222e4f1fc"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:1200c28099450089/npc/skills/5",
+          "englishHash": "da268f2cdc7ae10ac35362c3c9df181a1c74754786c5247863131fe46279662f",
+          "evidenceHash": "a71582028f4bf539bfba0796cc64cdae58153f208d5cc728c6b69db222e4f1fc"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:1f0d1fcf5ec2ee9a/npc/skills/5",
+          "englishHash": "da268f2cdc7ae10ac35362c3c9df181a1c74754786c5247863131fe46279662f",
+          "evidenceHash": "a71582028f4bf539bfba0796cc64cdae58153f208d5cc728c6b69db222e4f1fc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14867/name",
+          "englishHash": "da268f2cdc7ae10ac35362c3c9df181a1c74754786c5247863131fe46279662f",
+          "evidenceHash": "35b11b6d38bcc095a072c9d073d7fb5aaed6f8a841a49250d3c0918c7c1d8e67"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14867/variants/skill-version:gww:14867/name",
+          "englishHash": "da268f2cdc7ae10ac35362c3c9df181a1c74754786c5247863131fe46279662f",
+          "evidenceHash": "35b11b6d38bcc095a072c9d073d7fb5aaed6f8a841a49250d3c0918c7c1d8e67"
+        }
+      ]
+    },
+    {
+      "source": "Agonizing Chop",
+      "text": "苦痛砍擊",
+      "reason": "固定英文頁7823、修訂2733213；id字面1403、職業Warrior、類型Axe Attack。中文固定來源對應苦痛砍擊。5字段逐欄核對；3個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Axe Mastery、Axe Attack；深度創傷前提只限定中斷，額外傷害另審。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:b537ea07b577ecaf/npc/skills/0",
+          "englishHash": "d7c422d1ae8a97eb8aa939640cd10538f7d8b6dc80269633b43499d413a8b381",
+          "evidenceHash": "9575a3fcbfa9e25eb7626cf814a8de121c0a731cb63c9703b09aa19e149aa6f4"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:cdffcd6e11938b65/npc/skills/0",
+          "englishHash": "d7c422d1ae8a97eb8aa939640cd10538f7d8b6dc80269633b43499d413a8b381",
+          "evidenceHash": "d1baa409e04c99cfae3b0fe8d14d4db80ea5c61c2fcf0107f44bd0c8fbc91c31"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:4:b642258bd6755f0f/npc/skills/0",
+          "englishHash": "d7c422d1ae8a97eb8aa939640cd10538f7d8b6dc80269633b43499d413a8b381",
+          "evidenceHash": "f649f0963a61f029f2936471205ca70abc7e546b58bb710fda8850c2335c614c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7823/name",
+          "englishHash": "d7c422d1ae8a97eb8aa939640cd10538f7d8b6dc80269633b43499d413a8b381",
+          "evidenceHash": "1c418db55705dafc81e02913868e7a6049e6ffb95079d1d836dc08e718f79ef7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7823/variants/skill-version:gww:7823/name",
+          "englishHash": "d7c422d1ae8a97eb8aa939640cd10538f7d8b6dc80269633b43499d413a8b381",
+          "evidenceHash": "1c418db55705dafc81e02913868e7a6049e6ffb95079d1d836dc08e718f79ef7"
+        }
+      ]
+    },
+    {
+      "source": "Air of Disenchantment",
+      "text": "反加持氣息",
+      "reason": "固定英文頁1538、修訂2733062；id字面1656、職業Mesmer、類型Hex Spell。中文固定來源對應反加持氣息。5字段逐欄核對；2個catalog-skill-title、1個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Illusion Magic、Hex Spell；中文舊回充20、延遲施法與結束移除不替代英文回充10、初始移除與加快加持消退。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:77/name",
+          "englishHash": "449c2cbc65da7c078a51623cef064cab1fb596508571779967d1d7c87d44be4b",
+          "evidenceHash": "6d2602ff72b4acbecab6de2526d2546ab3bbc74a475e8126dd4bfd6fcdff7c0c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:77/skill/title",
+          "englishHash": "449c2cbc65da7c078a51623cef064cab1fb596508571779967d1d7c87d44be4b",
+          "evidenceHash": "6d2602ff72b4acbecab6de2526d2546ab3bbc74a475e8126dd4bfd6fcdff7c0c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:569bdd1773274e39/npc/skills/0",
+          "englishHash": "449c2cbc65da7c078a51623cef064cab1fb596508571779967d1d7c87d44be4b",
+          "evidenceHash": "cecb7597eae84ad9cb84cdee60630e4dfa2382f6ff1c3b8af36cf90a10afbdc4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1538/name",
+          "englishHash": "449c2cbc65da7c078a51623cef064cab1fb596508571779967d1d7c87d44be4b",
+          "evidenceHash": "6d2602ff72b4acbecab6de2526d2546ab3bbc74a475e8126dd4bfd6fcdff7c0c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1538/variants/skill-version:gww:1538/name",
+          "englishHash": "449c2cbc65da7c078a51623cef064cab1fb596508571779967d1d7c87d44be4b",
+          "evidenceHash": "6d2602ff72b4acbecab6de2526d2546ab3bbc74a475e8126dd4bfd6fcdff7c0c"
+        }
+      ]
+    },
+    {
+      "source": "Animate Flesh Golem",
+      "text": "操縱血肉高崙",
+      "reason": "固定英文頁3952、修訂2743404；id字面832、職業Necromancer、類型Spell。中文固定來源對應操縱血肉高崙。5字段逐欄核對；2個catalog-skill-title、1個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Death Magic、Spell；技能與Flesh Golem分開，中文舊施展3及一屍體不替代英文1及1至4屍體。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:237/name",
+          "englishHash": "64be6d7fc392f2aa23863c6124d0279883f8c1ad641283913b45095fc5d6a64b",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:237/skill/title",
+          "englishHash": "64be6d7fc392f2aa23863c6124d0279883f8c1ad641283913b45095fc5d6a64b",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:b79e162553061bff/npc/skills/0",
+          "englishHash": "64be6d7fc392f2aa23863c6124d0279883f8c1ad641283913b45095fc5d6a64b",
+          "evidenceHash": "ee16a89a399ba99ee1ab8c3e41ce9790d75033cf54a618f3602c12bcee4d7f31"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3952/name",
+          "englishHash": "64be6d7fc392f2aa23863c6124d0279883f8c1ad641283913b45095fc5d6a64b",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3952/variants/skill-version:gww:3952/name",
+          "englishHash": "64be6d7fc392f2aa23863c6124d0279883f8c1ad641283913b45095fc5d6a64b",
+          "evidenceHash": "2f952781fc439e98d266f7930e9ccb99177650ae897ed9e8cd9c4bb3a539e811"
+        }
+      ]
+    },
+    {
+      "source": "Anthem of Fury",
+      "text": "狂暴聖歌",
+      "reason": "固定英文頁4508、修訂2738945；id字面1553、職業Paragon、類型Chant。中文固定來源對應狂暴聖歌。5字段逐欄核對；2個catalog-skill-title、1個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Leadership、Chant；中文舊所有盟友及1至3怒氣不替代英文party members及2至5。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:115/name",
+          "englishHash": "3cce18c7d82b3529eee9c47891c059f407745402fa00a9edc1256be077deddeb",
+          "evidenceHash": "67c724efed065b0862f95c93b9497e0479802eb93b96075caa9ab8cb8c416911"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:115/skill/title",
+          "englishHash": "3cce18c7d82b3529eee9c47891c059f407745402fa00a9edc1256be077deddeb",
+          "evidenceHash": "67c724efed065b0862f95c93b9497e0479802eb93b96075caa9ab8cb8c416911"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:2b863abb153d51f8/npc/skills/1",
+          "englishHash": "3cce18c7d82b3529eee9c47891c059f407745402fa00a9edc1256be077deddeb",
+          "evidenceHash": "a4a6e390808a5c16453adc850a16815270e11d6786e296db6be8d45f938766c6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4508/name",
+          "englishHash": "3cce18c7d82b3529eee9c47891c059f407745402fa00a9edc1256be077deddeb",
+          "evidenceHash": "67c724efed065b0862f95c93b9497e0479802eb93b96075caa9ab8cb8c416911"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4508/variants/skill-version:gww:4508/name",
+          "englishHash": "3cce18c7d82b3529eee9c47891c059f407745402fa00a9edc1256be077deddeb",
+          "evidenceHash": "67c724efed065b0862f95c93b9497e0479802eb93b96075caa9ab8cb8c416911"
+        }
+      ]
+    },
+    {
+      "source": "Arcane Conundrum",
+      "text": "思緒混亂",
+      "reason": "固定英文頁1554、修訂2733017；id字面36、職業Mesmer、類型Hex Spell。中文固定來源對應思緒混亂。5字段逐欄核對；3個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Illusion Magic、Hex Spell；中文舊回充20與單目標不替代英文30及鄰接範圍，結束回能另審。Wind Rider只列Prophecies且hard mode only，Eye of the North清單沒有此技能。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:1:40182de1bbd92145/npc/skills/0",
+          "englishHash": "8b00ae96d2a5cd01031aa60a52d5f091e69f6d31927419a986c3117ba7072c2d",
+          "evidenceHash": "b77c1c9283613d18443861ef58bb88e517d872a9c16ae7202d9c525c82c78bd3"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:1904360af1cda614/npc/skills/0",
+          "englishHash": "8b00ae96d2a5cd01031aa60a52d5f091e69f6d31927419a986c3117ba7072c2d",
+          "evidenceHash": "0f968066d1f63b5b3720219b4210af9a375744c2db17e07cd258435709a5672f"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:104093b7a479dc0a/npc/skills/0",
+          "englishHash": "8b00ae96d2a5cd01031aa60a52d5f091e69f6d31927419a986c3117ba7072c2d",
+          "evidenceHash": "8d4085a3ba386e8bcc431949a365b3511480125fc86253dc70043fbb033c85eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1554/name",
+          "englishHash": "8b00ae96d2a5cd01031aa60a52d5f091e69f6d31927419a986c3117ba7072c2d",
+          "evidenceHash": "53be525ca8ef0c80d7f043cc7932fa6604d9723b58289eef37e21679cccb4e33"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1554/variants/skill-version:gww:1554/name",
+          "englishHash": "8b00ae96d2a5cd01031aa60a52d5f091e69f6d31927419a986c3117ba7072c2d",
+          "evidenceHash": "53be525ca8ef0c80d7f043cc7932fa6604d9723b58289eef37e21679cccb4e33"
+        }
+      ]
+    },
+    {
+      "source": "Archer's Signet",
+      "text": "射手紋章",
+      "reason": "固定英文頁4266、修訂2726468；id字面1200、職業Ranger、類型Signet。中文固定來源對應射手紋章。5字段逐欄核對；2個catalog-skill-title、1個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Expertise、Signet；中文舊0至24秒及100%不替代英文1至24秒及150%，不是Bow Attack。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:214/name",
+          "englishHash": "c7f351874add6074d30bc031b6b08ed7ccdb6ef01f5007de382a951605010281",
+          "evidenceHash": "b81f6a5e60688c18294b1c12ee76153b5dda2fc7302f71a916f7e2a7e502876c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:214/skill/title",
+          "englishHash": "c7f351874add6074d30bc031b6b08ed7ccdb6ef01f5007de382a951605010281",
+          "evidenceHash": "b81f6a5e60688c18294b1c12ee76153b5dda2fc7302f71a916f7e2a7e502876c"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:2:fa2518f9d3e09d6b/npc/skills/1",
+          "englishHash": "c7f351874add6074d30bc031b6b08ed7ccdb6ef01f5007de382a951605010281",
+          "evidenceHash": "d1b2f27b5131e5158c5d0deddac8c7727b34954f11d310bb10affcbc59707f1e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4266/name",
+          "englishHash": "c7f351874add6074d30bc031b6b08ed7ccdb6ef01f5007de382a951605010281",
+          "evidenceHash": "b81f6a5e60688c18294b1c12ee76153b5dda2fc7302f71a916f7e2a7e502876c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4266/variants/skill-version:gww:4266/name",
+          "englishHash": "c7f351874add6074d30bc031b6b08ed7ccdb6ef01f5007de382a951605010281",
+          "evidenceHash": "b81f6a5e60688c18294b1c12ee76153b5dda2fc7302f71a916f7e2a7e502876c"
+        }
+      ]
+    },
+    {
+      "source": "Assassin's Remedy",
+      "text": "暗殺者療法",
+      "reason": "固定英文頁14559、修訂2703521；id字面1639、職業Assassin、類型Enchantment Spell。中文固定來源對應暗殺者療法。5字段逐欄核對；3個npc-skill-name、1個skill-record-name、1個skill-variant-name分別綁定。固定Critical Strikes、Enchantment Spell；中文舊致命攻擊觸發不替代英文下一批attack skills，PvP版本不納入。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:bb3bc96bfde79769/npc/skills/0",
+          "englishHash": "997c6325a0779a12c8f987a404881643431fa76828e76b05c3b1154a86143d45",
+          "evidenceHash": "7e1ebb6723a7cb4d54417796c5649a50b92580e95520d44324a82446e39ce942"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:f05a624d73b24f0b/npc/skills/0",
+          "englishHash": "997c6325a0779a12c8f987a404881643431fa76828e76b05c3b1154a86143d45",
+          "evidenceHash": "55b4a5df3e965800d80e14a91e8d7b978f020610c529538b0430c493bd53c0ab"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/boss:3:d5619951d86d37ba/npc/skills/0",
+          "englishHash": "997c6325a0779a12c8f987a404881643431fa76828e76b05c3b1154a86143d45",
+          "evidenceHash": "e2f24f69357056f610781fd6907a783aefe59d236fb4aec3bbfc374956489d0e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14559/name",
+          "englishHash": "997c6325a0779a12c8f987a404881643431fa76828e76b05c3b1154a86143d45",
+          "evidenceHash": "d686dc945b080a24e017e366cd764ec134c10f0e6b5c44ec5b72feb412628d67"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14559/variants/skill-version:gww:14559/name",
+          "englishHash": "997c6325a0779a12c8f987a404881643431fa76828e76b05c3b1154a86143d45",
+          "evidenceHash": "d686dc945b080a24e017e366cd764ec134c10f0e6b5c44ec5b72feb412628d67"
+        }
+      ]
+    }
+  ]
+}

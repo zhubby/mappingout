@@ -1,6 +1,6 @@
 /*
  * [INPUT]: 依赖应用布局、主题、翻译说明和共用 Select 触发器。
- * [OUTPUT]: 提供视口内应用框架、地图、详情和双语布局。
+ * [OUTPUT]: 提供視口內框架、地圖、詳情與多行 NPC 同盟地點及掉落條件版式。
  * [POS]: 界面基础样式；菜单浮层由 select.css 定义。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -33,7 +33,7 @@
 .missing-image-label{display:block;margin-top:10px;font-size:9px;color:#839175}
 @media(max-height:850px) and (min-width:801px){.kind-tabs{padding:10px 18px;gap:5px}.kind-tabs button{font-size:9px;padding:4px 8px}.filter-grid{gap:7px;margin-top:8px}.filters{padding-bottom:10px}.filters .select-trigger{padding-top:6px;padding-bottom:6px}.attribute-filter{margin-top:7px}.checkbox-label{margin-top:9px}.result-heading{padding-top:9px;padding-bottom:7px}.search-footer{height:30px}.detail-welcome{padding-top:25px}.welcome-emblem{width:85px;height:85px;margin-bottom:19px}.detail-welcome h2{font-size:21px;margin:12px 0}.welcome-stats{margin-top:18px;padding:18px 0}.discovery-card{margin-top:18px}}
 @media(max-height:680px) and (min-width:801px){.search-box{height:32px}.filter-grid{gap:5px}.filters .select-trigger{padding-top:4px;padding-bottom:4px}.attribute-filter{display:flex!important;align-items:center;gap:8px}.attribute-filter .select-trigger{margin:0;flex:1}.checkbox-label{font-size:8px!important}.search-footer{height:26px}}
-.npc-skill-source { white-space: pre-line; }
+.npc-skill-source, .npc-alliance-locations, .npc-drop-conditions { white-space: pre-line; }
 .detail-stat { white-space: pre-line; }
 
 /* 双语布局必须先于空闲字体加载生效。 */

@@ -4,19 +4,6 @@
   "status": "agent-reviewed-not-in-game-verified",
   "entries": [
     {
-      "source": "Flash Enchantment Spell. (30 seconds.) Your attack skills remove enchantments from knocked-down foes. Initial effect: deals 10…34…40 cold damage to all nearby foes. End effect: nearby foes have Cracked Armor for 1…8…10 seconds.",
-      "text": "閃現加持魔法。持續 30 秒。你的攻擊技能會移除倒地敵人的加持。初始效果：對附近所有敵人造成 10…34…40 點冰凍傷害。結束效果：使附近敵人受到 Cracked Armor，持續 1…8…10 秒。",
-      "reason": "修正閃現加持與冰凍傷害術語；保留攻擊技能須對倒地敵人才移除加持，及初始傷害與結束病症的分別。Cracked Armor 缺可靠中文名，保留英文。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:14391/variants/skill-version:gww:14391/conciseDescription",
-          "englishHash": "d34a4d8309fe3c1b2878900bd04fdf6586ea9935a7d941fce0833c5b77abab02",
-          "evidenceHash": "f6f95a20598fc5c61f6cee98c04345280397cb4aaf6e16236856862e8ea4691b"
-        }
-      ]
-    },
-    {
       "source": "Unlike regular degeneration hexes, Vile Miasma causes a health bar to turn green such as poison or disease, or pink if used from bleeding.\n* Using this skill after Signet of Suffering or Glyph of Immolation will apply this hex.",
       "text": "與一般造成體力衰減的降咒不同，惡劣毒氣會使體力條變成中毒或疾病時的綠色；若藉由流血觸發，則會變成粉紅色。\n* 在苦難紋章或 Glyph of Immolation 之後使用此技能，便能施加此降咒。",
       "reason": "修正體力條、病症與降咒語義，保留綠色和藉流血觸發時粉紅色的異常；將兩個前置技能分開，Glyph of Immolation 無可信中文名則保留英文。",
@@ -147,8 +134,8 @@
     },
     {
       "source": "Hex Spell. (5 seconds.) Each second while hexed, target foe and all foes adjacent to that foe take 1…8…10 damage. Foes take +1…8…10 damage each second this hex is in effect. Ends early if target foe uses a skill.",
-      "text": "降咒魔法。持續 5 秒。目標敵人及其所有緊鄰敵人每秒受到傷害，起始為 1…8…10 點；此降咒每生效一秒，每秒傷害就再增加 1…8…10 點。若目標敵人使用技能，降咒便提早結束。",
-      "reason": "明確第二組傷害是隨每個生效秒數累加，而非重複寫同一固定傷害；保留緊鄰範圍、5 秒及目標使用技能即提早結束。",
+      "text": "降咒魔法。持續 5 秒。目標敵人及其所有緊鄰敵人每秒受到傷害，起始為 1…8…10 點；此降咒每生效一秒，每秒傷害再增加 +1…8…10 點。若目標敵人使用技能，降咒便提早結束。",
+      "reason": "明確第二組傷害是隨每個生效秒數累加，而非重複寫同一固定傷害；保留緊鄰範圍、5 秒及目標使用技能即提早結束。 第375輪：保留每秒遞增傷害的正號與成長數列。",
       "bindings": [
         {
           "dataset": "skills",
@@ -238,8 +225,8 @@
     },
     {
       "source": "Elite Enchantment Spell. Target ally loses 0…7…9 conditions and hex[es]. Conditions and hexes expire 90% faster on that ally (1…3…3 seconds). Disables your Smiting Prayers (20 seconds).",
-      "text": "精英加持魔法。移除目標盟友身上合計 0…7…9 個病症與降咒。在接下來的 1…3…3 秒內，該盟友的病症與降咒加快 90% 失效。禁用你所有懲戒祈禱技能 20 秒。",
-      "reason": "依固定備註的交替移除機制，明確數量為病症與降咒合計，移除英文複數殘留；短文忠實保留加快失效的說明，實際時長錯誤另由 bug 欄位說明。",
+      "text": "精英加持魔法。移除目標盟友身上合計 0…7…9 個病症與降咒。該盟友的病症與降咒提早失效，速度加快 90%，持續 1…3…3 秒。禁用你所有懲戒祈禱技能 20 秒。",
+      "reason": "依固定備註的交替移除機制，明確數量為病症與降咒合計，移除英文複數殘留；短文忠實保留加快失效的說明，實際時長錯誤另由 bug 欄位說明。 第375輪：明寫移除數量是病症與降咒的合計，保留 90% 及 20 秒停用時間。",
       "bindings": [
         {
           "dataset": "skills",
@@ -251,8 +238,8 @@
     },
     {
       "source": "Elite Enchantment Spell. Target ally loses 0…3…4 conditions and hex[es]. Conditions and hexes expire 90% faster on that ally (1…3…3 seconds). Disables your Smiting Prayers (20 seconds).",
-      "text": "精英加持魔法。移除目標盟友身上合計 0…3…4 個病症與降咒。在接下來的 1…3…3 秒內，該盟友的病症與降咒加快 90% 失效。禁用你所有懲戒祈禱技能 20 秒。",
-      "reason": "核對 PvP 只移除合計 0…3…4 個效果，與 PvE 數量分開；保留 1…3…3 秒、90% 及懲戒祈禱禁用 20 秒，機制 bug 由獨立欄位保留。",
+      "text": "精英加持魔法。移除目標盟友身上合計 0…3…4 個病症與降咒。該盟友的病症與降咒提早失效，速度加快 90%，持續 1…3…3 秒。禁用你所有懲戒祈禱技能 20 秒。",
+      "reason": "核對 PvP 只移除合計 0…3…4 個效果，與 PvE 數量分開；保留 1…3…3 秒、90% 及懲戒祈禱禁用 20 秒，機制 bug 由獨立欄位保留。 第375輪：明寫移除數量是病症與降咒的合計，保留 PvP 數列、90% 及 20 秒停用時間。",
       "bindings": [
         {
           "dataset": "skills",
@@ -443,19 +430,6 @@
       ]
     },
     {
-      "source": "Spell. Projectile: deals 40…50 damage to target and adjacent foes. Deals 45…70 more damage and inflicts Cracked Armor condition (14…20 seconds) to Destroyers.",
-      "text": "咒文魔法。投射物：對目標及緊鄰敵人造成 40…50 點傷害。對毀滅者額外造成 45…70 點傷害，並施加 Cracked Armor 病症，持續 14…20 秒。",
-      "reason": "修正 Destroyers 的驅逐艦誤譯為毀滅者；保留投射物、緊鄰傷害及只對毀滅者的額外傷害與病症，未證實中文病症名保留英文。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:63802/variants/skill-version:gww:63802/conciseDescription",
-          "englishHash": "83f51b1939120624e1e9abc3fc91f3e77b723cb5ace72cbf1f7fd5d2eb2abf6f",
-          "evidenceHash": "410b9421889ff0aab8a9c7a10ad48ef97b44e64f92a075deb5a2b073395733a1"
-        }
-      ]
-    },
-    {
       "source": "Skill. You gain 0…64…80 Health and lose one hex and one condition for each enchantment on you (maximum 1…7…8 hexes and conditions). You lose all enchantments.",
       "text": "技能。你身上每有一項加持，就獲得 0…64…80 點體力，並移除一個降咒與一個病症；最多移除 1…7…8 個降咒與病症。你會失去所有加持。",
       "reason": "修正魅力為加持；保留每項加持分別給予體力、移除一咒及一病症，與獨立移除上限，不將全部加持損失誤作只移除部分。",
@@ -482,20 +456,27 @@
       ]
     },
     {
-      "source": "For 10 seconds, target foe and adjacent foes take ◆ damage whenever they use a skill and ◆ additional damage if not under the effects of another Mesmer hex",
-      "text": "持續 10 秒。目標敵人與緊鄰敵人每次使用技能時，受到 ◆ 點傷害；若未受到其他幻術師降咒影響，還會受到 ◆ 點額外傷害。",
-      "reason": "核對兩模式共用占位文字；補回現譯遺漏的第二個 ◆，分別保留基礎與條件額外傷害，不以固定數值取代動態占位。",
+      "source": "For 10 seconds, target foe and adjacent foes take 15…39…45 damage whenever they use a skill and 5…41…50 additional damage if not under the effects of another Mesmer hex",
+      "text": "持續 10 秒。目標敵人與緊鄰敵人每次使用技能時，受到 15…39…45 點傷害；若未受到其他幻術師降咒影響，還會受到 5…41…50 點額外傷害。",
+      "reason": "核對兩模式共用占位文字；補回現譯遺漏的第二個 ◆，分別保留基礎與條件額外傷害，不以固定數值取代動態占位。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1510/variants/skill-version:gww:1510/effects/fixed:3/condition",
-          "englishHash": "0354c201212191c01e70bda2888fba1db8f3824abc40a05c66bcca8d700e72e1",
+          "englishHash": "02fad7099e5ea276fa07f4e8f3ab0275fc9b089abd3d8de86f5cc822b87f8eb3",
           "evidenceHash": "0faf2387c821c4942f5c832d0ec126d92cd32640f433cc4e7032c5102aeaadef"
-        },
+        }
+      ]
+    },
+    {
+      "source": "For 10 seconds, target foe and adjacent foes take 10…26…30 damage whenever they use a skill and 5…33…40 additional damage if not under the effects of another Mesmer hex",
+      "text": "持續 10 秒。目標敵人與緊鄰敵人每次使用技能時，受到 10…26…30 點傷害；若未受到其他幻術師降咒影響，還會受到 5…33…40 點額外傷害。",
+      "reason": "核對兩模式共用占位文字；補回現譯遺漏的第二個 ◆，分別保留基礎與條件額外傷害，不以固定數值取代動態占位。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1510/variants/skill-version:gww:268907/effects/fixed:2/condition",
-          "englishHash": "0354c201212191c01e70bda2888fba1db8f3824abc40a05c66bcca8d700e72e1",
+          "englishHash": "89370868762204b41ede6bfd2ffb9a6d7a249543ca57576f9b0148b50706498c",
           "evidenceHash": "3bbe08b8911da7957730f9d2ab679e99dbdb4541b5c26f942d3c4d4f71d727e5"
         }
       ]
@@ -553,32 +534,32 @@
       ]
     },
     {
-      "source": "If target foe is not under the effects of an enchantment when this hex is applied, that foe takes ◆ damage and all adjacent foes take 75% of that damage",
-      "text": "施加此降咒時，若目標敵人未受到加持影響，該敵人便受到 ◆ 點傷害，所有緊鄰敵人則受到該傷害的 75%。",
-      "reason": "核對四個占位綁定均使用同一英文；保留 ◆、施咒當下沒有加持的條件與緊鄰敵人承受 75% 的比例。",
+      "source": "If target foe is not under the effects of an enchantment when this hex is applied, that foe takes 10…82…100 damage and all adjacent foes take 75% of that damage",
+      "text": "施加此降咒時，若目標敵人未受到加持影響，該敵人便受到 10…82…100 點傷害，所有緊鄰敵人則受到該傷害的 75%。",
+      "reason": "核對四個占位綁定均使用同一英文；保留 ◆、施咒當下沒有加持的條件與緊鄰敵人承受 75% 的比例。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1476/variants/skill-version:gww:1476/effects/fixed:4/label",
-          "englishHash": "fb408f0bb60d98d83a7b41be7850c72a3da2824728559b87ab2d50566727bc9d",
+          "englishHash": "a1684529c9161db35b1ef7f3b7d71547a9db822ed2c2242281a1885767661ce5",
           "evidenceHash": "27ce48c8e4b805b489cb90072d55d95046690e23580f0b0ea23a9eb1645cbed8"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1476/variants/skill-version:gww:253948/effects/fixed:4/label",
-          "englishHash": "fb408f0bb60d98d83a7b41be7850c72a3da2824728559b87ab2d50566727bc9d",
+          "englishHash": "a1684529c9161db35b1ef7f3b7d71547a9db822ed2c2242281a1885767661ce5",
           "evidenceHash": "33616332144a51f084c1982c345452e2cb50cd15a70bb065354ae3ce65cb8170"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1476/variants/skill-version:gww:1476/effects/fixed:4/condition",
-          "englishHash": "fb408f0bb60d98d83a7b41be7850c72a3da2824728559b87ab2d50566727bc9d",
+          "englishHash": "a1684529c9161db35b1ef7f3b7d71547a9db822ed2c2242281a1885767661ce5",
           "evidenceHash": "27ce48c8e4b805b489cb90072d55d95046690e23580f0b0ea23a9eb1645cbed8"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:1476/variants/skill-version:gww:253948/effects/fixed:4/condition",
-          "englishHash": "fb408f0bb60d98d83a7b41be7850c72a3da2824728559b87ab2d50566727bc9d",
+          "englishHash": "a1684529c9161db35b1ef7f3b7d71547a9db822ed2c2242281a1885767661ce5",
           "evidenceHash": "33616332144a51f084c1982c345452e2cb50cd15a70bb065354ae3ce65cb8170"
         }
       ]

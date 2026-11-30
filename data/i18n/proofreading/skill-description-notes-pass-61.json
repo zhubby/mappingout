@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Hex Spell. For the next 4…15…18 seconds, target foe attacks 50% slower, and that foe suffers -1…3…3 Health degeneration.",
+      "text": "降咒魔法。接下來 4…15…18 秒，目標敵人的攻擊減緩 50%，並受到 -1…3…3 體力衰減。",
+      "reason": "現譯「攻擊50%的速度會變慢」語序無法清楚限定攻擊減緩幅度。沿同頁第59輪條件owner改為攻擊減緩50%；保留下一段期限與負衰減。固定Notes的預期輸出降低33%是說明，不換入正文，也不宣稱每秒攻擊次數減半。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15393/variants/skill-version:gww:15393/description",
+          "englishHash": "cd6727984581ffde5270d5f9787c261c4deeb5cf8a962ca357f154ffe4945944",
+          "evidenceHash": "889716d38acfb639f9c327a786c59113238bafbcf74fe9608cb97e700770b350"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 5…17…20 seconds, target foe suffers -1…7…8 Health degeneration and takes 100% longer to activate skills.",
+      "text": "精英降咒魔法。持續 5…17…20 秒，目標敵人受到 -1…7…8 體力衰減，啟用技能所需時間增加 100%。",
+      "reason": "三個binding同屬PvE固定修訂，但catalog與skills舊譯不同。明示目標敵人，沿相鄰owner表達啟用技能所需時間增加100%，與冷卻及效果持續時間分開。保留5…17…20秒與-1…7…8；catalog原U+2212負號逐binding保留為前態，提案使用固定英文ASCII負號。不把PvE Notes的攻擊技能例外塞入正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:187/description",
+          "englishHash": "a8d0467676c11919406e0ba73a0012c12ad9d86190dbbe9525e36860fde5660f",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:187/skill/description",
+          "englishHash": "a8d0467676c11919406e0ba73a0012c12ad9d86190dbbe9525e36860fde5660f",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:1610/description",
+          "englishHash": "a8d0467676c11919406e0ba73a0012c12ad9d86190dbbe9525e36860fde5660f",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 4…14…16 seconds, target foe suffers -1…7…8 Health degeneration and takes 100% longer to activate skills.",
+      "text": "精英降咒魔法。持續 4…14…16 秒，目標敵人受到 -1…7…8 體力衰減，啟用技能所需時間增加 100%。",
+      "reason": "兩個binding同屬PvP固定修訂；保留其4…14…16秒，不套入PvE期限。沿相鄰owner表達啟用技能所需時間增加100%，不混為冷卻。catalog與skills的不同前態及負號均逐binding保存；提案使用固定英文ASCII負號。PvP本頁無Notes，PvE例外僅作標示的兄弟上下文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:187/skill/pvp/description",
+          "englishHash": "39b2b6021b623cb6acbd00bd757aa86a867b052d4aa28ae4c61693400870d246",
+          "evidenceHash": "19e326e38e08a28145545e16585c1434a1bff976369e7283dfc42d80a2e3f161"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:253922/description",
+          "englishHash": "39b2b6021b623cb6acbd00bd757aa86a867b052d4aa28ae4c61693400870d246",
+          "evidenceHash": "19e326e38e08a28145545e16585c1434a1bff976369e7283dfc42d80a2e3f161"
+        }
+      ]
+    },
+    {
+      "source": "Skill. For 18…25 seconds, you and your pet attack 25% faster and have +1…3 Health regeneration.",
+      "text": "技能。持續 18…25 秒，你與寵物攻擊加快 25%，並獲得 +1…3 體力再生。",
+      "reason": "現譯「可以更快地攻擊25%」語序生硬。沿相鄰條件owner寫你與寵物攻擊加快25%，兩者同獲再生，保留18…25秒及+1…3。Notes的寵物須存活是啟用限制，不擅自加進固定正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:376/description",
+          "englishHash": "7d0d8db7aa990bf3d6ff1c877e67e80408211f650c034d4b4f7fbeeaff8e2dc4",
+          "evidenceHash": "c664bf37f5e606914420278838073a60a23b65da5fe4aad3a5bedafffc80b3fb"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:376/skill/description",
+          "englishHash": "7d0d8db7aa990bf3d6ff1c877e67e80408211f650c034d4b4f7fbeeaff8e2dc4",
+          "evidenceHash": "c664bf37f5e606914420278838073a60a23b65da5fe4aad3a5bedafffc80b3fb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41113/variants/skill-version:gww:41113/description",
+          "englishHash": "7d0d8db7aa990bf3d6ff1c877e67e80408211f650c034d4b4f7fbeeaff8e2dc4",
+          "evidenceHash": "c664bf37f5e606914420278838073a60a23b65da5fe4aad3a5bedafffc80b3fb"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. You are Blinded for 5 seconds. For 10 seconds, you gain +7…10 Health regeneration and +40 armor.",
+      "text": "加持魔法。你受到盲目影響，持續 5 秒。持續 10 秒，你獲得 +7…10 體力再生與 +40 護甲。",
+      "reason": "Blinded是既有盲目病症，不是一般資訊被矇蔽。沿同頁第60輪簡述及條件owner寫施放者受到盲目影響，並將5秒病症與10秒增益分清。+7…10再生、+40護甲及五個同英文binding都保持；取得與圖示Notes不混入效果。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:359/description",
+          "englishHash": "5afdf31f180ddccf81b3435bfe30f0c684d3f7cbe11a43d0c2059be71b0feaf1",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:360/description",
+          "englishHash": "5afdf31f180ddccf81b3435bfe30f0c684d3f7cbe11a43d0c2059be71b0feaf1",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:359/skill/description",
+          "englishHash": "5afdf31f180ddccf81b3435bfe30f0c684d3f7cbe11a43d0c2059be71b0feaf1",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:360/skill/description",
+          "englishHash": "5afdf31f180ddccf81b3435bfe30f0c684d3f7cbe11a43d0c2059be71b0feaf1",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41154/variants/skill-version:gww:41154/description",
+          "englishHash": "5afdf31f180ddccf81b3435bfe30f0c684d3f7cbe11a43d0c2059be71b0feaf1",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 20 seconds, you have +24 armor and +1…3…4 Health regeneration. Vow of Piety renews whenever an enchantment on you ends.",
+      "text": "加持魔法。持續 20 秒，你獲得 +24 護甲與 +1…3…4 體力再生。你身上的加持每次結束時，Vow of Piety 便會續期。",
+      "reason": "armor沿同頁owner使用護甲；renews沿Renewal與第60輪簡述owner使用續期，不用軟體更新語義。固定正文有明確Vow of Piety名稱但沒有其名稱owner，因此保留完整英文，限定你身上的加持結束時續期。Notes的其他加持自行續期反例與元素加持異常不併入正文；20、+24、+1…3…4及順序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14396/variants/skill-version:gww:14396/description",
+          "englishHash": "e716005b5c06a73cb352fe2ba20f00290cae60589b236effa6a0b836f79c1830",
+          "evidenceHash": "891e43b25f5aff521ee18c18945731cdc4219cfb48ca075c7ab416ff2a917a22"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (5…17…20 seconds.) Target foe moves and attacks 50% slower and has -1…7…8 Health degeneration.",
+      "text": "精英降咒魔法。持續 5…17…20 秒，目標敵人的移動與攻擊均減緩 50%，並受到 -1…7…8 體力衰減。",
+      "reason": "現譯「移動和攻擊50%的速度較慢」語序不清。保留PvE同時減緩移動與攻擊的兩項效果，沿同頁第59輪條件owner寫均減緩50%，不另定義攻擊頻率公式。期限與-1…7…8衰減保持，不套用PvP數列。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:23/skill/conciseDescription",
+          "englishHash": "6b31ffc5536e50cdd4bdd065708e8b281d5a6fbba4e79cfe831d3fac64bcea31",
+          "evidenceHash": "d45b36fb7afed1d717a426746efeb9172cce1a9589ef814caae6d2e8443779e0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1562/variants/skill-version:gww:1562/conciseDescription",
+          "englishHash": "6b31ffc5536e50cdd4bdd065708e8b281d5a6fbba4e79cfe831d3fac64bcea31",
+          "evidenceHash": "d45b36fb7afed1d717a426746efeb9172cce1a9589ef814caae6d2e8443779e0"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (5…17…20 seconds.) Target foe moves 50% slower and has -2…5…6 Health degeneration.",
+      "text": "精英降咒魔法。持續 5…17…20 秒，目標敵人的移動速度降低 50%，並受到 -2…5…6 體力衰減。",
+      "reason": "現譯把50%插在移動動詞之前，改為明確的移動速度降低50%。PvP固定正文與簡述都只有移動減速，不能加入PvE的攻擊減緩。5…17…20秒與-2…5…6衰減保持；PvP本頁無Notes。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:23/skill/pvp/conciseDescription",
+          "englishHash": "9ec486aab4c6e2c0f91dc9697ef511a67c85ebf7c23429cc70ea2d19496419fb",
+          "evidenceHash": "6646292a6e421af561cac8125440491783db21967c0dc9cfc7ff0f169e431ed5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1562/variants/skill-version:gww:253947/conciseDescription",
+          "englishHash": "9ec486aab4c6e2c0f91dc9697ef511a67c85ebf7c23429cc70ea2d19496419fb",
+          "evidenceHash": "6646292a6e421af561cac8125440491783db21967c0dc9cfc7ff0f169e431ed5"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (4…15…18 seconds.) Target foe attacks 50% slower and has -1…3…3 Health degeneration.",
+      "text": "降咒魔法。持續 4…15…18 秒，目標敵人的攻擊減緩 50%，並受到 -1…3…3 體力衰減。",
+      "reason": "現譯「攻擊50%的速度較慢」語序不清。沿相鄰條件owner保留攻擊減緩50%，與-1…3…3衰減分開。固定Notes預期輸出降低33%不替換正文百分比，也不把此句說成攻擊次數減半。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15393/variants/skill-version:gww:15393/conciseDescription",
+          "englishHash": "c8e68e5b8991d407f223173e31b821b19cbcc0d20752dae9eb465ee90e6dc4c2",
+          "evidenceHash": "889716d38acfb639f9c327a786c59113238bafbcf74fe9608cb97e700770b350"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (5…17…20 seconds.) Causes -1…7…8 Health degeneration and doubles skill activation time.",
+      "text": "精英降咒魔法。 （5…17…20 秒。） 導致 -1…7…8 體力衰減效果並使技能啟動時間加倍。",
+      "reason": "現譯已完整保留PvE期限、負衰減及技能啟動時間加倍，沒有混為冷卻或效果期限。啟動時間在此可讀且與來源activation time一致，不為語氣統一改文；PvE攻擊技能例外仍留在Notes。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:187/skill/conciseDescription",
+          "englishHash": "f18b7fc6029097a3f460c07a2d26a89b5c689cdfd1ec71477721443620b33f8d",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:1610/conciseDescription",
+          "englishHash": "f18b7fc6029097a3f460c07a2d26a89b5c689cdfd1ec71477721443620b33f8d",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (4…14…16 seconds.) Causes -1…7…8 Health degeneration and doubles skill activation time.",
+      "text": "精英降咒魔法。 （4…14…16 秒。） 導致 -1…7…8 體力衰減效果並使技能啟動時間加倍。",
+      "reason": "現譯已完整保留PvP的4…14…16秒、負衰減及技能啟動時間加倍，沒有加入PvE期限或未在本頁列出的例外。不為語氣統一改文；PvP本頁無Notes。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:187/skill/pvp/conciseDescription",
+          "englishHash": "4dc7120d1a642fec2f3cad0912f4882fcf75daed5a0bc87b7782496c39a38b6c",
+          "evidenceHash": "19e326e38e08a28145545e16585c1434a1bff976369e7283dfc42d80a2e3f161"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:253922/conciseDescription",
+          "englishHash": "4dc7120d1a642fec2f3cad0912f4882fcf75daed5a0bc87b7782496c39a38b6c",
+          "evidenceHash": "19e326e38e08a28145545e16585c1434a1bff976369e7283dfc42d80a2e3f161"
+        }
+      ]
+    },
+    {
+      "source": "Skill. (18…25 seconds.) You and your pet attack 25% faster and have +1…3 Health regeneration.",
+      "text": "技能。持續 18…25 秒，你與寵物攻擊加快 25%，並獲得 +1…3 體力再生。",
+      "reason": "現譯「更快地攻擊25%」語序生硬。沿同頁條件owner寫你與寵物攻擊加快25%，兩者同獲+1…3體力再生。期限18…25秒保持，不將寵物存活Notes補入固定簡述。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:3:376/skill/conciseDescription",
+          "englishHash": "e9d59349686a88377c5101988ee5dbc7cdfc5aaf7c8f66a65f3701a89de2955e",
+          "evidenceHash": "c664bf37f5e606914420278838073a60a23b65da5fe4aad3a5bedafffc80b3fb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41113/variants/skill-version:gww:41113/conciseDescription",
+          "englishHash": "e9d59349686a88377c5101988ee5dbc7cdfc5aaf7c8f66a65f3701a89de2955e",
+          "evidenceHash": "c664bf37f5e606914420278838073a60a23b65da5fe4aad3a5bedafffc80b3fb"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (5…11…13 seconds.) +3…9…10 Health regeneration and +20…40…45 armor.",
+      "text": "精英加持魔法。持續 5…11…13 秒。+3…9…10 體力再生與 +20…40…45 護甲。",
+      "reason": "同頁Armor及效果條件owner均採護甲，將裝甲改為護甲。簡述明載+20…40…45護甲，完整正文則無前導+；本條只按簡述保存兩個+及全部數列，不從正文改寫符號，也不補簡述未寫的目標。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:13/skill/conciseDescription",
+          "englishHash": "e0b24fdfc55a33d0be9b41af5dfee28473e1b9e0864bf8faea169cb6e295be59",
+          "evidenceHash": "d013d367d01a83d3bfb5be8dd4d4e8a1fc4641c040fbd7dd9e2b9ff25a4d3e05"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1486/variants/skill-version:gww:1486/conciseDescription",
+          "englishHash": "e0b24fdfc55a33d0be9b41af5dfee28473e1b9e0864bf8faea169cb6e295be59",
+          "evidenceHash": "d013d367d01a83d3bfb5be8dd4d4e8a1fc4641c040fbd7dd9e2b9ff25a4d3e05"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (1…13…16 seconds.) Target foe has -1…3…4 Health degeneration and takes 5…17…20 damage while moving.",
+      "text": "精英降咒魔法。 （1…13…16 秒。）目標敵人具有 -1…3…4 體力衰減效果並在移動時受到 5…17…20 傷害。",
+      "reason": "現譯已把「在移動時」只接到後一筆傷害，沒有把體力衰減限於移動。負衰減、期限及傷害數列均正確；每秒頻率在固定Notes另述，不補進簡述。不為語氣改文，保留現譯。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:236/skill/conciseDescription",
+          "englishHash": "a6b6aed615e7719adc862a5dc2a718944a1918a49d1fdaaf3ffd5266db465453",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4312/variants/skill-version:gww:4312/conciseDescription",
+          "englishHash": "a6b6aed615e7719adc862a5dc2a718944a1918a49d1fdaaf3ffd5266db465453",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. (3…7…8 seconds.) +2…4…4 Health regeneration. 50% chance to block.",
+      "text": "武裝魔法。持續 3…7…8 秒。+2…4…4 體力再生。50% 格擋機率。",
+      "reason": "Weapon Spell沿既有種類owner採武裝魔法，50% chance to block沿同頁正文owner採格擋機率。保留3…7…8秒與+2…4…4再生。PvE簡述沒有攻擊終止句，不從PvP添加；英文簡述也沒有技能專名，不額外補名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2980/variants/skill-version:gww:2980/conciseDescription",
+          "englishHash": "a3faeb09d2219278a982bf888d8a2e7390eb756fff2a1b2aa0928e4e511fa712",
+          "evidenceHash": "607c7d49974b5e27e8a6a61db0a03988a6f43084f9bd30f9b264c59ba5b118ed"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. (3…7…8 seconds.) +2…4…4 Health regeneration. 50% chance to block. Ends if target ally attacks.",
+      "text": "武裝魔法。持續 3…7…8 秒。+2…4…4 體力再生。50% 格擋機率。若目標盟友攻擊，此武裝魔法便會結束。",
+      "reason": "Weapon Spell沿既有種類owner採武裝魔法，50% chance to block採格擋機率。保留目標盟友攻擊便結束的PvP條件，不要求命中，不把攻擊者改成施放者；3…7…8秒、+2…4…4與50%保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2980/variants/skill-version:gww:154809/conciseDescription",
+          "englishHash": "84d891862e3307f90451c0c2bb0c5fae7f08f5dbb34e9edb19977914694f5877",
+          "evidenceHash": "cd5096d03ddf121add34b99bd0959edfb351e3e3f5df350aa54cb9ed8edd71cf"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. For the next [[MO:growth:0:var1]] seconds, target foe attacks 50% slower, and that foe suffers [[MO:growth:0:var2]] Health degeneration.",
+      "text": "降咒魔法。接下來 [[MO:growth:0:var1]] 秒，目標敵人的攻擊減緩 50%，並受到 [[MO:growth:0:var2]] 體力衰減。",
+      "reason": "固定正文將兩個MO依序綁定持續時間與體力衰減。舊譯「攻擊50%的速度會變慢」語序不明，改用第59輪相鄰owner的「攻擊減緩50%」。保留來源的50%措辭，不換算成傷害減半或另加33%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15393/variants/skill-version:gww:15393/descriptionTemplate",
+          "englishHash": "60cdb97e40b8aeb1bd0b285a353a489ea314ce576c17788a4bc4c320653737fd",
+          "evidenceHash": "889716d38acfb639f9c327a786c59113238bafbcf74fe9608cb97e700770b350"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, target foe and all nearby foes suffer [[MO:growth:0:var2]] Health degeneration, and gain 25% less benefit from healing.",
+      "text": "精英降咒魔法。持續 [[MO:growth:0:var1]] 秒，目標敵人與附近所有敵人受到 [[MO:growth:0:var2]] 體力衰減，獲得的治療效果降低 25%。",
+      "reason": "舊譯「獲得較少的25%效果」會混淆減少25%與只獲25%。固定英文是治療收益減少25%；目標與附近所有敵人均承受衰減和治療減益。用詞與第59輪效果條件及第60輪簡述owner一致，只新增本模板的裁決。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4054/variants/skill-version:gww:4054/descriptionTemplate",
+          "englishHash": "a830b39fe6701b7c81af82915a731ff041c790629862c81a631ddb3015bebe2d",
+          "evidenceHash": "1b63fde8ece3653c749d197a81fc2bf53d5149d2af741e5ccf211f4d8418a187"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, target foe suffers [[MO:growth:0:var2]] Health degeneration and takes 100% longer to activate skills.",
+      "text": "精英降咒魔法。持續 [[MO:growth:0:var1]] 秒，目標敵人受到 [[MO:growth:0:var2]] 體力衰減，啟用技能所需時間增加 100%。",
+      "reason": "舊譯的100%增時方向正確；改為第59輪owner已採用的「啟用技能所需時間增加100%」，避免把activation與技能冷卻混用。相同模板同時綁定PvE與PvP，兩個MO必須分別使用各variant的數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:1610/descriptionTemplate",
+          "englishHash": "15909f6ac76badad0dd8862696be88022ad19c8b03238babfde20073b50dabd5",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:253922/descriptionTemplate",
+          "englishHash": "15909f6ac76badad0dd8862696be88022ad19c8b03238babfde20073b50dabd5",
+          "evidenceHash": "19e326e38e08a28145545e16585c1434a1bff976369e7283dfc42d80a2e3f161"
+        }
+      ]
+    },
+    {
+      "source": "Skill. For [[MO:growth:0:var1]] seconds, you and your pet attack 25% faster and have [[MO:growth:0:var2]] Health regeneration.",
+      "text": "技能。持續 [[MO:growth:0:var1]] 秒，你與寵物攻擊加快 25%，並獲得 [[MO:growth:0:var2]] 體力再生。",
+      "reason": "修正「可以更快地攻擊25%」的語序，明示施放者與寵物均獲得攻擊加快與體力再生。兩個MO依序仍是期限與再生；用詞對齊第59輪效果owner。 與同頁完整正文保持相同的受益者措辭；機制、代詞指向與動態身份保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41113/variants/skill-version:gww:41113/descriptionTemplate",
+          "englishHash": "defba6d1d2c233be3f405c2df6d928d394180cd0ca8cb473a3adce9f7e159341",
+          "evidenceHash": "c664bf37f5e606914420278838073a60a23b65da5fe4aad3a5bedafffc80b3fb"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. You are Blinded for 5 seconds. For 10 seconds, you gain [[MO:growth:0:var1]] Health regeneration and +40 armor.",
+      "text": "加持魔法。你受到盲目影響，持續 5 秒。持續 10 秒，你獲得 [[MO:growth:0:var1]] 體力再生與 +40 護甲。",
+      "reason": "Blinded是盲目病症，不是一般的矇蔽。採既有Blind術語與第60輪盲目條件owner；分開5秒病症與10秒增益，並保留+40正號和原MO。 明示增益受益者為施放者，與完整正文保持一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41154/variants/skill-version:gww:41154/descriptionTemplate",
+          "englishHash": "c041c814bfd68ada1c5694d9c69af09588f6e12b191414a61bd1aacb129c4bf2",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For [[MO:growth:0:var1]] seconds, target ally gains [[MO:growth:0:var2]] Health regeneration and [[MO:growth:0:var3]] armor.",
+      "text": "精英加持魔法。持續 [[MO:growth:0:var1]] 秒，目標盟友獲得 [[MO:growth:0:var2]] 體力再生與 [[MO:growth:0:var3]] 護甲。",
+      "reason": "刪除舊譯把再生MO與體力再生拆開的頓號。三個MO依序修飾期限、再生與護甲，受益者保持目標盟友；不從簡述額外加入正文未寫的護甲正號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1486/variants/skill-version:gww:1486/descriptionTemplate",
+          "englishHash": "e112f237edfb26fdb2c9c041b4b995a61f68cdee7103df6fa22c6b7719a5bd72",
+          "evidenceHash": "d013d367d01a83d3bfb5be8dd4d4e8a1fc4641c040fbd7dd9e2b9ff25a4d3e05"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 20 seconds, you have +24 armor and [[MO:growth:0:var1]] Health regeneration. Vow of Piety renews whenever an enchantment on you ends.",
+      "text": "加持魔法。持續 20 秒，你獲得 +24 護甲與 [[MO:growth:0:var1]] 體力再生。你身上的加持每次結束時，Vow of Piety 便會續期。",
+      "reason": "將「更新」改為效果續期，與同頁完整正文及既有Renewal術語一致；保留20秒、+24護甲與再生MO。Vow of Piety未有單獨中文名稱owner，採固定英文專名，不沿用未核名的虔誠誓言。固定正文沒有另述重施機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14396/variants/skill-version:gww:14396/descriptionTemplate",
+          "englishHash": "e4bc5e665de1557effc1b06087cc8322c0e2ee885483f0af99ca5c5b00bb1825",
+          "evidenceHash": "891e43b25f5aff521ee18c18945731cdc4219cfb48ca075c7ab416ff2a917a22"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This skill will affect summoned creatures, like spirits or minions, if used by a summoned ally, such as the Imperial Guard Captain.",
+      "text": "異常：由召喚出的盟友（例如 Imperial Guard Captain）使用時，此技能也會影響靈或不死僕從等召喚生物。",
+      "reason": "完整保留由召喚盟友使用時的限定，不能泛化成一般施放者也會影響召喚物。Spirit與Minion分別沿用已審術語「靈」與「不死僕從」；Imperial Guard Captain依第60輪同頁完整Notes保留英文身份，不沿用未證實中文職銜。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14923/variants/skill-version:gww:14923/notes/2",
+          "englishHash": "616066e49b4f63d62739f20dfd0cc5f0c51a0946da52bb8a7530b6661bd3d699",
+          "evidenceHash": "325c0973310d3e759dc5b41c39eade2c39509204136908ef72a9c20520de59f0"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The concise description omits that the additional damage only applies to attacks.",
+      "text": "異常：簡述未提及額外傷害只適用於攻擊。",
+      "reason": "舊譯已保留only applies to attacks的限制；將「簡潔的描述」對齊現行介面術語「簡述」，與第60輪同頁完整Notes的句子一致。只說明簡述遺漏，不改寫固定簡述來源或將額外傷害延伸至咒文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313334/variants/skill-version:gww:313334/notes/2",
+          "englishHash": "00465e587308fd0bf73e1fa546d08448fd97f3f846b23580a486ad513c1513a0",
+          "evidenceHash": "087f4331e1de2d6319916f7331d39d395d1597454257de0cf0374b1688430835"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This is the only skill that has health degeneration shown with positive value in the description.",
+      "text": "異常：這是唯一在說明中以正數表示體力衰減的技能。",
+      "reason": "Health degeneration採已審術語「體力衰減」，不是一般生命值下降。固定來源明示此技能在說明中用正數表示衰減，故保留其異常說法，不替英文正文或動態值補負號；與既有完整Notes最後一句一致。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41105/variants/skill-version:gww:41105/notes/1",
+          "englishHash": "82fd4367df974794d5d3a05ae3560947d6cc97ba6bff5b8c56b5056d41565257",
+          "evidenceHash": "a8ca8277e906662ee316c502d3113a327ad6780f1f98ebf76b358e4db2bf74a1"
+        }
+      ]
+    },
+    {
+      "source": "* Attacking while under the effects of Illusionary Weaponry will not cause this enchantment to end.",
+      "text": "* 受到 Illusionary Weaponry 效果影響時進行攻擊，不會使此加持結束。",
+      "reason": "保留不會結束的否定與攻擊行為條件。Illusionary Weaponry未有單獨中文名稱owner；固定Notes明確連結該技能，改用完整英文，不沿用未核名的幻象武器。既有正文的一般命中終止規則保持，本句是獨立例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12404/variants/skill-version:gww:12404/notes/0",
+          "englishHash": "77ea936f280beff7e0dd0100f4c6e3ca7b9d58014e50f7d003b7e6396bb0f63c",
+          "evidenceHash": "ffa3af2e60e19bee8f1c017da87b93fbebf09785a03f6da97f7bc63d7018df68"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Monsters won't cast Migraine on you when at least five of your skills are recharging.",
+      "text": "異常：當你至少有五個技能正在冷卻時，怪物不會對你施放 Migraine。",
+      "reason": "recharging指技能冷卻，不是能量充電；at least five保留至少五個的門檻。Migraine依第60輪同頁完整Notes使用完整英文名稱，不沿用未核名的頭痛。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:1610/notes/2",
+          "englishHash": "f3e0380a946d25ba839d3ffd40fc0b6cad5de6d3b223313bb0b862996338a285",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        }
+      ]
+    },
+    {
+      "source": "When having less than 50% health, the block chance applies immediately while the health regeneration is delayed. Using any skill or swapping from a vampiric weapon to a non-vampiric one will provide you the proper health regeneration immediately.\n* Heroes usually will wait until their health is below 30%, rather than below 50%, to start casting this, and they do not reserve energy to cast it. This typically means that heroes will die without ever managing to successfully cast it.",
+      "text": "體力低於 50% 時，格擋機率立即生效，但體力再生會延遲。使用任何技能，或將吸血武器換成非吸血武器，便會立即獲得應有的體力再生。\n* 英雄通常會等到體力低於 30%，而非低於 50% 時，才開始施放此技能，且不會預留施放此技能所需的能量。這通常會使英雄在成功施放此技能之前就死亡。",
+      "reason": "Health regeneration明確譯為體力再生，與即時恢復分開；vampiric是吸血武器屬性，不是吸血鬼武器。保留格擋立即生效、再生延遲及兩種立即取得再生的方法。英雄段保留30%與50%的對比、不預留能量，以及usually和typically的通常語氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16279/variants/skill-version:gww:16279/notes/0",
+          "englishHash": "a3d8cd013806e6d562bf3cfac7ffc0c100833eab46af502f7fb8db4de4066f72",
+          "evidenceHash": "bf1bad6c9c3ad168154a34c69d571c00f55f0e8be822273e505aa045b97a5658"
+        }
+      ]
+    },
+    {
+      "source": "bug: When having less than 50% health, the block chance applies immediately while the health regeneration is delayed. Using any skill or swapping from a vampiric weapon to a non-vampiric one will provide you the proper health regeneration immediately.",
+      "text": "錯誤：體力低於 50% 時，格擋機率立即生效，但體力再生會延遲。使用任何技能，或將吸血武器換成非吸血武器，便會立即獲得應有的體力再生。",
+      "reason": "依同頁固定bug重譯，將生命值恢復與吸血鬼武器分別改為體力再生與吸血武器。保留50%門檻、即時格擋、延遲再生及兩種立即取得再生的方法；不加入本基線沒有的英雄行為段。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16279/variants/skill-version:gww:16279/notes/1",
+          "englishHash": "bbd536889ac9fe97e4d8c4a8882988e04a51b1dcded2090b4e861d6656c90602",
+          "evidenceHash": "bf1bad6c9c3ad168154a34c69d571c00f55f0e8be822273e505aa045b97a5658"
+        }
+      ]
+    },
+    {
+      "source": "* Succor is a boon for Paragons, Rangers and Warriors, the three professions with no spells, and the latter two with few non-elite options for energy management.\n* The Assassin and Dervish builds that are heavily invested into melee attacks (and not spells) also mutually benefit from Succor's energy gain, and its status as an enchantment (a conditional for many Dervish skills).",
+      "text": "* Succor 對聖言者、遊俠與戰士很有幫助。這三個職業沒有咒文魔法，而後兩者管理能量的非精英技能選擇不多。\n* 著重近戰攻擊（而非咒文魔法）的暗殺者與神喚使配裝，也都能受益於 Succor 提供的能量及其加持性質（許多神喚使技能的條件）。",
+      "reason": "五個職業沿用已審名稱。後兩者明確指遊俠與戰士，不包含聖言者；few保留選擇不多，而非沒有非精英技能。第二段保留近戰而非咒文的配裝限定、能量收益與加持性質兩項優點，且兩種配裝都能受益。Succor未有單獨中文名稱owner，保留完整英文，不沿用未核名的援助。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2783/variants/skill-version:gww:2783/notes/0",
+          "englishHash": "c6475edfb8275459a6a0543fb49aa1cc6a30ca7831e9f8be2a9f5404ffce6214",
+          "evidenceHash": "25503c2940c6d530dfcef83dc187683b881b64f5849b03393457780b79b42a4f"
+        }
+      ]
+    },
+    {
+      "source": "This skill does not actually become disabled, as it can be instantly recharged by Glyph of Renewal, and the recharge reduced by Glyph of Swiftness.\n*Though this skill exists separately from Ward Against Harm, they share the same functionality.",
+      "text": "此技能實際上不會進入停用狀態，因為 Glyph of Renewal 能使其立即完成冷卻，Glyph of Swiftness 能縮短其冷卻時間。\n* 雖然此技能與 Ward Against Harm 分別存在，但兩者功能相同。",
+      "reason": "disabled採停用狀態，recharge採技能冷卻，不能譯成一般失效或能量充能。第一句沿用第60輪同修訂獨立bug owner，保留兩個Glyph分別對應立即完成與縮短冷卻。三個技能名稱未有單獨中文名稱owner，採完整英文；第二句保持分別存在與功能相同。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:293522/notes/0",
+          "englishHash": "cc305939f7c5f6befa7eb975057072574732a7307afd185a90e40bb3646582f6",
+          "evidenceHash": "2ace09638978b72101b9f442f98908b5f32be83ecf32e3532c7aaff96e4cd5b3"
+        }
+      ]
+    }
+  ]
+}

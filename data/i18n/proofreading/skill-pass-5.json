@@ -50,8 +50,8 @@
     },
     {
       "source": "Binding Ritual. Create a level 1…7…8 spirit. Whenever a non-spirit ally in its range takes damage or life steal, it is reduced by 15 and the spirit takes 15 damage. This spirit dies after 30…54…60 seconds.",
-      "text": "縛靈儀式。創造一個等級 1…7…8 的精靈。其範圍內的非精靈盟友每次受到傷害或體力竊取時，該數值減少 15 點，而此精靈承受 15 點傷害。此精靈在 30…54…60 秒後死亡。",
-      "reason": "精靈並非精神；逐項保留非精靈盟友、傷害及體力竊取兩種減免對象和精靈承傷，核對 PvP 等級。",
+      "text": "縛靈儀式。創造一個等級 1…7…8 的靈。其範圍內的非靈盟友每次受到傷害或體力竊取時，該數值減少 15 點，而此靈承受 15 點傷害。此靈在 30…54…60 秒後死亡。",
+      "reason": "重新對照 Union PvP 固定正文；統一靈的名稱。保留非靈盟友、傷害與體力竊取各減少 15 點、靈承傷 15 點及 PvP 等級和存續時間。",
       "bindings": [
         {
           "dataset": "skills",
@@ -63,8 +63,8 @@
     },
     {
       "source": "Binding Ritual. Create a level [[MO:growth:0:var1]] spirit. Whenever a non-spirit ally in its range takes damage or life steal, it is reduced by 15 and the spirit takes 15 damage. This spirit dies after [[MO:growth:0:var2]] seconds.",
-      "text": "縛靈儀式。創造一個等級 [[MO:growth:0:var1]] 的精靈。其範圍內的非精靈盟友每次受到傷害或體力竊取時，該數值減少 15 點，而此精靈承受 15 點傷害。此精靈在 [[MO:growth:0:var2]] 秒後死亡。",
-      "reason": "精靈並非精神；逐項保留非精靈盟友、傷害及體力竊取兩種減免對象和精靈承傷，核對 PvP 等級。 動態模板逐項核對效果身份、數值位置、正負號、百分號與重複次數。 獨立核對 PvE 等級及壽命；固定 15 點同時用於盟友減免和精靈承傷，不誤寫成轉移所有傷害。 動態模板逐項核對效果身份、數值位置、正負號、百分號與重複次數。",
+      "text": "縛靈儀式。創造一個等級 [[MO:growth:0:var1]] 的靈。其範圍內的非靈盟友每次受到傷害或體力竊取時，該數值減少 15 點，而此靈承受 15 點傷害。此靈在 [[MO:growth:0:var2]] 秒後死亡。",
+      "reason": "重新逐一對照 Union 兩版本固定正文；統一靈的名稱。兩個 MO 占位符分別維持等級與存續時間身份，各一次；兩個 15 分別為盟友減免和靈承傷。",
       "bindings": [
         {
           "dataset": "skills",
@@ -82,8 +82,8 @@
     },
     {
       "source": "Binding Ritual. Create a level 1…10…12 spirit. Whenever a non-spirit ally in its range takes damage or life steal, it is reduced by 15 and the spirit takes 15 damage. This spirit dies after 30…54…60 seconds.",
-      "text": "縛靈儀式。創造一個等級 1…10…12 的精靈。其範圍內的非精靈盟友每次受到傷害或體力竊取時，該數值減少 15 點，而此精靈承受 15 點傷害。此精靈在 30…54…60 秒後死亡。",
-      "reason": "獨立核對 PvE 等級及壽命；固定 15 點同時用於盟友減免和精靈承傷，不誤寫成轉移所有傷害。",
+      "text": "縛靈儀式。創造一個等級 1…10…12 的靈。其範圍內的非靈盟友每次受到傷害或體力竊取時，該數值減少 15 點，而此靈承受 15 點傷害。此靈在 30…54…60 秒後死亡。",
+      "reason": "重新對照 Union PvE 固定正文；統一靈的名稱。獨立保留 PvE 等級、存續時間和兩種盟友減免對象，不誤寫成轉移所有傷害。",
       "bindings": [
         {
           "dataset": "skills",
@@ -654,19 +654,6 @@
           "dataset": "skills",
           "key": "skills/skill:gww:1509/variants/skill-version:gww:253814/description",
           "englishHash": "1498d980c78d653528bb6bbbc6eb9cf5ab6bb29e604c9ea136272d5af2428914",
-          "evidenceHash": "0326356800fd0310549d391282b9e68fb0450b030dd035d08bd08ac982b14de0"
-        }
-      ]
-    },
-    {
-      "source": "Signet. Target foe takes [[MO:growth:0:var1]] damage. If that foe is under the effects of a hex or enchantment, foes adjacent to your target take [[MO:growth:0:var1]] damage. All your non-Mesmer skills except signets are disabled for 10 seconds.",
-      "text": "紋章。目標敵人受到 [[MO:growth:0:var1]] 點傷害。若該敵人受到降咒或加持影響，其相鄰敵人受到 [[MO:growth:0:var1]] 點傷害。你所有非幻術師技能，除了紋章以外，均停用 10 秒。",
-      "reason": "獨立核對 PvP 同值雙次傷害和停用限制；紋章作為例外不被停用，重複效果詞元兩次均保留。 動態模板逐項核對效果身份、數值位置、正負號、百分號與重複次數。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:1509/variants/skill-version:gww:253814/descriptionTemplate",
-          "englishHash": "7c623004fcab849acc01e03e9cd80a473ee83ce0c54f9437574dd2d26d1c457b",
           "evidenceHash": "0326356800fd0310549d391282b9e68fb0450b030dd035d08bd08ac982b14de0"
         }
       ]
@@ -2685,26 +2672,13 @@
     },
     {
       "source": "Sword Attack. If this attack hits a Bleeding foe, you strike for 5…17…20 more damage and that foe suffers a Deep Wound, lowering that foe's maximum Health by 20% for 5…17…20 seconds.",
-      "text": "劍術技能。若此攻擊命中正在流血的敵人，造成 5…17…20 點額外傷害，並使其重傷 5…17…20 秒，最大體力降低 20%。",
-      "reason": "核對命中流血敵人才同時產生額外傷害與重傷；重傷是病症而非另一段傷害，同值詞元兩處均保留。",
+      "text": "劍術技能。若此攻擊命中正在流血的敵人，造成 5…17…20 點額外傷害，並使其重傷，最大體力降低 20%，持續 5…17…20 秒。",
+      "reason": "核對命中流血敵人才同時產生額外傷害與重傷；重傷是病症而非另一段傷害，同值詞元兩處均保留。 第375輪：把重傷的 20% 體力上限降幅和 5…17…20 秒時長明確連在一起。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:13124/variants/skill-version:gww:13124/description",
           "englishHash": "b64c15a3ef2db793cbcb7fa2325dca6b7b4678d22964e238091b909144771ae9",
-          "evidenceHash": "9751281ba1a18b4cf4919540399deebba34de0e84bc760831e8f42dcfd1c5467"
-        }
-      ]
-    },
-    {
-      "source": "Sword Attack. If this attack hits a Bleeding foe, you strike for [[MO:growth:0:var2]] more damage and that foe suffers a Deep Wound, lowering that foe's maximum Health by 20% for [[MO:growth:0:var2]] seconds.",
-      "text": "劍術技能。若此攻擊命中正在流血的敵人，造成 [[MO:growth:0:var2]] 點額外傷害，並使其重傷 [[MO:growth:0:var2]] 秒，最大體力降低 20%。",
-      "reason": "核對命中流血敵人才同時產生額外傷害與重傷；重傷是病症而非另一段傷害，同值詞元兩處均保留。 動態模板逐項核對效果身份、數值位置、正負號、百分號與重複次數。",
-      "bindings": [
-        {
-          "dataset": "skills",
-          "key": "skills/skill:gww:13124/variants/skill-version:gww:13124/descriptionTemplate",
-          "englishHash": "f91bc3dfd544e260e22d046a866981953d92d18aa10ee73cb3881e8050f9c54d",
           "evidenceHash": "9751281ba1a18b4cf4919540399deebba34de0e84bc760831e8f42dcfd1c5467"
         }
       ]
@@ -3007,8 +2981,8 @@
     },
     {
       "source": "This spirit dies after 30…198…240 seconds",
-      "text": "此精靈在 30…198…240 秒後死亡",
-      "reason": "核對精靈存活時間。",
+      "text": "此靈會在 30…198…240 秒後死亡。",
+      "reason": "將「精靈」更正為「靈」。只核對30…198…240秒壽命；其餘效果、來源修訂與綁定保持。",
       "bindings": [
         {
           "dataset": "skills",
@@ -3167,44 +3141,44 @@
       ]
     },
     {
-      "source": "For ◆ seconds, target ally has +24 armor, +60 maximum Health, and an additional +24 armor against Destroyers",
-      "text": "持續 ◆ 秒，目標盟友獲得 +24 護甲、+60 最大體力，對抗 Destroyers 時再額外獲得 +24 護甲",
-      "reason": "核對遮蔽時間的正式數值；額外護甲只在對抗 Destroyers 時適用，實際上限另見備註。",
+      "source": "For 22…40 seconds, target ally has +24 armor, +60 maximum Health, and an additional +24 armor against Destroyers",
+      "text": "持續 22…40 秒，目標盟友獲得 +24 護甲、+60 最大體力，對抗 Destroyers 時再額外獲得 +24 護甲",
+      "reason": "核對遮蔽時間的正式數值；額外護甲只在對抗 Destroyers 時適用，實際上限另見備註。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
       "bindings": [
         {
           "dataset": "skills",
           "key": "skills/skill:gww:59250/variants/skill-version:gww:59250/effects/fixed:1/label",
-          "englishHash": "b07267970cb4274b402bc0bc16a4ccd6790147cda0227a6652eb3f6107a2bb88",
+          "englishHash": "af300d43247d7cc32f34783c53bb51f7c3899dde2cf43b52cd60925549a1cbc1",
           "evidenceHash": "097c25d77ec51633ed21611a8a6fec0cfea511765e69cf8b4009f805a5f20680"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:59250/variants/skill-version:gww:59250/effects/fixed:2/label",
-          "englishHash": "b07267970cb4274b402bc0bc16a4ccd6790147cda0227a6652eb3f6107a2bb88",
+          "englishHash": "af300d43247d7cc32f34783c53bb51f7c3899dde2cf43b52cd60925549a1cbc1",
           "evidenceHash": "097c25d77ec51633ed21611a8a6fec0cfea511765e69cf8b4009f805a5f20680"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:59250/variants/skill-version:gww:59250/effects/fixed:3/label",
-          "englishHash": "b07267970cb4274b402bc0bc16a4ccd6790147cda0227a6652eb3f6107a2bb88",
+          "englishHash": "af300d43247d7cc32f34783c53bb51f7c3899dde2cf43b52cd60925549a1cbc1",
           "evidenceHash": "097c25d77ec51633ed21611a8a6fec0cfea511765e69cf8b4009f805a5f20680"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:59250/variants/skill-version:gww:59250/effects/fixed:1/condition",
-          "englishHash": "b07267970cb4274b402bc0bc16a4ccd6790147cda0227a6652eb3f6107a2bb88",
+          "englishHash": "af300d43247d7cc32f34783c53bb51f7c3899dde2cf43b52cd60925549a1cbc1",
           "evidenceHash": "097c25d77ec51633ed21611a8a6fec0cfea511765e69cf8b4009f805a5f20680"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:59250/variants/skill-version:gww:59250/effects/fixed:2/condition",
-          "englishHash": "b07267970cb4274b402bc0bc16a4ccd6790147cda0227a6652eb3f6107a2bb88",
+          "englishHash": "af300d43247d7cc32f34783c53bb51f7c3899dde2cf43b52cd60925549a1cbc1",
           "evidenceHash": "097c25d77ec51633ed21611a8a6fec0cfea511765e69cf8b4009f805a5f20680"
         },
         {
           "dataset": "skills",
           "key": "skills/skill:gww:59250/variants/skill-version:gww:59250/effects/fixed:3/condition",
-          "englishHash": "b07267970cb4274b402bc0bc16a4ccd6790147cda0227a6652eb3f6107a2bb88",
+          "englishHash": "af300d43247d7cc32f34783c53bb51f7c3899dde2cf43b52cd60925549a1cbc1",
           "evidenceHash": "097c25d77ec51633ed21611a8a6fec0cfea511765e69cf8b4009f805a5f20680"
         }
       ]
@@ -3312,8 +3286,8 @@
     },
     {
       "source": "Create a level 1…11…14 spirit",
-      "text": "創造等級 1…11…14 的精靈",
-      "reason": "核對 PvE 精靈等級。",
+      "text": "創造一個等級為 1…11…14 的靈。",
+      "reason": "第93輪原位重審：Spirit由精靈統一為靈；保留PvE等級、原綁定及owner位置，新增同文字段採同譯。",
       "bindings": [
         {
           "dataset": "skills",

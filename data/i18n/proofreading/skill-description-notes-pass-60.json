@@ -1,0 +1,587 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Enchantment Spell. For 5…17…20 seconds, you have +1…3…4 Health regeneration for each enchantment (maximum of 8) on you.",
+      "text": "加持魔法。持續 5…17…20 秒，你身上每有一個加持，便獲得 +1…3…4 體力再生，最多計算 8 個加持。",
+      "reason": "現譯錯把加持本身寫成再生受益者。完整正文、簡述及本頁Notes均指你按身上加持數獲得再生；8限制加持數，包含本技能，不是再生格數。提案保留5…17…20秒與+1…3…4，語義成立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1385/variants/skill-version:gww:1385/description",
+          "englishHash": "9347b2d2e86f1153900bc9c97472e5c8735163a2ecca0dbb661e0fdf894cabaa",
+          "evidenceHash": "8797930d674726a5178e368fcda6489d49772da4e4aa0de2b61a61689a3ad01e"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 5…17…20 seconds, you have +1…3…4 Health regeneration for each enchantment (maximum of 3) on you.",
+      "text": "加持魔法。持續 5…17…20 秒，你身上每有一個加持，便獲得 +1…3…4 體力再生，最多計算 3 個加持。",
+      "reason": "PvP固定正文與簡述明載最多3個加持。提案把受益者改回你，並將3明確綁定加持數；沒有套入PvE的8。PvP本頁無Notes，不把PvE Notes冒充本頁證據。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1385/variants/skill-version:gww:142229/description",
+          "englishHash": "27bfeecbe910076ab855e35fe1ab8d4ba7e37fadd197cc3547f15ec548e08216",
+          "evidenceHash": "a2153bec865d14db7c0c423a2f3b78c2b25d0911bf2ef234ee38bcf7139e792b"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For 3…10…12 seconds, target ally has a Resilient Weapon. While suffering from a hex or condition, that ally gains +1…5…6 Health regeneration and +24 armor.",
+      "text": "武裝魔法。持續 3…10…12 秒，目標盟友獲得 Resilient Weapon。該盟友受到降咒或病症影響時，獲得 +1…5…6 體力再生與 +24 護甲。",
+      "reason": "完整正文把降咒或病症放在目標盟友身上，兩項增益共用此條件。提案保留3…10…12秒、+1…5…6再生與+24護甲，改正巫術及疾病的誤譯。Resilient Weapon缺名稱owner，保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5877/variants/skill-version:gww:5877/description",
+          "englishHash": "a20fb874fe47a584a23944b5272e69866dbcfe58f2c760bdc001bc7b2d4a393e",
+          "evidenceHash": "aab7e9c140ff6349489a41e91f23780dd6d77c905ed0094cd6e2bb3816c932f2"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 1…13…16 seconds, target foe suffers -1…3…4 Health degeneration and takes 5…17…20 damage while moving.",
+      "text": "精英降咒魔法。持續 1…13…16 秒，目標敵人受到 -1…3…4 體力衰減，並在移動時受到 5…17…20 點傷害。",
+      "reason": "三個同英綁定均指同一Weaken Knees修訂。正文把衰減與移動傷害分開：衰減持續存在，移動只限制後一筆傷害。提案正確保留負號及兩組數列；每秒傷害位於Notes，沒有擅自加進正文。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:236/description",
+          "englishHash": "8350080875c0378a8f14d5a3990c1d9f4772e85b02ca2d3df3795098c4494948",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:236/skill/description",
+          "englishHash": "8350080875c0378a8f14d5a3990c1d9f4772e85b02ca2d3df3795098c4494948",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4312/variants/skill-version:gww:4312/description",
+          "englishHash": "8350080875c0378a8f14d5a3990c1d9f4772e85b02ca2d3df3795098c4494948",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For 3…7…8 seconds, target ally has a Weapon of Warding that grants target ally +2…4…4 Health regeneration and a 50% chance to block.",
+      "text": "武裝魔法。持續 3…7…8 秒，Weapon of Warding 賦予目標盟友 +2…4…4 體力再生與 50% 格擋機率。",
+      "reason": "PvE固定正文只有再生與50%格擋，沒有盟友攻擊便結束的後句。提案以完整Weapon of Warding為主語，明確目標盟友受益，保留3…7…8秒與+2…4…4。未把PvP限制移入PvE。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2980/variants/skill-version:gww:2980/description",
+          "englishHash": "986bb21e95c5d365bd94590a2146a99786ab9628a36ab180ba0b50729af76dbf",
+          "evidenceHash": "607c7d49974b5e27e8a6a61db0a03988a6f43084f9bd30f9b264c59ba5b118ed"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For 3…7…8 seconds, target ally has a Weapon of Warding that grants target ally +2…4…4 Health regeneration and a 50% chance to block. Weapon of Warding ends if that ally attacks.",
+      "text": "武裝魔法。持續 3…7…8 秒，Weapon of Warding 賦予目標盟友 +2…4…4 體力再生與 50% 格擋機率。若該盟友攻擊，Weapon of Warding 便會結束。",
+      "reason": "PvP固定正文與簡述均明載目標盟友攻擊便結束，並不要求命中。提案保留此終止條件及兩次完整英文技能名；持續時間、再生與50%格擋保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2980/variants/skill-version:gww:154809/description",
+          "englishHash": "1172471b87ad83f20a6776ce4f62fecb1562f3dabd3c38603cadc25d557a3036",
+          "evidenceHash": "cd5096d03ddf121add34b99bd0959edfb351e3e3f5df350aa54cb9ed8edd71cf"
+        }
+      ]
+    },
+    {
+      "source": "Shout. You have +3…6…7 Health regeneration and attack 25% faster (10 seconds for each dead ally).",
+      "text": "戰嚎。獲得 +3…6…7 體力再生，且攻擊加快 25%（每名死亡盟友計算 10 秒持續時間）。",
+      "reason": "括號的每名死亡盟友10秒同時限定再生與攻擊加快的持續時間，不是等待需求。提案改正需要10秒的誤讀，保留+3…6…7與25%；攻擊加快不隨死亡盟友數累加，亦未自行加入攻擊頻率公式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14892/variants/skill-version:gww:14892/conciseDescription",
+          "englishHash": "b68e1b4ba165d5b43c92c617c6f39188edc63d4f48c80e96d73d48c913658c4a",
+          "evidenceHash": "beb62d6463ecb8b7d553f736a990b0bd3ede4a24f71a65ed9cc8b682f63a1574"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (15 seconds.) Party members in earshot gain +1…4…5 Health regeneration. Only affects party members below 75% Health.",
+      "text": "戰嚎。持續 15 秒。音量所及範圍內的隊伍成員獲得 +1…4…5 體力再生。只影響體力低於 75% 的隊伍成員。",
+      "reason": "earshot是固定作用距離，party members仍只指隊伍成員。提案保留15秒、+1…4…5與低於75%的門檻。此頁Notes限定施放當下的體力與距離；提案未加寫持續低於75%的維持要求。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14923/variants/skill-version:gww:14923/conciseDescription",
+          "englishHash": "7fd92da946c00905ccbd49c6a5ab5b2491d820e776095b1fd7f18f4c4a260f99",
+          "evidenceHash": "325c0973310d3e759dc5b41c39eade2c39509204136908ef72a9c20520de59f0"
+        }
+      ]
+    },
+    {
+      "source": "Shout. (10 seconds.) Party members in earshot gain +1…4…5 Health regeneration. Only affects party members below 75% Health.",
+      "text": "戰嚎。持續 10 秒。音量所及範圍內的隊伍成員獲得 +1…4…5 體力再生。只影響體力低於 75% 的隊伍成員。",
+      "reason": "PvP固定正文與簡述的持續時間是10秒，不是PvE的15秒。提案保持隊伍成員、音量所及範圍、+1…4…5及75%門檻。PvP本頁無Notes，未將PvE Notes列為本頁原證據。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14923/variants/skill-version:gww:136089/conciseDescription",
+          "englishHash": "b1f5d7a233dd9a2e61953c53f6a825bade04660d9c24568be61337e4046d0f15",
+          "evidenceHash": "001b8fc81b9d26eb558193a457bc93a1f43ebdc0b5de3ffd36d2477242403fd4"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (4…9…10 seconds.) You have +7 Health regeneration and +80 armor. Ends if you hit with an attack or use a skill.",
+      "text": "加持魔法。持續 4…9…10 秒，獲得 +7 體力再生與 +80 護甲。若你的攻擊命中，或你使用技能，此加持結束。",
+      "reason": "正文與簡述均要求攻擊命中，或使用技能，才結束此加持。提案修正單純攻擊便結束的誤譯，並把+7重新接回再生；+80護甲與4…9…10秒保持。Illusionary Weaponry例外僅留在Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12404/variants/skill-version:gww:12404/conciseDescription",
+          "englishHash": "2430fcae867f2b384b0385f2ee69874d9d099b2589beb62788425dbb144cfdea",
+          "evidenceHash": "ffa3af2e60e19bee8f1c017da87b93fbebf09785a03f6da97f7bc63d7018df68"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (6…25…30 seconds.) Target and nearby foes have -1…3…4 Health degeneration and receive 25% less benefit from healing.",
+      "text": "精英降咒魔法。持續 6…25…30 秒。目標與附近敵人受到 -1…3…4 體力衰減，獲得的治療效果降低 25%。",
+      "reason": "兩個綁定的修訂與完整句相同。提案保留目標及附近敵人、6…25…30秒與-1…3…4衰減，清楚表達治療收益減少25%，沒有誤寫成只剩25%的收益。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:17/skill/conciseDescription",
+          "englishHash": "c5b02dee466d8a9474101af2289371b96acfe77d3c60eadd24113b95142af6aa",
+          "evidenceHash": "1b63fde8ece3653c749d197a81fc2bf53d5149d2af741e5ccf211f4d8418a187"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4054/variants/skill-version:gww:4054/conciseDescription",
+          "englishHash": "c5b02dee466d8a9474101af2289371b96acfe77d3c60eadd24113b95142af6aa",
+          "evidenceHash": "1b63fde8ece3653c749d197a81fc2bf53d5149d2af741e5ccf211f4d8418a187"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (5…17…20 seconds.) You have +1…3…4 Health regeneration for each enchantment (maximum of 8) on you.",
+      "text": "加持魔法。持續 5…17…20 秒。你身上每有一個加持，便獲得 +1…3…4 體力再生，最多計算 8 個加持。",
+      "reason": "簡述的再生受益者是你，每個加持各提供一份+1…3…4再生，8是加持數上限。本頁Notes明確排除再生格數上限的解釋。提案與完整正文同義，保留5…17…20秒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1385/variants/skill-version:gww:1385/conciseDescription",
+          "englishHash": "5dc378800b7b77e7442bce0567f5584898f9554b63f3f054c48f92fdcabc3c4a",
+          "evidenceHash": "8797930d674726a5178e368fcda6489d49772da4e4aa0de2b61a61689a3ad01e"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (5…17…20 seconds.) You have +1…3…4 Health regeneration for each enchantment (maximum of 3) on you.",
+      "text": "加持魔法。持續 5…17…20 秒。你身上每有一個加持，便獲得 +1…3…4 體力再生，最多計算 3 個加持。",
+      "reason": "PvP簡述明載3個加持的計數上限，並仍由你獲得各份再生。提案保留成長數列，沒有把3改成再生格數，也未沿用PvE的8。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1385/variants/skill-version:gww:142229/conciseDescription",
+          "englishHash": "88197b13bcec23b9e44631f2a89738834c9ea072a407e09c2e2cbc6619988ed2",
+          "evidenceHash": "a2153bec865d14db7c0c423a2f3b78c2b25d0911bf2ef234ee38bcf7139e792b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. (8…18…20 seconds.) You have +20 armor and enemy spells cannot target you. You cannot attack and have -2 energy degeneration.",
+      "text": "精英加持魔法。持續 8…18…20 秒。你獲得 +20 護甲，敵方咒文魔法無法以你為目標。你無法攻擊，並受到 -2 能量衰減。",
+      "reason": "提案維持敵方咒文魔法不能指定你、你不能攻擊與-2能量衰減三項不同限制。-2沿用固定英文，不代改來源；+20護甲與8…18…20秒保持。Notes的非指定或非咒文移除及物理護甲bug未擴寫到簡述。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:0:27/skill/conciseDescription",
+          "englishHash": "2a82308b753a1450993fd7b26c78fdc51d023319bb4738c0ebc0cfeea420c03e",
+          "evidenceHash": "8f1511adc433d97cacc8816408d9bc802f227af76aa9e162dcc1daced8010941"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4061/variants/skill-version:gww:4061/conciseDescription",
+          "englishHash": "2a82308b753a1450993fd7b26c78fdc51d023319bb4738c0ebc0cfeea420c03e",
+          "evidenceHash": "8f1511adc433d97cacc8816408d9bc802f227af76aa9e162dcc1daced8010941"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. (3…10…12 seconds.) +1…5…6 Health regeneration and +24 armor. No effect unless target ally is hexed or has a condition.",
+      "text": "武裝魔法。持續 3…10…12 秒。提供 +1…5…6 體力再生與 +24 護甲。只有目標盟友受到降咒或病症影響時才有效。",
+      "reason": "完整正文確認目標盟友是受益者，降咒或病症任一成立時才同時得到再生與護甲。提案改正一般施咒、狀況及裝甲，沒有把條件只接到再生；3…10…12、+1…5…6與+24均保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5877/variants/skill-version:gww:5877/conciseDescription",
+          "englishHash": "a0323edcddc5f8dba1ded911ee810a90bf7cca63e67fb79a86b534ac78e98fd3",
+          "evidenceHash": "aab7e9c140ff6349489a41e91f23780dd6d77c905ed0094cd6e2bb3816c932f2"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (10 seconds.) You gain +7…10 Health regeneration and +40 armor. You are Blind (5 seconds).",
+      "text": "加持魔法。持續 10 秒，獲得 +7…10 體力再生與 +40 護甲。你受到盲目影響，持續 5 秒。",
+      "reason": "三個同英綁定均屬Shadow Sanctuary本頁修訂。Blind是盲目病症，並非人物身份。提案分清10秒增益與5秒盲目，保留+7…10再生與+40護甲；陣營技能圖示及取得Notes未混入效果。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:359/skill/conciseDescription",
+          "englishHash": "3b86d3aaea987b9425e3e09a647dcd8cdb30546f9f48808ee279e48d32e3aefc",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:360/skill/conciseDescription",
+          "englishHash": "3b86d3aaea987b9425e3e09a647dcd8cdb30546f9f48808ee279e48d32e3aefc",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41154/variants/skill-version:gww:41154/conciseDescription",
+          "englishHash": "3b86d3aaea987b9425e3e09a647dcd8cdb30546f9f48808ee279e48d32e3aefc",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (30…54…60 seconds.) You have +3…7…8 health regeneration and a 75% chance to block. No effect unless your Health is below 50%.",
+      "text": "加持魔法。持續 30…54…60 秒。獲得 +3…7…8 體力再生與 75% 格擋機率。只有你的體力低於 50% 時才有效。",
+      "reason": "提案保留低於50%體力這個共同條件、75%格擋與+3…7…8再生，沒有互換門檻和機率。30…54…60秒仍是加持持續時間。Notes的再生延遲bug沒有被寫成正文的新規則。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16279/variants/skill-version:gww:16279/conciseDescription",
+          "englishHash": "7d5646399d858f523d2ded9a488399300782260dc0d6b558879aaa9792178c7e",
+          "evidenceHash": "bf1bad6c9c3ad168154a34c69d571c00f55f0e8be822273e505aa045b97a5658"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. +1 Health regeneration and +1 Energy regeneration. Cannot self-target. You lose 1 Energy each time target ally casts a spell.",
+      "text": "加持魔法。提供 +1 體力再生與 +1 能量再生。無法以自己為目標。目標盟友每次施放咒文魔法時，你失去 1 點能量。",
+      "reason": "Cannot self-target指不能以自己為施放目標。目標盟友施放咒文魔法時，施放Succor的你支付1點能量。提案清楚區分這兩個主體，並保留兩項+1再生，沒有把任何技能都算作咒文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2783/variants/skill-version:gww:2783/conciseDescription",
+          "englishHash": "8d2553b1ccc7dba121c0793c1bca913c1868d137c1a4820518a759dc1508dc49",
+          "evidenceHash": "25503c2940c6d530dfcef83dc187683b881b64f5849b03393457780b79b42a4f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Form. You lose all effects and take on the aspect of the wolf (60 seconds). All your attributes are set to 0 and wolf attacks replace your skills, and you have 80 armor, 660…700 Health and 2…4 Health regeneration.",
+      "text": "精英形態。失去所有效果並取得狼的特性，持續 60 秒。你的所有屬性設為 0，狼的攻擊會取代你的技能；你擁有 80 護甲、660…700 點體力與 2…4 體力再生。",
+      "reason": "Form是技能類型形態。Notes明載施放者外觀不改，因此提案以取得狼的特性表達aspect，沒有保證外觀變形。所有效果清除、60秒、全屬性設0、狼的攻擊替換技能，以及80護甲、660…700體力、2…4再生均保留；80不是+80。",
+      "bindings": [
+        {
+          "dataset": "catalog",
+          "key": "records/skill:4:296/skill/conciseDescription",
+          "englishHash": "d50f1636164bcec767327d4483180a6cdc75a581bb35f9fb59e7ede395c6c630",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58326/variants/skill-version:gww:58326/conciseDescription",
+          "englishHash": "d50f1636164bcec767327d4483180a6cdc75a581bb35f9fb59e7ede395c6c630",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (20 seconds) +24 armor and +1…3…4 Health regeneration. Renewal: Whenever an enchantment on you ends.",
+      "text": "加持魔法。持續 20 秒。獲得 +24 護甲與 +1…3…4 體力再生。續期：你身上的加持每次結束時，此加持便重新施加。",
+      "reason": "完整正文指Vow of Piety在你身上一個加持結束時續期，Notes又使用reapplication。提案把更新改成續期與此加持重新施加，沒有改成下載更新或額外治療。20秒、+24護甲及+1…3…4再生保持；自續期與元素加持異常仍留在Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14396/variants/skill-version:gww:14396/conciseDescription",
+          "englishHash": "cc720e20746d66be982ec0d5096260d12f7f2fb3d606e5a7d092be81ac4988f5",
+          "evidenceHash": "891e43b25f5aff521ee18c18945731cdc4219cfb48ca075c7ab416ff2a917a22"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For [[MO:growth:0:var1]] seconds, you have [[MO:growth:0:var2]] Health regeneration for each enchantment (maximum of 8) on you.",
+      "text": "加持魔法。持續 [[MO:growth:0:var1]] 秒，你身上每有一個加持，便獲得 [[MO:growth:0:var2]] 體力再生，最多計算 8 個加持。",
+      "reason": "此可綁定模板與完整正文具有相同受益者錯置和上限歧義。兩個 MO 分別仍是持續時間和每個加持的再生，不改動 token 身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1385/variants/skill-version:gww:1385/descriptionTemplate",
+          "englishHash": "58489a06558c7645b3dc1a8a8d99c4a780667b35c16fee8c0ee0d03984b18c42",
+          "evidenceHash": "8797930d674726a5178e368fcda6489d49772da4e4aa0de2b61a61689a3ad01e"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For [[MO:growth:0:var1]] seconds, you have [[MO:growth:0:var2]] Health regeneration for each enchantment (maximum of 3) on you.",
+      "text": "加持魔法。持續 [[MO:growth:0:var1]] 秒，你身上每有一個加持，便獲得 [[MO:growth:0:var2]] 體力再生，最多計算 3 個加持。",
+      "reason": "PvP 模板修正受益者及最多三個加持的計數規則，保留原兩個 MO，不改成再生格數上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1385/variants/skill-version:gww:142229/descriptionTemplate",
+          "englishHash": "b5bcb82414626d973e89747ad6f534d705750b634c950190da8c774897b2ff9a",
+          "evidenceHash": "a2153bec865d14db7c0c423a2f3b78c2b25d0911bf2ef234ee38bcf7139e792b"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For [[MO:growth:0:var1]] seconds, target ally has a Resilient Weapon. While suffering from a hex or condition, that ally gains [[MO:growth:0:var2]] Health regeneration and +24 armor.",
+      "text": "武裝魔法。持續 [[MO:growth:0:var1]] 秒，目標盟友獲得 Resilient Weapon。該盟友受到降咒或病症影響時，獲得 [[MO:growth:0:var2]] 體力再生與 +24 護甲。",
+      "reason": "動態模板同樣把 hex 誤譯巫術、condition 限縮疾病。保留武裝持續時間與再生的 MO，以及固定 +24 護甲；專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5877/variants/skill-version:gww:5877/descriptionTemplate",
+          "englishHash": "fad7eb04443fb414bcd02e2bc45f8de7d4a0018ef77534534921d415ab771d28",
+          "evidenceHash": "aab7e9c140ff6349489a41e91f23780dd6d77c905ed0094cd6e2bb3816c932f2"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For [[MO:growth:0:var1]] seconds, target ally has a Weapon of Warding that grants target ally [[MO:growth:0:var2]] Health regeneration and a 50% chance to block.",
+      "text": "武裝魔法。持續 [[MO:growth:0:var1]] 秒，Weapon of Warding 賦予目標盟友 [[MO:growth:0:var2]] 體力再生與 50% 格擋機率。",
+      "reason": "修正動態模板的時間與授予對象語序。保持時間 MO、再生 MO 與 50% 機率的分工；不加入 PvP 的攻擊終止條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2980/variants/skill-version:gww:2980/descriptionTemplate",
+          "englishHash": "0d4a01b70f59a2e3c3d79f8435c5b3b4a440f03b0861712d5ad97c6c64dcb936",
+          "evidenceHash": "607c7d49974b5e27e8a6a61db0a03988a6f43084f9bd30f9b264c59ba5b118ed"
+        }
+      ]
+    },
+    {
+      "source": "Weapon Spell. For [[MO:growth:0:var1]] seconds, target ally has a Weapon of Warding that grants target ally [[MO:growth:0:var2]] Health regeneration and a 50% chance to block. Weapon of Warding ends if that ally attacks.",
+      "text": "武裝魔法。持續 [[MO:growth:0:var1]] 秒，Weapon of Warding 賦予目標盟友 [[MO:growth:0:var2]] 體力再生與 50% 格擋機率。若該盟友攻擊，Weapon of Warding 便會結束。",
+      "reason": "修正 PvP 動態模板的斷裂語序，同時保留該盟友攻擊即終止的後句。不要求命中，不把施放者當作攻擊者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2980/variants/skill-version:gww:154809/descriptionTemplate",
+          "englishHash": "206ef1e33ed92f156fc15ed3aa767b39aeafca819e8e9e9335b31ebfe7c4b2f3",
+          "evidenceHash": "cd5096d03ddf121add34b99bd0959edfb351e3e3f5df350aa54cb9ed8edd71cf"
+        }
+      ]
+    },
+    {
+      "source": "While suffering from a hex or condition, that ally gains +1…5…6 Health regeneration and +24 armor",
+      "text": "該盟友受到降咒或病症影響時，獲得 +1…5…6 體力再生與 +24 護甲",
+      "reason": "完整數列條件仍有巫術、狀況誤譯，未被第59輪的 ◆ 句涵蓋。降咒與病症為擇一條件，受益者是該盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5877/variants/skill-version:gww:5877/effects/growth:0:var2/condition",
+          "englishHash": "caa52fea538c1959d2eca0bee55d25fecf9200b6e433fa897482ce63e74d1b41",
+          "evidenceHash": "aab7e9c140ff6349489a41e91f23780dd6d77c905ed0094cd6e2bb3816c932f2"
+        }
+      ]
+    },
+    {
+      "source": "You are Blinded for 5 seconds",
+      "text": "你受到盲目影響，持續 5 秒",
+      "reason": "Blinded 是戰鬥病症，不是資訊或視線被一般矇蔽。沿用 Blind 的既有盲目名稱，保留五秒與施放者受病症的方向。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41154/variants/skill-version:gww:41154/effects/fixed:1/condition",
+          "englishHash": "d45aa5db4b733ea2e819dd2489badd4da73d2a484344eb3ac393aee0fad05fc8",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        }
+      ]
+    },
+    {
+      "source": "For 30…54…60 seconds, if you are below 50% Health, you have +3…7…8 health regeneration and a 75% chance to block attacks",
+      "text": "持續 30…54…60 秒，若你的體力低於 50%，便獲得 +3…7…8 體力再生，並有 75% 機率格擋攻擊",
+      "reason": "完整數列句仍混用生命值、體力和生命恢復，並將格擋寫成阻止攻擊。修正條件和兩項效果，保留時間、50% 門檻及 75% 機率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16279/variants/skill-version:gww:16279/effects/growth:0:var1/condition",
+          "englishHash": "0384a0a69adcdab473c90b0da185ffd61b67647912c62b7621862a4ce8c48f38",
+          "evidenceHash": "bf1bad6c9c3ad168154a34c69d571c00f55f0e8be822273e505aa045b97a5658"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16279/variants/skill-version:gww:16279/effects/growth:0:var2/condition",
+          "englishHash": "0384a0a69adcdab473c90b0da185ffd61b67647912c62b7621862a4ce8c48f38",
+          "evidenceHash": "bf1bad6c9c3ad168154a34c69d571c00f55f0e8be822273e505aa045b97a5658"
+        }
+      ]
+    },
+    {
+      "source": "*The health regeneration is given only to those allies in earshot who are below 75% health at the moment this skill is used. It will continue on all affected allies until the shout expires, even when their health goes above 75%.\n*Heroes use this skill when a party member is below 75% health.\nHeroes consider party members outside of the actual range (roughly twice of earshot).\n\nThis skill will affect summoned creatures, like spirits or minions, if used by a summoned ally, such as the Imperial Guard Captain.",
+      "text": "*體力再生只授予使用此技能當下位於音量所及範圍內，且體力低於 75% 的盟友。效果會持續到戰嚎結束，即使受影響盟友的體力已高於 75%。\n*當隊伍成員的體力低於 75% 時，英雄會使用此技能。\n英雄判定是否施放時，也會將實際範圍外的隊伍成員納入考慮，判定範圍約為音量所及範圍的兩倍。\n\n由召喚出的盟友（例如 Imperial Guard Captain）使用時，此技能也會影響靈或不死僕從等召喚生物。",
+      "reason": "原譯未表達英雄AI會將實際範圍外的隊員納入施放判定。保留使用當下資格、體力回升後效果不消失、英雄施放門檻及召喚盟友的特殊情況；三個75%均保留。spirits沿用既有「靈」owner，minions沿用「不死僕從」owner。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14923/variants/skill-version:gww:14923/notes/0",
+          "englishHash": "d76ef7aa91ca188cc96d32060ecf70248cf14f6d6092d2801e31fbca64c6a0ac",
+          "evidenceHash": "325c0973310d3e759dc5b41c39eade2c39509204136908ef72a9c20520de59f0"
+        }
+      ]
+    },
+    {
+      "source": "bug: Heroes consider party members outside of the actual range (roughly twice of earshot).",
+      "text": "錯誤：英雄判定是否施放時，也會將實際範圍外的隊伍成員納入考慮，判定範圍約為音量所及範圍的兩倍。",
+      "reason": "修正 consider 的對象關係：英雄不是指出隊員超出範圍，而是會考慮實際範圍以外的隊員。約兩倍描述 AI 判定範圍，不擴大技能真正作用距離。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14923/variants/skill-version:gww:14923/notes/1",
+          "englishHash": "51358a35d583f9cf31b22684c2e7c463c098157e67363f8897bb3dfccd4e9022",
+          "evidenceHash": "325c0973310d3e759dc5b41c39eade2c39509204136908ef72a9c20520de59f0"
+        }
+      ]
+    },
+    {
+      "source": "*This is a core skill, but Guild Wars Eye of the North is required to obtain the skill.\n*Party members only need to be nearby the Ranger or the pet for the initial application of the skill; once it is acquired, they may leave nearby range without losing its effect.\n*The player does not need an active pet to use this skill.\nThe description omits to mention that all pets in the party are affected as well. \nThe concise description omits that the additional damage only applies to attacks. \nThe actual range is in the area.",
+      "text": "*這是核心技能，但需要 Guild Wars Eye of the North 才能取得。\n*隊伍成員只須在首次施加技能時位於遊俠或寵物附近；取得效果後，即可離開附近範圍而不失去效果。\n*使用此技能時，無須有寵物在場。\n完整說明未提及隊伍中的所有寵物也會受影響。\n簡述未提及額外傷害只適用於攻擊。\n實際作用範圍為「區域內（in the area）」。",
+      "reason": "保留首次施加與取得效果後離開範圍的區別。固定Notes只排除active pet作為使用前提，並未描述召喚動作；改成「使用此技能時，無須有寵物在場」。in the area是作用距離名稱；完整說明和簡述的不同省略均保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313334/variants/skill-version:gww:313334/notes/0",
+          "englishHash": "d903f73000ce35c2a30ecb696ca39739fb4d1eb006572fde7119b5f2e6ae4183",
+          "evidenceHash": "087f4331e1de2d6319916f7331d39d395d1597454257de0cf0374b1688430835"
+        }
+      ]
+    },
+    {
+      "source": "bug: The actual range is in the area.",
+      "text": "錯誤：實際作用範圍為「區域內（in the area）」。",
+      "reason": "原譯將特定範圍等級 in the area 讀為一般位置在該區域內。明確這是實際作用距離名稱，並保留英文術語以免與 nearby 混淆。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313334/variants/skill-version:gww:313334/notes/3",
+          "englishHash": "2be5eca8887ab81ad30f5aad5635db26a078249bae0ad729663a5b37557b86c4",
+          "evidenceHash": "087f4331e1de2d6319916f7331d39d395d1597454257de0cf0374b1688430835"
+        }
+      ]
+    },
+    {
+      "source": "Similar to Deadly Paradox, Migraine does not affect attack skill activation times.\nMonsters won't cast Migraine on you when at least five of your skills are recharging.",
+      "text": "與 Deadly Paradox 相同，Migraine 不影響攻擊技能的啟用時間。\n當你至少有五個技能正在冷卻時，怪物不會對你施放 Migraine。",
+      "reason": "activation times 在此是啟用時間，不是啟動次數。第二句 recharging 是技能冷卻，不是充電；保留至少五個技能的門檻和怪物不施放的對象。兩個技能專名缺名稱 owner，保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:1610/notes/0",
+          "englishHash": "bb1bc7cf3a705d9647095035d3d589c1c52f935d72db668a263d7b9979250fe0",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        }
+      ]
+    },
+    {
+      "source": "bug: Similar to Deadly Paradox, Migraine does not affect attack skill activation times.",
+      "text": "錯誤：與 Deadly Paradox 相同，Migraine 不影響攻擊技能的啟用時間。",
+      "reason": "修正啟動次數為啟用時間；此例外針對攻擊技能，不把 Migraine 的所有技能啟用時間效果取消。保留兩個完整英文專名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1610/variants/skill-version:gww:1610/notes/1",
+          "englishHash": "65b68e1381d2468ed5a4dfa0932e5584f7bdc0d4c7ceef703efffcef5d9cc688",
+          "evidenceHash": "314f564865ac3557dce64a463ffeedbd448a8172b51d006eaf076de5a04cc57d"
+        }
+      ]
+    },
+    {
+      "source": "* The maximum number of enchantments is capped at 8 (including Mystic Regeneration), not the maximum number (“pips”) of health regeneration caused by this spell.",
+      "text": "* 計算的加持數量上限為 8（包括 Mystic Regeneration），並非此法術造成的體力再生格數上限。",
+      "reason": "現譯以生命恢復和點數描述再生 pips，無法清楚區分加持計數和再生格數。上限是八個加持，且包括本加持；不把八寫成總再生上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1385/variants/skill-version:gww:1385/notes/0",
+          "englishHash": "bbf4e1ceb0344734f0e3cf6352d37dd7dfcf0113c846f9438eaac0ecefd88715",
+          "evidenceHash": "8797930d674726a5178e368fcda6489d49772da4e4aa0de2b61a61689a3ad01e"
+        }
+      ]
+    },
+    {
+      "source": "* This enchantment is still removable by non-targeted and non-spell enchantment removal, such as Signet of Disenchantment and Winds of Disenchantment.\n* Maintainable using Glyph of Swiftness or Arcane Echo and a 20% Of Enchanting weapon mod at 15 or higher Earth Magic.\nThe armor bonus from this skill only applies to physical damage.",
+      "text": "* 此加持仍可被不指定目標的加持移除效果，或非咒文魔法的加持移除效果移除，例如 Signet of Disenchantment 與 Winds of Disenchantment。\n* 使用 Glyph of Swiftness 或 Arcane Echo，搭配 20% Of Enchanting 武器升級組件，且地系魔法達 15 級以上時，即可持續維持此加持。\n此技能的護甲加成只適用於物理傷害。",
+      "reason": "現譯「非法加持移除」誤讀 non-spell，「15 或更高版本」誤讀屬性等級。兩類移除方式仍有效；維持需地系魔法等級、任一技能與武器組件配合。保留 15、20% 及物理傷害限制，例示專名全保留英文。 只調整第二項句序以保持20%與15的來源次序，所需技能/武器組件/屬性條件均保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4061/variants/skill-version:gww:4061/notes/0",
+          "englishHash": "5e693b05c7467fd7ae99b8b3d4ef59ace1e55155f305f98ba12c621aca20e531",
+          "evidenceHash": "8f1511adc433d97cacc8816408d9bc802f227af76aa9e162dcc1daced8010941"
+        }
+      ]
+    },
+    {
+      "source": "* After reaching the first allegiance rank, Kurzick/Luxon Supporter, level 20 characters may learn this skill from a Kurzick Bureaucrat or Luxon Scavenger for 3,000 faction.\n* The skill icon for the Kurzick version is on top, and the icon for the Luxon version is on the bottom.\n*Combines well with Asuran Scan on martial classes.",
+      "text": "* 達到第一個效忠階級 Kurzick/Luxon Supporter 後，20 級角色可向庫茲柯理事或 Luxon Scavenger 花費 3,000 陣營值學習此技能。\n* Kurzick 版本的技能圖示在上方，Luxon 版本在下方。\n*使用武器攻擊的職業適合搭配 Asuran Scan 使用此技能。",
+      "reason": "martial classes指使用武器攻擊的職業，for 3,000 faction是學習花費。保留第一效忠階級、20級角色、3,000陣營值與兩版圖示上下位置。Kurzick Bureaucrat沿用既有「庫茲柯理事」owner；Luxon Scavenger沿用既有完整英文owner；Asuran Scan及階級名保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41154/variants/skill-version:gww:41154/notes/0",
+          "englishHash": "2b47fef815d748d75e2e26a1ba275fa616c4b37dd6475dbb77443cf92d8cde2b",
+          "evidenceHash": "c4af9bd87028912dc9ed432d6837d73d20e081738b34e6ffa4414301978c4c68"
+        }
+      ]
+    },
+    {
+      "source": "This skill does not actually become disabled, as it can be instantly recharged by Glyph of Renewal, and the recharge reduced by Glyph of Swiftness.\n* The ward actually grants +12…22…24 armor against non-elemental damage and +24…43…48 against elemental damage. This distinction is important for the armor cap and armor calculation.\n* The AI cannot detect a ward's presence. While remaining inside would be favourable, even flagged NPCs characters will run out of its protection whenever hit.",
+      "text": "此技能實際上不會進入停用狀態：Glyph of Renewal 能使其立即完成冷卻，Glyph of Swiftness 能縮短其冷卻時間。\n* 此結界實際上提供對非元素傷害的 +12…22…24 護甲，以及對元素傷害的 +24…43…48 護甲。這項區分會影響護甲上限與護甲計算。\n* AI 無法偵測結界的存在。留在結界內雖然較有利，即使已用旗幟指定位置的 NPC 角色，被擊中時仍會跑出結界保護範圍。",
+      "reason": "現譯以失效代替技能停用、以守衛代替結界，且把 armor cap 譯成裝甲帽。最後一句說 NPC 會跑出保護範圍，不是命中當下立刻失去結界效果。保留非元素與元素兩組數列，尤其固定英文的 43 不自行換成 44。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:4234/notes/0",
+          "englishHash": "4a1f3154ffa36099f0e509ac91c710e459bdd7d9e67057d254ec10dc348e226c",
+          "evidenceHash": "e013608bc37bcf632f8f0485c1fa514780e6966180f0ddcf1c9a7b3e87860535"
+        }
+      ]
+    },
+    {
+      "source": "bug: This skill does not actually become disabled, as it can be instantly recharged by Glyph of Renewal, and the recharge reduced by Glyph of Swiftness.",
+      "text": "錯誤：此技能實際上不會進入停用狀態，因為 Glyph of Renewal 能使其立即完成冷卻，Glyph of Swiftness 能縮短其冷卻時間。",
+      "reason": "disabled 是停用狀態，與泛稱失效不同。保留固定 Notes 的錯誤標記、立即完成冷卻與縮短冷卻兩種作用，不反向修改正文記載的停用秒數；兩個版本同文均收齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:4234/notes/1",
+          "englishHash": "7b621dabd6d09072ca8f76e5bb18e3bdff690cb23797046ad5e9087b5bf52e2a",
+          "evidenceHash": "e013608bc37bcf632f8f0485c1fa514780e6966180f0ddcf1c9a7b3e87860535"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4234/variants/skill-version:gww:293522/notes/1",
+          "englishHash": "7b621dabd6d09072ca8f76e5bb18e3bdff690cb23797046ad5e9087b5bf52e2a",
+          "evidenceHash": "2ace09638978b72101b9f442f98908b5f32be83ecf32e3532c7aaff96e4cd5b3"
+        }
+      ]
+    },
+    {
+      "source": "* Both descriptions neglect to mention that the damage done while moving occurs each second.",
+      "text": "* 完整說明與簡述都未提及：移動時的傷害每秒發生。",
+      "reason": "原譯可讀成兩份說明漏寫整個移動傷害，固定英文僅指出漏寫每秒發生的頻率。修正省略對象，並收齊另一版本上下文相同的同文 Notes；不改任何效果 scope。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4312/variants/skill-version:gww:4312/notes/0",
+          "englishHash": "8ebc750afa5ba2735411693069fea5f9e8ce60ec73136c4c52a0e40364e5b4ef",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51867/variants/skill-version:gww:51867/notes/0",
+          "englishHash": "8ebc750afa5ba2735411693069fea5f9e8ce60ec73136c4c52a0e40364e5b4ef",
+          "evidenceHash": "72f36e9d8fcd222b621a8f5cfcfdda4e87607bc9d9a7c1262ffe5c4645f7d9a0"
+        }
+      ]
+    }
+  ]
+}

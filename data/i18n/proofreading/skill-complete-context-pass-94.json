@@ -1,0 +1,841 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Heal target ally for 10…94…115 Health",
+      "text": "為目標盟友恢復 10…94…115 點體力。",
+      "reason": "Glimmer of Light直接治療目標盟友；不是目標自行獲得能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2926/variants/skill-version:gww:2926/effects/growth:0:var1/condition",
+          "englishHash": "13c33681a78b0f579b70211570ccc9a1352a885f74e2fd1e16e1e1d311791c4f",
+          "evidenceHash": "3a33963bf41089a55c6f503fe99c1ab0ca5e98534d91bac64b49fc37497a32b8"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 15…51…60 points",
+      "text": "為目標盟友恢復 15…51…60 點體力。",
+      "reason": "Wielder的points由正文確認為治療點數；武器魔法的後句加成及Notes獨立治療封包保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4111/variants/skill-version:gww:4111/effects/growth:0:var1/condition",
+          "englishHash": "686a29b9b0fc3d0ca014d1420cbbd44dc4c284539baeafadf8a7c25fa3c419c3",
+          "evidenceHash": "00bea2de8408b1e4343e2dc00b4f2562654141f19554fe4ada6f143d368775ef"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 20…100…120 Health",
+      "text": "為目標盟友恢復 20…100…120 點體力。",
+      "reason": "Signet of Devotion治療目標盟友；紋章類型不改變治療量的體力單位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1132/variants/skill-version:gww:1132/effects/growth:0:var1/condition",
+          "englishHash": "ad3349921993b1eb1aec082454ece6e10e8c4061e212457968f81f1ed7cdb701",
+          "evidenceHash": "0b5a707a70b700b3aa022434f3ebe84ce555b4e8c724c4664dc43618d8b0e82e"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 20…68…80 Health",
+      "text": "為目標盟友恢復 20…68…80 點體力。",
+      "reason": "Boon Signet本次治療與下一次治療或防護祈禱魔法加成分開，不重複合算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2899/variants/skill-version:gww:2899/effects/growth:0:var1/condition",
+          "englishHash": "2cac659565b0bc26bc89ba4e2508e9cbef2dfedb6f18782b7fc71b917a48a2bc",
+          "evidenceHash": "52a42dd7a76f4109d7a5ccc0562d262690f314d2e4d9df258e477c5f269271eb"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 30…150…180 Health",
+      "text": "為目標盟友恢復 30…150…180 點體力。",
+      "reason": "Zealous Benediction本句只列治療；目標低於半血才回能是後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1360/variants/skill-version:gww:1360/effects/growth:0:var1/condition",
+          "englishHash": "9d615b3359d5301c001a63d8b3c1cc12b3d2e89fc98f7555f9651e4e0f1cb033",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 30…70…80 Health",
+      "text": "為目標盟友恢復 30…70…80 點體力。",
+      "reason": "Orison的無條件治療值保持；不從相似治療技能套入額外門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1204/variants/skill-version:gww:1204/effects/growth:0:var1/condition",
+          "englishHash": "c6bfe3506030642e296eb13aafd7bd1d604a471b614c4e1ac487eba5417a7ab5",
+          "evidenceHash": "1eb997c47f4aa2d108b88eafcb3ee4f61bbd93d7abaa4c7299bf0c89fbe3853f"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 40…104…120 Health",
+      "text": "為目標盟友恢復 40…104…120 點體力。",
+      "reason": "Healing Light由目標盟友受治療；後句目標有加持時回能由施法者獲得。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2928/variants/skill-version:gww:2928/effects/growth:0:var1/condition",
+          "englishHash": "90ad2ef628e185fa65ce62bd01314939769ad67b0bc592742b3fd772489966ed",
+          "evidenceHash": "5a202be90d016c8f50eda594ae6997d90b99e787e972fa1affc77e8be421dd01"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 5…81…100 Health",
+      "text": "為目標盟友恢復 5…81…100 點體力。",
+      "reason": "Word of Healing基礎治療與後句低於50%時的額外治療分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1213/variants/skill-version:gww:1213/effects/growth:0:var1/condition",
+          "englishHash": "3e66e6d517975d1a324bd9c0360802b6131de091da19f02f87fc83189e134c5e",
+          "evidenceHash": "476b2574a4228150b57064c30ea0d8e8c278273d3b8811adb152e624ec42812c"
+        }
+      ]
+    },
+    {
+      "source": "Heal target other ally for 35…151…180 Health",
+      "text": "為自身以外的目標盟友恢復 35…151…180 點體力。",
+      "reason": "Heal Other與Jamei同文閉包；other ally明確排除自己，不是另一個隨機目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2934/variants/skill-version:gww:2934/effects/growth:0:var1/condition",
+          "englishHash": "7571abd68b3b990c692d02b734fef7532824c22177563a1768ebbf6ae483cd37",
+          "evidenceHash": "4cd9497a253aa0dc5b4675d860b56e21cc515581f490bf0d402cd86fa107be6c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2946/variants/skill-version:gww:2946/effects/growth:0:var1/condition",
+          "englishHash": "7571abd68b3b990c692d02b734fef7532824c22177563a1768ebbf6ae483cd37",
+          "evidenceHash": "8030cc49e48e78f71844cd244770b43e59afa8182b26c1ce9e9b254314197522"
+        }
+      ]
+    },
+    {
+      "source": "Heal target touched ally for 20…68…80 Health",
+      "text": "接觸目標盟友，為其恢復 20…68…80 點體力。",
+      "reason": "Healing Touch保留接觸目標；後句神恩加倍及Notes捨入不加入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1142/variants/skill-version:gww:1142/effects/growth:0:var1/condition",
+          "englishHash": "9be514d0146bb30245411b805ad573421d533a407a571b7b1904c3ebcdc81be2",
+          "evidenceHash": "16c800d866bb1cd7062b38cecc8d8207f6ac97d840f3b145e6450d3410d9142e"
+        }
+      ]
+    },
+    {
+      "source": "If Debilitating Shot hits, your target loses 1…8…10 Energy",
+      "text": "若衰弱之箭命中，目標失去 1…8…10 點能量。",
+      "reason": "能量由被命中目標失去，不是施法者獲得；命中前提不能省略。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1977/variants/skill-version:gww:1977/effects/growth:0:var1/condition",
+          "englishHash": "6d53284947175a5d519925ef4db93589e1a5314f735c2fd31950599bc65276d8",
+          "evidenceHash": "9a7c3dd6b0ee82991fce5ff0ae07b88dbc0fb5155d7d31df4afe392718bc47eb"
+        }
+      ]
+    },
+    {
+      "source": "If Determined Shot hits, you strike for +5…17…20 damage",
+      "text": "若決心之箭命中，便造成額外 +5…17…20 點傷害。",
+      "reason": "修正你受到傷害的主客倒置；後句未能命中才重置攻擊技能，不與加傷條件合併。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2222/variants/skill-version:gww:2222/effects/growth:0:var1/condition",
+          "englishHash": "1ff42eed4c5633b4a89036d7cb130496b2110f124fc6db432c2b74a1af550074",
+          "evidenceHash": "25d02205d01cd167c9de307d5bccca6fef3745b4520f08c860d6d4283e33be49"
+        }
+      ]
+    },
+    {
+      "source": "If Enraged Smash hits, you gain 1…3…3 strikes of adrenaline",
+      "text": "若憤怒猛擊命中，你獲得 1…3…3 格怒氣。",
+      "reason": "PvP命中回怒氣採1…3…3；strikes為格數，移動敵人加傷及擊倒屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4241/variants/skill-version:gww:294250/effects/growth:0:var1/condition",
+          "englishHash": "9fbb362dcd5c0c8496fb9f1a6afb8ea0f987f7f030a100e647a17c47b0936a61",
+          "evidenceHash": "d5fe0937e4ee046da114a1fee0ad557a511b6499a204dc644fb010e7ce9f99d3"
+        }
+      ]
+    },
+    {
+      "source": "If Enraged Smash hits, you gain 1…3…4 strikes of adrenaline",
+      "text": "若憤怒猛擊命中，你獲得 1…3…4 格怒氣。",
+      "reason": "PvE命中回怒氣採1…3…4，不套用PvP上限；不是額外攻擊次數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4241/variants/skill-version:gww:4241/effects/growth:0:var1/condition",
+          "englishHash": "37a7af526e35d4adf540d21a673ece44aabc361a2b50c81ca1e0aa226367b495",
+          "evidenceHash": "e98c88df7c7d047d978ac411ef65e96cda56c384c02d26042314f426a7b6b037"
+        }
+      ]
+    },
+    {
+      "source": "If Fierce Blow hits, you strike for +5…17…20 damage",
+      "text": "若兇猛打擊命中，便造成額外 +5…17…20 點傷害。",
+      "reason": "傷害由攻擊造成，不是使用者承受；後句虛弱敵人重傷期限獨立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14639/variants/skill-version:gww:14639/effects/growth:0:var1/condition",
+          "englishHash": "f6cf11e55448a7720d289432f4fbf48431287e2661fa56f7e48b7ea691fae9f8",
+          "evidenceHash": "c4605d9f0d8bda9c3437c1cd3977b2765c5a6d63b0c853507e5f7ff10296c8d4"
+        }
+      ]
+    },
+    {
+      "source": "If Furious Axe hits, you strike for +5…29…35 damage",
+      "text": "若狂怒之斧命中，便造成額外 +5…29…35 點傷害。",
+      "reason": "命中時的加傷與被格擋時的回怒氣分開；不是所有未命中都回怒氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7826/variants/skill-version:gww:7826/effects/growth:0:var1/condition",
+          "englishHash": "cde5e6479c544c4bda549955bb425c4f556fa483a94ff3bb825a66e60aaacf69",
+          "evidenceHash": "75ed7b80f8e79a244c6114519fbc91385c5a7af8db04bbb06c603c69a6b86038"
+        }
+      ]
+    },
+    {
+      "source": "If Jaizhenju Strike hits, you strike for +1…24…30 damage",
+      "text": "若絕纏衝擊命中，便造成額外 +1…24…30 點傷害。",
+      "reason": "加值是對敵人的傷害；後句沒有姿態才不可格擋的前提保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16228/variants/skill-version:gww:16228/effects/growth:0:var1/condition",
+          "englishHash": "19f7796f2990fe49cacedf222997049df9cb6de07fbd5de6a8172d4e1961b9d0",
+          "evidenceHash": "a3609b3a4b1645a49e0a78b36d5732821363a5c00f3937951ac984b53b81cab0"
+        }
+      ]
+    },
+    {
+      "source": "If Mantis Sting hits, target foe takes +5…13…15 damage",
+      "text": "若螳螂之刺命中，目標敵人受到額外 +5…13…15 點傷害。",
+      "reason": "命中前提與正號額外傷害保持；移動敵人殘廢是後句，不保證命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14521/variants/skill-version:gww:14521/effects/growth:0:var1/condition",
+          "englishHash": "456286b7f9d9ad370d1a84caa67a030b6239ca48161025162442e97cd8060bfd",
+          "evidenceHash": "2bbc2ebcc9c7a514fdfbb4b81b7254c49dd7ce61ee148635764dd9b20a3e20bd"
+        }
+      ]
+    },
+    {
+      "source": "If Power Shot hits, target foe takes 25…45…50 damage",
+      "text": "若強力之箭命中，目標敵人受到 25…45…50 點傷害。",
+      "reason": "Power Shot正文沒有正號，不新增額外傷害語義；不把數字當成攻擊加值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2239/variants/skill-version:gww:2239/effects/growth:0:var1/condition",
+          "englishHash": "0cd15328cf65e7f33c5b51c64e432cce24bbba154af799a3154caa7072d0f236",
+          "evidenceHash": "c2a48aca1fe90be004084c2f0d2b353bc3841d5d91d1e9bbcf70de9d4764f881"
+        }
+      ]
+    },
+    {
+      "source": "If Precision Shot hits, you strike for +3…9…10 damage",
+      "text": "若精準之箭命中，便造成額外 +3…9…10 點傷害。",
+      "reason": "加傷由此攻擊造成；不可格擋與容易中斷屬後句，不改為必中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2242/variants/skill-version:gww:2242/effects/growth:0:var1/condition",
+          "englishHash": "bfa0f7454cfb56bb00930eb2bcd306805cedb8aa96033e903c2d70ade15cb25a",
+          "evidenceHash": "631ad2e24bbab1b9f194957c1138f71da31df967cc896f288b9ba33fd04c71f0"
+        }
+      ]
+    },
+    {
+      "source": "If Pure Strike hits, you strike for +1…24…30 damage",
+      "text": "若強力衝擊命中，便造成額外 +1…24…30 點傷害。",
+      "reason": "Pure Strike修正使用者受到傷害的倒置；不與Jaizhenju的技能身份合併。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16229/variants/skill-version:gww:16229/effects/growth:0:var1/condition",
+          "englishHash": "4adeed1ebc7c652fc75aaf76c2a2576801c8d7a2a9c4b9cb9c73f5934dfaac7b",
+          "evidenceHash": "eac47aff3e58a03df940aa93b7a1c6f6390ba066cbfd41b7c301def49ed11416"
+        }
+      ]
+    },
+    {
+      "source": "If Quivering Blade hits, you strike for +10…34…40 damage",
+      "text": "若顫動之刃命中，便造成額外 +10…34…40 點傷害。",
+      "reason": "命中加傷與移動敵人暈眩10秒分開，不把10秒當作加傷期限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3611/variants/skill-version:gww:3611/effects/growth:0:var1/condition",
+          "englishHash": "e5820a456eb84e61bb6a79aee5e63cde6fd98c81bac576823106676774bc53a3",
+          "evidenceHash": "4381b598e41752a1ad44e85ce5a092155d077f4456a7351426d8a1e6f098f900"
+        }
+      ]
+    },
+    {
+      "source": "If Renewing Smash hits, it deals +10…34…40 damage",
+      "text": "若復原猛擊命中，便造成額外 +10…34…40 點傷害。",
+      "reason": "PvE加傷成長獨立；擊中倒地敵人才回能與立即回充的後句保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16222/variants/skill-version:gww:16222/effects/growth:0:var1/condition",
+          "englishHash": "47db41666283b89f47672b2a8f6c658993c4e74737fe87130fcf3d2bf32e5314",
+          "evidenceHash": "dd18ee85622ba379868a18e267ebd5acfda0170a2267fb041099c96f30c652e4"
+        }
+      ]
+    },
+    {
+      "source": "If Renewing Smash hits, it deals +5…17…20 damage",
+      "text": "若復原猛擊命中，便造成額外 +5…17…20 點傷害。",
+      "reason": "PvP加傷不套用PvE值；回能與立即回充仍需後句倒地前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16222/variants/skill-version:gww:243867/effects/growth:0:var1/condition",
+          "englishHash": "cb6dc23b600e46ae4abc0b78faa774fcd43a0cfcfabcf9fff34f7198283b7f72",
+          "evidenceHash": "9f10573746726f1b3fb64bd27c47a640a2fc0509e4c67bde7239b79fe85a6a0e"
+        }
+      ]
+    },
+    {
+      "source": "If Splinter Shot hits, you deal +3…13…15 damage",
+      "text": "若碎刺射擊命中，你造成額外 +3…13…15 點傷害。",
+      "reason": "命中加傷與被格擋時的範圍傷害分支分開；Notes目標不受格擋分支傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2427/variants/skill-version:gww:2427/effects/growth:0:var1/condition",
+          "englishHash": "66b4202ad39c31d698bc0a3b2a703efd53087841655ce73fd984eed18be25198",
+          "evidenceHash": "47e7a02195f952ae5f2c4a2073691a3b617ac1ed21da28eea300ca6ae96629c8"
+        }
+      ]
+    },
+    {
+      "source": "If an enchantment is removed, you steal 5…53…65 Health",
+      "text": "若成功移除加持，你竊取 5…53…65 點體力。",
+      "reason": "移除成功才觸發竊取；數量是一次竊取量，不按移除加持數自動倍增。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1776/variants/skill-version:gww:1776/effects/growth:0:var2/condition",
+          "englishHash": "54a28fe6b3cd57ae621a49991c7b734faeb70b3587ea10b7294ff30f7f4fe17a",
+          "evidenceHash": "5cde2d3f6a54961b88e05116005e0f5c52994b5b181121b6bac3e10b8a825b52"
+        }
+      ]
+    },
+    {
+      "source": "If an enchantment was removed you move 50% faster instead",
+      "text": "若成功移除加持，你的移動速度改為提高 50%。",
+      "reason": "instead表示以50%取代25%，不是再加50%；Notes秘法0異常保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/effects/fixed:3/label",
+          "englishHash": "e7be5cddb5b3e49ffa51937ef4f01ef1dc92d8326895acbb0bdfda2debc55377",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12825/variants/skill-version:gww:12825/effects/fixed:3/condition",
+          "englishHash": "e7be5cddb5b3e49ffa51937ef4f01ef1dc92d8326895acbb0bdfda2debc55377",
+          "evidenceHash": "c3a5764879061e2aa748b4bfa79c8dc0516faedb8b1a7b89283a81ade8f34360"
+        }
+      ]
+    },
+    {
+      "source": "If any spirits are within earshot, you gain 1…7…9 Energy",
+      "text": "若有任何靈位於音量所及範圍內，你獲得 1…7…9 點能量。",
+      "reason": "靈與音量所及範圍術語統一；不附加己方、自己召喚或逐靈回能條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3067/variants/skill-version:gww:3067/effects/growth:0:var2/condition",
+          "englishHash": "a6b0406360205754127914a48f28fef243534c08a8c50460624ec4cb2b27a9a7",
+          "evidenceHash": "7f366b1fe19672bfbf7e3b3aeae9ff3c823588bcfd33b098e1155592e672c921"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, Black Lotus Strike strikes for +10…27…31 damage",
+      "text": "若命中，黑蓮狙殺造成額外 +10…27…31 點傷害。",
+      "reason": "正號為命中加傷；敵人受咒術影響才回能屬後句，名稱沿現行包。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14573/variants/skill-version:gww:14573/effects/growth:0:var1/condition",
+          "englishHash": "274fa4c94fe060ce0094f323f1878fc95bfcb7a570d956d40145cb2c68497088",
+          "evidenceHash": "f680ea87fe5fa2a894cd512f71a28a542dae0329410df167ee5c32a68eeec292"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, Horns of the Ox strikes for +1…9…11 damage",
+      "text": "若命中，牛角衝擊造成額外 +1…9…11 點傷害。",
+      "reason": "雙重攻擊的命中加傷與敵人附近沒有其盟友才擊倒分開；副手前置保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14513/variants/skill-version:gww:14513/effects/growth:0:var1/condition",
+          "englishHash": "b0ffcae8592d3dda1b2b033d9393316fcb49b7ffaca2e948b675344c355d92f4",
+          "evidenceHash": "439212659ff56ec117d8b4dbb80d2b5ce6c5deaea27dd1e37fb7dae324fcb47d"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, Moebius Strike strikes for +10…30…35 damage",
+      "text": "若命中，莫比斯狙殺造成額外 +10…30…35 點傷害。",
+      "reason": "命中加傷不混入後句半血重置；Notes在傷害後檢查體力保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4405/variants/skill-version:gww:4405/effects/growth:0:var1/condition",
+          "englishHash": "ab59528bc7750408c66fedc3ff9b0e28f11f5e4adaf51c0cd50a012a1ac55da5",
+          "evidenceHash": "6c1cfb1fabbe65838b76339e5a645500a9006ef3d254797d068bffa5e760d212"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, this attack deals 10…50…60 holy damage",
+      "text": "若命中，此攻擊造成 10…50…60 點神聖傷害。",
+      "reason": "正文沒有正號；Notes此傷害取代基礎攻擊，召喚生物倍增僅作用此量，不套用其他加傷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13414/variants/skill-version:gww:13414/effects/growth:0:var1/condition",
+          "englishHash": "9f98a4eb5cc506675336fbbd2c131a8efbd0e4944508f8379ed0b21aaef4bf63",
+          "evidenceHash": "09489dc793e75aaae104113e6951a66604f83f2d03feb11daf01c2676a2960f8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13414/variants/skill-version:gww:274794/effects/growth:0:var1/condition",
+          "englishHash": "9f98a4eb5cc506675336fbbd2c131a8efbd0e4944508f8379ed0b21aaef4bf63",
+          "evidenceHash": "305f599a14ad57a3a1f8a8726cb5e099b639ba83c282cb68253fd5a5915b023c"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, this attack strikes for +10…22…25 damage",
+      "text": "若命中，此攻擊造成額外 +10…22…25 點傷害。",
+      "reason": "Jungle Strike命中加傷與殘廢敵人及相鄰敵人的額外範圍傷害分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14516/variants/skill-version:gww:14516/effects/growth:0:var1/condition",
+          "englishHash": "cbc9d64875f0a36def1fdfd9a6766e94704289d766ceacb9f7cada6bfcc9f0df",
+          "evidenceHash": "cb6d83e122c1f8a51e2f192988cf5d0450b4cc9953def455da972575c5d336cc"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, this attack strikes for +10…26…30 damage",
+      "text": "若命中，此攻擊造成額外 +10…26…30 點傷害。",
+      "reason": "Repeating Strike命中加傷與未命中增加回充分開；副手前置保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14539/variants/skill-version:gww:14539/effects/growth:0:var1/condition",
+          "englishHash": "9a00e1aab8402ecd6d9e690dbbda0605c513b13c53d966829485a7d7c93056ab",
+          "evidenceHash": "703edecde82626b2f02c666aadbe76cf193999d74ff6ea8927b639bf7c1366a0"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, this attack strikes for +3…13…15 damage",
+      "text": "若命中，此攻擊造成額外 +3…13…15 點傷害。",
+      "reason": "Chilling Victory本句為正號加傷；體力比較及相鄰冰凍傷害屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6698/variants/skill-version:gww:6698/effects/growth:0:var1/condition",
+          "englishHash": "ddaa7e291ce379bc21f73f7d5029859e33152c19cd79d8aa5deacd1a17fa444c",
+          "evidenceHash": "0ade1b22b09adf2c758fa8fc45a1527bcd37ece5daae5c2edceac594d6d6f928"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, this attack strikes for +5…17…20 damage",
+      "text": "若命中，此攻擊造成額外 +5…17…20 點傷害。",
+      "reason": "Golden Lotus命中加傷；Notes後句有加持時回能仍需命中，未選句保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14507/variants/skill-version:gww:14507/effects/growth:0:var1/condition",
+          "englishHash": "ec0b7a4bb1e10cd3e44cda57fc0c88d94bc916a02212433ae4a3fa1aac8736a3",
+          "evidenceHash": "25bb30fd1c099c5ea27dad056e99452e92c6566da2d751a27c07e4e83bc4cdbb"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, you deal +10…34…40 damage",
+      "text": "若命中，你造成額外 +10…34…40 點傷害。",
+      "reason": "Mighty Throw兩版同文加傷閉包；矛三倍速度屬前句，不保證命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15255/variants/skill-version:gww:15255/effects/growth:0:var1/condition",
+          "englishHash": "c6afb19c4bd45c563299dbc192c2e5351a486ed50270990c7e1b4ea6d74548dd",
+          "evidenceHash": "8451bfacd9d9a97efc66d9ee947b882825d51c3e8c83fdb4528a8ea1dcc2dbdb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:321204/variants/skill-version:gww:321204/effects/growth:0:var1/condition",
+          "englishHash": "c6afb19c4bd45c563299dbc192c2e5351a486ed50270990c7e1b4ea6d74548dd",
+          "evidenceHash": "ab3c31f671326493cea121491e8d33438edbe188e89a3ae9313a4fb9827c6a5e"
+        }
+      ]
+    },
+    {
+      "source": "If it hits, you deal +5…17…20 damage",
+      "text": "若命中，你造成額外 +5…17…20 點傷害。",
+      "reason": "Trampling Ox的命中加傷與殘廢敵人擊倒分開；前置副手及Notes同次施加殘廢保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51832/variants/skill-version:gww:51832/effects/growth:0:var1/condition",
+          "englishHash": "967f8a3e3dd2316fd8f905cf64edffc61f90c011e77ccd0a65d711f3ce00eaaf",
+          "evidenceHash": "337c5001696231e7bb3771c068be98ccc05adf043b5a4bad2bb6166bcbde4395"
+        }
+      ]
+    },
+    {
+      "source": "If it is blocked you gain 3 strikes worth of adrenaline",
+      "text": "若此攻擊被格擋，你獲得 3 格怒氣。",
+      "reason": "Furious Axe只在格擋時回怒氣，不擴大為所有未命中或失敗；strikes為格數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7826/variants/skill-version:gww:7826/effects/fixed:1/label",
+          "englishHash": "3b97fcdce23cafe60653bc54832345dfe80faaf893bb22fe3d8ecb291b43caea",
+          "evidenceHash": "75ed7b80f8e79a244c6114519fbc91385c5a7af8db04bbb06c603c69a6b86038"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7826/variants/skill-version:gww:7826/effects/fixed:1/condition",
+          "englishHash": "3b97fcdce23cafe60653bc54832345dfe80faaf893bb22fe3d8ecb291b43caea",
+          "evidenceHash": "75ed7b80f8e79a244c6114519fbc91385c5a7af8db04bbb06c603c69a6b86038"
+        }
+      ]
+    },
+    {
+      "source": "If it misses, it takes an additional 15 seconds to recharge",
+      "text": "若此攻擊未命中，其回充時間額外增加 15 秒。",
+      "reason": "Repeating Strike增加的是回充時間；Notes缺少副手前置造成fail仍立即回充，不與miss混同。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14539/variants/skill-version:gww:14539/effects/fixed:1/condition",
+          "englishHash": "5cfc07eb75396389328f7310da1c2c5667a87dbe132cad15e72d18771a293dda",
+          "evidenceHash": "703edecde82626b2f02c666aadbe76cf193999d74ff6ea8927b639bf7c1366a0"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is Burning, you gain 5…13…15 Energy",
+      "text": "若目標敵人正在燃燒，你獲得 5…13…15 點能量。",
+      "reason": "敵人燃燒是前提，能量由使用者獲得；不改為施加燃燒或敵人失能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15231/variants/skill-version:gww:15231/effects/growth:0:var1/condition",
+          "englishHash": "f266b4c4017037d960f05c72d3e555910b0931f77cd48b501ccc390e7fee45e3",
+          "evidenceHash": "b4912764ba3145ba9a899fe8334416a67100ab8195ab08f60cb4b599a574c2e0"
+        }
+      ]
+    },
+    {
+      "source": "If target was below 50% Health, you gain 7 Energy",
+      "text": "若目標原先體力低於 50%，你獲得 7 點能量。",
+      "reason": "Zealous Benediction以治療前目標體力為前提；嚴格低於50%，回能受益者是施法者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1360/variants/skill-version:gww:1360/effects/fixed:1/label",
+          "englishHash": "317326844811e1c08c123861414a82d84c151fb16a021a59c1d529301edbdd72",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1360/variants/skill-version:gww:1360/effects/fixed:1/condition",
+          "englishHash": "317326844811e1c08c123861414a82d84c151fb16a021a59c1d529301edbdd72",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1360/variants/skill-version:gww:1360/effects/fixed:2/condition",
+          "englishHash": "317326844811e1c08c123861414a82d84c151fb16a021a59c1d529301edbdd72",
+          "evidenceHash": "cd837fc45e0910f31ec91ca969d940f36e270bbc5fe616b5ccf320d7ee998523"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a Skill, you strike for +10…34…40 damage",
+      "text": "若該動作是技能，便造成額外 +10…34…40 點傷害。",
+      "reason": "Disrupting Shot不新增成功中斷前提；Notes中斷被阻止仍加傷，暈眩先中斷的例外保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51922/variants/skill-version:gww:51922/effects/growth:0:var1/condition",
+          "englishHash": "adff1dcc68f1859bfa629fad12bbd994151ec583dec1c5d3cd3b0acb5a823eef",
+          "evidenceHash": "0e784a13991d078cc6743cc091905d42c9a3ad912f4e8b55bb427b8e97964e0b"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a spell, you deal 1…32…40 extra damage",
+      "text": "若該動作是魔法，你造成額外 1…32…40 點傷害。",
+      "reason": "Savage Slash限定魔法而非所有技能；來源extra無正號，Notes中斷被阻止仍加傷保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14878/variants/skill-version:gww:14878/effects/growth:0:var1/condition",
+          "englishHash": "32f281d0d034bd32b4f42ee6986baa14d65de62dba8d3b2bacb2ffe890bbb7ea",
+          "evidenceHash": "c2ca28859379c7414758367b7b8501a3a566d9bed419ac5972eacb1790b3773c"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a spell, you gain 3…13…15 Energy",
+      "text": "若該動作是魔法，你獲得 3…13…15 點能量。",
+      "reason": "Leech Signet回能由使用者獲得；Notes中斷被阻止仍回能，不添加成功中斷前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1652/variants/skill-version:gww:1652/effects/growth:0:var1/condition",
+          "englishHash": "6760070a929e65519bbe7074a53545d4140b32e0a0829d9c717f547c9003e0a3",
+          "evidenceHash": "3e3486d2df187854e72c3e47499d1c0a2f0943737d9beefc392ef0d4b6d83b9c"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a spell, you strike for +13…25…28 damage",
+      "text": "若該動作是魔法，便造成額外 +13…25…28 點傷害。",
+      "reason": "Savage Shot魔法條件與正號加傷保持；Notes中斷被阻止仍加傷，不擴大為任何動作。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2414/variants/skill-version:gww:2414/effects/growth:0:var1/condition",
+          "englishHash": "daf5b1f14780cf2f56ae79ddb8ca631dd48d6f464840bab1000411c6996d4540",
+          "evidenceHash": "546a41a5992271a7431aea3e3f598219def5bcac39f1596107d0bae4255ad2b3"
+        }
+      ]
+    },
+    {
+      "source": "If that attack hits, you gain adrenaline and 3…9…10 Energy",
+      "text": "若該攻擊命中，你獲得怒氣及 3…9…10 點能量。",
+      "reason": "寵物攻擊命中後資源由使用者獲得；Notes固定一格怒氣未在選句列數量，不補入數字。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1254/variants/skill-version:gww:1254/effects/growth:0:var2/condition",
+          "englishHash": "467ce9a75b8f35896973f4833b9a12a9d281bc00f14122a8f101a0da8275011c",
+          "evidenceHash": "a1552ab98745c11f6e4392486b41cdc0f0fb16b5249f6004c3a146540bb344b1"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is hexed, this skill recharges 20…44…50% faster",
+      "text": "若該敵人受到咒術影響，此技能的回充速度提高 20…44…50%。",
+      "reason": "hexed指敵人受咒術影響；回充受益者為此技能，不是敵人回復或治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1635/variants/skill-version:gww:1635/effects/growth:0:var1/condition",
+          "englishHash": "c2089457aa3d6b5958baba308235b596b6c159af1e987ca4b7062472f59804b3",
+          "evidenceHash": "77100cf1d5ffc68a10c67e5f0bc858b2db80bd7138c214e3c167f425f05d5d21"
+        }
+      ]
+    },
+    {
+      "source": "If that foe was attacking, that foe takes 10…44…52 damage",
+      "text": "若該敵人正在攻擊，該敵人受到 10…44…52 點傷害。",
+      "reason": "Images of Remorse傷害在初始檢查攻擊時觸發，不是每次攻擊或持續每秒傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1582/variants/skill-version:gww:1582/effects/growth:0:var3/condition",
+          "englishHash": "82ef9cf76d65678c18b920ab057f4b5c775f63698eb2a127bb5d546ec395e294",
+          "evidenceHash": "92a1ee6d22b938dce7744191e68f02e65d2de0d6b6360ea8c7ed3f60802d493b"
+        }
+      ]
+    },
+    {
+      "source": "If that foe was attacking, you gain 4…12…14 Energy",
+      "text": "若該敵人正在攻擊，你獲得 4…12…14 點能量。",
+      "reason": "Castigation由敵人攻擊狀態觸發使用者回能；神聖傷害屬前句，不是敵人回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51893/variants/skill-version:gww:51893/effects/growth:0:var2/condition",
+          "englishHash": "60f3d5f0218f46fa43223efde967d996b3b66f8c1d0934256839aade5125ecea",
+          "evidenceHash": "f080f26251f50069581ca73df68376d49e20ef98849ca0a3145350e024ec4822"
+        }
+      ]
+    },
+    {
+      "source": "If this arrow hits, it strikes for +10…30…35 damage",
+      "text": "若此箭命中，便造成額外 +10…30…35 點傷害。",
+      "reason": "Arcing Shot命中才加傷；不可格擋與飛行慢50%不等於保證命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1232/variants/skill-version:gww:1232/effects/growth:0:var1/condition",
+          "englishHash": "275c5e5c975ae4a5c850bd313ef1360d88b9a759875dcf2eca9151fb825e5811",
+          "evidenceHash": "d1d9b22a8d2371430e7b492b9200607f7467557ed9b6c22b4d8967e7def35288"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits target foe, it deals +5…17…20 damage",
+      "text": "若此攻擊命中目標敵人，便造成額外 +5…17…20 點傷害。",
+      "reason": "Crossfire命中目標才加傷；後句目標靠近使用者盟友才不可格擋保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1233/variants/skill-version:gww:1233/effects/growth:0:var1/condition",
+          "englishHash": "4d485bd2dcc3a3b928e0e6b08ea8a3106747e2f25c1eea70ce184f6da12c5ad6",
+          "evidenceHash": "812024eb01deac89a37f44081c29aed2989f3a4b5b7d8408d00a8fa246e69bf2"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, it deals +10…18…20 lightning damage",
+      "text": "若此攻擊命中，便造成額外 +10…18…20 點閃電傷害。",
+      "reason": "Spear of Lightning正文正號及類型保持；Notes整次攻擊變閃電、線上其他敵人獨立傷害差異不反寫正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15256/variants/skill-version:gww:15256/effects/growth:0:var1/condition",
+          "englishHash": "fc9049d4c5ba633370740034c788671d95a1bc91e3820e26ecc9f7d80bc45916",
+          "evidenceHash": "2584a1f955a6029ebb02617dde96d861ec8745b986e50954ce270c8a08b765dd"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, target foe is Blinded for 5…8 seconds",
+      "text": "若此攻擊命中，目標敵人陷入目盲，持續 5…8 秒。",
+      "reason": "Sneak Attack命中才目盲；Notes鐮刀可施加於所有被命中者不擴大選句目標集合。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:66008/variants/skill-version:gww:66008/effects/growth:0:var1/condition",
+          "englishHash": "a48ac903e2be17cc3a02dd35f8edf166174bc57e6e6196ebd47f5061b7d8254e",
+          "evidenceHash": "d517c7af5249d39501bcec6cfba432cab0f5788dea388dc2c45c2334e23b3914"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, target foe takes +10…26…30 damage",
+      "text": "若此攻擊命中，目標敵人受到額外 +10…26…30 點傷害。",
+      "reason": "Golden Fox Strike命中加傷；使用者有加持才不可格擋屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14504/variants/skill-version:gww:14504/effects/growth:0:var1/condition",
+          "englishHash": "48aeb715bc60a79bf95062390eefcfc31ba46aa48c30bbfbcdb90f15ff416556",
+          "evidenceHash": "d858abec62785f22cd5e0334810820c96dd106ceb09d85436187c8618be055d6"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, target foe takes +10…34…40 damage",
+      "text": "若此攻擊命中，目標敵人受到額外 +10…34…40 點傷害。",
+      "reason": "Body Blow命中加傷與敵人已有碎甲才重傷分開；Notes同次施加碎甲可觸發保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51912/variants/skill-version:gww:51912/effects/growth:0:var1/condition",
+          "englishHash": "8a841f137c873f49c5000ec67a846da543601f44cc968d68c242ae3128931919",
+          "evidenceHash": "21f65bfa2ab8416f4154c5b87717c33a01da5e563446eb9ddcecd849a563a167"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, you deal +10…22…25 damage",
+      "text": "若此攻擊命中，你造成額外 +10…22…25 點傷害。",
+      "reason": "Screaming Shot命中加傷；音量所及範圍內才流血屬後句，不改加傷範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1234/variants/skill-version:gww:1234/effects/growth:0:var1/condition",
+          "englishHash": "abad8c05f0eac3201341b17f679aef2e37c307a674f4d5489b5bb94f80289ace",
+          "evidenceHash": "d26e59da26928fd0ca02d691c56eb70c0a7c7f3131f6b966d7072602838b7965"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, you deal +10…34…40 damage",
+      "text": "若此攻擊命中，你造成額外 +10…34…40 點傷害。",
+      "reason": "Unblockable Throw與Wearying Spear完整同文閉包；不可格擋與自身虛弱各自後句保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15259/variants/skill-version:gww:15259/effects/growth:0:var1/condition",
+          "englishHash": "3b9397f40c9e4f8ac4e7a8495b2304aaa648c969b13af15e80febcf5c1fda31a",
+          "evidenceHash": "1486f9c9feeac5d62f197c3ea768dfb98304368411c39af35b462608295264e4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15260/variants/skill-version:gww:15260/effects/growth:0:var1/condition",
+          "englishHash": "3b9397f40c9e4f8ac4e7a8495b2304aaa648c969b13af15e80febcf5c1fda31a",
+          "evidenceHash": "d0ab904ba18135319f166dd0b690f7b49edd324126eea225e34d0ff84ecc88a6"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, you deal +10…34…40 more damage",
+      "text": "若此攻擊命中，你額外造成 +10…34…40 點傷害。",
+      "reason": "Soldier Strike的more與正號表達額外傷害；聖歌或戰嚎前提只限制後句不可格擋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15208/variants/skill-version:gww:15208/effects/growth:0:var1/condition",
+          "englishHash": "8c10fe2744509aa80febdd549ff3dd3d2d59f86fd3d2f4af1fa97417fdcb931c",
+          "evidenceHash": "d6abd5aea2d482478f5fc8e12a918b17ff1b84ae42766ce84da03fc09815ccc0"
+        }
+      ]
+    },
+    {
+      "source": "If this attack hits, you deal +10…42…50 damage",
+      "text": "若此攻擊命中，你造成額外 +10…42…50 點傷害。",
+      "reason": "Cruel Spear與Stunning Strike同文加傷閉包；非移動重傷與有病症暈眩各自後句保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2626/variants/skill-version:gww:2626/effects/growth:0:var1/condition",
+          "englishHash": "345ccceec0f826d637ff9115ec6500278f2576b56b014f4171dc86c9ec7736af",
+          "evidenceHash": "627aaa9eb4e7c4db9321d137710e03b0ff766e6a5797d29612efe025ce4fd2fa"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4536/variants/skill-version:gww:4536/effects/growth:0:var1/condition",
+          "englishHash": "345ccceec0f826d637ff9115ec6500278f2576b56b014f4171dc86c9ec7736af",
+          "evidenceHash": "ce0f7fc453cdaa2776394506a42a95f2d1a2795765cdfb5ee70014e42f1da6e9"
+        }
+      ]
+    }
+  ]
+}

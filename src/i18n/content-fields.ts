@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖稳定资料实体和各模块可翻译字段的边界。
- * [OUTPUT]: 提供双语字段路径；事实、身份和个人记录不进入投影。
+ * [OUTPUT]: 提供雙語字段路徑；同盟地點與掉落條件各自翻譯。
  * [POS]: 内容投影、编译与来源审计共用的字段目录。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -13,7 +13,7 @@ const schemas: Record<Dataset, string[]> = {
     'records.*.name', 'records.*.description', 'records.*.details.*', 'records.*.attribute',
     'records.*.locations.*.note', 'records.*.locations.*.boss',
     ...['skill', 'skill.pvp'].flatMap(prefix => ['title','professionName','attribute','type','description','conciseDescription','acquisition.*.title','acquisition.*.areas.*','acquisition.*.text','warnings.*.text'].map(p => `records.*.${prefix}.${p}`)),
-    ...['title','areas.*','skills.*','skillsText','drops.*','notes','service'].map(p=>`records.*.npc.${p}`),
+    ...['title','areas.*','allianceLocationsText','skills.*','skillsText','drops.*','dropConditionsText','notes','service'].map(p=>`records.*.npc.${p}`),
     ...['title','type','campaign','region','exits.*'].map(p=>`records.*.area.${p}`),
     'stories.*.title','stories.*.introduction','stories.*.arcs.*.title','stories.*.arcs.*.text','stories.*.arcs.*.missions.*','stories.*.arcs.*.note',
   ],

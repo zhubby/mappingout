@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Viper's Defense",
+      "text": "毒蛇防禦",
+      "reason": "固定英文頁16282、修訂2733046；id字面769、職業Assassin、類型Spell。中文固定來源對應毒蛇防禦。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Spell；施法者鄰接敵人中毒，再向背離目標的附近位置傳送；目標可盟友或敵人，不是Stance。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16282/name",
+          "englishHash": "3dcc78f40db175a8f827ca765c0acf91f40061fb85faa32650a7bd9399ef1f17",
+          "evidenceHash": "eab155e78e9d0041286553d8e84e9bb624a1e00d1c8267f00d1bbdb19dd20393"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16282/variants/skill-version:gww:16282/name",
+          "englishHash": "3dcc78f40db175a8f827ca765c0acf91f40061fb85faa32650a7bd9399ef1f17",
+          "evidenceHash": "eab155e78e9d0041286553d8e84e9bb624a1e00d1c8267f00d1bbdb19dd20393"
+        }
+      ]
+    },
+    {
+      "source": "Vital Weapon",
+      "text": "生命武裝",
+      "reason": "固定英文頁6328、修訂2733206；id字面1267、職業Ritualist、類型Weapon Spell。中文固定來源對應生命武裝。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Weapon Spell及Communing；增加盟友最大體力，不改成治療；Hero Usage非隊員限制另審。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6328/name",
+          "englishHash": "9d42ef3035116dd553c6a6cd5b58b0c33cedfe8d8623f655faed25273b9a4879",
+          "evidenceHash": "989fb3c2ccb0cf670c7b17a00750269c338b85133c34a43958d976ab5592ea59"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6328/variants/skill-version:gww:6328/name",
+          "englishHash": "9d42ef3035116dd553c6a6cd5b58b0c33cedfe8d8623f655faed25273b9a4879",
+          "evidenceHash": "989fb3c2ccb0cf670c7b17a00750269c338b85133c34a43958d976ab5592ea59"
+        }
+      ]
+    },
+    {
+      "source": "Wailing Weapon",
+      "text": "哭號武裝",
+      "reason": "固定英文頁4193、修訂2720393；id字面794、職業Ritualist、類型Weapon Spell。中文固定來源對應哭號武裝。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Weapon Spell；盟友攻擊命中正在攻擊的敵人才中斷，不保證中斷施法敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4193/name",
+          "englishHash": "a042198c146d9ffa78407aa5c0e09491888d4a2a2772044e82d85efb0331674c",
+          "evidenceHash": "6ce2ee5b5fd96de3fe32d93bddd9af98e1707df8fb6f83f35988881689ae3029"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4193/variants/skill-version:gww:4193/name",
+          "englishHash": "a042198c146d9ffa78407aa5c0e09491888d4a2a2772044e82d85efb0331674c",
+          "evidenceHash": "6ce2ee5b5fd96de3fe32d93bddd9af98e1707df8fb6f83f35988881689ae3029"
+        }
+      ]
+    },
+    {
+      "source": "Wallow's Bite",
+      "text": "墮落之咬",
+      "reason": "固定英文頁1784、修訂2683699；id字面1078、職業Necromancer、類型Touch Skill。中文固定來源對應墮落之咬。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Touch Skill及duplicate，犧牲10%體力；正文只顯示damage，Shadow Damage標籤與Notes anomaly另審，不因名稱改成Pet Attack。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1784/name",
+          "englishHash": "8468d3174e3cf0fad9e6ae046dc2b5449b6fea04c4e1152a271c3e7034de0455",
+          "evidenceHash": "8c366b5b975012734ecf9033ab627a9ff2c207db080c36f9f11ecdb01d3ca2ea"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1784/variants/skill-version:gww:1784/name",
+          "englishHash": "8468d3174e3cf0fad9e6ae046dc2b5449b6fea04c4e1152a271c3e7034de0455",
+          "evidenceHash": "8c366b5b975012734ecf9033ab627a9ff2c207db080c36f9f11ecdb01d3ca2ea"
+        }
+      ]
+    },
+    {
+      "source": "Wary Stance",
+      "text": "謹慎態勢",
+      "reason": "固定英文頁16238、修訂2740736；id字面377、職業Warrior、類型Stance。中文固定來源對應謹慎態勢。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Stance；只格擋Attack skill，不涵蓋所有普通攻擊；每成功格擋獲怒氣及5能量，自己使用技能即結束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16238/name",
+          "englishHash": "69d91617e12aacf65c60b39c45d445786d7f13c20c44cb03cdb6076469275b44",
+          "evidenceHash": "0d3fd9c51ec7942bdc74336500231b03d8901126730e467d89efcd4deda1ce67"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16238/variants/skill-version:gww:16238/name",
+          "englishHash": "69d91617e12aacf65c60b39c45d445786d7f13c20c44cb03cdb6076469275b44",
+          "evidenceHash": "0d3fd9c51ec7942bdc74336500231b03d8901126730e467d89efcd4deda1ce67"
+        }
+      ]
+    },
+    {
+      "source": "Watchful Intervention",
+      "text": "警戒干涉",
+      "reason": "固定英文頁12409、修訂2686651；id字面1504、職業Dervish、類型Enchantment Spell。中文固定來源對應警戒干涉。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Enchantment Spell；下次傷害使目標盟友體力低於25%才觸發治療，不是持續低體力治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12409/name",
+          "englishHash": "e283852fe4ff3babd2d0bff7dee00f610d2a9f4daabc653f6214c58764f65af2",
+          "evidenceHash": "1375f29db35a82192c97ee7cfc0f91eff7ac62111cfc062b7b72a829d57a241a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12409/variants/skill-version:gww:12409/name",
+          "englishHash": "e283852fe4ff3babd2d0bff7dee00f610d2a9f4daabc653f6214c58764f65af2",
+          "evidenceHash": "1375f29db35a82192c97ee7cfc0f91eff7ac62111cfc062b7b72a829d57a241a"
+        }
+      ]
+    },
+    {
+      "source": "Way of the Fox",
+      "text": "狐道",
+      "reason": "固定英文頁16284、修訂2733054；id字面949、職業Assassin、類型Enchantment Spell。中文固定來源對應狐道。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Enchantment Spell；下1至6次攻擊不能格擋，次數與持續10至35秒分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16284/name",
+          "englishHash": "dd82b8e9d3e30f0ba04b4873407b7e3b5b3cd8250697d5550a24aaaedf5a3c4f",
+          "evidenceHash": "3789f63cfcf86465900f982b01be81615138c60da81f5e928c714e87e1c9aaf1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16284/variants/skill-version:gww:16284/name",
+          "englishHash": "dd82b8e9d3e30f0ba04b4873407b7e3b5b3cd8250697d5550a24aaaedf5a3c4f",
+          "evidenceHash": "3789f63cfcf86465900f982b01be81615138c60da81f5e928c714e87e1c9aaf1"
+        }
+      ]
+    },
+    {
+      "source": "Way of the Lotus",
+      "text": "蓮道",
+      "reason": "固定英文頁16286、修訂2733058；id字面977、職業Assassin、類型Enchantment Spell。中文固定來源對應蓮道。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Enchantment Spell；下次Dual Attack命中才回能，不是每次雙重攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16286/name",
+          "englishHash": "8ae83e6a41e79b98a3c23a4082a6f97820d8fc7403dc64ae05e7231d5576d381",
+          "evidenceHash": "95a618ddfd5508049dfb5526c062f751e0ff085373011e82b3a131e2d4b5a441"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16286/variants/skill-version:gww:16286/name",
+          "englishHash": "8ae83e6a41e79b98a3c23a4082a6f97820d8fc7403dc64ae05e7231d5576d381",
+          "evidenceHash": "95a618ddfd5508049dfb5526c062f751e0ff085373011e82b3a131e2d4b5a441"
+        }
+      ]
+    },
+    {
+      "source": "Web of Disruption",
+      "text": "瓦解之網",
+      "reason": "固定英文頁1686、修訂2733389；id字面1344、職業Mesmer、類型Hex Spell。中文固定來源對應瓦解之網。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定無attribute、Hex Spell；起始與結束各一次中斷，首次無中斷仍可施降咒；中文舊消耗10不批准，與PvP版分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1686/name",
+          "englishHash": "3feba0ad71f305a2a440bdc23dfdde80e5aa7b873e9b229ca96037d427290e35",
+          "evidenceHash": "1194983a9936a01359108cbaeccbf2adb24051c60852d71c2b6eda22133a833e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1686/variants/skill-version:gww:1686/name",
+          "englishHash": "3feba0ad71f305a2a440bdc23dfdde80e5aa7b873e9b229ca96037d427290e35",
+          "evidenceHash": "1194983a9936a01359108cbaeccbf2adb24051c60852d71c2b6eda22133a833e"
+        }
+      ]
+    },
+    {
+      "source": "Well of the Profane",
+      "text": "褻瀆之池",
+      "reason": "固定英文頁16193、修訂2726500；id字面94、職業Necromancer、類型Well Spell。中文固定來源對應褻瀆之池。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Well Spell及Death Magic；利用最近屍體或犧牲66%體力，範圍敵人失全部加持且不能成為新加持目標；Death Magic4或以下50%失敗，不縮成只需屍體。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/name",
+          "englishHash": "38ab9d3ae668ce9f800927c08f94df9c86540076bd98b284fe3ebaee3b3005a7",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16193/variants/skill-version:gww:16193/name",
+          "englishHash": "38ab9d3ae668ce9f800927c08f94df9c86540076bd98b284fe3ebaee3b3005a7",
+          "evidenceHash": "e497aa78743d3df282267d4b9a07897d6346688f428a1b08369b4be9beb490a0"
+        }
+      ]
+    },
+    {
+      "source": "Winds of Disenchantment",
+      "text": "反加持之風",
+      "reason": "固定英文頁14400、修訂2721031；id字面1533、職業Dervish、類型Spell。中文固定來源對應反加持之風。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Spell；自己失一Dervish加持成功才除附近敵人一加持及冰傷，不先無條件傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14400/name",
+          "englishHash": "a8b83d75ca7f3875986d7f93734922dcd59fbbe0d542d58c39ea8ff0e7c63e4a",
+          "evidenceHash": "9e905ae5e90fc0a9d339d0bc50d7767e2583d83230a53691f25694c832a01b39"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14400/variants/skill-version:gww:14400/name",
+          "englishHash": "a8b83d75ca7f3875986d7f93734922dcd59fbbe0d542d58c39ea8ff0e7c63e4a",
+          "evidenceHash": "9e905ae5e90fc0a9d339d0bc50d7767e2583d83230a53691f25694c832a01b39"
+        }
+      ]
+    },
+    {
+      "source": "Zealous Anthem",
+      "text": "熱望聖歌",
+      "reason": "固定英文頁15248、修訂2731345；id字面1561、職業Paragon、類型Chant。中文固定來源對應熱望聖歌。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Chant；聽距每盟友下次使用Attack skill才自己回能，不是普通攻擊或每次命中。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15248/name",
+          "englishHash": "1a41a2faaa97b2dffd58f6f4117e49844a99370478042a1e4764def32c7a4275",
+          "evidenceHash": "4edc328567a92a4c51691ecf46992560e17a5a6ffcb4d3d7cb531be2fbc89249"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15248/variants/skill-version:gww:15248/name",
+          "englishHash": "1a41a2faaa97b2dffd58f6f4117e49844a99370478042a1e4764def32c7a4275",
+          "evidenceHash": "4edc328567a92a4c51691ecf46992560e17a5a6ffcb4d3d7cb531be2fbc89249"
+        }
+      ]
+    },
+    {
+      "source": "Zojun's Haste",
+      "text": "羅金之速",
+      "reason": "固定英文頁6526、修訂2732788；id字面1196、職業Ranger、類型Stance。中文固定來源對應羅金之速。2字段逐欄核對；1個skill-record-name、1個skill-variant-name分別綁定。固定Stance及duplicate；快33%且格擋限投射物，自己攻擊即結束；Hero Usage遠近武器差異另審。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6526/name",
+          "englishHash": "8f91b8b3f5af715a8a323465828da50f7dc043983fc722187fc111e08abad643",
+          "evidenceHash": "da0668a1d8a7b5ba01d586d1f6d64aada9ff68c74eb483b4cbe8a223dc5fc64a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6526/variants/skill-version:gww:6526/name",
+          "englishHash": "8f91b8b3f5af715a8a323465828da50f7dc043983fc722187fc111e08abad643",
+          "evidenceHash": "da0668a1d8a7b5ba01d586d1f6d64aada9ff68c74eb483b4cbe8a223dc5fc64a"
+        }
+      ]
+    }
+  ]
+}

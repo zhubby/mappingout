@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖资料 worker、语言目录与 React 可消费的进度回调。
- * [OUTPUT]: 提供繁英投影、聚合进度、译名证据、旧名与已访问路径。
+ * [OUTPUT]: 提供繁英投影、地圖與版本內取得及NPC掉落搜尋、進度與譯名證據。
  * [POS]: 全应用资料读取边界；校验和投影都在 worker 内执行。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -104,6 +104,7 @@ export function projectContent<T>(bundle:ContentBundle<T>,locale:Locale):T {
   const pack=bundle.packs[locale];
   if(pack.locale!==locale)throw Error('Invalid content locale');
   const data=structuredClone(bundle.original);
+  const aliasGroups=new Map<string,string[]>(),chinese=bundle.packs['zh-TW'];
   linkOriginals(data,bundle.original);
   for(const field of contentFields(bundle.original,pack.dataset)) {
     const translated=pack.fields[field.key];
@@ -111,15 +112,20 @@ export function projectContent<T>(bundle:ContentBundle<T>,locale:Locale):T {
     let object=data as Record<string|number,unknown>;
     for(const part of field.path.slice(0,-1))object=object[part] as typeof object;
     object[field.path.at(-1)!]=translated;
+    if(pack.dataset==='catalog'&&field.path[0]==='records'&&field.path[2]==='skill'&&field.path.includes('acquisition')){
+      const entity=field.key.split('/').slice(0,2).join('/'),group=aliasGroups.get(entity)??[];
+      group.push(chinese.fields[field.key],bundle.packs.en.fields[field.key]);aliasGroups.set(entity,group);
+    }
     if(pack.dataset==='skills'&&field.path[0]==='skills'&&field.path[2]==='variants'){
-      const row=(data as {skills:{variants:{searchTexts?:string[]}[]}[]}).skills[field.path[1] as number].variants[field.path[3] as number];
-      (row.searchTexts??=[]).push(bundle.packs['zh-TW'].fields[field.key],bundle.packs.en.fields[field.key]);
+      const row=(data as {skills:{variants:{searchTexts?:string[];acquisitionSearchTexts?:string[]}[]}[]}).skills[field.path[1] as number].variants[field.path[3] as number];
+      const texts=[bundle.packs['zh-TW'].fields[field.key],bundle.packs.en.fields[field.key]];
       const alias=bundle.packs['zh-TW'].legacyAliases?.[field.key];
-      if(alias)row.searchTexts!.push(...typeof alias==='string'?[alias]:alias);
+      if(alias)texts.push(...typeof alias==='string'?[alias]:alias);
+      (row.searchTexts??=[]).push(...texts);
+      if(field.path[4]==='acquisition')(row.acquisitionSearchTexts??=[]).push(...texts);
     }
   }
   // Index aliases once; large skill packs must not scan every field per row.
-  const aliasGroups=new Map<string,string[]>(),chinese=bundle.packs['zh-TW'];
   for(const [key,text]of Object.entries(chinese.legacyAliases??{})){
     const entity=key.split('/').slice(0,2).join('/');
     const group=aliasGroups.get(entity)??[];group.push(...typeof text==='string'?[text]:text);aliasGroups.set(entity,group);
@@ -133,6 +139,7 @@ export function projectContent<T>(bundle:ContentBundle<T>,locale:Locale):T {
       const item=row as Record<string,unknown>,raw=rawRows[index];
       const entity=`${collection}/${raw.id??index}`,prefix=`${entity}/`;
       item.searchAliases=[raw.name,raw.englishName,chinese.fields[`${prefix}name`],bundle.packs.en.fields[`${prefix}name`],...aliasGroups.get(entity)??[]].filter(Boolean);
+      if(collection==='records')for(const index of (raw.npc as {drops?:unknown[]}|undefined)?.drops?.keys()??[])for(const language of ['zh-TW','en'] as const)(item.searchAliases as string[]).push(bundle.packs[language].fields[`${prefix}npc/drops/${index}`]||'');
       if(locale==='zh-TW')item.translationInfo={name:chinese.nameSources?.[`${prefix}name`]??chinese.nameSources?.[`${prefix}title`],englishVerified:!unverified.has(entity)} satisfies TranslationInfo;
       if(collection==='quests')for(const field of ['region','givenBy','givenAt'])for(const language of ['zh-TW','en'] as const)(item.searchAliases as string[]).push(bundle.packs[language].fields[`quests/${raw.id}/${field}`]||'');
       if(collection==='records')item.descriptionLanguage=locale==='en'?'en':'zh';

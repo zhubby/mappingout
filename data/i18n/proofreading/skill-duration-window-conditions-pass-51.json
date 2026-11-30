@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "For 3…20…24 seconds, target foe's attacks do +10 damage, but there is a 50% chance that the damage from each attack will be done to that foe instead",
+      "text": "在 3…20…24 秒內，目標敵人的攻擊傷害 +10 點，但每次攻擊有 50% 機率改由該敵人承受該次傷害。",
+      "reason": "保留固定時間窗口、+10攻擊傷害與逐次50%判定；時間分項不冒充每次命中持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51838/variants/skill-version:gww:51838/effects/growth:0:var1/condition",
+          "englishHash": "f0977763d45a4b0740d2f5bebc74d8fd01ca2fd59a4d399bccbb5fe72cefc02f",
+          "evidenceHash": "cc0972ca9c15e913794a31c5f983e4d62f2eba41a9df32f456c8fc0052f5a847"
+        }
+      ]
+    },
+    {
+      "source": "For 3…10…12 seconds, target foe's attacks do +10 damage, but there is a 50% chance that the damage from each attack will be done to that foe instead",
+      "text": "在 3…10…12 秒內，目標敵人的攻擊傷害 +10 點，但每次攻擊有 50% 機率改由該敵人承受該次傷害。",
+      "reason": "保留固定時間窗口、+10攻擊傷害與逐次50%判定；時間分項不冒充每次命中持續時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51838/variants/skill-version:gww:253918/effects/growth:0:var1/condition",
+          "englishHash": "f372b9530227efa22a253b48c97902b62eae81438d48ffbd59d4ffc267ffe9ed",
+          "evidenceHash": "745a02ba79dd7e6e1ee408f8a8a578733d335c526cf9f1cf204ad1d0116e46ea"
+        }
+      ]
+    },
+    {
+      "source": "For 10…26…30 seconds, the next 1…8…10 times target other ally takes attack damage, this spell deals 66% of the damage back to the source (maximum of 5…41…50 damage)",
+      "text": "在 10…26…30 秒內，目標其他盟友接下來 1…8…10 次受到攻擊傷害時，本法術會對傷害來源造成相當於該次傷害 66% 的傷害（上限為 5…41…50 點）。",
+      "reason": "時間與可觸發次數共用完整來源條件；保留其他盟友、攻擊傷害、66%及逐次上限，各字段分別授予owner。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13729/variants/skill-version:gww:13729/effects/growth:0:var1/condition",
+          "englishHash": "fbe41efa7ca819d3226382e27f868668a7d0ae421d01d19a2fff7055d35ec954",
+          "evidenceHash": "695c47cf08f9661d0ccd22df8e78ac9b89ece4eec12096dee381b168d9dbcf1d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13729/variants/skill-version:gww:13729/effects/growth:0:var2/condition",
+          "englishHash": "fbe41efa7ca819d3226382e27f868668a7d0ae421d01d19a2fff7055d35ec954",
+          "evidenceHash": "695c47cf08f9661d0ccd22df8e78ac9b89ece4eec12096dee381b168d9dbcf1d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定技能页面和 Wiki 模板解析。
- * [OUTPUT]: 提供职业、类型、消耗、说明与获取来源事实。
+ * [OUTPUT]: 提供职业、类型、消耗、说明与去注释后的获取来源事实。
  * [POS]: 旧地图技能与全技能百科共用的基础事实编译。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -29,7 +29,7 @@ export function skillFacts(page) {
   const box = templates(page.wikitext, 'Skill infobox')[0]?.fields;
   if (!box) return null;
   const text = Object.fromEntries(Object.entries(box).map(([key, value]) => [key, plainText(value)]));
-  const acquisition = section(page.wikitext, 'Acquisition');
+  const acquisition = section(page.wikitext.replace(/<!--[\s\S]*?-->/g, ''), 'Acquisition');
   const elite = yes(text.elite);
   let activeCampaigns = [campaigns[text.campaign]], method = elite ? 'capture' : 'trainer'; const sources = [], knownTitles = new Set();
   for (const line of acquisition.split('\n')) {

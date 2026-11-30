@@ -1,0 +1,735 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Block %",
+      "text": "格擋機率 %",
+      "reason": "Bladeturn Refrain的百分比是格擋攻擊機率；不是物件區塊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13473/variants/skill-version:gww:13473/effects/growth:0:var1/label",
+          "englishHash": "fb8fda5425380f9b97ef1c942577dd4b46cc38ecb71c49327b9493a77ae83a30",
+          "evidenceHash": "a32516b3e76e156849dc641c114a5eade8fe8837d24ead3b78e22c6141b26cb7"
+        }
+      ]
+    },
+    {
+      "source": "Disabled",
+      "text": "停用時間",
+      "reason": "Gift of Health停用使用者其他治療祈禱技能；不是人的傷殘狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2930/variants/skill-version:gww:2930/effects/growth:0:var1/label",
+          "englishHash": "75081b593d15cf6e631971bc6768723f593b88b172477e40ae7d363e4829816d",
+          "evidenceHash": "facc0b1f57c172f5b0d4a77d40f85e390e68a27ff2f8ad8622b3796a5c7ab3f8"
+        }
+      ]
+    },
+    {
+      "source": "Casting %",
+      "text": "施放速度增幅 %",
+      "reason": "Deadly Haste的Casting限定半程魔法施放；Over the Limit正確舊owner原字保持，不重審速率公式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14599/variants/skill-version:gww:14599/effects/growth:0:var2/label",
+          "englishHash": "77419c691b446011280acecda32cd1e6f580d658cc7fceca868b25e295bb1ba8",
+          "evidenceHash": "7b3bbae24d21677e133c7c39fc00d43e60a0634acbb6cbcaab1eec1df67fa825"
+        }
+      ]
+    },
+    {
+      "source": "Recharge %",
+      "text": "冷卻速度增幅 %",
+      "reason": "Deadly Haste的Recharge指技能冷卻；Over the Limit正確舊owner原字保持，不重審速率公式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14599/variants/skill-version:gww:14599/effects/growth:0:var3/label",
+          "englishHash": "834e033057d3985130875fc275a8c82c19afb485884dcef910dffb2f868e98b7",
+          "evidenceHash": "7b3bbae24d21677e133c7c39fc00d43e60a0634acbb6cbcaab1eec1df67fa825"
+        }
+      ]
+    },
+    {
+      "source": "Signet(s)",
+      "text": "紋章數量",
+      "reason": "Keystone Signet數列是下一批對敵紋章次數；不是紋章名稱的英文複數後綴。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1653/variants/skill-version:gww:1653/effects/growth:0:var1/label",
+          "englishHash": "175bd501111bd3dac3da4647c6df0912b19b50ff3584a719498f2a0a80156a65",
+          "evidenceHash": "91ac38f0f8d50ea4d13576e7ca70e9d2ea4313e5a8afbbe02a7054c0763a7d0f"
+        }
+      ]
+    },
+    {
+      "source": "Hexes lost",
+      "text": "移除降咒數量",
+      "reason": "Pious Restoration成功移除自身神喚使加持後失去降咒；不是丟失物品。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14390/variants/skill-version:gww:14390/effects/growth:0:var2/label",
+          "englishHash": "600e1ec17070478353b89d91747fb71760c07c06530b2c7cea8d691129a59161",
+          "evidenceHash": "bd635877f31499ede22a749ec60f47bf4696177e9cd50f6e0faa5ff2f1441230"
+        }
+      ]
+    },
+    {
+      "source": "Other heal",
+      "text": "其他盟友治療量",
+      "reason": "Ghostmirror Light先治療目標其他盟友；自身條件治療為另項，不能自選。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4102/variants/skill-version:gww:4102/effects/growth:0:var1/label",
+          "englishHash": "b87b188419f9f2ee04b92cc445772fb7b0635dfa6c9543c7f1f9ade7b5474be0",
+          "evidenceHash": "2e72c181993d613175b6b32af0f29f97cb21583e59b9ce41acd1c61d626583f9"
+        }
+      ]
+    },
+    {
+      "source": "Area damage",
+      "text": "範圍傷害",
+      "reason": "Cry of Frustration與Enchanter Conundrum兩版本的範圍傷害；不是區域物件損壞，既有Cry條件暫緩保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1473/variants/skill-version:gww:1473/effects/growth:0:var2/label",
+          "englishHash": "e7b1faf3783e4cf797843ffb2c557fa98e33bd021c613da21e044c2d01f913ff",
+          "evidenceHash": "6e05c3de5a01c5692a5f3b275d15594144377838784ac32b446669b924a746da"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1476/variants/skill-version:gww:1476/effects/growth:0:var3/label",
+          "englishHash": "e7b1faf3783e4cf797843ffb2c557fa98e33bd021c613da21e044c2d01f913ff",
+          "evidenceHash": "27ce48c8e4b805b489cb90072d55d95046690e23580f0b0ea23a9eb1645cbed8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1476/variants/skill-version:gww:253948/effects/growth:0:var3/label",
+          "englishHash": "e7b1faf3783e4cf797843ffb2c557fa98e33bd021c613da21e044c2d01f913ff",
+          "evidenceHash": "33616332144a51f084c1982c345452e2cb50cd15a70bb065354ae3ce65cb8170"
+        }
+      ]
+    },
+    {
+      "source": "Target damage",
+      "text": "目標傷害",
+      "reason": "Cry of Frustration與Enchanter Conundrum兩版本的目標傷害；不改範圍75%或其他數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1473/variants/skill-version:gww:1473/effects/growth:0:var1/label",
+          "englishHash": "0268933fd7c5a25fb4804ba27790b0f5bff4130dd10fe04d458a278328f2932a",
+          "evidenceHash": "6e05c3de5a01c5692a5f3b275d15594144377838784ac32b446669b924a746da"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1476/variants/skill-version:gww:1476/effects/growth:0:var2/label",
+          "englishHash": "0268933fd7c5a25fb4804ba27790b0f5bff4130dd10fe04d458a278328f2932a",
+          "evidenceHash": "27ce48c8e4b805b489cb90072d55d95046690e23580f0b0ea23a9eb1645cbed8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1476/variants/skill-version:gww:253948/effects/growth:0:var2/label",
+          "englishHash": "0268933fd7c5a25fb4804ba27790b0f5bff4130dd10fe04d458a278328f2932a",
+          "evidenceHash": "33616332144a51f084c1982c345452e2cb50cd15a70bb065354ae3ce65cb8170"
+        }
+      ]
+    },
+    {
+      "source": "Blocks X hits",
+      "text": "可格擋攻擊次數",
+      "reason": "Displacement PvP表格的hits指格擋攻擊次數；靈每次承受60傷害，不是點選。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:207627/effects/growth:0:var3/label",
+          "englishHash": "d216123dd5bff819183b7bc80fbc9d3387f6ce1927483aa3dadbbd7dca954a86",
+          "evidenceHash": "8eb685165ba9bab88755c13a8dad2c2ef1d3632d8117b1e2b4386a5ed44775f0"
+        }
+      ]
+    },
+    {
+      "source": "Damage\n taken",
+      "text": "承受傷害",
+      "reason": "Angelic Protection每秒承受傷害門檻；先受傷再治療，不改為傷害減免。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15225/variants/skill-version:gww:15225/effects/growth:0:var1/label",
+          "englishHash": "c011b150c00b5d13a9255cbab2fc07fa57226aaa03c04c9da6b651ec2c2b7b5a",
+          "evidenceHash": "f0e55304272592e3712fef1b8605f33019a33967cde1f3beb6e3e97d6e699862"
+        }
+      ]
+    },
+    {
+      "source": "Well duration",
+      "text": "湧泉持續時間",
+      "reason": "Well of Darkness的Well是湧泉魔法；沿用既有技能種類術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15418/variants/skill-version:gww:15418/effects/growth:0:var1/label",
+          "englishHash": "b6b393c74bab44f35c29d92fe50351eebae4c08d4a62e9e33039dc2983488311",
+          "evidenceHash": "037bd4ef9ce88f632cce9fc65d21da4057b2da555050f3251bf68314e9efcae0"
+        }
+      ]
+    },
+    {
+      "source": "Attribute rank",
+      "text": "屬性等級",
+      "reason": "Master of Magic將元素屬性設為指定等級；不是競賽排名或額外增加值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4340/variants/skill-version:gww:4340/effects/growth:0:var2/label",
+          "englishHash": "599c67f80600c236743c035894114416144c2b3f0987ba37fb682df11f87594c",
+          "evidenceHash": "5d81c247809a051ab6f73fc75b1202688f2955c7e92a41e22428e41fa8f38a7c"
+        }
+      ]
+    },
+    {
+      "source": "Energy ceiling",
+      "text": "回能上限",
+      "reason": "Warrior Endurance兩版本限制本技能可將現有能量提升到的數值；不是最大能量屬性。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4077/variants/skill-version:gww:4077/effects/growth:0:var2/label",
+          "englishHash": "de9ab110cc97d48b82de4497c776135957a65e03ec6ae84e6bd80569508a26ba",
+          "evidenceHash": "a2161d210d6929a1f733ecb3b9d9d863d242178ff111b8859daceb14056dbc54"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4077/variants/skill-version:gww:202639/effects/growth:0:var2/label",
+          "englishHash": "de9ab110cc97d48b82de4497c776135957a65e03ec6ae84e6bd80569508a26ba",
+          "evidenceHash": "4417c5493ecb758c776f88c216712b01c318efbce2a6a694d204a7e09704d957"
+        }
+      ]
+    },
+    {
+      "source": "Binding Rituals",
+      "text": "縛靈儀式次數",
+      "reason": "Soul Twisting兩版本按使用縛靈儀式次數結束；沿用既有技能種類術語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:4223/effects/growth:0:var1/label",
+          "englishHash": "e66b044be0bbffadf2098151708f0c699a1c05f2863f7951e041656714a7521e",
+          "evidenceHash": "653a7ef9e5f7c7b5b94acd65241e43b5563c1101cbdcd682b3c5f263b2043337"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/growth:0:var1/label",
+          "englishHash": "e66b044be0bbffadf2098151708f0c699a1c05f2863f7951e041656714a7521e",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        }
+      ]
+    },
+    {
+      "source": "Max energy req.",
+      "text": "觸發能量門檻",
+      "reason": "Ether Signet須嚴格低於來源能量門檻才有效；標籤不改寫為最大能量需求。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1643/variants/skill-version:gww:1643/effects/growth:0:var1/label",
+          "englishHash": "6c4a0ce0aa4a040860ab0cfcdd1ac6d992f3c61a5a831048b0c8185349e5bca1",
+          "evidenceHash": "82acfb585efc95df199195871c5c634cd02340a02e5b173fc6306bf05524e99c"
+        }
+      ]
+    },
+    {
+      "source": "Less energy cost",
+      "text": "能量消耗減少量",
+      "reason": "Expert Focus減少弓攻擊技能的基礎能量消耗；不是現有能量減少或百分比。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51924/variants/skill-version:gww:51924/effects/growth:0:var1/label",
+          "englishHash": "b066ca2edc9ddbfa5572b659ea095b34e9046c63bd0ace1e891fdd259822b516",
+          "evidenceHash": "0c33889420f0756f9e8ac49d700ed3a2e44a491bcd4af3ebc90d94f1812acc07"
+        }
+      ]
+    },
+    {
+      "source": "% Faster Recharge",
+      "text": "冷卻加快 %",
+      "reason": "Way of the Empty Palm的Recharge為副手與雙重攻擊冷卻；不改數值或冷卻算式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4419/variants/skill-version:gww:4419/effects/growth:0:var2/label",
+          "englishHash": "7289a1a904bac4604e2b2965476f298e873599f8682f0d1886d408c975719b38",
+          "evidenceHash": "bfe5d2c9106ac5e9432cb1bd51f0f09a1e400befb2a9463768fec3e1090caa20"
+        }
+      ]
+    },
+    {
+      "source": "% Faster recharge",
+      "text": "冷卻加快 %",
+      "reason": "Ritual Lord來源寫冷卻加快，Notes實際縮短冷卻時間；只改標籤並保留來源差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4226/variants/skill-version:gww:4226/effects/growth:0:var3/label",
+          "englishHash": "58bf7c141db608b12bb8618eae344dd13f5808dfdabc5326080977a1b7fc779a",
+          "evidenceHash": "8fef791d8e9c62dc828cc118cb3932696262655939569dac90adf987e4f656cf"
+        }
+      ]
+    },
+    {
+      "source": "% faster recharge",
+      "text": "冷卻加快 %",
+      "reason": "Discharge Enchantment的回充加快只在敵人受降咒時生效；條件不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1635/variants/skill-version:gww:1635/effects/growth:0:var1/label",
+          "englishHash": "9a4b8c03a2342e168b4331de02b6012dabc78ab0341e2670896628d8a7fac111",
+          "evidenceHash": "77100cf1d5ffc68a10c67e5f0bc858b2db80bd7138c214e3c167f425f05d5d21"
+        }
+      ]
+    },
+    {
+      "source": "Adrenaline points",
+      "text": "怒氣點",
+      "reason": "Balthazar Spirit給予的是怒氣點；Notes一點為一格的1/25，不改為怒氣格數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5891/variants/skill-version:gww:5891/effects/growth:0:var1/label",
+          "englishHash": "2f6aec5f498588a1eb2079e47f6be91a41da46960b1f4f338a7d60d91f1dc23c",
+          "evidenceHash": "155570b1952c794fa824e098137c2101580c9bb677b34393bffeb4e6b9adfde2"
+        }
+      ]
+    },
+    {
+      "source": "Disabled Duration",
+      "text": "停用持續時間",
+      "reason": "Focused Shot停用使用者其他攻擊技能；不是傷殘時間或冷卻時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2224/variants/skill-version:gww:2224/effects/growth:0:var2/label",
+          "englishHash": "73abe996ae9f904d8a66d0d021067f589cf3432a7bc6ce1aa6040931b72196aa",
+          "evidenceHash": "da76d63fb5fd4fcdc5239ccac2f4faa7b18e5cda354fa292ecf726795deb78fb"
+        }
+      ]
+    },
+    {
+      "source": "Faster Recharge %",
+      "text": "冷卻加快 %",
+      "reason": "Time Ward標籤的Recharge指技能冷卻；只審標籤，既有完整條件暫緩保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313296/variants/skill-version:gww:313296/effects/growth:0:var3/label",
+          "englishHash": "96e1ae4685a399c7caa806188d9b7c1763fd1cd6585ea9744361246ccc174e40",
+          "evidenceHash": "b5a5b6499f5612879c912bcbb240ec1f55dbeb7935a86c6f73f9660007da5e20"
+        }
+      ]
+    },
+    {
+      "source": "Faster recharge %",
+      "text": "冷卻加快 %",
+      "reason": "Mantra of Inscriptions與Symbolic Posture限定成功啟動的紋章；冷卻不是充電。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1654/variants/skill-version:gww:1654/effects/growth:0:var2/label",
+          "englishHash": "e5cf2e347c077ccebf658853c998a5da46b1b9ff2ef255d40145d58017373ae9",
+          "evidenceHash": "162de041195b5f5da99adb405336fdb5d0994adbb188c2230f5d94c533cb8281"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1521/variants/skill-version:gww:1521/effects/growth:0:var2/label",
+          "englishHash": "e5cf2e347c077ccebf658853c998a5da46b1b9ff2ef255d40145d58017373ae9",
+          "evidenceHash": "731ec4ee134af20d5e70f32bb83f9fe0957e398aaa9877b11d3556ad63025513"
+        }
+      ]
+    },
+    {
+      "source": "Conditions removed",
+      "text": "移除病症數量",
+      "reason": "Conviction與Pure Was Li Ming移除的是病症；Life Sheath正確舊owner原字保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4294/variants/skill-version:gww:4294/effects/growth:0:var1/label",
+          "englishHash": "6ad6867bce15722f0ef38cebc24137ecd533c57c038b1723282353e06c7675a8",
+          "evidenceHash": "699d2828a9326fce587786e8ad63b4013e149378851a2471f046457f3e5a718b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51885/variants/skill-version:gww:51885/effects/growth:0:var3/label",
+          "englishHash": "6ad6867bce15722f0ef38cebc24137ecd533c57c038b1723282353e06c7675a8",
+          "evidenceHash": "8ab87e35ed78472427023f43373641378df50292b45426d619da82bf1feefda0"
+        }
+      ]
+    },
+    {
+      "source": "Spirit health loss",
+      "text": "靈的體力損失",
+      "reason": "Spirit Transfer由最靠近使用者的靈失去體力；己方或敵方靈皆可，不是精神健康。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5104/variants/skill-version:gww:5104/effects/growth:0:var1/label",
+          "englishHash": "b9782715e16b7c16d400863a33ff63dddb15adaf91bd88cefa5ddbb1cca9df28",
+          "evidenceHash": "e42ee30efd969ec32b66b3be253b0e7cb996cadc043d91a11402bf55b0efa502"
+        }
+      ]
+    },
+    {
+      "source": "Duration (vs Charr)",
+      "text": "持續時間（目標為夏爾）",
+      "reason": "Ebon Vanguard Assassin Support的較長存活秒數限目標為Charr；名稱沿用不另批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/effects/growth:0:var2/label",
+          "englishHash": "eeb8b238c5ba89844847e69bcba166d2607e94ab876b867ca5efdbb716defa12",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "Energy gain/second1",
+      "text": "每秒能量獲得（註1）",
+      "reason": "Ether Prodigy表格尾碼1是註號；註1採30秒重施且無超載累積，不是瞬間回能或+6再生刻度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3477/variants/skill-version:gww:3477/effects/growth:0:var3/label",
+          "englishHash": "f0e6f141081c2ff1936b2c13088884ca26a412537d6812c412041d4bc91025af",
+          "evidenceHash": "7815de68f0d04751a4183b041a1a78ee222ac31c8d22619ae7c0f48493bb81eb"
+        }
+      ]
+    },
+    {
+      "source": "Gain 8…15…17 Energy",
+      "text": "獲得 8…15…17 點能量",
+      "reason": "Offering of Spirit由使用者獲得能量；附近有靈只免除體力犧牲，數列保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4346/variants/skill-version:gww:4346/effects/growth:0:var1/condition",
+          "englishHash": "77fda5b59751a796ab6a1ccdac001bd5e2ae5d41e5b522fffbcf90b11a355e85",
+          "evidenceHash": "02eb46ef13c4673def555013cabe152e94ee9cd6e7d9d31456cbdba25b9c9d31"
+        }
+      ]
+    },
+    {
+      "source": "Well spell duration",
+      "text": "湧泉魔法持續時間",
+      "reason": "Well of Ruin的Well spell指湧泉魔法；湧泉期限與碎甲持續時間分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/effects/growth:0:var1/label",
+          "englishHash": "e0097e7a8b4758060953df69fd6f5eff27161f1b28183d3f962bc40844146434",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    },
+    {
+      "source": "+ Damage >90% health",
+      "text": "+傷害（目標體力 >90%）",
+      "reason": "Unsuspecting Strike的額外傷害限定目標原先體力嚴格高於90%；不是使用者體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14604/variants/skill-version:gww:14604/effects/growth:0:var2/label",
+          "englishHash": "b73b2d874ff8f313f987eb959e1e5153877040c7039be3a7c692318a375a2421",
+          "evidenceHash": "ab7a50f06b4c003319f373956e3c216f892ea0788ee6dd45e8f4505c39805309"
+        }
+      ]
+    },
+    {
+      "source": "Damage per condition",
+      "text": "每項病症傷害",
+      "reason": "Crystal Wave按敵人移除的病症數造成額外傷害；不是一般條件數，Notes非獨立傷害封包保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14814/variants/skill-version:gww:14814/effects/growth:0:var2/label",
+          "englishHash": "555d42ddf29126da1fb82df0b20497a979482d1ee5d58a629f922edc532ad87e",
+          "evidenceHash": "e29effc7d7c8108ee54ffe5bced6e73be804faf22b0aef3cd519dad48399f141"
+        }
+      ]
+    },
+    {
+      "source": "Max effective blocks",
+      "text": "有效格擋次數上限",
+      "reason": "Displacement PvP第二表的有效次數採固定10級靈、通靈15與靈不受額外傷害或治療的假設；不是無條件硬上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:207627/effects/growth:1:var1/label",
+          "englishHash": "85cc2b2bc5afc52fc9d4fe31f244b6e49be07f983d875e306ae10dc27c36138b",
+          "evidenceHash": "8eb685165ba9bab88755c13a8dad2c2ef1d3632d8117b1e2b4386a5ed44775f0"
+        }
+      ]
+    },
+    {
+      "source": "Recharge reduction %",
+      "text": "冷卻縮短 %",
+      "reason": "Soul Twisting PvP成長標籤為Recharge reduction；只改標籤，不改來源更快與縮短的算式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4223/variants/skill-version:gww:321751/effects/growth:0:var3/label",
+          "englishHash": "74e9f612d77da7c36627340b20f06554045264738558fec481f4f39da5cc57aa",
+          "evidenceHash": "604efaef45945afb8f8ab31c3c7ceba287eff105f883a2b4de71125fa1ee83a7"
+        }
+      ]
+    },
+    {
+      "source": "Blind and Dazed duration",
+      "text": "目盲與暈眩持續時間",
+      "reason": "Smoke Trap施加目盲與暈眩；不是盲視能力，90秒陷阱期限另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4284/variants/skill-version:gww:4284/effects/growth:0:var1/label",
+          "englishHash": "3eb2678212ac72347e1bc6ec88a963605952feb0abfb92e4d655928f56435109",
+          "evidenceHash": "7a8f63c01eae61f45cf3f19d0d8cd4b0a4b1418c124b7ce55fb9c2237d3352ce"
+        }
+      ]
+    },
+    {
+      "source": "Dazed and Blind duration",
+      "text": "暈眩與目盲持續時間",
+      "reason": "Temple Strike命中施加暈眩與目盲；不是地圖盲區，前置導引攻擊保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4406/variants/skill-version:gww:4406/effects/growth:0:var1/label",
+          "englishHash": "19128eb79141e1b91b0d4ac09cc18f817a15d6e1a1191abfb4e13885458a7294",
+          "evidenceHash": "e9bed779e8e6520392921ca7ed44af30ffd24788a4c2e7e5a1504fb024ac1f41"
+        }
+      ]
+    },
+    {
+      "source": "Duration (vs other foes)",
+      "text": "持續時間（目標為其他敵人）",
+      "reason": "Ebon Vanguard Assassin Support的較短存活期限限非Charr目標；不是相對比較速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/effects/growth:0:var3/label",
+          "englishHash": "b5edca97ba44979da633c1258bfa5bf7533abc08a60bd5b23b0cd00916076b84",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "Heal/second-loss/member",
+      "text": "每秒治療／每名成員的靈體力損失",
+      "reason": "Rejuvenation兩版本每秒治療小隊成員，靈按每名實際獲治療成員失去相同體力；second是秒不是第二次。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51865/variants/skill-version:gww:51865/effects/growth:0:var2/label",
+          "englishHash": "6f807068d37c31eb468c0bc8425162cc5db0c4f9bc0e127699d64eb78010e9ea",
+          "evidenceHash": "f46493f4ad25cac9be13c18e386b1ecdf103117049668ec89d1d8390ebf9816b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51865/variants/skill-version:gww:207694/effects/growth:0:var2/label",
+          "englishHash": "6f807068d37c31eb468c0bc8425162cc5db0c4f9bc0e127699d64eb78010e9ea",
+          "evidenceHash": "e450b0a48d5e08282a61a7ed5b55e6461decb90579f1aecc68694645f54c7d3a"
+        }
+      ]
+    },
+    {
+      "source": "Maximum adrenaline gain",
+      "text": "怒氣獲得上限",
+      "reason": "Defensive Stance結束按近戰攻擊技能數取得怒氣格數並受上限限制；不是腎上腺素。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16233/variants/skill-version:gww:16233/effects/growth:0:var2/label",
+          "englishHash": "06a3504af2273f7c477b3028793337e35407bf5048cbef9896d328b57542f964",
+          "evidenceHash": "0781db31205b8bc9ce4821f07d315157252b73e1a730dd87ba65cc36292620a5"
+        }
+      ]
+    },
+    {
+      "source": "Blind and bleeding duration",
+      "text": "目盲與流血持續時間",
+      "reason": "Black Powder Mine施加目盲及流血病症；Notes火焰傷害差異不納入此標籤。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:64161/variants/skill-version:gww:64161/effects/growth:0:var2/label",
+          "englishHash": "3b8bcdfc5bc0ea5070adee69e4b23680b1d23086e31a8497dbce1d95bd60aba2",
+          "evidenceHash": "aab5486a73bf4620046175b52cc5aa92414966e5ee63f9e8384c048985a0f0ef"
+        }
+      ]
+    },
+    {
+      "source": "Maximum Cripple applications",
+      "text": "殘廢施加次數上限",
+      "reason": "Harrier Grasp兩版本按施加殘廢次數結束；不是癱瘓應用程式，兩版本攻擊類別差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:14381/effects/growth:0:var3/label",
+          "englishHash": "b6181310dca9a7ea7bb63be8a1757fdd6948dd5daf5a8680f808e2e63c41c5ff",
+          "evidenceHash": "45393f86279857454595b9e0785368c9dafd61899033913691adaed288d80e96"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14381/variants/skill-version:gww:321799/effects/growth:0:var3/label",
+          "englishHash": "b6181310dca9a7ea7bb63be8a1757fdd6948dd5daf5a8680f808e2e63c41c5ff",
+          "evidenceHash": "2a57478ba823c51dc56e706c1f18eccb2b23d3ff8abaebc23cb340844afa3629"
+        }
+      ]
+    },
+    {
+      "source": "Crippled and Bleeding duration",
+      "text": "殘廢與流血持續時間",
+      "reason": "Barbed Trap與Caltrops同為殘廢及流血期限；觸發距離與半程限制不互相移植。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3715/variants/skill-version:gww:3715/effects/growth:0:var2/label",
+          "englishHash": "b354856e6938f7551b4d78c89469b23793c433f67c2d1ec899e78bd5cc422601",
+          "evidenceHash": "1548208090c99ad53c74aa2b5abab00cc1f1190df9a772ddb70e3722bfebb31e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14741/variants/skill-version:gww:14741/effects/growth:0:var1/label",
+          "englishHash": "b354856e6938f7551b4d78c89469b23793c433f67c2d1ec899e78bd5cc422601",
+          "evidenceHash": "60f581006ac3c0bdc5e0c162b4bdae696c5f040270987a0a4158da9a0db7d90c"
+        }
+      ]
+    },
+    {
+      "source": "Armor-ignoring damage per condition",
+      "text": "每項病症的無視護甲傷害",
+      "reason": "Signet of Deadly Corruption兩版本按目標病症數造成無視護甲傷害；130總上限與PvP雙重攻擊前置保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51834/variants/skill-version:gww:51834/effects/growth:0:var1/label",
+          "englishHash": "72a9abb34410b4d10d2307d16b924db7bbc5b28b6fbba96bb28dc7bd12697538",
+          "evidenceHash": "a432e037bca16934e3ab01b5c783c331e645f7dd3ba4caf7368f359301cb9b2b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51834/variants/skill-version:gww:215100/effects/growth:0:var1/label",
+          "englishHash": "72a9abb34410b4d10d2307d16b924db7bbc5b28b6fbba96bb28dc7bd12697538",
+          "evidenceHash": "fbbb07688935ac184f70be6bf3a556339dcf3af3802f854bd820a68cad134ed2"
+        }
+      ]
+    },
+    {
+      "source": "Disease, Poison, and Weakness duration",
+      "text": "疾病、中毒與虛弱持續時間",
+      "reason": "Virulence施加三項病症且要求目標原有病症；持續時間同列，不是三次傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4131/variants/skill-version:gww:4131/effects/growth:0:var1/label",
+          "englishHash": "146e251dfe127c38acb6b449274791a76422222b701c21e98caf991368dd9449",
+          "evidenceHash": "11fb0fb3191761328ea8a94814b6fd25a36e50fe48f8da7d986ed35cc08efa8f"
+        }
+      ]
+    },
+    {
+      "source": "Energy gain (when dropped)",
+      "text": "放下時獲得能量",
+      "reason": "Energetic Was Lee Sa放下骨灰才一次獲得能量；不是地面掉落物獎勵。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51888/variants/skill-version:gww:51888/effects/growth:0:var2/label",
+          "englishHash": "e9089e15a322723ac60d5e6ab1f4dfd39d1cd164807db54329fa9d25a6aa5a2b",
+          "evidenceHash": "4b28dcb2dc9f26e1c16fe1d01870851fdf704dbe72abd9f808c255f1413faa2d"
+        }
+      ]
+    },
+    {
+      "source": "Total energy gain (if held)",
+      "text": "完整持有後的能量獲得總量",
+      "reason": "Energetic Was Lee Sa表格總量合併完整持有的+2再生與最後放下收益；不是只有再生或只有放下收益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51888/variants/skill-version:gww:51888/effects/growth:0:var3/label",
+          "englishHash": "b7bea994d455212f733bbcdd6b21e5e7589f9975d5482d3bc4d54dc8c1ad0e73",
+          "evidenceHash": "4b28dcb2dc9f26e1c16fe1d01870851fdf704dbe72abd9f808c255f1413faa2d"
+        }
+      ]
+    },
+    {
+      "source": "Net energy gain (en-spell cost)",
+      "text": "淨能量獲得（扣除魔法消耗）",
+      "reason": "Energetic Was Lee Sa表格以完整持有再生加放下收益再減10點施法消耗；保留負值與原始數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51888/variants/skill-version:gww:51888/effects/growth:0:var4/label",
+          "englishHash": "c9846f00b7e295b9fdb575d0207fd8327871ceacb202e4e3c3ee0088186b132a",
+          "evidenceHash": "4b28dcb2dc9f26e1c16fe1d01870851fdf704dbe72abd9f808c255f1413faa2d"
+        }
+      ]
+    },
+    {
+      "source": "Party healing",
+      "text": "小隊治療量",
+      "reason": "Healing Burst的額外效果實為治療，作用於施法者小隊且以目標為中心；Notes與正文gain Health措辭差異明列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2938/variants/skill-version:gww:2938/effects/growth:1:var1/label",
+          "englishHash": "f628b52b98221314a14649ca0c7d914e9a2c0aea184f75f397e6d14605b561e4",
+          "evidenceHash": "34a30c301946f8ad77e64491c4268a15d1f7c3d8916cbd16e98f6b8d5e8e6fe4"
+        }
+      ]
+    },
+    {
+      "source": "Your next 5…8 attacks do an additional +14…20 damage",
+      "text": "你的接下來 5…8 次攻擊各造成額外 +14…20 點傷害。",
+      "reason": "I Am the Strongest數量指後續命中次數；Notes未命中或格擋不計，多目標逐命中計次，不改動名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58317/variants/skill-version:gww:58317/effects/growth:0:var1/condition",
+          "englishHash": "64c4692ee675a3bb9fc409ec8b58b33ab974a1813c9eeb3ddc9c89514423e929",
+          "evidenceHash": "aa957c80a478ab1a33035da938ead1891cae7a6be990a903f751606ffdcf6cf7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58317/variants/skill-version:gww:58317/effects/growth:0:var2/condition",
+          "englishHash": "64c4692ee675a3bb9fc409ec8b58b33ab974a1813c9eeb3ddc9c89514423e929",
+          "evidenceHash": "aa957c80a478ab1a33035da938ead1891cae7a6be990a903f751606ffdcf6cf7"
+        }
+      ]
+    },
+    {
+      "source": "Your non-Mesmer skills are disabled for 4 seconds",
+      "text": "你的非幻術師技能停用 4 秒。",
+      "reason": "Signet of Humility停用使用者非幻術師技能；敵人精英技能停用期限為另一項。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1676/variants/skill-version:gww:1676/effects/fixed:1/condition",
+          "englishHash": "c4dd0654219d24f5ddb3a71c8a0e2e7d21af24ba18f936c4826bae23e6ecc3e7",
+          "evidenceHash": "f51144fdc62e0c690ae199e8786b9912a25f4d4d0dca65f9cf452eb9960a55f6"
+        }
+      ]
+    }
+  ]
+}

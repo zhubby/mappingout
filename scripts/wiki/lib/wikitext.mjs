@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定 Wiki 文本与模板、链接语法。
- * [OUTPUT]: 提供顶层切分、模板字段、纯文本、分节与链接。
+ * [OUTPUT]: 提供顶层切分、模板字段、实体解码纯文本、分节与链接。
  * [POS]: Wiki 事实编译基础层；排除 sic 提示，保留未知机制模板。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -43,6 +43,14 @@ export function templates(text, wanted) {
   }
   return result;
 }
+function decodeEntities(text) {
+  const named = {nbsp:' ',amp:'&',quot:'"',apos:"'",lt:'<',gt:'>',le:'≤',ge:'≥',hellip:'…',ndash:'–',mdash:'—',rarr:'→',rArr:'⇒',larr:'←',darr:'↓',uarr:'↑',times:'×',laquo:'«',raquo:'»'};
+  return text.replace(/&([A-Za-z][A-Za-z0-9]*);|&#(x[0-9a-f]+|\d+);/gi, (entity, name, number) => {
+    if (name) return Object.hasOwn(named, name) ? named[name] : entity;
+    const code = /^x/i.test(number) ? Number.parseInt(number.slice(1), 16) : Number(number);
+    return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : entity;
+  });
+}
 export function plainText(value = '') {
   let text = value.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref\b[^>]*>[\s\S]*?<\/ref>|<ref\b[^>]*\/>/gi, '').replace(/\[\[(?:Category|File|Image|de|fr|es|pl|ja):[^\]]+\]\]/gi, '');
   const professionIcons = { w: 'Warrior', r: 'Ranger', mo: 'Monk', n: 'Necromancer', me: 'Mesmer', e: 'Elementalist', a: 'Assassin', rt: 'Ritualist', p: 'Paragon', d: 'Dervish', x: 'No profession', any: 'Any profession' };
@@ -74,7 +82,8 @@ export function plainText(value = '') {
       text = text.replace(t.raw, replacement);
     }
   }
-  return text.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, '$2').replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/\[(https?:\/\/[^\s\]]+)\s+([^\]]+)\]/g, '$2').replace(/'{2,5}/g, '').replace(/<br\s*\/?\s*>/gi, '\n').replace(/<\/?(?:span|div|small|big|sup|sub|b|i|em|strong|center|s|del|u|p|noinclude|includeonly|onlyinclude|gallery|code|pre|nowiki|font|table|tr|td|th)\b[^>]*>/gi, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\[s\]/g, 's').replace(/[ \t]+/g, ' ').trim();
+  // 在 Wiki 与 HTML 标记解析后解码一次，避免把转义正文再次当成标记。
+  return decodeEntities(text.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, '$2').replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/\[(https?:\/\/[^\s\]]+)\s+([^\]]+)\]/g, '$2').replace(/'{2,5}/g, '').replace(/<br\s*\/?\s*>/gi, '\n').replace(/<\/?(?:span|div|small|big|sup|sub|b|i|em|strong|center|s|del|u|p|noinclude|includeonly|onlyinclude|gallery|code|pre|nowiki|font|table|tr|td|th)\b[^>]*>/gi, '').replace(/\[s\]/g, 's')).replace(/[ \t]+/g, ' ').trim();
 }
 export function section(text, heading) {
   const parts = text.split(/^==\s*([^=\n]+?)\s*==\s*$/m);

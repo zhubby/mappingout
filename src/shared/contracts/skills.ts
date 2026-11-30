@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖共用 Wiki 来源与获取途径契约。
- * [OUTPUT]: 提供技能版本、备注证据、成长效果和查询上下文类型。
+ * [OUTPUT]: 提供技能版本、可傳輸的取得搜尋索引、攻略身份及成長效果類型。
  * [POS]: 技能采集编译、双语界面和离线查询的共同边界。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -14,9 +14,11 @@ export interface SkillEffect {
  formula?:string;uncertain?:boolean;reference:WikiReference;
 }
 export interface SkillTextPart {id:string;text?:string;effectId?:string;raw?:string}
-export interface SkillSource extends Acquisition {questId?:string;zoneIds?:string[];reference?:WikiReference}
+// 缺省索引使用取得行 title；索引 0 使用 areas[0]。
+export interface SkillQuestLink {questId:string;areaIndex?:number}
+export interface SkillSource extends Acquisition {questLinks?:SkillQuestLink[];questId?:string;zoneIds?:string[];reference?:WikiReference}
 export interface SkillVariant {
- id:string;name:string;englishName:string;searchTexts?:string[];gameIds:number[];modes:SkillMode[];format?:'codex';profession:number;attribute:string;
+ id:string;name:string;englishName:string;searchTexts?:string[];acquisitionSearchTexts?:string[];gameIds:number[];modes:SkillMode[];format?:'codex';profession:number;attribute:string;
  campaigns:number[];type:string;elite:boolean;pveOnly:boolean;image:string;
  description:string;conciseDescription:string;descriptionParts:SkillTextPart[];descriptionTemplate?:string;
  resources:Record<SkillResourceKey,SkillResource>;target:string;range:string;aoe:string;tags:string[];

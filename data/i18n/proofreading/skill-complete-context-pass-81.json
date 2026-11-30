@@ -1,0 +1,669 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Additionally, when you or your ally use skills that target a foe, that foe is set on fire for 1…3…4 seconds",
+      "text": "此外，當你或該盟友使用以敵人為目標的技能時，使該敵人燃燒，持續 1…3…4 秒。",
+      "reason": "該盟友承接雙龍加持目標；使用指定敵人的技能即可觸發，Notes先燃燒後技能效果保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3618/variants/skill-version:gww:3618/effects/growth:0:var2/condition",
+          "englishHash": "f8ee184c72398f2e31afefda78073e390db3450ec5c78b1bd9380432724374c8",
+          "evidenceHash": "a75e18bc135e874ce6eba7148e5af81f85adb6993a8b37975f5e8f6cdfd7a7ad"
+        }
+      ]
+    },
+    {
+      "source": "After 3 seconds, target foe and all nearby foes are struck for 20…68…80 fire damage and are set on fire for 1…3…3 seconds",
+      "text": "3 秒後，目標敵人及其附近所有敵人受到 20…68…80 點火焰傷害，並燃燒 1…3…3 秒。",
+      "reason": "延遲三秒與燃燒期限分開；目標死亡提早觸發及移除降咒不觸發的Notes留在相鄰句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16248/variants/skill-version:gww:16248/effects/growth:0:var1/condition",
+          "englishHash": "bcbbc5865b208415ec4faa16883029e93582759e254a653148961308794318cf",
+          "evidenceHash": "33ea9b4cf4ebad45a0656440271b5d3b24e1d18d01815c2e2609bb2f4efaeaf0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16248/variants/skill-version:gww:16248/effects/growth:0:var2/condition",
+          "englishHash": "bcbbc5865b208415ec4faa16883029e93582759e254a653148961308794318cf",
+          "evidenceHash": "33ea9b4cf4ebad45a0656440271b5d3b24e1d18d01815c2e2609bb2f4efaeaf0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16248/variants/skill-version:gww:16248/effects/fixed:2/condition",
+          "englishHash": "bcbbc5865b208415ec4faa16883029e93582759e254a653148961308794318cf",
+          "evidenceHash": "33ea9b4cf4ebad45a0656440271b5d3b24e1d18d01815c2e2609bb2f4efaeaf0"
+        }
+      ]
+    },
+    {
+      "source": "All allies within earshot and below 75% Health gain 1…8…10 Energy",
+      "text": "音量所及範圍內且體力低於 75% 的所有盟友，獲得 1…8…10 點能量",
+      "reason": "沿用兩個既有Never Give Up owner；體力嚴格低於百分之七十五，盟友不是只限隊伍成員。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:14926/effects/fixed:1/label",
+          "englishHash": "94eb33fee85d996598a1cbd737fbc8503423a0d121788e16080fd84c23af9f1d",
+          "evidenceHash": "0f40747fd1d9b957f6cffa1716bd437f17b3a76d0284188385e8c1e675b3ebb8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:207664/effects/fixed:1/label",
+          "englishHash": "94eb33fee85d996598a1cbd737fbc8503423a0d121788e16080fd84c23af9f1d",
+          "evidenceHash": "e352514ecf03792c3848d7c75be16ad4ddbea20cdd1c23e5f253daf28f1440bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:14926/effects/fixed:1/condition",
+          "englishHash": "94eb33fee85d996598a1cbd737fbc8503423a0d121788e16080fd84c23af9f1d",
+          "evidenceHash": "0f40747fd1d9b957f6cffa1716bd437f17b3a76d0284188385e8c1e675b3ebb8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:207664/effects/fixed:1/condition",
+          "englishHash": "94eb33fee85d996598a1cbd737fbc8503423a0d121788e16080fd84c23af9f1d",
+          "evidenceHash": "e352514ecf03792c3848d7c75be16ad4ddbea20cdd1c23e5f253daf28f1440bf"
+        }
+      ]
+    },
+    {
+      "source": "All foes in this area are struck for 10…70…85 cold damage, and for 10 seconds, they move 66% slower",
+      "text": "該區域內的所有敵人受到 10…70…85 點冰冷傷害，且在 10 秒內移動速度降低 66%。",
+      "reason": "區域承接目標位置；傷害為初始效果，十秒修飾減速，不是持續冰冷傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14668/variants/skill-version:gww:14668/effects/fixed:2/label",
+          "englishHash": "9a85ed425d7030a202f7246983dbe14f358d0094cf60978df39cd4d4411adb24",
+          "evidenceHash": "bc5648ee716a4c8f2e0789b4bd137adb530f0e2b013b31079a355166b941394f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14668/variants/skill-version:gww:14668/effects/growth:0:var1/condition",
+          "englishHash": "9a85ed425d7030a202f7246983dbe14f358d0094cf60978df39cd4d4411adb24",
+          "evidenceHash": "bc5648ee716a4c8f2e0789b4bd137adb530f0e2b013b31079a355166b941394f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14668/variants/skill-version:gww:14668/effects/fixed:1/condition",
+          "englishHash": "9a85ed425d7030a202f7246983dbe14f358d0094cf60978df39cd4d4411adb24",
+          "evidenceHash": "bc5648ee716a4c8f2e0789b4bd137adb530f0e2b013b31079a355166b941394f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14668/variants/skill-version:gww:14668/effects/fixed:2/condition",
+          "englishHash": "9a85ed425d7030a202f7246983dbe14f358d0094cf60978df39cd4d4411adb24",
+          "evidenceHash": "bc5648ee716a4c8f2e0789b4bd137adb530f0e2b013b31079a355166b941394f"
+        }
+      ]
+    },
+    {
+      "source": "All foes near this location are knocked down and are struck for 26…85…100 earth damage",
+      "text": "該位置附近的所有敵人被擊倒，並受到 26…85…100 點大地傷害。",
+      "reason": "Dragon Stomp及Earthquake同文閉包；附近中心是目標位置，不是施法者，地球傷害改為大地傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13623/variants/skill-version:gww:13623/effects/growth:0:var1/condition",
+          "englishHash": "030f4f6725d8a517f8a76040aabe0c866838605be4aeb6a8ae7ebc7290707af6",
+          "evidenceHash": "8b175b6eab72a2525cdddb0b34f4329014e17eb2ab23c2abbfc9a9bdc1c6cf3e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13640/variants/skill-version:gww:13640/effects/growth:0:var1/condition",
+          "englishHash": "030f4f6725d8a517f8a76040aabe0c866838605be4aeb6a8ae7ebc7290707af6",
+          "evidenceHash": "134498fe3126b3f05d3499e5089c413ed516af61e35e41d783a59a6c1f5bbc3c"
+        }
+      ]
+    },
+    {
+      "source": "All foes within its range have 15% chance to miss with ranged attacks",
+      "text": "其範圍內的所有敵人進行遠程攻擊時，有 15% 機率未命中",
+      "reason": "沿用Winds既有owner；未命中機率只限遠程攻擊，不誤為有機率才能發動遠程攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63118/variants/skill-version:gww:63118/effects/fixed:2/label",
+          "englishHash": "ec9ccd41007c9a50803345d2792ef1f46f20a92f76bd35bccf453f29a4ce6ddc",
+          "evidenceHash": "028a38845c14d45b8279dc8a703f3b43cf3e40a66ccbbd0bbaa2e897b3452698"
+        }
+      ]
+    },
+    {
+      "source": "All hostile summoned creatures in earshot of that foe take 25…105…125 damage",
+      "text": "該敵人音量所及範圍內的所有敵對召喚生物受到 25…105…125 點傷害。",
+      "reason": "中心為指定敵人，音量所及與Spiritual Pain區域不同；不把召喚生物限縮為靈。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4225/variants/skill-version:gww:4225/effects/growth:0:var2/condition",
+          "englishHash": "f026d57915f57d012058bebd7739ee33d2dd5f1b0879f702f6043ab1bc83c7e2",
+          "evidenceHash": "bb6615be6e318c4003a1d847b3fd74867cdd1665b51565d01cb6880900d66831"
+        }
+      ]
+    },
+    {
+      "source": "All hostile summoned creatures in the area of that foe take 25…105…125 damage",
+      "text": "該敵人區域內的所有敵對召喚生物受到 25…105…125 點傷害。",
+      "reason": "PvE及PvP同文閉包；區域以目標敵人為中心，前句對單體的不同傷害不混入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1508/variants/skill-version:gww:1508/effects/growth:0:var2/condition",
+          "englishHash": "91482ac05b5cfad9297219792b8338de1288515db8165acbbc912aee51ba14ee",
+          "evidenceHash": "c7cbbf555f77b1352642853097eab313326a46af19886fc02f593d5199df4972"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1508/variants/skill-version:gww:253938/effects/growth:0:var2/condition",
+          "englishHash": "91482ac05b5cfad9297219792b8338de1288515db8165acbbc912aee51ba14ee",
+          "evidenceHash": "384715f21d8973b1f4b26f13b782e4f79546e3972179a855b97913428fe7d0c3"
+        }
+      ]
+    },
+    {
+      "source": "All nearby enemies are struck for 50…122…140 lightning damage and become blinded for 3…10…12 seconds",
+      "text": "附近的所有敵人受到 50…122…140 點閃電傷害，並陷入目盲，持續 3…10…12 秒。",
+      "reason": "Notes附近中心是被摧毀的友方靈，不是施法者；目盲期限不修飾持續閃電傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5086/variants/skill-version:gww:5086/effects/growth:0:var1/condition",
+          "englishHash": "c73ae3151f03a01524f1c78850ea232d81d81ddce780b713578776a1656bf7f9",
+          "evidenceHash": "ae97845b3b040d4dbe2a34ce1c3a25e4b5c793cd82e052077f92d1aeb4ed61a2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5086/variants/skill-version:gww:5086/effects/growth:0:var2/condition",
+          "englishHash": "c73ae3151f03a01524f1c78850ea232d81d81ddce780b713578776a1656bf7f9",
+          "evidenceHash": "ae97845b3b040d4dbe2a34ce1c3a25e4b5c793cd82e052077f92d1aeb4ed61a2"
+        }
+      ]
+    },
+    {
+      "source": "All nearby foes are struck for 10…70…85 cold damage and move 66% slower for 3…7…8 seconds",
+      "text": "附近的所有敵人受到 10…70…85 點冰冷傷害，移動速度降低 66%，持續 3…7…8 秒",
+      "reason": "沿用Frozen Burst兩個既有owner；附近中心為自己，冰冷傷害與減速期限分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16257/variants/skill-version:gww:16257/effects/fixed:2/label",
+          "englishHash": "caacd8cca8fab9725a58a4836ff92b22fb5ae1063d2e7a8b3053013531638135",
+          "evidenceHash": "1f6bcd6c0db6829a3a01ec86ab0537163010f97e807dbfecd7f21f451ed3f859"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16257/variants/skill-version:gww:16257/effects/fixed:2/condition",
+          "englishHash": "caacd8cca8fab9725a58a4836ff92b22fb5ae1063d2e7a8b3053013531638135",
+          "evidenceHash": "1f6bcd6c0db6829a3a01ec86ab0537163010f97e807dbfecd7f21f451ed3f859"
+        }
+      ]
+    },
+    {
+      "source": "All non-spirit allies within its range have a 75% chance to block incoming attacks",
+      "text": "其範圍內除靈以外的所有盟友，有 75% 機率格擋來襲的攻擊",
+      "reason": "沿用Displacement兩版既有owner；靈排除於受益盟友之外，格擋攻擊不擴大至法術。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:6357/effects/fixed:2/label",
+          "englishHash": "fa8c0a3cc82cabad842c5e2afb7e76382d46da57fe01a2de6617351909c9c8f8",
+          "evidenceHash": "95e54af99af5f7998c48f6aa67c0df4083577b95ba8713fa211de607d9093a89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:207627/effects/fixed:4/label",
+          "englishHash": "fa8c0a3cc82cabad842c5e2afb7e76382d46da57fe01a2de6617351909c9c8f8",
+          "evidenceHash": "8eb685165ba9bab88755c13a8dad2c2ef1d3632d8117b1e2b4386a5ed44775f0"
+        }
+      ]
+    },
+    {
+      "source": "All non-spirit creatures within its range lose 1 Energy each time they attack or use a skill",
+      "text": "其範圍內的所有非靈體生物，每次攻擊或使用技能時失去 1 點能量。",
+      "reason": "自然儀式影響敵我生物；Notes攻擊技能觸發兩次，不能改成每個動作最多失去一能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4277/variants/skill-version:gww:4277/effects/fixed:2/condition",
+          "englishHash": "477b7672d4b78914f150621924e798b455ac61639623e79b949ecb4118d8b6d8",
+          "evidenceHash": "e5443346fbdafb6b5bcf5071f78efdeca325e23c573f73a6a9a35a28a1a0fe31"
+        }
+      ]
+    },
+    {
+      "source": "All non-spirit foes knocked down within its range are knocked down for at least 3 seconds",
+      "text": "其範圍內的所有非靈體敵人被擊倒時，倒地時間至少為 3 秒。",
+      "reason": "既有擊倒才延長，不是自動擊倒；Notes免疫差異與靈每次損血分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6343/variants/skill-version:gww:6343/effects/fixed:3/condition",
+          "englishHash": "a2ff340ec1269b40a67966945515225b972c4bd9ca3256d4b8c9c71e1cb05771",
+          "evidenceHash": "3a92025857bb71a7db594ebe5c07cd806ca8037819668cfada2113b0cb150e71"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6343/variants/skill-version:gww:208126/effects/fixed:3/condition",
+          "englishHash": "a2ff340ec1269b40a67966945515225b972c4bd9ca3256d4b8c9c71e1cb05771",
+          "evidenceHash": "5a36dc2e472551ef9c50c009b511a451a90a54e9ce294b4708916f7fb1151ef8"
+        }
+      ]
+    },
+    {
+      "source": "All of your other Healing Prayers skills are disabled for 10…6…5 seconds",
+      "text": "你的其他所有治療祈禱技能停用 10…6…5 秒。",
+      "reason": "停用的是施法者的其他治療祈禱技能，不是治療目標技能；不改為冷卻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2930/variants/skill-version:gww:2930/effects/growth:0:var1/condition",
+          "englishHash": "294a57bbde62cd805e845936b0c9527643dfeacdda7f9b4a1b925acf1aeda5b6",
+          "evidenceHash": "facc0b1f57c172f5b0d4a77d40f85e390e68a27ff2f8ad8622b3796a5c7ab3f8"
+        }
+      ]
+    },
+    {
+      "source": "All of your other non-attack skills are disabled for 8…5…4 seconds",
+      "text": "你的其他所有非攻擊技能停用 8…5…4 秒。",
+      "reason": "正文排除此技能本身；簡述省略other差異保留，每項停用額外剝除加持屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16305/variants/skill-version:gww:16305/effects/growth:0:var1/condition",
+          "englishHash": "b02501fbaf8dbe33a0c1ebf199e86f107aec2674d62192210916bcd610b8949e",
+          "evidenceHash": "592c3fde7f402425e032527c7f761c1cee1b23a1eb132715a5430ea312866be0"
+        }
+      ]
+    },
+    {
+      "source": "All party members in earshot are resurrected with 25…45…50% Health and 5…17…20% Energy",
+      "text": "音量所及範圍內的所有隊伍成員，以 25…45…50% 體力及 5…17…20% 能量復活。",
+      "reason": "隊伍成員不是所有盟友；復活後比例不是額外增加百分點，Leadership不回能bug保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14921/variants/skill-version:gww:14921/effects/growth:0:var1/condition",
+          "englishHash": "24ea772117f6664b5330528618975368754d1853f0984159dd33935e40402f84",
+          "evidenceHash": "d37700a52bab14536b3bdbd9c51c6352acfb219979cfa1739369e288dd7cead4"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14921/variants/skill-version:gww:14921/effects/growth:0:var2/condition",
+          "englishHash": "24ea772117f6664b5330528618975368754d1853f0984159dd33935e40402f84",
+          "evidenceHash": "d37700a52bab14536b3bdbd9c51c6352acfb219979cfa1739369e288dd7cead4"
+        }
+      ]
+    },
+    {
+      "source": "All your attributes are set to 0 and bear attacks replace your skills",
+      "text": "你的所有屬性設為 0，熊的攻擊技能取代你的技能。",
+      "reason": "技能欄替換而不是普通武器攻擊；全屬性清零，形態結束還原與待研究效果移除留在Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58325/variants/skill-version:gww:58325/effects/fixed:3/label",
+          "englishHash": "90ab39e2fc69d399d515a8955f230ce9a48ec197fcf1e62da4789a928ee053dd",
+          "evidenceHash": "3b29516407517aea6fecc2fd64de52c898444f8f828abbacb2b001383684c349"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58325/variants/skill-version:gww:58325/effects/fixed:3/condition",
+          "englishHash": "90ab39e2fc69d399d515a8955f230ce9a48ec197fcf1e62da4789a928ee053dd",
+          "evidenceHash": "3b29516407517aea6fecc2fd64de52c898444f8f828abbacb2b001383684c349"
+        }
+      ]
+    },
+    {
+      "source": "All your attributes are set to 0 and wolf attacks replace your skills",
+      "text": "你的所有屬性設為 0，狼的攻擊技能取代你的技能。",
+      "reason": "Volfen形態技能欄替換；不改動固定護甲、體力及再生的前句，結束還原留在Notes。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58326/variants/skill-version:gww:58326/effects/fixed:4/label",
+          "englishHash": "b70bbc3fcbce7b6025b2893df28ae93c9bdd26979ac734fa071f5396969861a6",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58326/variants/skill-version:gww:58326/effects/fixed:4/condition",
+          "englishHash": "b70bbc3fcbce7b6025b2893df28ae93c9bdd26979ac734fa071f5396969861a6",
+          "evidenceHash": "1dd704e2b98365ffec0642f57c5c3769e421ae336728a2274564f6edefe9dd36"
+        }
+      ]
+    },
+    {
+      "source": "All your non-Mesmer skills except signets are disabled for 10 seconds",
+      "text": "除了紋章之外，你的所有非幻術師技能停用 10 秒。",
+      "reason": "職業與紋章例外分開；幻術師技能及任何職業紋章均不納入停用，不改成所有非幻術師紋章停用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1509/variants/skill-version:gww:253814/effects/fixed:2/condition",
+          "englishHash": "19a3623529cee59e812c55a211c0f56604c5af9ce644b8fcb88cfa2f5db932de",
+          "evidenceHash": "0326356800fd0310549d391282b9e68fb0450b030dd035d08bd08ac982b14de0"
+        }
+      ]
+    },
+    {
+      "source": "Any foe knocked down on the Bed of Coals is set on fire for 3…6…7 seconds",
+      "text": "在燒炭地床上被擊倒的任何敵人都會燃燒，持續 3…6…7 秒。",
+      "reason": "沿用正式技能名稱；燃燒以在效果區域被擊倒為條件，Notes視覺範圍大於實際相鄰範圍保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2608/variants/skill-version:gww:2608/effects/growth:0:var2/condition",
+          "englishHash": "046bd100cf3e2c2b5e8a4db50d45012b4f5206d55932885707b362de68366060",
+          "evidenceHash": "6b20c62833f8728b60b4866d49a35eecb9c716c1b32075791337dc2052c1d986"
+        }
+      ]
+    },
+    {
+      "source": "Bleeding creatures within its range suffer -2 Health degeneration",
+      "text": "其範圍內正在流血的生物承受 -2 刻度體力衰減。",
+      "reason": "流血是生物條件，不是範圍名稱；負號與刻度保持，正文及簡述對靈排除差異不擅改本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2834/variants/skill-version:gww:2834/effects/fixed:3/condition",
+          "englishHash": "626c6c5675ab82025322f341a0a2eee9a4f968c2042ed9c99e0aae640a6bbb99",
+          "evidenceHash": "9dc612b6812443ec306d731633e459ea1b1ef3b0a9ad3d4309658ed451aa06f1"
+        }
+      ]
+    },
+    {
+      "source": "Burning foes struck by Teinai's Wind take an additional 40…72…80 damage and are interrupted",
+      "text": "被邸內之風命中的燃燒敵人額外受到 40…72…80 點傷害，並被中斷。",
+      "reason": "須處於燃燒且命中；Notes先中斷後額外傷害及非獨立傷害包保留，不改成所有相鄰敵人中斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2400/variants/skill-version:gww:2400/effects/growth:0:var2/condition",
+          "englishHash": "0498c561f61088e9323af33eddbba44992e72114e4cda93920e65d4e2c8e1504",
+          "evidenceHash": "f8fe2ee2df7c53b9c13a897e58bf8356c4687b85666b6c5b72f10c97e744967f"
+        }
+      ]
+    },
+    {
+      "source": "Create a Chaos Storm at target foe's location that lasts for 10 seconds",
+      "text": "在目標敵人的位置創造混沌風暴，持續 10 秒。",
+      "reason": "位置固定為目標初始位置；十秒為效果期限，不是施法時間，傷害及回能損失屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1468/variants/skill-version:gww:1468/effects/fixed:2/condition",
+          "englishHash": "cc7792ada2a8381082ef6d3f272e0715753ec95819761d4fbfa7262d94020682",
+          "evidenceHash": "372367a5476bbd039d2dfae5ed2ba8354785de6e91bba44c4b5ea939b7815ef0"
+        }
+      ]
+    },
+    {
+      "source": "Crippling Dagger strikes for 15…51…60 earth damage if it hits, and Cripples moving foes for 3…13…15 seconds",
+      "text": "致殘匕首命中時造成 15…51…60 點大地傷害，並使正在移動的敵人殘廢，持續 3…13…15 秒。",
+      "reason": "投射物須命中；殘廢另要求目標正在移動，半射程屬後句，不改成麻痺或定身。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14609/variants/skill-version:gww:14609/effects/growth:0:var1/condition",
+          "englishHash": "25070b53cb3a27f50b3cc2ad0388aa886202b348b64f3cb11d2df69ec7dce9ce",
+          "evidenceHash": "d2aaf63c31a95e8a31ee56ab00c660fcbad49b5b46fa968f30eb52b6a6de90b9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14609/variants/skill-version:gww:14609/effects/growth:0:var2/condition",
+          "englishHash": "25070b53cb3a27f50b3cc2ad0388aa886202b348b64f3cb11d2df69ec7dce9ce",
+          "evidenceHash": "d2aaf63c31a95e8a31ee56ab00c660fcbad49b5b46fa968f30eb52b6a6de90b9"
+        }
+      ]
+    },
+    {
+      "source": "Deathly Swarm flies out slowly and strikes for 30…78…90 cold damage on up to three targets in the area",
+      "text": "致命蟲群緩慢飛出，對區域內最多三個目標造成 30…78…90 點冰冷傷害。",
+      "reason": "正文三目標上限保持；Notes不是投射物且依序延遲命中，後續範圍承接前一目標，不改為即時三目標傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:12382/variants/skill-version:gww:12382/effects/growth:0:var1/condition",
+          "englishHash": "9ee48642246b6ee030f8fe4fb349e2b01a2f96d8f0e75d90c76881789bf2fd30",
+          "evidenceHash": "78c4d4dad801ab3e1fcba40938b16ba822062ecff8cc2f2f3cf9c67df9c9ecff"
+        }
+      ]
+    },
+    {
+      "source": "Each second for 5 seconds, foes near this location are struck for 10…34…40 earth damage and are Blinded for 10 seconds",
+      "text": "持續 5 秒，該位置附近的敵人每秒受到 10…34…40 點大地傷害，並陷入目盲，持續 10 秒。",
+      "reason": "位置固定為目標初始位置；五秒為區域傷害期限，十秒為每次目盲期限，不混為同一時間窗口。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14073/variants/skill-version:gww:14073/effects/growth:0:var1/condition",
+          "englishHash": "cdab86a373fb3bf62edff5d28c3a85e9968baa5c61402c10cc06311f337d734a",
+          "evidenceHash": "5572707dfa84337c86e55e9d2b96a874db9a6af7e51759705ed0ea6ceb38df30"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14073/variants/skill-version:gww:14073/effects/fixed:1/condition",
+          "englishHash": "cdab86a373fb3bf62edff5d28c3a85e9968baa5c61402c10cc06311f337d734a",
+          "evidenceHash": "5572707dfa84337c86e55e9d2b96a874db9a6af7e51759705ed0ea6ceb38df30"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14073/variants/skill-version:gww:14073/effects/fixed:2/condition",
+          "englishHash": "cdab86a373fb3bf62edff5d28c3a85e9968baa5c61402c10cc06311f337d734a",
+          "evidenceHash": "5572707dfa84337c86e55e9d2b96a874db9a6af7e51759705ed0ea6ceb38df30"
+        }
+      ]
+    },
+    {
+      "source": "Each second, foes adjacent to this location take 5…21…25 damage and lose 0…2…2 Energy",
+      "text": "與該位置相鄰的敵人每秒受到 5…21…25 點傷害，並失去 0…2…2 點能量。",
+      "reason": "傷害與能量損失均為逐秒；位置承接混沌風暴初始位置，不追蹤敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1468/variants/skill-version:gww:1468/effects/growth:0:var1/condition",
+          "englishHash": "ace2186464da4d1ae4de24dfd7e95439a678efb59570bd57c4c771c7419acebc",
+          "evidenceHash": "372367a5476bbd039d2dfae5ed2ba8354785de6e91bba44c4b5ea939b7815ef0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1468/variants/skill-version:gww:1468/effects/growth:0:var2/condition",
+          "englishHash": "ace2186464da4d1ae4de24dfd7e95439a678efb59570bd57c4c771c7419acebc",
+          "evidenceHash": "372367a5476bbd039d2dfae5ed2ba8354785de6e91bba44c4b5ea939b7815ef0"
+        }
+      ]
+    },
+    {
+      "source": "Each second, foes nearby this location take 10…34…40 earth damage",
+      "text": "該位置附近的敵人每秒受到 10…34…40 點大地傷害。",
+      "reason": "位置是施法者初始位置；額外攻擊中傷害及加持延長屬相鄰句，不把區域跟隨自己。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1386/variants/skill-version:gww:1386/effects/growth:0:var1/condition",
+          "englishHash": "aa7edc8ae81c6d1f3b5d0c52625c45fc28930e4dd7aeb8d33ab882d2e99ea3b2",
+          "evidenceHash": "15969e72fe5ff36ba1ed0b689acfbd5862b7541d15c119367e49bc9d017f70b9"
+        }
+      ]
+    },
+    {
+      "source": "Each time you cast a spell, you gain 1 Energy for every 10 ranks of Energy Storage and are healed for 100…300% of the spell's Energy cost",
+      "text": "每次施放法術時，能量儲存每 10 級使你獲得 1 點能量，並治療你相當於該法術能量消耗 100…300% 的體力",
+      "reason": "沿用Elemental Lord三個既有owner；Notes能量按十級向下取整，治療依未修正基本能耗，稱號百分比不作回能比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41150/variants/skill-version:gww:41150/effects/growth:0:var2/condition",
+          "englishHash": "a03ca6ce0cf8645a3c6c5441184fa947b88cd4245a0e570ae43f0efe521f87ab",
+          "evidenceHash": "a400654038008cd8d44296b1488a3b9269eaea5633ef71ea78933514c3ae851a"
+        }
+      ]
+    },
+    {
+      "source": "Enemies within the Well of Weariness suffer -1 Energy degeneration",
+      "text": "疲倦之池內的敵人承受 -1 格能量衰減。",
+      "reason": "負號及能量衰減保持，不改成即時失去一能量或體力衰減。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15420/variants/skill-version:gww:15420/effects/fixed:2/condition",
+          "englishHash": "e8219c38807f3f1498f35b3b0cdd3cc47f6918e77942f3a3e04814d5c33cf10e",
+          "evidenceHash": "bb73a1a95b60a31c7b0a60d70da9aa4f81ed462c20d484174baf095bf997fd8c"
+        }
+      ]
+    },
+    {
+      "source": "Enraging Charge ends when you successfully strike a target, at which point you gain 0…2…3 strikes of adrenaline if you hit with a melee attack",
+      "text": "你成功命中目標時，怒氣急聚結束；若此次命中是近戰攻擊，你獲得 0…2…3 格怒氣。",
+      "reason": "命中結束與近戰才獲怒氣分開；Notes態勢在命中前結束的時序差異保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16020/variants/skill-version:gww:16020/effects/growth:0:var2/condition",
+          "englishHash": "d99020cc18e31a6b410642db5fbab489b80dddaa870b451f6fd4c595f9fa6eaf",
+          "evidenceHash": "7d6d409810622a74297a43055645d3a8c0606e72e1d711ffc77fbf5f8fc0e8d8"
+        }
+      ]
+    },
+    {
+      "source": "Every time an attack is blocked in this way, this spirit takes 60 damage",
+      "text": "每次以此方式格擋攻擊時，該靈受到 60 點傷害。",
+      "reason": "傷害受者是Displacement的靈；PvE Notes其他來源格擋也承傷，PvP沒有該Notes，不擅自合併機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:6357/effects/fixed:3/condition",
+          "englishHash": "f707ee03717a31a3b461a7e6535ee901fd48c6a84ba9c6e49f7dafa258a35692",
+          "evidenceHash": "95e54af99af5f7998c48f6aa67c0df4083577b95ba8713fa211de607d9093a89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:207627/effects/fixed:5/condition",
+          "englishHash": "f707ee03717a31a3b461a7e6535ee901fd48c6a84ba9c6e49f7dafa258a35692",
+          "evidenceHash": "8eb685165ba9bab88755c13a8dad2c2ef1d3632d8117b1e2b4386a5ed44775f0"
+        }
+      ]
+    },
+    {
+      "source": "Exploit a random corpse or sacrifice 30…22…20% health to teleport to target foe's location",
+      "text": "利用隨機一具屍體，或犧牲 30…22…20% 體力，傳送至目標敵人的位置。",
+      "reason": "隨機屍體不是目標或最近屍體；兩種代價為或，Notes機制同暗影步，自身疾病及附近中毒屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16184/variants/skill-version:gww:16184/effects/growth:0:var1/condition",
+          "englishHash": "24c6117f439802f7ba04ace660be66017ba459885ee9f80fe2965aafad930355",
+          "evidenceHash": "f036afb0ab0e90f4ef5de3bf25cca0404ce1112ae93d22797480186ab2052fbd"
+        }
+      ]
+    },
+    {
+      "source": "Exploit nearest corpse or sacrifice 66% health to create a Well of Blood at its location",
+      "text": "利用最近的屍體，或犧牲 66% 體力，在其位置創造血之池。",
+      "reason": "nearest與犧牲二選一；忠於正文其位置，不為犧牲分支補造未述地點，再生屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1785/variants/skill-version:gww:1785/effects/fixed:2/label",
+          "englishHash": "f5b02da239bd79bbede0d622cd68ffd2529d6011b2ffc92dad647ac3be1d2a01",
+          "evidenceHash": "7e7efe59e42697136a75ded4cb71bb87747f1e7e7786236235609c5bd3a1f33f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1785/variants/skill-version:gww:1785/effects/fixed:2/condition",
+          "englishHash": "f5b02da239bd79bbede0d622cd68ffd2529d6011b2ffc92dad647ac3be1d2a01",
+          "evidenceHash": "7e7efe59e42697136a75ded4cb71bb87747f1e7e7786236235609c5bd3a1f33f"
+        }
+      ]
+    },
+    {
+      "source": "Exploit nearest corpse or sacrifice 66% health to create a Well of Darkness for 5…41…50 seconds",
+      "text": "利用最近的屍體，或犧牲 66% 體力，創造暗夜之池，持續 5…41…50 秒。",
+      "reason": "井的期限與代價分開；此句未述位置，不從其他井補入位置，降咒敵人未命中機率屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15418/variants/skill-version:gww:15418/effects/fixed:1/label",
+          "englishHash": "a7ff15a0975832dbdd6f0e5711d52f1665cba2045cbcc32afd9b64098a71a2d5",
+          "evidenceHash": "037bd4ef9ce88f632cce9fc65d21da4057b2da555050f3251bf68314e9efcae0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15418/variants/skill-version:gww:15418/effects/growth:0:var1/condition",
+          "englishHash": "a7ff15a0975832dbdd6f0e5711d52f1665cba2045cbcc32afd9b64098a71a2d5",
+          "evidenceHash": "037bd4ef9ce88f632cce9fc65d21da4057b2da555050f3251bf68314e9efcae0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15418/variants/skill-version:gww:15418/effects/fixed:1/condition",
+          "englishHash": "a7ff15a0975832dbdd6f0e5711d52f1665cba2045cbcc32afd9b64098a71a2d5",
+          "evidenceHash": "037bd4ef9ce88f632cce9fc65d21da4057b2da555050f3251bf68314e9efcae0"
+        }
+      ]
+    },
+    {
+      "source": "Exploit nearest corpse or sacrifice 66% health to create a Well of Power at that location",
+      "text": "利用最近的屍體，或犧牲 66% 體力，在該位置創造魔力之池。",
+      "reason": "最近屍體不是目標屍體；位置承接來源，不擅自為犧牲分支指定地點，雙再生屬後句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1786/variants/skill-version:gww:1786/effects/fixed:2/label",
+          "englishHash": "6ddd657ef0e49b21145e047751e01a695c0e3f10087a91bd783dc1ec7394bce3",
+          "evidenceHash": "6b5d6e00cb64790e032654c02769236738f41fe290777490f909fa41d6859b40"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1786/variants/skill-version:gww:1786/effects/fixed:2/condition",
+          "englishHash": "6ddd657ef0e49b21145e047751e01a695c0e3f10087a91bd783dc1ec7394bce3",
+          "evidenceHash": "6b5d6e00cb64790e032654c02769236738f41fe290777490f909fa41d6859b40"
+        }
+      ]
+    },
+    {
+      "source": "Exploit nearest corpse or sacrifice 66% health to create a Well of Ruin at its location",
+      "text": "利用最近的屍體，或犧牲 66% 體力，在其位置創造廢墟之井。",
+      "reason": "屍體與犧牲為二選一；忠於其位置，碎甲條件與期限屬後句，不塞入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/effects/fixed:2/label",
+          "englishHash": "9b2b73d70418bfa85bedbd11f87885f22591c9b975a9d6df675147052949aeff",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51864/variants/skill-version:gww:51864/effects/fixed:2/condition",
+          "englishHash": "9b2b73d70418bfa85bedbd11f87885f22591c9b975a9d6df675147052949aeff",
+          "evidenceHash": "a7d4b096675ef5a8ae5d996fbaf6db198d5375cb50b6cbc153e3659cc8ffbcaf"
+        }
+      ]
+    },
+    {
+      "source": "Exploit nearest corpse or sacrifice 66% health to create a Well of Suffering at its location",
+      "text": "利用最近的屍體，或犧牲 66% 體力，在其位置創造痛苦之池。",
+      "reason": "維持nearest、或及來源位置；非靈敵人衰減的bug屬後句Notes，不擴大本句批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16029/variants/skill-version:gww:16029/effects/fixed:2/label",
+          "englishHash": "f1adafc26c29726c9ff5983c25e7136163d87048436f6873d51c34536f0f3f31",
+          "evidenceHash": "9729b52843e969900719001637d3b000f1efdbd343265f1d49c3b0426942dbd1"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16029/variants/skill-version:gww:16029/effects/fixed:2/condition",
+          "englishHash": "f1adafc26c29726c9ff5983c25e7136163d87048436f6873d51c34536f0f3f31",
+          "evidenceHash": "9729b52843e969900719001637d3b000f1efdbd343265f1d49c3b0426942dbd1"
+        }
+      ]
+    }
+  ]
+}

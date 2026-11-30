@@ -1,0 +1,2434 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Elite Hex Spell. For 10…22…25 seconds, whenever target foe suffers from a new condition, all foes in the area suffer from that condition as well. If target foe has two or more conditions that foe is Dazed for 1…3…3 seconds.",
+      "text": "精英降咒魔法。持續 10…22…25 秒，目標敵人每受到一項新的病症，區域內所有敵人也會受到該病症。若目標敵人有兩項或以上的病症，該敵人暈眩 1…3…3 秒。",
+      "reason": "逐句核對固定頁2722582：condition是病症，傳播限新病症；暈眩對象是原目標。重新施咒的異常觸發另在備註記錄。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/description",
+          "englishHash": "27f7b5e7f7501f5195f071b2f9c52929a9c1d4ad52b7071698c2c0e9402d394c",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For 5…13…15 seconds, whenever target foe suffers from a new condition, all foes in the area suffer from that condition as well.",
+      "text": "精英降咒魔法。持續 5…13…15 秒，目標敵人每受到一項新的病症，區域內所有敵人也會受到該病症。",
+      "reason": "核對PvP固定頁2738376與同源地圖正文；此版本只有新病症傳播，不含PvE的暈眩效果，保留較短時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:276651/description",
+          "englishHash": "7795d3a7eb1f91240d23938ecd9d3a763fce96254bc5de633b95e229f6634831",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:184/skill/pvp/description",
+          "englishHash": "7795d3a7eb1f91240d23938ecd9d3a763fce96254bc5de633b95e229f6634831",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for 5…41…50 cold damage. If that foe is under the effects of a Water Magic hex, you gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage.",
+      "text": "咒文魔法。對目標敵人造成 5…41…50 點冰凍傷害。若該敵人受到水系魔法降咒影響，你獲得 5 點能量；能量儲存每有 2 級，再額外獲得 1 點能量。",
+      "reason": "修正現譯將固定5點也按每兩級重複計算的歧義；固定頁2683952把5點基礎收益與每兩級1點分開，兩者均須水系降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/description",
+          "englishHash": "f7111564aa0b5b5fd3f30187c06420df7d06460cba026b81ebb389f728c3c86b",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 10 seconds, you have +1…7…8 Health regeneration. Hexer's Vigor ends if you cast a non-hex skill.",
+      "text": "加持魔法。持續 10 秒，你獲得 +1…7…8 體力再生。若使用非降咒技能，此加持結束。",
+      "reason": "將非妖術還原為非降咒技能；固定頁2733284的結束條件不限法術，保留10秒時長及再生數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51859/variants/skill-version:gww:51859/description",
+          "englishHash": "f24fd6dc02f228d1d3528bbadfb25e9d45d6a55d09aa159b4ef129bb7677afcc",
+          "evidenceHash": "157e4dbeed9b7f86b89b9a97e94958b5ebb6519801b72525e75fce2b1861d706"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Target foe and all nearby foes take 20…30 damage. For each affected foe suffering from a condition or hex, you gain 2 Energy (maximum 12…20 Energy).",
+      "text": "紋章。對目標敵人及其附近所有敵人造成 20…30 點傷害。每有一名受影響的敵人帶有病症或降咒，你獲得 2 點能量，總共最多獲得 12…20 點能量。",
+      "reason": "核對固定頁2645392：計數只含本次受影響且帶病症或降咒的敵人，每名只計一次，上限限制總能量收益而非敵人數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/description",
+          "englishHash": "f9de26ac9d1548239811b8083d25bc4bc91f4b883020e9c4f3286a38ba22002b",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (9…12 seconds.) You cannot miss target foe. If you kill this foe, you lose 5% Death Penalty.",
+      "text": "降咒魔法。持續 9…12 秒，你對目標敵人的攻擊不會未命中。受到此降咒的敵人死亡時，你的死亡懲罰降低 5%；無論最後一擊由誰完成。",
+      "reason": "修正錯過及死刑；固定頁2727152備註明確施法者無需完成最後一擊，依備註釐清簡述的擊殺條件，並與已審地圖簡述對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/conciseDescription",
+          "englishHash": "7189e7296e1b8047ad0a5ed58946b8bb7fc95f684888d26e969011a2f0544e9a",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Heals for 10…98…120. Removes one condition and one hex.",
+      "text": "精英咒文魔法。為目標盟友恢復 10…98…120 點體力，並移除其身上一項病症及一項降咒。",
+      "reason": "對照完整說明補明目標盟友；修正十六進位為降咒，保留治療、病症移除和降咒移除三項效果及數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2898/variants/skill-version:gww:2898/conciseDescription",
+          "englishHash": "879f2c571fe7dde290b24280539d753b083ca509129880e1cd9b071543684f40",
+          "evidenceHash": "2914b8a63af3f9a7d8c73e85e227402599047a665af02a052c8dc2fc734e753b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes a Hex. Removal effect: Heals for 30…86…100.",
+      "text": "咒文魔法。移除目標盟友身上的一項降咒。移除成功時，為該盟友恢復 30…86…100 點體力。",
+      "reason": "十六進位不是遊戲效果，應為降咒；固定頁2731296明確治療以移除降咒成功為前提，不能寫成無條件治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51883/variants/skill-version:gww:51883/conciseDescription",
+          "englishHash": "b6b318bc76dcbcaca78526f139e8c1cd84daa5514c0f026d96ecb1ee5a355f15",
+          "evidenceHash": "7ac09f125172ee7625c3defcdfe79d88be1198e6a4c45e860784fb377323f5bf"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Removes 1…3…3 hex[es]. For each hex removed, target ally loses one condition and gains 15…63…75 Health.",
+      "text": "精英咒文魔法。移除目標盟友身上最多 1…3…3 項降咒。每移除一項降咒，該盟友便移除一項病症，並獲得 15…63…75 點體力。",
+      "reason": "核對完整說明的up to上限；每項實際移除的降咒各觸發一次病症移除與體力增加，避免把Health gain改成治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4349/variants/skill-version:gww:4349/conciseDescription",
+          "englishHash": "fffbbaaf9ed8b5d9e283456e7997ac6b5ce250b37ccc67000d042ade6f93ab28",
+          "evidenceHash": "244092072073476319ceb7d9f70135fe1a772d0df5f4abd91f9f775b991b8f91"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (14…20 seconds.) Allies in this ward have +24 armor and +24 more armor against Charr. Spirits are unaffected.",
+      "text": "結界魔法。持續 14…20 秒，此結界內的盟友獲得 +24 護甲，對抗夏爾時再額外獲得 +24 護甲。精魂不受影響。",
+      "reason": "修正病房及精神，兩組+24分別為一般護甲與對夏爾額外護甲；固定頁2647106另記實際疊加上限+25，不把說明當成總加成48的機制確認。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/conciseDescription",
+          "englishHash": "45f7a15c0b9a56e7065493b3afd266c21ba98e63f0dc28f77cca90ade670dc6d",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (14…20 seconds.) Allies in this ward deal +8…15 damage and +7…10 more damage against Charr. Spirits are unaffected.",
+      "text": "結界魔法。持續 14…20 秒，此結界內的盟友造成的傷害增加 +8…15 點，對夏爾再額外增加 +7…10 點傷害。精魂不受影響。",
+      "reason": "修正現譯將第一組加成也限於夏爾；固定頁2732698區分一般加成與對夏爾額外加成，備註表明不限一般攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59022/variants/skill-version:gww:59022/conciseDescription",
+          "englishHash": "75ca3179adfba65ac3e29c913d2eb7f15a8585b904d1f9c787d4a20745589258",
+          "evidenceHash": "0f50b8f46d50faf3176aa6262a959044189e0525433c8f1b6e2d137a83aacfc8"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (14…20 seconds.) Spells that allies in this ward cast have a 44…60% chance to recharge 50% faster. Spirits are unaffected.",
+      "text": "結界魔法。持續 14…20 秒，此結界內盟友施放的法術有 44…60% 機率使冷卻時間縮短 50%。精魂不受影響。",
+      "reason": "固定頁2711462完整說明為halve skill recharge；44…60%是機率，50%是冷卻縮短幅度，不是恢復能量或提高機率。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59023/variants/skill-version:gww:59023/conciseDescription",
+          "englishHash": "9e4b9c27f7d7b669efb3e7756849f59c2a5d04cd20dd4c053c4d6c9e64cfee0e",
+          "evidenceHash": "c9cc539157558e8e3f4f5c7ae6d4c618e9c84fdcd41cf688b683dd6206cf3235"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (10…30…35 seconds.) Inflicts Burning condition (1…4…5 seconds) whenever you apply an Elemental hex to a target.",
+      "text": "加持魔法。持續 10…30…35 秒，每當你對敵人施加元素使降咒時，使該敵人燃燒 1…4…5 秒。",
+      "reason": "Elemental hex指元素使的降咒，不是元素生物或十六進位；固定頁2711841說明範圍降咒影響的敵人也燃燒，不限選取的單一目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:16247/conciseDescription",
+          "englishHash": "2b23cf9b78e66c59c5a47f85ef527ba02c37c194bff400bca427cd09eba360db",
+          "evidenceHash": "69e20cd1e26b2ec9c1804d7cf43a5b6962202a3485de5ad68233b435652031c9"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (5…17…20 seconds.) Inflicts Burning condition (1…2…2 seconds) whenever you apply an Elemental hex to a target.",
+      "text": "加持魔法。持續 5…17…20 秒，每當你對敵人施加元素使降咒時，使該敵人燃燒 1…2…2 秒。",
+      "reason": "逐句核對PvP固定頁2609918，區分加持時長與燃燒時長；沿用元素使降咒，不混入PvE的較長數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:302377/conciseDescription",
+          "englishHash": "12bf86a5737bcf8c733222aa1162de502997738122624e998a3d4521a32c25c4",
+          "evidenceHash": "431850e04bdfc094a9f4406e1cf44263834f1307e2cd37d365f35222c7bb7ef0"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Removes one condition and hex from target ally and yourself, and heals for 50. Cannot self-target.",
+      "text": "精英咒文魔法。你和目標其他盟友各移除一項病症及一項降咒，並各恢復 50 點體力。不能以自己為目標。",
+      "reason": "核對技能與地圖簡述，兩個對象各得到全部三項效果；other ally禁止選自己，並非不能獲得自療。備註明確先移除再治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/conciseDescription",
+          "englishHash": "ffeb1a2dd8cc4eeb45ef498a0c91593cacc12a9ac3bce69ac3e7cbc974b1b3ea",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:2:230/skill/conciseDescription",
+          "englishHash": "ffeb1a2dd8cc4eeb45ef498a0c91593cacc12a9ac3bce69ac3e7cbc974b1b3ea",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (10 seconds.) Causes -1 Energy degeneration. Causes 1…4…5 Energy loss if this hex ends early.",
+      "text": "降咒魔法。持續 10 秒，使目標敵人受到 −1 能量衰減。若此降咒提前被移除，該敵人失去 1…4…5 點能量。",
+      "reason": "以固定頁2683810完整說明的removed prematurely釐清提前移除觸發，正常到期不觸發；修正十六進位與能量退化。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/conciseDescription",
+          "englishHash": "e9dcc8ed2d836c08a4cdda6eaa2b6e7ba4b49b708cc7ff867f865645f0c92260",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (10…22…25 seconds.) Foes in the area also have any new conditions that target foe acquires. Inflicts Dazed on target foe (1…3…3 seconds) if that foe has two or more conditions.",
+      "text": "精英降咒魔法。持續 10…22…25 秒，目標敵人每受到一項新的病症，區域內敵人也會受到該病症。若目標有兩項或以上的病症，使其暈眩 1…3…3 秒。",
+      "reason": "逐句核對技能及同源地圖簡述，修正狀況與病症混用；傳播對象是區域內敵人，兩項病症門檻限制暈眩原目標。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/conciseDescription",
+          "englishHash": "94a14a71b3d5140c9587a0f510ed072b2d4bb4def1c5224cecf6bd38fae9303a",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:184/skill/conciseDescription",
+          "englishHash": "94a14a71b3d5140c9587a0f510ed072b2d4bb4def1c5224cecf6bd38fae9303a",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (5…13…15 seconds.) Foes in the area also have any new conditions that target foe acquires.",
+      "text": "精英降咒魔法。持續 5…13…15 秒，目標敵人每受到一項新的病症，區域內敵人也會受到該病症。",
+      "reason": "核對技能與地圖PvP簡述；新病症傳播與較短時長均保留，不加入此版本沒有的暈眩。固定備註排除單純重新施加病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:276651/conciseDescription",
+          "englishHash": "89a128302ff6dd7a3d62bfb6e28e5889455d3b35402868620ef486c9ffd93249",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        },
+        {
+          "dataset": "catalog",
+          "key": "records/skill:1:184/skill/pvp/conciseDescription",
+          "englishHash": "89a128302ff6dd7a3d62bfb6e28e5889455d3b35402868620ef486c9ffd93249",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Deals 5…41…50 cold damage. You gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage if target foe is hexed with Water Magic.",
+      "text": "咒文魔法。造成 5…41…50 點冰凍傷害。若目標敵人受到水系魔法降咒影響，你獲得 5 點能量；能量儲存每有 2 級，再額外獲得 1 點能量。",
+      "reason": "簡述同完整說明，固定5點能量不可乘以能量儲存級數；每兩級只增加額外1點，水系降咒限制全部能量收益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/conciseDescription",
+          "englishHash": "2a9ad959b0cf9baf88fcd18ef1939d58ca3e51b8259c559e67d24a5a9c6365c3",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        }
+      ]
+    },
+    {
+      "source": "Elite Flash Enchantment Spell. (20 seconds.) Inflicts Crippled (1…9…11 seconds) with your attack skills and transfer 1…3…3 conditions.",
+      "text": "精英閃現加持魔法。持續 20 秒，你的攻擊技能使該敵人殘廢 1…9…11 秒，並將自身 1…3…3 項病症轉移給該敵人。",
+      "reason": "修正快閃記憶體；依固定頁2738881完整說明補明病症從施法者轉給受擊敵人，備註另明成功命中後才轉移。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/conciseDescription",
+          "englishHash": "43a3e7b4d9c6cdcb66f60a25c6112990dea733123f7b94cb7621ca16a442f9c7",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        }
+      ]
+    },
+    {
+      "source": "Flash Enchantment Spell. (2…7…8 seconds.) You move 25% faster and deal +3…10…12 damage to moving foes.",
+      "text": "閃現加持魔法。持續 2…7…8 秒，你的移動速度提高 25%，對移動中的敵人額外造成 +3…10…12 點傷害。",
+      "reason": "Flash是閃現加持類型；移動加速屬施法者，額外傷害只限移動中的敵人，保留兩組不同效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/conciseDescription",
+          "englishHash": "b42e857e132a346c0037de264f8cc48572b1ed86702f9aeeeb9fcfabf3296149",
+          "evidenceHash": "07140f0af273dd04fde294adcb1dc263686c3990ce28ed0fc6606b8521cbf74e"
+        }
+      ]
+    },
+    {
+      "source": "Elite Spell. Removes one hex from target ally. Removal effect: deals 30…78…90 damage and removes one enchantment from foes in the area of this ally.",
+      "text": "精英咒文魔法。移除目標盟友身上的一項降咒。移除成功時，對該盟友區域內的敵人造成 30…78…90 點傷害，並各移除一項加持。",
+      "reason": "移除降咒成功才觸發區域傷害及敵方加持移除；固定頁2724087的備註明確先移除敵方加持再造成傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1484/variants/skill-version:gww:1484/conciseDescription",
+          "englishHash": "a011de95504a4627101e5b32cbff5e4911f820a9fea17234d85c205578368aae",
+          "evidenceHash": "dac2f4b12bd2ac2b3c6eb3a4bb96de655ec931c82ab9488dfc21060cec192f6b"
+        }
+      ]
+    },
+    {
+      "source": "Chant. (10 seconds.) Allies in earshot lose one hex with their next spell.",
+      "text": "聖歌。持續 10 秒，音量所及範圍內的每名盟友在下一次施放法術時，移除自身一項降咒。",
+      "reason": "修正聽力範圍與十六進位；next spell是每名盟友各一次的下一次施法，不是十秒內每次施法都移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1667/variants/skill-version:gww:1667/conciseDescription",
+          "englishHash": "6b7bb175422e49299c6d1e672df35e9a5f8ee1e41c455e229d529863194d6bd6",
+          "evidenceHash": "331a8971a19a5c224487513d25c14ca407d10a11c77ba4c6e49978f1fc789eef"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (10 seconds.) You have +1…7…8 Health regeneration. Ends if you use a non-hex skill.",
+      "text": "加持魔法。持續 10 秒，你獲得 +1…7…8 體力再生。使用非降咒技能時結束。",
+      "reason": "非降咒技能是加持的結束條件，並非十六進位計算；保留再生幅度，不把再生改成每次即時治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51859/variants/skill-version:gww:51859/conciseDescription",
+          "englishHash": "048e68c8be7a5701f4b4fa0902d10c47ae4e2036451b16dace60e772e23d5dfa",
+          "evidenceHash": "157e4dbeed9b7f86b89b9a97e94958b5ebb6519801b72525e75fce2b1861d706"
+        }
+      ]
+    },
+    {
+      "source": "Elite Stance. (8…18…20 seconds.) You have +4 Health regeneration and +1 Energy regeneration for each condition and hex on you.",
+      "text": "精英態勢。持續 8…18…20 秒，你每受到一項病症或降咒，便獲得 +4 體力再生及 +1 能量再生。",
+      "reason": "病症與降咒都逐項計數，並非必須兩者同時存在；兩項再生均按總數累加，修正十六進位誤譯。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4100/variants/skill-version:gww:4100/conciseDescription",
+          "englishHash": "2a00fc818c2b992cc0cd69c0231724de7459ef753a875d6db874b164395b90e3",
+          "evidenceHash": "3437569db9cbb9aef386502add077d76d092c8757d4c44e6f5b33a858f55167d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Flash Enchantment Spell. (3…13…15 seconds.) You attack, move and gain adrenaline 25% faster.",
+      "text": "精英閃現加持魔法。持續 3…13…15 秒，你的攻擊速度、移動速度與怒氣獲得速度皆提高 25%。",
+      "reason": "核對PvE固定頁2733587，三項速度均增加25%；Flash不是快閃記憶體，adrenaline沿用怒氣。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:4559/conciseDescription",
+          "englishHash": "bd526911d09f659b3f4ee8dd30dce79282f476b48065af5b50839d8ee8fb39b8",
+          "evidenceHash": "46e940c1d81991028c77282de44231b6fe6005cc16aedd2c24300218479cb6d8"
+        }
+      ]
+    },
+    {
+      "source": "Elite Flash Enchantment Spell. (2…7…8 seconds.) You attack and gain adrenaline 25% faster.",
+      "text": "精英閃現加持魔法。持續 2…7…8 秒，你的攻擊速度與怒氣獲得速度皆提高 25%。",
+      "reason": "核對PvP固定頁2645384，只有攻擊與怒氣兩項增益，沒有PvE的移動加速，保留較短時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:280568/conciseDescription",
+          "englishHash": "63c481810606f55ffb6ec9b08c160312e14d25b6b629b7e1b9f762b7259362b6",
+          "evidenceHash": "5a0d012fcf046f4bfd222c2a3826eac303638e01d37dd695bdde78d26a57540a"
+        }
+      ]
+    },
+    {
+      "source": "Elite Flash Enchantment Spell. (8 seconds.) End Effect: recharges itself and you gain 0…4…5 Energy and 0…24…30 Health.",
+      "text": "精英閃現加持魔法。持續 8 秒。結束效果：此技能完成冷卻，你獲得 0…4…5 點能量及 0…24…30 點體力。",
+      "reason": "依固定頁2691197，recharges itself指技能完成冷卻，全部收益在加持結束時觸發；不是持續期間自行充電或治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4547/variants/skill-version:gww:4547/conciseDescription",
+          "englishHash": "028db589e97090cd2df033c0ea55a8dc2ac53276a184dbe98b2734f63e551baa",
+          "evidenceHash": "6481fcfd2696570fb6943db5cb0209fb36616920017928f2c31777666a44327f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. (5 seconds.) Causes -1…5…6 Health degeneration. Renewal: if target foe has another hex when Recurring Insecurity would end.",
+      "text": "精英降咒魔法。持續 5 秒，使目標敵人受到 −1…5…6 體力衰減。若危險循環本應結束時，目標仍有另一項降咒，便重新施加此降咒。",
+      "reason": "採可信技能名危險循環；依固定頁2726529備註，續期只在完整持續時間到期時觸發，提前移除不會續期。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1608/variants/skill-version:gww:1608/conciseDescription",
+          "englishHash": "b9ae0f9931a45d9df2a9431229729aea55da7ff052617c5bbb9d2b4d6dca9469",
+          "evidenceHash": "2cb398c025991da2f515474be9a5e364655c1be8366c8db3affe0f8f54299b7d"
+        }
+      ]
+    },
+    {
+      "source": "Item Spell. (5…17…20 seconds.) You have +3 Health regeneration for each hex or condition on you. Drop effect: you lose 1…3…4 conditions.",
+      "text": "物品咒文魔法。持續 5…17…20 秒，你每受到一項降咒或病症，便獲得 +3 體力再生。放下骨灰時，移除自身 1…3…4 項病症。",
+      "reason": "核對固定頁2684068，骨灰持有期間逐項增加再生，drop是放下骨灰觸發移除自身病症，不是戰利品掉落。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5878/variants/skill-version:gww:5878/conciseDescription",
+          "englishHash": "48a14b7d27ae42f7f6b465a6fd59dde79ba9c66b32ece33b04bb01bb3721118e",
+          "evidenceHash": "6915d7ff9eb61554f0b707442551c27dac659c0daeae31f86ce32b59beda7cfc"
+        }
+      ]
+    },
+    {
+      "source": "Hex Spell. (10…34…40 seconds.) Cold damage interrupts target foe's skills. Interruption cost: you lose 8…4…3 Energy or this hex ends.",
+      "text": "降咒魔法。持續 10…34…40 秒，目標敵人受到冰凍傷害時，其正在使用的技能會被打斷。每次打斷使你失去 8…4…3 點能量，否則此降咒結束。",
+      "reason": "修正十六進位；冰凍傷害是觸發，能量損失由施法者承擔。固定頁仍保留能否打斷其他動作的研究標記，此簡述不擴大至所有動作。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15410/variants/skill-version:gww:15410/conciseDescription",
+          "englishHash": "375c4ff266fa11764c0842a0f687f945738ab84c90dea2709fc8c0a21246f4e5",
+          "evidenceHash": "a908d41bd41259ea6b3394c825e0fc809feb35d366941fcacfa2c149b400040d"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Deals 20…30 damage to target and nearby foes. You gain 2 Energy (maximum 12…20) for each of these foes with a condition or hex.",
+      "text": "紋章。對目標及其附近敵人造成 20…30 點傷害。這些敵人每有一名帶有病症或降咒，你獲得 2 點能量，總共最多獲得 12…20 點能量。",
+      "reason": "計數範圍限本次受傷敵人，病症或降咒是二擇一條件；每名只給2點能量，12…20是能量總上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/conciseDescription",
+          "englishHash": "f22e842be2a9a8edb7b23ac2565628177ea42e351ce8283617ac29a5976c728f",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. (1…12…15 seconds.) Removes a hex every 5 seconds. Cannot self-target.",
+      "text": "加持魔法。持續 1…12…15 秒，目標其他盟友每 5 秒移除一項降咒。不能以自己為目標。",
+      "reason": "修正十六進位與自我定位；完整說明的對象為其他盟友，固定頁2583141備註明確首次移除在5秒後。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51890/variants/skill-version:gww:51890/conciseDescription",
+          "englishHash": "7e8e5bf35cb4d575280adfdb6257336d15762c4c4fd9ea93abec16ed95a7de45",
+          "evidenceHash": "d6d19999b571b9b9b5d853888e55da90c3c18c766207dc3a7d673271696a866d"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (10…14…15 seconds.) Causes -2…4…5 health degeneration. Weakened foes in the ward attack 33% slower. Disabled for 20 seconds.",
+      "text": "結界魔法。持續 10…14…15 秒，使結界內敵人受到 −2…4…5 體力衰減。結界內受到虛弱影響的敵人攻擊速度降低 33%。此技能停用 20 秒。",
+      "reason": "修正病房、健康退化及被削弱；Weakened是虛弱病症條件，33%只限攻擊速度。保留簡述原有負號表示及獨立停用時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/conciseDescription",
+          "englishHash": "396e4b742f533f1809d8505d9aa0541c1765164ba54706ac60bcd43751d4d0b9",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (8…18…20 seconds.) Allies in this ward have +24 armor against elemental damage. Spirits are unaffected.",
+      "text": "結界魔法。持續 8…18…20 秒，此結界內的盟友獲得 +24 對抗元素傷害的護甲。精魂不受影響。",
+      "reason": "Ward是結界，Spirit是精魂；+24只適用於元素傷害，不擴張成所有傷害減免。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16245/variants/skill-version:gww:16245/conciseDescription",
+          "englishHash": "c32454c98f492285e0e410a1cb8a43a99db2ec7ce87b9e3c2941f109afc4195d",
+          "evidenceHash": "02a2f90919d014939302d71c252124f651d98914a0dbae2fe8e3c43518100852"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (8…18…20 seconds.) Foes in this ward move 50% slower.",
+      "text": "結界魔法。持續 8…18…20 秒，此結界內敵人的移動速度降低 50%。",
+      "reason": "修正病房與百分比語序；50%為移動速度降低幅度，不是結界內僅一半敵人受到影響。完整說明另列精魂例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14406/variants/skill-version:gww:14406/conciseDescription",
+          "englishHash": "ec292c3892a9e7d73166e7629f9a5cfb6b4729eb59670fb9dd47d5a64ac8c160",
+          "evidenceHash": "286b33176a8b977dfc4006adc126e70183ada04075bea7e2096208190e500acb"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (5…17…20 seconds.) Allies in this ward have a 50% chance to block melee attacks. Allied spirits are not affected.",
+      "text": "結界魔法。持續 5…17…20 秒，此結界內的盟友有 50% 機率格擋近戰攻擊。友方精魂不受影響。",
+      "reason": "修正病房，block採格擋；50%為格擋機率，攻擊種類限近戰，保留友方精魂例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2193/variants/skill-version:gww:2193/conciseDescription",
+          "englishHash": "5aca9e684c79490fc0d2c79b4401e41ca7ac48f3da9af5f627a8a0f4402818aa",
+          "evidenceHash": "3023bc8ba8c062ef9043c515dab0df9a18f6946f271cdfb362b971ba23b0e50b"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (10…22…25 seconds.) Allies in this ward cannot be knocked-down. Allied spirits are not affected.",
+      "text": "結界魔法。持續 10…22…25 秒，此結界內的盟友不會被擊倒。友方精魂不受影響。",
+      "reason": "Ward是結界而非病房；免疫只限擊倒，不延伸為打斷或其他病症免疫，保留精魂例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11654/variants/skill-version:gww:11654/conciseDescription",
+          "englishHash": "2ed560477a6531b6f4478bbf7912e8427f52e745141e2bb111e1f0b9f2429777",
+          "evidenceHash": "990bf7d78888246f185d563ddae28635a2facf1077a28f8a84bf4214d285628c"
+        }
+      ]
+    },
+    {
+      "source": "Ward Spell. (5…17…20 seconds). Inflicts Weakened condition (5…17…20 seconds) to any foes that take elemental damage in this ward.",
+      "text": "結界魔法。持續 5…17…20 秒，敵人在此結界內受到元素傷害時，會受到虛弱影響，持續 5…17…20 秒。",
+      "reason": "結界持續時間與每次虛弱時長是兩個獨立數列；元素傷害是觸發，不是直接對所有在場敵人施加虛弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/conciseDescription",
+          "englishHash": "80557b7d4f6bced72dda6cc2ea7f017aee28aa6ee0d3017a20653a9d1251319d",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, whenever target foe suffers from a new condition, all foes in the area suffer from that condition as well. If target foe has two or more conditions that foe is Dazed for [[MO:growth:0:var2]] seconds.",
+      "text": "精英降咒魔法。持續 [[MO:growth:0:var1]] 秒，目標敵人每受到一項新的病症，區域內所有敵人也會受到該病症。若目標敵人有兩項或以上的病症，該敵人暈眩 [[MO:growth:0:var2]] 秒。",
+      "reason": "逐項核對惡夢傳染模板；var1為降咒時長，var2為暈眩時長，保留完整詞元與兩項病症門檻，修正條件誤譯。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/descriptionTemplate",
+          "englishHash": "d47562ad589986e654dfa68534d4f24cecf4d57f5ddedfbd0f5aa7a5f61bd73f",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, whenever target foe suffers from a new condition, all foes in the area suffer from that condition as well.",
+      "text": "精英降咒魔法。持續 [[MO:growth:0:var1]] 秒，目標敵人每受到一項新的病症，區域內所有敵人也會受到該病症。",
+      "reason": "核對PvP模板唯一動態值為降咒時長；保留新病症傳播條件，不挪用PvE暈眩詞元或效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:276651/descriptionTemplate",
+          "englishHash": "720f5d37891661f5463ae339041397ed8de1d7bfd8bc01f7e98a6d78d1e2e88a",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe is struck for [[MO:growth:0:var1]] cold damage. If that foe is under the effects of a Water Magic hex, you gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage.",
+      "text": "咒文魔法。對目標敵人造成 [[MO:growth:0:var1]] 點冰凍傷害。若該敵人受到水系魔法降咒影響，你獲得 5 點能量；能量儲存每有 2 級，再額外獲得 1 點能量。",
+      "reason": "核對模板var1只控制傷害；固定5點與每兩級額外1點均完整保留，不讓能量儲存級數重複乘上基礎5點。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/descriptionTemplate",
+          "englishHash": "c3f38d59f73a69d6baedb50cee15bdb8f6d6c691a731534c0656d01e8c4e0ddb",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        }
+      ]
+    },
+    {
+      "source": "Enchantment Spell. For 10 seconds, you have [[MO:growth:0:var1]] Health regeneration. Hexer's Vigor ends if you cast a non-hex skill.",
+      "text": "加持魔法。持續 10 秒，你獲得 [[MO:growth:0:var1]] 體力再生。若使用非降咒技能，此加持結束。",
+      "reason": "模板詞元包含再生數值及符號，不額外補加正號；核對非降咒技能的結束條件，避免妖術名稱誤譯。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51859/variants/skill-version:gww:51859/descriptionTemplate",
+          "englishHash": "df5d06ff1e6a930799499846cd810e77fef77b073faaf24cd852a96c651c87bc",
+          "evidenceHash": "157e4dbeed9b7f86b89b9a97e94958b5ebb6519801b72525e75fce2b1861d706"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Target foe and all nearby foes take [[MO:growth:0:var1]] damage. For each affected foe suffering from a condition or hex, you gain 2 Energy (maximum [[MO:growth:0:var2]] Energy).",
+      "text": "紋章。對目標敵人及其附近所有敵人造成 [[MO:growth:0:var1]] 點傷害。每有一名受影響的敵人帶有病症或降咒，你獲得 2 點能量，總共最多獲得 [[MO:growth:0:var2]] 點能量。",
+      "reason": "模板var1是傷害，var2是總能量上限；逐項保留每名合資格敵人2點的固定收益，不將上限錯綁到敵人數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/descriptionTemplate",
+          "englishHash": "ab4e0a5b86a77986004a354bffe888e9121b33949b9521d3d498c4095088fa28",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "Duration",
+      "text": "持續時間",
+      "reason": "逐欄回讀所列技能的時長軸及固定時長欄，Duration皆指效果時間；現譯正確，保持不變，不更動動態數值身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59022/variants/skill-version:gww:59022/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "0f50b8f46d50faf3176aa6262a959044189e0525433c8f1b6e2d137a83aacfc8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59023/variants/skill-version:gww:59023/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "c9cc539157558e8e3f4f5c7ae6d4c618e9c84fdcd41cf688b683dd6206cf3235"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:16247/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "69e20cd1e26b2ec9c1804d7cf43a5b6962202a3485de5ad68233b435652031c9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:302377/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "431850e04bdfc094a9f4406e1cf44263834f1307e2cd37d365f35222c7bb7ef0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/effects/fixed:1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:276651/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/effects/fixed:2/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "07140f0af273dd04fde294adcb1dc263686c3990ce28ed0fc6606b8521cbf74e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1667/variants/skill-version:gww:1667/effects/fixed:0/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "331a8971a19a5c224487513d25c14ca407d10a11c77ba4c6e49978f1fc789eef"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51859/variants/skill-version:gww:51859/effects/fixed:1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "157e4dbeed9b7f86b89b9a97e94958b5ebb6519801b72525e75fce2b1861d706"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4100/variants/skill-version:gww:4100/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "3437569db9cbb9aef386502add077d76d092c8757d4c44e6f5b33a858f55167d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:4559/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "46e940c1d81991028c77282de44231b6fe6005cc16aedd2c24300218479cb6d8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:280568/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "5a0d012fcf046f4bfd222c2a3826eac303638e01d37dd695bdde78d26a57540a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4547/variants/skill-version:gww:4547/effects/fixed:2/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "6481fcfd2696570fb6943db5cb0209fb36616920017928f2c31777666a44327f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1608/variants/skill-version:gww:1608/effects/fixed:1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "2cb398c025991da2f515474be9a5e364655c1be8366c8db3affe0f8f54299b7d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5878/variants/skill-version:gww:5878/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "6915d7ff9eb61554f0b707442551c27dac659c0daeae31f86ce32b59beda7cfc"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15410/variants/skill-version:gww:15410/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "a908d41bd41259ea6b3394c825e0fc809feb35d366941fcacfa2c149b400040d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51890/variants/skill-version:gww:51890/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "d6d19999b571b9b9b5d853888e55da90c3c18c766207dc3a7d673271696a866d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51890/variants/skill-version:gww:51890/effects/fixed:1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "d6d19999b571b9b9b5d853888e55da90c3c18c766207dc3a7d673271696a866d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/effects/fixed:3/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16245/variants/skill-version:gww:16245/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "02a2f90919d014939302d71c252124f651d98914a0dbae2fe8e3c43518100852"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14406/variants/skill-version:gww:14406/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "286b33176a8b977dfc4006adc126e70183ada04075bea7e2096208190e500acb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2193/variants/skill-version:gww:2193/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "3023bc8ba8c062ef9043c515dab0df9a18f6946f271cdfb362b971ba23b0e50b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11654/variants/skill-version:gww:11654/effects/growth:0:var1/label",
+          "englishHash": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+          "evidenceHash": "990bf7d78888246f185d563ddae28635a2facf1077a28f8a84bf4214d285628c"
+        }
+      ]
+    },
+    {
+      "source": "Killing a foe hexed with Asuran Scan removes 5% Death Penalty",
+      "text": "受到此降咒的敵人死亡時，你的死亡懲罰降低 5%",
+      "reason": "固定頁2727152備註明確不要求施法者完成最後一擊；修正死刑為死亡懲罰，與同技能簡述的觸發條件對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/effects/fixed:1/label",
+          "englishHash": "bcd321fefd2871308c8b64fb477883e74562aac849e14dce5fc7f3a00ad4708c",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/effects/fixed:1/condition",
+          "englishHash": "bcd321fefd2871308c8b64fb477883e74562aac849e14dce5fc7f3a00ad4708c",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        }
+      ]
+    },
+    {
+      "source": "Healing",
+      "text": "治療",
+      "reason": "核對祝福聖光與Cure Hex的成長軸，均為直接恢復目標體力的治療量；排除再生誤分類來源，不授予再生軸治療身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2898/variants/skill-version:gww:2898/effects/growth:0:var1/label",
+          "englishHash": "44bc3799892c50fad1f4f76100cd74ebf28f922da6f977a772352d3291b92fdf",
+          "evidenceHash": "2914b8a63af3f9a7d8c73e85e227402599047a665af02a052c8dc2fc734e753b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51883/variants/skill-version:gww:51883/effects/growth:0:var1/label",
+          "englishHash": "44bc3799892c50fad1f4f76100cd74ebf28f922da6f977a772352d3291b92fdf",
+          "evidenceHash": "7ac09f125172ee7625c3defcdfe79d88be1198e6a4c45e860784fb377323f5bf"
+        }
+      ]
+    },
+    {
+      "source": "Hexes removed",
+      "text": "移除降咒數量",
+      "reason": "此成長軸是可移除的降咒數量，不是已經完成移除的狀態；對應正文up to數量上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4349/variants/skill-version:gww:4349/effects/growth:0:var1/label",
+          "englishHash": "62c0bdcb1d0ba2a537372f1a06bdb0181dcd4ef21df976d478e15a8129bd0c91",
+          "evidenceHash": "244092072073476319ceb7d9f70135fe1a772d0df5f4abd91f9f775b991b8f91"
+        }
+      ]
+    },
+    {
+      "source": "Health gain",
+      "text": "體力增加",
+      "reason": "核對降咒轉向與神性修補的Health gain軸，均為體力增加，不是治療或體力再生；保留機制區別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4349/variants/skill-version:gww:4349/effects/growth:0:var2/label",
+          "englishHash": "b05a9619ebd369445be683d6d989f2967fff207cda961e800230fc7db32acee9",
+          "evidenceHash": "244092072073476319ceb7d9f70135fe1a772d0df5f4abd91f9f775b991b8f91"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4547/variants/skill-version:gww:4547/effects/growth:0:var2/label",
+          "englishHash": "b05a9619ebd369445be683d6d989f2967fff207cda961e800230fc7db32acee9",
+          "evidenceHash": "6481fcfd2696570fb6943db5cb0209fb36616920017928f2c31777666a44327f"
+        }
+      ]
+    },
+    {
+      "source": "For 14…20 seconds, non-spirit allies in this area gain +24 armor and an additional +24 armor against Charr",
+      "text": "持續 14…20 秒，此區域內的非精魂盟友獲得 +24 護甲，對抗夏爾時再額外獲得 +24 護甲",
+      "reason": "核對完整說明，◆為時長；修正非靈魂為非精魂，兩組+24分別為一般及對夏爾加成，實際疊加上限另在備註呈現。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/effects/fixed:1/label",
+          "englishHash": "fbeca0dcccc9d71f4c6b0deaa766e6749abc5e6320aca2ec275cb2ac55789110",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/effects/fixed:2/label",
+          "englishHash": "fbeca0dcccc9d71f4c6b0deaa766e6749abc5e6320aca2ec275cb2ac55789110",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/effects/fixed:1/condition",
+          "englishHash": "fbeca0dcccc9d71f4c6b0deaa766e6749abc5e6320aca2ec275cb2ac55789110",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/effects/fixed:2/condition",
+          "englishHash": "fbeca0dcccc9d71f4c6b0deaa766e6749abc5e6320aca2ec275cb2ac55789110",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        }
+      ]
+    },
+    {
+      "source": "+ Damage",
+      "text": "額外傷害",
+      "reason": "兩個技能的加號皆表示額外傷害軸；不是傷害類型或傷害倍率，沿用額外傷害標籤。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59022/variants/skill-version:gww:59022/effects/growth:0:var2/label",
+          "englishHash": "b7f977fd589103a4518c31ea28e1fb49ea373da501216165e12223b3fc60e82a",
+          "evidenceHash": "0f50b8f46d50faf3176aa6262a959044189e0525433c8f1b6e2d137a83aacfc8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/effects/growth:0:var2/label",
+          "englishHash": "b7f977fd589103a4518c31ea28e1fb49ea373da501216165e12223b3fc60e82a",
+          "evidenceHash": "07140f0af273dd04fde294adcb1dc263686c3990ce28ed0fc6606b8521cbf74e"
+        }
+      ]
+    },
+    {
+      "source": "+ Damage vs. Charr",
+      "text": "對夏爾的額外傷害",
+      "reason": "vs.表示對抗夏爾，現譯與夏爾把比較方向抹去；此軸只記第二組對夏爾額外加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59022/variants/skill-version:gww:59022/effects/growth:0:var3/label",
+          "englishHash": "219a7263b8ad3fae787ee496671557cd45479c6d136046a7238480a0a94e0db5",
+          "evidenceHash": "0f50b8f46d50faf3176aa6262a959044189e0525433c8f1b6e2d137a83aacfc8"
+        }
+      ]
+    },
+    {
+      "source": "HSR chance %",
+      "text": "冷卻時間減半機率（%）",
+      "reason": "HSR是Halves Skill Recharge，不是高鐵；固定頁2711462將44…60列為減半冷卻的機率，保留百分比單位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59023/variants/skill-version:gww:59023/effects/growth:0:var2/label",
+          "englishHash": "699986aa14be8ba5cbbeb4fcca15eeeab8e70048f2e9289240243a7332499f83",
+          "evidenceHash": "c9cc539157558e8e3f4f5c7ae6d4c618e9c84fdcd41cf688b683dd6206cf3235"
+        }
+      ]
+    },
+    {
+      "source": "Burning duration",
+      "text": "燃燒持續時間",
+      "reason": "逐項比較元素烈焰PvE與PvP的第二成長軸，均為燃燒病症時長；現譯正確，保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:16247/effects/growth:0:var2/label",
+          "englishHash": "f896687066e947671b00d0524cdde9b05726b7baf512052c91245f5f45b3cb60",
+          "evidenceHash": "69e20cd1e26b2ec9c1804d7cf43a5b6962202a3485de5ad68233b435652031c9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:302377/effects/growth:0:var2/label",
+          "englishHash": "f896687066e947671b00d0524cdde9b05726b7baf512052c91245f5f45b3cb60",
+          "evidenceHash": "431850e04bdfc094a9f4406e1cf44263834f1307e2cd37d365f35222c7bb7ef0"
+        }
+      ]
+    },
+    {
+      "source": "You and target other ally lose 1 condition and 1 hex, and are healed for 50",
+      "text": "你和目標其他盟友各移除 1 項病症及 1 項降咒，並各恢復 50 點體力",
+      "reason": "核對情感移除三個固定效果共用的文字，兩名對象各獲全部效果；修正條件與十六進位，50為每名對象的治療量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/effects/fixed:0/label",
+          "englishHash": "432286f965741d5f2bf3f0bcc712e2f7f2e32dc1325459ccc67202568f931a5c",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/effects/fixed:1/label",
+          "englishHash": "432286f965741d5f2bf3f0bcc712e2f7f2e32dc1325459ccc67202568f931a5c",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/effects/fixed:2/label",
+          "englishHash": "432286f965741d5f2bf3f0bcc712e2f7f2e32dc1325459ccc67202568f931a5c",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/effects/fixed:0/condition",
+          "englishHash": "432286f965741d5f2bf3f0bcc712e2f7f2e32dc1325459ccc67202568f931a5c",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/effects/fixed:1/condition",
+          "englishHash": "432286f965741d5f2bf3f0bcc712e2f7f2e32dc1325459ccc67202568f931a5c",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/effects/fixed:2/condition",
+          "englishHash": "432286f965741d5f2bf3f0bcc712e2f7f2e32dc1325459ccc67202568f931a5c",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        }
+      ]
+    },
+    {
+      "source": "Energy loss",
+      "text": "能量損失",
+      "reason": "幽靈氣息與恐懼惡寒的數值軸都記錄直接能量損失；對象分別由各自條件限定，現譯保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/effects/growth:0:var1/label",
+          "englishHash": "a947b06df80e3eb3957b937bfee1182df34e6ca58be938b9a9b9c7b0c1e7bbce",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15410/variants/skill-version:gww:15410/effects/growth:0:var2/label",
+          "englishHash": "a947b06df80e3eb3957b937bfee1182df34e6ca58be938b9a9b9c7b0c1e7bbce",
+          "evidenceHash": "a908d41bd41259ea6b3394c825e0fc809feb35d366941fcacfa2c149b400040d"
+        }
+      ]
+    },
+    {
+      "source": "Dazed duration",
+      "text": "暈眩持續時間",
+      "reason": "惡夢傳染第二成長軸控制原目標暈眩時長，不是降咒總時長；現譯正確，保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/effects/growth:0:var2/label",
+          "englishHash": "5cc610d2d20ea35ffbf1c4e1bd21d1ff39296af6a264b476f631a7c4b49909e1",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "Cold damage",
+      "text": "冰凍傷害",
+      "reason": "核對Glowing Ice傷害軸及固定中文傷害用語，Cold damage為冰凍傷害；現譯正確，保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/growth:0:var1/label",
+          "englishHash": "6dcffe0e7a3c10d436e04c2e833c4f6a6e74febe2eb5a8e5db2b417a1a602731",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        }
+      ]
+    },
+    {
+      "source": "Energy gain",
+      "text": "能量增加",
+      "reason": "核對直接獲得能量的成長與固定數值軸；排除梅蘭朵的元氣再生誤分類軸，不將能量再生當作即時增加。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/growth:1:var1/label",
+          "englishHash": "aa2940c9447a9d3e972677d647549a9c3c8b5fe4969aae1a7322c9da9a1dc202",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/fixed:2/label",
+          "englishHash": "aa2940c9447a9d3e972677d647549a9c3c8b5fe4969aae1a7322c9da9a1dc202",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/fixed:3/label",
+          "englishHash": "aa2940c9447a9d3e972677d647549a9c3c8b5fe4969aae1a7322c9da9a1dc202",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4547/variants/skill-version:gww:4547/effects/growth:0:var1/label",
+          "englishHash": "aa2940c9447a9d3e972677d647549a9c3c8b5fe4969aae1a7322c9da9a1dc202",
+          "evidenceHash": "6481fcfd2696570fb6943db5cb0209fb36616920017928f2c31777666a44327f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/effects/fixed:2/label",
+          "englishHash": "aa2940c9447a9d3e972677d647549a9c3c8b5fe4969aae1a7322c9da9a1dc202",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "If that foe is under the effects of a Water Magic hex, you gain 5 Energy plus 1 Energy for every 2 ranks of Energy Storage",
+      "text": "若該敵人受到水系魔法降咒影響，你獲得 5 點能量；能量儲存每有 2 級，再額外獲得 1 點能量",
+      "reason": "此固定效果的5點基礎與每兩級1點額外收益分開計算；修正十六進位，完整保留水系降咒前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/fixed:4/label",
+          "englishHash": "a00188b9ce1ec1e3a45e62f2d1baf14b9bc40f42f3e675e017bc11f10fd1a6d9",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/fixed:2/condition",
+          "englishHash": "a00188b9ce1ec1e3a45e62f2d1baf14b9bc40f42f3e675e017bc11f10fd1a6d9",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/fixed:3/condition",
+          "englishHash": "a00188b9ce1ec1e3a45e62f2d1baf14b9bc40f42f3e675e017bc11f10fd1a6d9",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/fixed:4/condition",
+          "englishHash": "a00188b9ce1ec1e3a45e62f2d1baf14b9bc40f42f3e675e017bc11f10fd1a6d9",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        }
+      ]
+    },
+    {
+      "source": "Crippled duration",
+      "text": "殘廢持續時間",
+      "reason": "此成長軸控制Crippled病症的持續時間；修正為本輪統一正字殘廢，不改成擊倒或癱瘓。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/effects/growth:0:var1/label",
+          "englishHash": "1f0fb8a47ab13a42a54ecaab3071d407a9edd2641fe710bb4359715c6ebf6c9d",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        }
+      ]
+    },
+    {
+      "source": "Transferred conditions",
+      "text": "轉移病症數量",
+      "reason": "Transferred conditions是從自身轉給敵人的病症數量；不是轉讓一般條件，與第二成長軸及完整說明對齊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/effects/growth:0:var2/label",
+          "englishHash": "c7cf4df7b6071e08a186639dcc873a957372a455e6f2b9b0f86d23ee3dfe1f6e",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        }
+      ]
+    },
+    {
+      "source": "For 2…7…8 seconds, you move 25% faster and deal +3…10…12 more damage against moving foes",
+      "text": "持續 2…7…8 秒，你的移動速度提高 25%，對移動中的敵人額外造成 +3…10…12 點傷害",
+      "reason": "兩個◆依次是時長與額外傷害，不互換；25%只控制自身移動速度，敵方移動是額外傷害條件。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/effects/fixed:2/label",
+          "englishHash": "4bcb4d38140ff2d2c09d13e46df7221a50fda395139df4546a3de221e8788c60",
+          "evidenceHash": "07140f0af273dd04fde294adcb1dc263686c3990ce28ed0fc6606b8521cbf74e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/effects/fixed:2/condition",
+          "englishHash": "4bcb4d38140ff2d2c09d13e46df7221a50fda395139df4546a3de221e8788c60",
+          "evidenceHash": "07140f0af273dd04fde294adcb1dc263686c3990ce28ed0fc6606b8521cbf74e"
+        }
+      ]
+    },
+    {
+      "source": "Damage",
+      "text": "傷害",
+      "reason": "逐項核對吞咒漩渦與腐化紋章傷害成長軸，Damage即傷害；現譯保持不變，不猜補無視護甲機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1484/variants/skill-version:gww:1484/effects/growth:0:var1/label",
+          "englishHash": "0c874f581a4534f15f1ed12c4a9c84723b647e51a0385aa92ea270691cb76b29",
+          "evidenceHash": "dac2f4b12bd2ac2b3c6eb3a4bb96de655ec931c82ab9488dfc21060cec192f6b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/effects/growth:0:var1/label",
+          "englishHash": "0c874f581a4534f15f1ed12c4a9c84723b647e51a0385aa92ea270691cb76b29",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "For 10 seconds, the next time each ally within earshot casts a spell, that ally loses 1 hex",
+      "text": "持續 10 秒，音量所及範圍內的每名盟友在下一次施放法術時，移除自身 1 項降咒",
+      "reason": "現譯每次施法錯將一次觸發擴大為重複觸發；每名盟友只有下一次施法移除一項，保留十秒有效期。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1667/variants/skill-version:gww:1667/effects/fixed:1/label",
+          "englishHash": "d96db637a50b6899b360d5798775c5cb4d1823fa7c0636b3f05f98135e795716",
+          "evidenceHash": "331a8971a19a5c224487513d25c14ca407d10a11c77ba4c6e49978f1fc789eef"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1667/variants/skill-version:gww:1667/effects/fixed:0/condition",
+          "englishHash": "d96db637a50b6899b360d5798775c5cb4d1823fa7c0636b3f05f98135e795716",
+          "evidenceHash": "331a8971a19a5c224487513d25c14ca407d10a11c77ba4c6e49978f1fc789eef"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1667/variants/skill-version:gww:1667/effects/fixed:1/condition",
+          "englishHash": "d96db637a50b6899b360d5798775c5cb4d1823fa7c0636b3f05f98135e795716",
+          "evidenceHash": "331a8971a19a5c224487513d25c14ca407d10a11c77ba4c6e49978f1fc789eef"
+        }
+      ]
+    },
+    {
+      "source": "Health regeneration",
+      "text": "體力再生",
+      "reason": "核對Hexer's Vigor成長軸，數值為體力再生格數而非一次恢復量；現譯符合固定中文術語，保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51859/variants/skill-version:gww:51859/effects/growth:0:var1/label",
+          "englishHash": "59b4d94e252f34bc58e0998f499757d13640fc6b6f83fbbf8d1582a6303699c7",
+          "evidenceHash": "157e4dbeed9b7f86b89b9a97e94958b5ebb6519801b72525e75fce2b1861d706"
+        }
+      ]
+    },
+    {
+      "source": "For 3…13…15 seconds, you attack, move and gain adrenaline 25% faster",
+      "text": "持續 3…13…15 秒，你的攻擊速度、移動速度與怒氣獲得速度皆提高 25%",
+      "reason": "核對PvE版本三項固定25%增益及◆時長；腎上腺素統一為怒氣，不漏掉移動速度。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:4559/effects/fixed:1/label",
+          "englishHash": "19e2067fd7d5a9d0fcc8524061d2f130a9a322ca5c244a2609f5947c667de055",
+          "evidenceHash": "46e940c1d81991028c77282de44231b6fe6005cc16aedd2c24300218479cb6d8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:4559/effects/fixed:1/condition",
+          "englishHash": "19e2067fd7d5a9d0fcc8524061d2f130a9a322ca5c244a2609f5947c667de055",
+          "evidenceHash": "46e940c1d81991028c77282de44231b6fe6005cc16aedd2c24300218479cb6d8"
+        }
+      ]
+    },
+    {
+      "source": "For 2…7…8 seconds, you attack and gain adrenaline 25% faster",
+      "text": "持續 2…7…8 秒，你的攻擊速度與怒氣獲得速度皆提高 25%",
+      "reason": "核對PvP版本，◆只控制時長，兩項速度均提高25%；不加入PvE才有的移動加速。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:280568/effects/fixed:1/label",
+          "englishHash": "13a55f97b856affff8eb620ffe1042e0bdc0f8fc264099c9233b5a9bda11aa9e",
+          "evidenceHash": "5a0d012fcf046f4bfd222c2a3826eac303638e01d37dd695bdde78d26a57540a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:280568/effects/fixed:1/condition",
+          "englishHash": "13a55f97b856affff8eb620ffe1042e0bdc0f8fc264099c9233b5a9bda11aa9e",
+          "evidenceHash": "5a0d012fcf046f4bfd222c2a3826eac303638e01d37dd695bdde78d26a57540a"
+        }
+      ]
+    },
+    {
+      "source": "Health degeneration",
+      "text": "體力衰減",
+      "reason": "核對危險循環與邸內之火成長軸，兩者都是體力衰減格數；簡化冗餘效果字樣，不改變原數值符號。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1608/variants/skill-version:gww:1608/effects/growth:0:var1/label",
+          "englishHash": "33714734de693977d849a819248cb2fb7b17efc99eedaf4db1314f101e99a0dc",
+          "evidenceHash": "2cb398c025991da2f515474be9a5e364655c1be8366c8db3affe0f8f54299b7d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/effects/growth:0:var2/label",
+          "englishHash": "33714734de693977d849a819248cb2fb7b17efc99eedaf4db1314f101e99a0dc",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        }
+      ]
+    },
+    {
+      "source": "Conditions lost",
+      "text": "移除病症數量",
+      "reason": "Conditions lost對應放下骨灰時移除自身病症的數量；修正條件喪失，保留移除對象由條件欄限定。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5878/variants/skill-version:gww:5878/effects/growth:0:var2/label",
+          "englishHash": "080730c8f70fc93a5084314270b637a423defa49f426ae8ab979117b81e7ba97",
+          "evidenceHash": "6915d7ff9eb61554f0b707442551c27dac659c0daeae31f86ce32b59beda7cfc"
+        }
+      ]
+    },
+    {
+      "source": "Maximum energy gain",
+      "text": "能量增加上限",
+      "reason": "此軸限制本次施放的總能量收益，不是每名敵人的收益或施法者最大能量值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/effects/growth:0:var2/label",
+          "englishHash": "58a83c87ab689c9d8b24b89f77fd66c0e18f4ae73f76d6bdf9aac814b728781c",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "Weakened foes attack 33% slower",
+      "text": "受到虛弱影響的敵人攻擊速度降低 33%",
+      "reason": "Weakened指虛弱病症，不是泛指戰力被削弱；33%控制攻擊速度，沒有降低移動或施法速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/effects/fixed:2/label",
+          "englishHash": "07e1bd6a51e0cf91aaa6cb57273e0806d76c64403cbe7b1c5610bbf1ad0cc080",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/effects/fixed:2/condition",
+          "englishHash": "07e1bd6a51e0cf91aaa6cb57273e0806d76c64403cbe7b1c5610bbf1ad0cc080",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        }
+      ]
+    },
+    {
+      "source": "For 8…18…20 seconds, non-spirit allies in this area gain +24 armor against elemental damage",
+      "text": "持續 8…18…20 秒，此區域內的非精魂盟友獲得 +24 對抗元素傷害的護甲",
+      "reason": "◆為持續時間，+24為固定元素傷害護甲加成；修正靈魂誤譯，不擴張成對所有傷害有效。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16245/variants/skill-version:gww:16245/effects/fixed:1/label",
+          "englishHash": "bcc211577866b9ebc72965e8a9d977e3612714969ef48ef1d647978972bfc71c",
+          "evidenceHash": "02a2f90919d014939302d71c252124f651d98914a0dbae2fe8e3c43518100852"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16245/variants/skill-version:gww:16245/effects/fixed:1/condition",
+          "englishHash": "bcc211577866b9ebc72965e8a9d977e3612714969ef48ef1d647978972bfc71c",
+          "evidenceHash": "02a2f90919d014939302d71c252124f651d98914a0dbae2fe8e3c43518100852"
+        }
+      ]
+    },
+    {
+      "source": "For 8…18…20 seconds, non-spirit foes in this area move 50% slower",
+      "text": "持續 8…18…20 秒，此區域內非精魂敵人的移動速度降低 50%",
+      "reason": "依完整說明保留非精魂敵人例外；◆為時長，50%為移動減速幅度，非靈魂是身份誤譯。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14406/variants/skill-version:gww:14406/effects/fixed:1/label",
+          "englishHash": "5afc67cbb63bbb977b58cf7fe7e560b05cb06ec05c6822686c3536d8ff846a6b",
+          "evidenceHash": "286b33176a8b977dfc4006adc126e70183ada04075bea7e2096208190e500acb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14406/variants/skill-version:gww:14406/effects/fixed:1/condition",
+          "englishHash": "5afc67cbb63bbb977b58cf7fe7e560b05cb06ec05c6822686c3536d8ff846a6b",
+          "evidenceHash": "286b33176a8b977dfc4006adc126e70183ada04075bea7e2096208190e500acb"
+        }
+      ]
+    },
+    {
+      "source": "For 5…17…20 seconds, non-spirit allies in this area have a 50% chance to block melee attacks",
+      "text": "持續 5…17…20 秒，此區域內的非精魂盟友有 50% 機率格擋近戰攻擊",
+      "reason": "核對固定效果標籤與條件，機率限格擋近戰攻擊；保留◆時長及非精魂盟友對象。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2193/variants/skill-version:gww:2193/effects/fixed:1/label",
+          "englishHash": "ba55dc4a056cd200483303a8be2e3e2ac341dd27200c14dc02fd8e897fa8357b",
+          "evidenceHash": "3023bc8ba8c062ef9043c515dab0df9a18f6946f271cdfb362b971ba23b0e50b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2193/variants/skill-version:gww:2193/effects/fixed:1/condition",
+          "englishHash": "ba55dc4a056cd200483303a8be2e3e2ac341dd27200c14dc02fd8e897fa8357b",
+          "evidenceHash": "3023bc8ba8c062ef9043c515dab0df9a18f6946f271cdfb362b971ba23b0e50b"
+        }
+      ]
+    },
+    {
+      "source": "Ward duration",
+      "text": "結界持續時間",
+      "reason": "Ward是範圍結界而非病房；此軸控制結界存在時間，與另一虛弱病症時長軸分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/effects/growth:0:var1/label",
+          "englishHash": "7a46809ed8b553d8669f9aaa79367d759a9cbc10810d86d4b3e4f0280b3e0e96",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        }
+      ]
+    },
+    {
+      "source": "Weakness duration",
+      "text": "虛弱持續時間",
+      "reason": "此第二成長軸為每次觸發虛弱病症的時長；現譯正確，保持不變，不與結界時長合併。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/effects/growth:0:var2/label",
+          "englishHash": "44afb8171d6983d610283aaf5589adc1554511d7bf05a18ae4d70a3d0967fed2",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        }
+      ]
+    },
+    {
+      "source": "For 9…12 seconds your attacks cannot miss target foe",
+      "text": "持續 9…12 秒，你對目標敵人的攻擊不會未命中",
+      "reason": "miss是攻擊未命中而非錯過敵人；此條只翻譯指定目標效果，不擴張成備註所列其他敵人的異常行為。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/effects/growth:0:var1/condition",
+          "englishHash": "af9026f80fe33d0c4ea10f90ac59f7bac596cbb8dcfd1790e80912870a312305",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        }
+      ]
+    },
+    {
+      "source": "Heal target ally for 10…98…120 Health and remove one condition and one hex",
+      "text": "為目標盟友恢復 10…98…120 點體力，並移除其身上一項病症及一項降咒",
+      "reason": "核對治療成長軸的條件，修正條件與十六進位；三項效果均作用於同一目標盟友。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2898/variants/skill-version:gww:2898/effects/growth:0:var1/condition",
+          "englishHash": "b08d350b01a20dc6d5490238e9d45ab6c16c5825940c2e866d9f0912cf55d9f9",
+          "evidenceHash": "2914b8a63af3f9a7d8c73e85e227402599047a665af02a052c8dc2fc734e753b"
+        }
+      ]
+    },
+    {
+      "source": "If a Hex was removed, that ally is healed for 30…86…100 Health",
+      "text": "若移除了一項降咒，為該盟友恢復 30…86…100 點體力",
+      "reason": "治療以實際移除降咒為前提；固定備註明確先移除再治療，不能受到已移除降咒的治療減量影響。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51883/variants/skill-version:gww:51883/effects/growth:0:var1/condition",
+          "englishHash": "3443d9beba17a60a2dc9a90fa7ff135b2973b35c3eba09d9d257ab8f532af1c0",
+          "evidenceHash": "7ac09f125172ee7625c3defcdfe79d88be1198e6a4c45e860784fb377323f5bf"
+        }
+      ]
+    },
+    {
+      "source": "Remove up to 1…3…3 hex[es] from target ally",
+      "text": "移除目標盟友身上最多 1…3…3 項降咒",
+      "reason": "up to表示最多移除數量，不保證目標原有足夠降咒；修正十六進位並保留目標身份。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4349/variants/skill-version:gww:4349/effects/growth:0:var1/condition",
+          "englishHash": "c578f1838674476d112750b80fe4be6d22d32ad6cba9e927c8001c40e93c3254",
+          "evidenceHash": "244092072073476319ceb7d9f70135fe1a772d0df5f4abd91f9f775b991b8f91"
+        }
+      ]
+    },
+    {
+      "source": "For each hex removed in this way, that ally loses one condition and gains 15…63…75 Health",
+      "text": "每以此方式移除一項降咒，該盟友便移除一項病症，並獲得 15…63…75 點體力",
+      "reason": "逐項核對每次移除的對應收益；體力增加不是治療，病症移除數與實際降咒移除數一一對應。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4349/variants/skill-version:gww:4349/effects/growth:0:var2/condition",
+          "englishHash": "3cee5fa2feac1fce589c5fb866772aedd812085530106ad8fa12340ecae51c81",
+          "evidenceHash": "244092072073476319ceb7d9f70135fe1a772d0df5f4abd91f9f775b991b8f91"
+        }
+      ]
+    },
+    {
+      "source": "For 14…20 seconds, non-spirit allies in this area gain +24 armor and an additional +24 armor against Charr",
+      "text": "持續 14…20 秒，此區域內的非精魂盟友獲得 +24 護甲，對抗夏爾時再額外獲得 +24 護甲",
+      "reason": "核對時長成長軸條件，兩組護甲都限區域內非精魂盟友；固定備註另記+25疊加上限，不推算成實際+48。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/effects/growth:0:var1/condition",
+          "englishHash": "fbeca0dcccc9d71f4c6b0deaa766e6749abc5e6320aca2ec275cb2ac55789110",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        }
+      ]
+    },
+    {
+      "source": "For 14…20 seconds, non-spirit allies in this area have a 44…60% chance to halve skill recharge of spells they cast",
+      "text": "持續 14…20 秒，此區域內的非精魂盟友施放法術時，有 44…60% 機率使該法術的冷卻時間減半",
+      "reason": "核對兩個成長效果條件，機率和減半幅度分開；skill recharge只指此次所施法術的冷卻，不是技能回復或能量回復。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59023/variants/skill-version:gww:59023/effects/growth:0:var1/condition",
+          "englishHash": "7197c956bae7c40d06f7eccdc9f4cbf113954d17bdc2e8ede09a8f338e515fb8",
+          "evidenceHash": "c9cc539157558e8e3f4f5c7ae6d4c618e9c84fdcd41cf688b683dd6206cf3235"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59023/variants/skill-version:gww:59023/effects/growth:0:var2/condition",
+          "englishHash": "7197c956bae7c40d06f7eccdc9f4cbf113954d17bdc2e8ede09a8f338e515fb8",
+          "evidenceHash": "c9cc539157558e8e3f4f5c7ae6d4c618e9c84fdcd41cf688b683dd6206cf3235"
+        }
+      ]
+    },
+    {
+      "source": "For 10…30…35 seconds, whenever you apply an Elemental hex to a foe, that foe is set on fire for 1…4…5 seconds",
+      "text": "持續 10…30…35 秒，每當你對敵人施加元素使降咒時，使該敵人燃燒 1…4…5 秒",
+      "reason": "兩個成長軸共用條件，分別為加持與燃燒時長；Elemental不是元素生物，固定Notes明確包含範圍降咒受影響敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:16247/effects/growth:0:var1/condition",
+          "englishHash": "76299c02627e17cb6e4cc6f27f59c2b845ae1a9f06177ab2e48af282c9ffcb28",
+          "evidenceHash": "69e20cd1e26b2ec9c1804d7cf43a5b6962202a3485de5ad68233b435652031c9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:16247/effects/growth:0:var2/condition",
+          "englishHash": "76299c02627e17cb6e4cc6f27f59c2b845ae1a9f06177ab2e48af282c9ffcb28",
+          "evidenceHash": "69e20cd1e26b2ec9c1804d7cf43a5b6962202a3485de5ad68233b435652031c9"
+        }
+      ]
+    },
+    {
+      "source": "For 5…17…20 seconds, whenever you apply an Elemental hex to a foe, that foe is set on fire for 1…2…2 seconds",
+      "text": "持續 5…17…20 秒，每當你對敵人施加元素使降咒時，使該敵人燃燒 1…2…2 秒",
+      "reason": "核對PvP條件的兩組數值，保持較短時長；修正元素生物十六進位為元素使降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:302377/effects/growth:0:var1/condition",
+          "englishHash": "cc7819b7412a423b381eb0416fcab9de4c3bd0c3202223b5ac199361530a3d41",
+          "evidenceHash": "431850e04bdfc094a9f4406e1cf44263834f1307e2cd37d365f35222c7bb7ef0"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16247/variants/skill-version:gww:302377/effects/growth:0:var2/condition",
+          "englishHash": "cc7819b7412a423b381eb0416fcab9de4c3bd0c3202223b5ac199361530a3d41",
+          "evidenceHash": "431850e04bdfc094a9f4406e1cf44263834f1307e2cd37d365f35222c7bb7ef0"
+        }
+      ]
+    },
+    {
+      "source": "If this hex is removed prematurely, that foe loses 1…4…5 Energy",
+      "text": "若此降咒提前被移除，該敵人失去 1…4…5 點能量",
+      "reason": "提前移除才觸發額外失能，自然到期不觸發；修正十六進位，失能對象是承受降咒的敵人。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/effects/growth:0:var1/condition",
+          "englishHash": "481d60f7b899f7634e94f25cc7dcfe82c8dd58a7640d7c81fe0ff124b3024745",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        }
+      ]
+    },
+    {
+      "source": "For 10 seconds, target foe has -1 Energy degeneration",
+      "text": "持續 10 秒，目標敵人受到 −1 能量衰減",
+      "reason": "Energy degeneration為能量衰減，保留固定負一格及十秒時長，不誤當一次失去一點能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/effects/fixed:1/condition",
+          "englishHash": "53b34b8a1a713c607b9331d0fb1f3d62eedcb1a27f769d6030e991522b69296c",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/effects/fixed:2/condition",
+          "englishHash": "53b34b8a1a713c607b9331d0fb1f3d62eedcb1a27f769d6030e991522b69296c",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        }
+      ]
+    },
+    {
+      "source": "For 10…22…25 seconds, whenever target foe suffers from a new condition, all foes in the area suffer from that condition as well",
+      "text": "持續 10…22…25 秒，目標敵人每受到一項新的病症，區域內所有敵人也會受到該病症",
+      "reason": "傳播只由新病症觸發，並傳播相同病症；修正狀況用語，不把暈眩門檻混入此獨立成長效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/effects/growth:0:var1/condition",
+          "englishHash": "98241099a3c4add74cb7d924493175c245f94525d626bfb6cc1d3a53fdd03c12",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "If target foe has two or more conditions that foe is Dazed for 1…3…3 seconds",
+      "text": "若目標敵人有兩項或以上的病症，該敵人暈眩 1…3…3 秒",
+      "reason": "two or more是包含兩項的門檻，condition是病症；此句只限制原目標暈眩，區域傳播的異常另列備註。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/effects/growth:0:var2/condition",
+          "englishHash": "0d03e535a3e8cdd12037d8c61200a7a679e8e19b29c78d51c3a2ac5973a2f804",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "For 5…13…15 seconds, whenever target foe suffers from a new condition, all foes in the area suffer from that condition as well",
+      "text": "持續 5…13…15 秒，目標敵人每受到一項新的病症，區域內所有敵人也會受到該病症",
+      "reason": "核對PvP時長軸條件，保留新病症與全部區域敵人；此版本無暈眩門檻，不套用PvE效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:276651/effects/growth:0:var1/condition",
+          "englishHash": "d20cf211916f75cbacddc3dc6d936870096dd3a9869719155488ed0e286d5f49",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        }
+      ]
+    },
+    {
+      "source": "Target foe is struck for 5…41…50 cold damage",
+      "text": "對目標敵人造成 5…41…50 點冰凍傷害",
+      "reason": "此傷害軸本身無水系降咒前提，該前提只控制額外能量；統一冰凍傷害並保留數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51880/variants/skill-version:gww:51880/effects/growth:0:var1/condition",
+          "englishHash": "4c4fd2574cf967b4f49044a6570f32aeacd064c14b494048231cda82276df83b",
+          "evidenceHash": "5f42dcf5385e737f0838985b99fbfec2d0b61e80d97807d20ccc864b5b9150bf"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds, your attack skills also Cripple that foe for 1…9…11 seconds and you transfer 1…3…3 conditions from yourself to that foe",
+      "text": "持續 20 秒，你的攻擊技能使該敵人殘廢 1…9…11 秒，並將自身 1…3…3 項病症轉移給該敵人",
+      "reason": "核對兩個成長軸共用條件，病症由自身轉給受擊敵人；Cripple是殘廢，非癱瘓或擊倒。固定備註限制成功命中後轉移。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/effects/growth:0:var1/condition",
+          "englishHash": "f63f004d1d55566293d8070efbba27999a6113060464902d2f06dc61529cd2a8",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/effects/growth:0:var2/condition",
+          "englishHash": "f63f004d1d55566293d8070efbba27999a6113060464902d2f06dc61529cd2a8",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        }
+      ]
+    },
+    {
+      "source": "For 20 seconds, your attack skills also Cripple that foe for 1…9…11 seconds and you transfer 1…3…3 conditions from yourself to that foe",
+      "text": "持續 20 秒，你的攻擊技能使該敵人殘廢 1…9…11 秒，並將自身 1…3…3 項病症轉移給該敵人",
+      "reason": "兩個◆依次為殘廢時長與轉移數量，20秒是固定加持時長；保留病症移轉方向與詞元順序。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/effects/fixed:2/condition",
+          "englishHash": "f63f004d1d55566293d8070efbba27999a6113060464902d2f06dc61529cd2a8",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        }
+      ]
+    },
+    {
+      "source": "For 2…7…8 seconds, you move 25% faster and deal +3…10…12 more damage against moving foes",
+      "text": "持續 2…7…8 秒，你的移動速度提高 25%，對移動中的敵人額外造成 +3…10…12 點傷害",
+      "reason": "核對兩個成長效果條件，額外傷害要求敵人移動；移動加速不要求敵人移動，保留固定25%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/effects/growth:0:var1/condition",
+          "englishHash": "4bcb4d38140ff2d2c09d13e46df7221a50fda395139df4546a3de221e8788c60",
+          "evidenceHash": "07140f0af273dd04fde294adcb1dc263686c3990ce28ed0fc6606b8521cbf74e"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14382/variants/skill-version:gww:14382/effects/growth:0:var2/condition",
+          "englishHash": "4bcb4d38140ff2d2c09d13e46df7221a50fda395139df4546a3de221e8788c60",
+          "evidenceHash": "07140f0af273dd04fde294adcb1dc263686c3990ce28ed0fc6606b8521cbf74e"
+        }
+      ]
+    },
+    {
+      "source": "If a hex is removed in this way, foes in the area of that ally take 30…78…90 damage and lose one enchantment",
+      "text": "若以此方式移除了一項降咒，該盟友區域內的敵人受到 30…78…90 點傷害，並各移除一項加持",
+      "reason": "盟友降咒移除成功才觸發兩個敵方效果；備註限定先移除敵方加持再造成傷害，此句不創造相反時序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1484/variants/skill-version:gww:1484/effects/growth:0:var1/condition",
+          "englishHash": "9068bf4e7c1a83b2abc71b60360f3864e7ba2623ee02e23ae7620b91322d014e",
+          "evidenceHash": "dac2f4b12bd2ac2b3c6eb3a4bb96de655ec931c82ab9488dfc21060cec192f6b"
+        }
+      ]
+    },
+    {
+      "source": "For 10 seconds, you have +1…7…8 Health regeneration",
+      "text": "持續 10 秒，你獲得 +1…7…8 體力再生",
+      "reason": "此成長條件是施法者的體力再生，不是目標敵人；保留固定十秒和完整帶正號數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51859/variants/skill-version:gww:51859/effects/growth:0:var1/condition",
+          "englishHash": "046e3be8de9906ec2a9345a2c88aae0b05a9ca6d4f19a1ce90158f0a6823c4ee",
+          "evidenceHash": "157e4dbeed9b7f86b89b9a97e94958b5ebb6519801b72525e75fce2b1861d706"
+        }
+      ]
+    },
+    {
+      "source": "For 10 seconds, you have +1…7…8 Health regeneration",
+      "text": "持續 10 秒，你獲得 +1…7…8 體力再生",
+      "reason": "◆對應體力再生成長數值，不是持續時間；十秒是固定時長，不額外添加第二個正號。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51859/variants/skill-version:gww:51859/effects/fixed:1/condition",
+          "englishHash": "046e3be8de9906ec2a9345a2c88aae0b05a9ca6d4f19a1ce90158f0a6823c4ee",
+          "evidenceHash": "157e4dbeed9b7f86b89b9a97e94958b5ebb6519801b72525e75fce2b1861d706"
+        }
+      ]
+    },
+    {
+      "source": "For 8…18…20 seconds, you gain +4 Health regeneration and +1 Energy regeneration for each condition and hex you are suffering",
+      "text": "持續 8…18…20 秒，你每受到一項病症或降咒，便獲得 +4 體力再生及 +1 能量再生",
+      "reason": "同句兩種再生均按每項病症或降咒累計，並非兩類必須並存；保留再生格數，避免誤作一次體力與能量增加。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4100/variants/skill-version:gww:4100/effects/growth:0:var1/condition",
+          "englishHash": "ac17450d570ea699fe67a934e09e80c1876ae4f8b50b832b62ef53a0681158ae",
+          "evidenceHash": "3437569db9cbb9aef386502add077d76d092c8757d4c44e6f5b33a858f55167d"
+        }
+      ]
+    },
+    {
+      "source": "For 8…18…20 seconds, you gain +4 Health regeneration and +1 Energy regeneration for each condition and hex you are suffering",
+      "text": "持續 8…18…20 秒，你每受到一項病症或降咒，便獲得 +4 體力再生及 +1 能量再生",
+      "reason": "◆僅代替持續時間；固定+4與+1均按狀態項目累加，完整保留病症或降咒的計數邏輯。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4100/variants/skill-version:gww:4100/effects/fixed:1/condition",
+          "englishHash": "ac17450d570ea699fe67a934e09e80c1876ae4f8b50b832b62ef53a0681158ae",
+          "evidenceHash": "3437569db9cbb9aef386502add077d76d092c8757d4c44e6f5b33a858f55167d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4100/variants/skill-version:gww:4100/effects/fixed:2/condition",
+          "englishHash": "ac17450d570ea699fe67a934e09e80c1876ae4f8b50b832b62ef53a0681158ae",
+          "evidenceHash": "3437569db9cbb9aef386502add077d76d092c8757d4c44e6f5b33a858f55167d"
+        }
+      ]
+    },
+    {
+      "source": "For 3…13…15 seconds, you attack, move and gain adrenaline 25% faster",
+      "text": "持續 3…13…15 秒，你的攻擊速度、移動速度與怒氣獲得速度皆提高 25%",
+      "reason": "核對PvE版本三項25%增益的條件，怒氣不是腎上腺素；時長成長數列保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:4559/effects/growth:0:var1/condition",
+          "englishHash": "19e2067fd7d5a9d0fcc8524061d2f130a9a322ca5c244a2609f5947c667de055",
+          "evidenceHash": "46e940c1d81991028c77282de44231b6fe6005cc16aedd2c24300218479cb6d8"
+        }
+      ]
+    },
+    {
+      "source": "For 2…7…8 seconds, you attack and gain adrenaline 25% faster",
+      "text": "持續 2…7…8 秒，你的攻擊速度與怒氣獲得速度皆提高 25%",
+      "reason": "核對PvP版本只有兩項25%增益；不把PvE的移動加速帶入較短時長版本。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:280568/effects/growth:0:var1/condition",
+          "englishHash": "13a55f97b856affff8eb620ffe1042e0bdc0f8fc264099c9233b5a9bda11aa9e",
+          "evidenceHash": "5a0d012fcf046f4bfd222c2a3826eac303638e01d37dd695bdde78d26a57540a"
+        }
+      ]
+    },
+    {
+      "source": "When this enchantment ends, Pious Renewal is recharged and you gain 0…4…5 Energy and 0…24…30 Health",
+      "text": "此加持結束時，神性修補完成冷卻，你獲得 0…4…5 點能量及 0…24…30 點體力",
+      "reason": "兩項收益與自身完成冷卻共享結束觸發；固定頁2691197將Health標成Health gain，不譯成治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4547/variants/skill-version:gww:4547/effects/growth:0:var1/condition",
+          "englishHash": "7a7a01179f232041e9b0fda05fb19d08ebad6dfe642230bdc5ea29f753861ab2",
+          "evidenceHash": "6481fcfd2696570fb6943db5cb0209fb36616920017928f2c31777666a44327f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4547/variants/skill-version:gww:4547/effects/growth:0:var2/condition",
+          "englishHash": "7a7a01179f232041e9b0fda05fb19d08ebad6dfe642230bdc5ea29f753861ab2",
+          "evidenceHash": "6481fcfd2696570fb6943db5cb0209fb36616920017928f2c31777666a44327f"
+        }
+      ]
+    },
+    {
+      "source": "For 8 seconds, nothing happens",
+      "text": "持續 8 秒，期間不產生其他效果",
+      "reason": "此固定時長欄只描述加持等待期間，結束效果另列；避免沒有反應讓人誤解整項技能不會生效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4547/variants/skill-version:gww:4547/effects/fixed:2/condition",
+          "englishHash": "a3941d70722e4b4c8dae81d1f8c8dccb539bde1b4ef08f448c12cf7833b9699a",
+          "evidenceHash": "6481fcfd2696570fb6943db5cb0209fb36616920017928f2c31777666a44327f"
+        }
+      ]
+    },
+    {
+      "source": "For 5 seconds, target foe suffers from -1…5…6 Health degeneration",
+      "text": "持續 5 秒，目標敵人受到 −1…5…6 體力衰減",
+      "reason": "此成長軸表示體力衰減格數，保留來源負號與三個成長值；續期規則在完整技能說明中另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1608/variants/skill-version:gww:1608/effects/growth:0:var1/condition",
+          "englishHash": "900d859fb75c4b8e47540f71b79a624180669510bda0584292d221aa7bf34418",
+          "evidenceHash": "2cb398c025991da2f515474be9a5e364655c1be8366c8db3affe0f8f54299b7d"
+        }
+      ]
+    },
+    {
+      "source": "For 5 seconds, target foe suffers from -1…5…6 Health degeneration",
+      "text": "持續 5 秒，目標敵人受到 -1…5…6 體力衰減",
+      "reason": "◆對應衰減數值，五秒為固定時長；不將動態值改成一次傷害或增加持續時間。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1608/variants/skill-version:gww:1608/effects/fixed:1/condition",
+          "englishHash": "900d859fb75c4b8e47540f71b79a624180669510bda0584292d221aa7bf34418",
+          "evidenceHash": "2cb398c025991da2f515474be9a5e364655c1be8366c8db3affe0f8f54299b7d"
+        }
+      ]
+    },
+    {
+      "source": "Hold Xiko's ashes for up to 5…17…20 seconds",
+      "text": "持有新科的骨灰，最多 5…17…20 秒",
+      "reason": "Xiko依可信技能名恢復者新科採新科；hold是持有骨灰的物品咒文狀態，不是永久保留物品。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5878/variants/skill-version:gww:5878/effects/growth:0:var1/condition",
+          "englishHash": "2193dc028e7d03f6fee686735c35b931762a87bb26e825d75aadd7fd7acb650b",
+          "evidenceHash": "6915d7ff9eb61554f0b707442551c27dac659c0daeae31f86ce32b59beda7cfc"
+        }
+      ]
+    },
+    {
+      "source": "When you drop her ashes, you lose 1…3…4 conditions",
+      "text": "放下她的骨灰時，移除自身 1…3…4 項病症",
+      "reason": "drop指放下持有的骨灰，並非撒骨灰；移除的是施法者病症，不是丟棄一般條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5878/variants/skill-version:gww:5878/effects/growth:0:var2/condition",
+          "englishHash": "35c97910019681d41076cb40cba7530287998c7f7efa933ae2b3b61bade08d4a",
+          "evidenceHash": "6915d7ff9eb61554f0b707442551c27dac659c0daeae31f86ce32b59beda7cfc"
+        }
+      ]
+    },
+    {
+      "source": "For each hex or condition you are suffering from while holding her ashes, you gain +3 Health regeneration",
+      "text": "持有她的骨灰期間，你每受到一項降咒或病症，便獲得 +3 體力再生",
+      "reason": "計數限持有骨灰期間自身的每項降咒或病症；修正儲存與巫術，保留固定每項+3再生。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5878/variants/skill-version:gww:5878/effects/fixed:2/condition",
+          "englishHash": "9190e5f2b76590b501b8a01a37bac3aa2f7224254a91132d5aacc6d94d359ee1",
+          "evidenceHash": "6915d7ff9eb61554f0b707442551c27dac659c0daeae31f86ce32b59beda7cfc"
+        }
+      ]
+    },
+    {
+      "source": "For 10…34…40 seconds, whenever target foe is struck for cold damage while using a skill, that foe is interrupted and you lose 8…4…3 Energy or Shivers of Dread ends",
+      "text": "持續 10…34…40 秒，目標敵人在使用技能時受到冰凍傷害，便會被打斷；每次打斷使你失去 8…4…3 點能量，否則恐懼惡寒結束",
+      "reason": "逐句核對固定頁2720775，受擊敵人被打斷、施法者承擔能量損失；保留數列與降咒結束分支，不擴大至所有動作。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15410/variants/skill-version:gww:15410/effects/growth:0:var1/condition",
+          "englishHash": "4971b0fb8c30cd0ee13a1ca3da0108c3566395b30c4c5300e03ac25d454135f7",
+          "evidenceHash": "a908d41bd41259ea6b3394c825e0fc809feb35d366941fcacfa2c149b400040d"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15410/variants/skill-version:gww:15410/effects/growth:0:var2/condition",
+          "englishHash": "4971b0fb8c30cd0ee13a1ca3da0108c3566395b30c4c5300e03ac25d454135f7",
+          "evidenceHash": "a908d41bd41259ea6b3394c825e0fc809feb35d366941fcacfa2c149b400040d"
+        }
+      ]
+    },
+    {
+      "source": "Target foe and all nearby foes take 20…30 damage",
+      "text": "對目標敵人及其附近所有敵人造成 20…30 點傷害",
+      "reason": "傷害涵蓋主目標與其附近敵人，並不以病症或降咒為前提；狀態條件只控制後續能量收益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/effects/growth:0:var1/condition",
+          "englishHash": "2cad3a4124a6dfd11cc3df68593bb2022c746a75f1a97e293855379550764267",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "For each affected foe suffering from a condition or hex, you gain 2 Energy (maximum 12…20 Energy)",
+      "text": "每有一名受影響的敵人帶有病症或降咒，你獲得 2 點能量，總共最多獲得 12…20 點能量",
+      "reason": "病症或降咒任一成立即可，每名敵人只計一次；上限為本次總能量收益，不是每名敵人的收益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/effects/growth:0:var2/condition",
+          "englishHash": "a9402078f3c2effb83b060a10a7f69c0423fb2797ef75437868562ef3378d278",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "For each affected foe suffering from a condition or hex, you gain 2 Energy (maximum 12…20 Energy)",
+      "text": "每有一名受影響的敵人帶有病症或降咒，你獲得 2 點能量，總共最多獲得 12…20 點能量",
+      "reason": "◆只控制總能量增加上限，每名2點仍為固定；保留病症或降咒的二擇一前提與受影響敵人範圍。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/effects/fixed:2/condition",
+          "englishHash": "a9402078f3c2effb83b060a10a7f69c0423fb2797ef75437868562ef3378d278",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "For 1…12…15 seconds, target other ally loses a hex every 5 seconds",
+      "text": "持續 1…12…15 秒，目標其他盟友每 5 秒移除一項降咒",
+      "reason": "對象必須是其他盟友，每五秒移除一次；固定頁2583141明確首次在五秒後，不增加施放當下移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51890/variants/skill-version:gww:51890/effects/growth:0:var1/condition",
+          "englishHash": "7dcf8e59077cf731293101090c8bf9cf4b1624f9ed8d4cb8963216d0e8443818",
+          "evidenceHash": "d6d19999b571b9b9b5d853888e55da90c3c18c766207dc3a7d673271696a866d"
+        }
+      ]
+    },
+    {
+      "source": "For 1…12…15 seconds, target other ally loses a hex every 5 seconds",
+      "text": "持續 1…12…15 秒，目標其他盟友每 5 秒移除一項降咒",
+      "reason": "◆是加持總時長，五秒是固定觸發間隔；保留非自身目標限制，不把間隔替換為動態值。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51890/variants/skill-version:gww:51890/effects/fixed:1/condition",
+          "englishHash": "7dcf8e59077cf731293101090c8bf9cf4b1624f9ed8d4cb8963216d0e8443818",
+          "evidenceHash": "d6d19999b571b9b9b5d853888e55da90c3c18c766207dc3a7d673271696a866d"
+        }
+      ]
+    },
+    {
+      "source": "Place a ward of Teinai's Heat at your location for 10…14…15 seconds",
+      "text": "在你的位置建立邸內之火結界，持續 10…14…15 秒",
+      "reason": "依可信技能名邸內之火及既審類型結界魔法，修正放置守衛；結界在施法者當前位置建立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/effects/growth:0:var1/condition",
+          "englishHash": "4b8b798ba32fc9203106160836d8d4ebac775b6e7fd0122499b130ac9f976867",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        }
+      ]
+    },
+    {
+      "source": "This skill is disabled for 20 seconds",
+      "text": "此技能停用 20 秒",
+      "reason": "核對固定停用時長，disabled與一般冷卻機制不同；保留停用，不譯成重新充電。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2431/variants/skill-version:gww:2431/effects/fixed:3/condition",
+          "englishHash": "b920a6ac53b6760095ab1771d03fffeb05612a03d18099cfc30918123c1b691f",
+          "evidenceHash": "ff9613c0aea4ccedd11021d5942f6e145d755863ec48e174371c84c23141f63e"
+        }
+      ]
+    },
+    {
+      "source": "For 8…18…20 seconds, non-spirit allies in this area gain +24 armor against elemental damage",
+      "text": "持續 8…18…20 秒，此區域內的非精魂盟友獲得 +24 對抗元素傷害的護甲",
+      "reason": "固定完整說明限定非精魂盟友與元素傷害護甲；保留+24，不擴大為任何傷害的護甲加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16245/variants/skill-version:gww:16245/effects/growth:0:var1/condition",
+          "englishHash": "bcc211577866b9ebc72965e8a9d977e3612714969ef48ef1d647978972bfc71c",
+          "evidenceHash": "02a2f90919d014939302d71c252124f651d98914a0dbae2fe8e3c43518100852"
+        }
+      ]
+    },
+    {
+      "source": "For 8…18…20 seconds, non-spirit foes in this area move 50% slower",
+      "text": "持續 8…18…20 秒，此區域內非精魂敵人的移動速度降低 50%",
+      "reason": "精魂不在減速對象中，修正非靈魂；50%限移動速度，不影響攻擊或施法速度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14406/variants/skill-version:gww:14406/effects/growth:0:var1/condition",
+          "englishHash": "5afc67cbb63bbb977b58cf7fe7e560b05cb06ec05c6822686c3536d8ff846a6b",
+          "evidenceHash": "286b33176a8b977dfc4006adc126e70183ada04075bea7e2096208190e500acb"
+        }
+      ]
+    },
+    {
+      "source": "For 5…17…20 seconds, non-spirit allies in this area have a 50% chance to block melee attacks",
+      "text": "持續 5…17…20 秒，此區域內的非精魂盟友有 50% 機率格擋近戰攻擊",
+      "reason": "逐項核對50%格擋機率、近戰攻擊與非精魂盟友三項限制；不把範圍效果擴張至遠程攻擊。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2193/variants/skill-version:gww:2193/effects/growth:0:var1/condition",
+          "englishHash": "ba55dc4a056cd200483303a8be2e3e2ac341dd27200c14dc02fd8e897fa8357b",
+          "evidenceHash": "3023bc8ba8c062ef9043c515dab0df9a18f6946f271cdfb362b971ba23b0e50b"
+        }
+      ]
+    },
+    {
+      "source": "For 10…22…25 seconds, non-spirit allies cannot be knocked down",
+      "text": "持續 10…22…25 秒，非精魂盟友不會被擊倒",
+      "reason": "保留固定來源句子的非精魂盟友及擊倒免疫；完整說明已把作用範圍限定於結界，不增加其他免疫機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11654/variants/skill-version:gww:11654/effects/growth:0:var1/condition",
+          "englishHash": "1378e0ccc4ee3a90033a004fece2baf88bf450ba24cc77a1236e1b95e9efd43e",
+          "evidenceHash": "990bf7d78888246f185d563ddae28635a2facf1077a28f8a84bf4214d285628c"
+        }
+      ]
+    },
+    {
+      "source": "For 5…17…20 seconds, foes in this area become Weakened for 5…17…20 seconds whenever they take elemental damage",
+      "text": "持續 5…17…20 秒，此區域內敵人每次受到元素傷害時，會受到虛弱影響，持續 5…17…20 秒",
+      "reason": "前一組控制結界時長，後一組控制虛弱時長；Weakness是病症而非泛稱被削弱，觸發需實際受到元素傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/effects/growth:0:var1/condition",
+          "englishHash": "c98bf937e0084460a863d37ec3a8922b0c16781919b9f9a9750a4ca0deeecc43",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/effects/growth:0:var2/condition",
+          "englishHash": "c98bf937e0084460a863d37ec3a8922b0c16781919b9f9a9750a4ca0deeecc43",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        }
+      ]
+    },
+    {
+      "source": "bug: Foes affected by this skill cannot miss.",
+      "text": "錯誤：受此技能影響的敵人，其攻擊不會未命中。",
+      "reason": "固定頁2727152把敵方也獲得不會未命中列為Bug；保留錯誤身份與敵方主體，不誤譯成敵人不會失手施法。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/notes/1",
+          "englishHash": "abdaa38774de06bf9ff9116ada0cf10b437329806fdf1cf92b976f3fa1dbf97c",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        }
+      ]
+    },
+    {
+      "source": "bug: While target foe is hexed, you cannot miss other foes.",
+      "text": "錯誤：目標敵人受到此降咒期間，你對其他敵人的攻擊也不會未命中。",
+      "reason": "與上一項敵方受益分開；此Bug主體是施法者，對象擴至其他敵人，持續前提是原目標仍帶此降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/notes/2",
+          "englishHash": "f83727d859b1f2667b3ba1b001340dd8bf4bcacb1a3965a740174901159c041b",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: This hex also prevents the target from blocking your attacks.",
+      "text": "異常：此降咒也會使目標無法格擋你的攻擊。",
+      "reason": "固定頁將禁止格擋列為獨立異常，與攻擊未命中不同；修正泛稱阻擋為遊戲機制格擋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58290/variants/skill-version:gww:58290/notes/3",
+          "englishHash": "a26ef3d30ba36b65f1a239a98c59090e51394de7d4c8c3ab20c13dfa08bdb8ad",
+          "evidenceHash": "245a77af1f1378c04e3c7a7353c354924f5607ba13eeaae61573047465038b78"
+        }
+      ]
+    },
+    {
+      "source": "*Very useful at providing a lot of utility in a single skill slot and with a short recharge.",
+      "text": "* 此技能在單一技能欄位提供多種功能，而且冷卻時間短，十分實用。",
+      "reason": "utility指技能用途而非實用程式，slot是技能欄位；recharge為冷卻，不是充電，保留原文實用性評語。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2898/variants/skill-version:gww:2898/notes/0",
+          "englishHash": "9eb6fbc6455f0d3443ce629783279dc1554ad7924fef9f588f2d5e66544398b9",
+          "evidenceHash": "2914b8a63af3f9a7d8c73e85e227402599047a665af02a052c8dc2fc734e753b"
+        }
+      ]
+    },
+    {
+      "source": "* The healing occurs after hex removal, so the healing amount is not affected when this skill is used to remove a hex that decreases healing.",
+      "text": "* 治療發生在移除降咒之後，因此當使用該技能去除減少治療效果的降咒時，治療量不會受到影響。",
+      "reason": "逐句比較固定頁2731296備註，現譯準確保留移除先於治療及治療減量已失效的因果，保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51883/variants/skill-version:gww:51883/notes/0",
+          "englishHash": "42eb0c124741af2f9f38642b365ed2c84b94352c1bff8506e6b3423ac3d6652f",
+          "evidenceHash": "7ac09f125172ee7625c3defcdfe79d88be1198e6a4c45e860784fb377323f5bf"
+        }
+      ]
+    },
+    {
+      "source": "The armor bonus while fighting Charr is calculated as two sources, the initial +24 armor and then the +24 armor against Charr. The armor bonus is therefore capped at +25 armor due to effect stacking (giving a 35.2% damage reduction bonus).",
+      "text": "對抗夏爾時，護甲加成分成兩個來源計算：原本的 +24 護甲，以及對夏爾的額外 +24 護甲。因此受到效果疊加限制，護甲加成上限為 +25，提供 35.2% 傷害減免。",
+      "reason": "固定頁2647106明確為兩個來源受疊加上限限制；+25是加成上限而非最終護甲值，35.2%是傷害減免，完整保留數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/notes/0",
+          "englishHash": "c20759218f2aef8498948df7c62c4cedec518df18f37002f2bf24ecb3be3e5f5",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        }
+      ]
+    },
+    {
+      "source": "bug: The armor bonus while fighting Charr is calculated as two sources, the initial +24 armor and then the +24 armor against Charr. The armor bonus is therefore capped at +25 armor due to effect stacking (giving a 35.2% damage reduction bonus).",
+      "text": "錯誤：對抗夏爾時，護甲加成分成兩個來源計算：原本的 +24 護甲，以及對夏爾的額外 +24 護甲。因此受到效果疊加限制，護甲加成上限為 +25，提供 35.2% 傷害減免。",
+      "reason": "核對同固定頁的Bug投影，與上一條相同機制但保留錯誤標記；兩組+24實際不能相加為+48。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58695/variants/skill-version:gww:58695/notes/1",
+          "englishHash": "e0ed478b4e941c81f1a14b6135804c4a3f7d9fb2a62873bda95a57f95d5559cb",
+          "evidenceHash": "7d7552bdf6b98f05f1930e6bb76494669c3799323d1451aee43a11dff337d6ec"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Attack skills that deal entirely armor-ignoring damage, such as Banishing Strike, are still increased.",
+      "text": "異常：完全造成無視護甲傷害的攻擊技能，例如驅逐攻擊，仍會獲得傷害加成。",
+      "reason": "armor-ignoring指無視護甲而非無護甲；固定頁2732698把此類攻擊技能列為加成規則的例外，保留技能類型限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59022/variants/skill-version:gww:59022/notes/1",
+          "englishHash": "db9f1ccd91cf6287f3c4d4ba918492eee372c90f9f3f1c07107976e31f86d921",
+          "evidenceHash": "0f50b8f46d50faf3176aa6262a959044189e0525433c8f1b6e2d137a83aacfc8"
+        }
+      ]
+    },
+    {
+      "source": "*The % chance to halve skill recharge stacks with other sources (e.g. from weapon mod), but the skill recharge is still capped at half. At max rank, with a 40/40 weapon set, this amounts to a 74% chance to halve spell recharge.\n*The halve skill recharge applies to the reduced recharge time for Mesmer spells due to Fast Casting in PvE.",
+      "text": "* 冷卻時間減半的觸發機率可與其他來源（例如武器升級組件）疊加，但冷卻時間縮短幅度仍以一半為限。在最高稱號級數下，搭配 40/40 武器組，法術冷卻時間減半的機率為 74%。\n* 在 PvE 中，幻術師法術因快速施法而縮短冷卻後，仍可在該冷卻時間上套用減半效果。",
+      "reason": "原譯把機率疊加誤成將機率減半；核對2711462備註，疊加的是觸發機率，減半作用於快速施法已縮短後的冷卻，保留40/40與74%。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:59023/variants/skill-version:gww:59023/notes/0",
+          "englishHash": "6240cd446f096f77a204eac32cbed70a7ae40d819702e5ad8ad967832d3ce3aa",
+          "evidenceHash": "c9cc539157558e8e3f4f5c7ae6d4c618e9c84fdcd41cf688b683dd6206cf3235"
+        }
+      ]
+    },
+    {
+      "source": "* This skill removes a hex, removes a condition, and then heals. \n* Heroes use this skill properly, using it to cleanse themselves whether the target or themselves are afflicted.\n** AI will just use this spell on allies for its healing aspect.\n*The self healing and condition removal can help with skills with health sacrifice or that inflict conditions on oneself.",
+      "text": "* 此技能先移除一項降咒，再移除一項病症，最後治療。\n* 無論負面效果在目標或英雄自身，英雄都能正確使用此技能來解除自身的負面效果。\n** AI 也會單純為了治療盟友而施放此法術。\n* 自身治療及病症移除可配合需要犧牲體力，或會對自身施加病症的技能。",
+      "reason": "核對2658741完整備註，保留三步時序、英雄自解與盟友治療兩種用途；犧牲的是體力，condition是病症，沒有創造AI優先順序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/notes/0",
+          "englishHash": "05890950c48a5f1d5bd3b9863d6b129aa0fbbaccc926267348a4bae9f6013f45",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Unlike other healing skills, this spell can target spirits to remove burning. However, Empathic Removal will not heal the spirits.",
+      "text": "異常：與其他治療技能不同，此法術能以精魂為目標來移除燃燒。不過，情感移除不會治療精魂。",
+      "reason": "固定頁2658741在Trivia後的異常明確區分移除燃燒與治療；修正靈魂為精魂，保留可以選取但不恢復其體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2773/variants/skill-version:gww:2773/notes/1",
+          "englishHash": "fabbb62ae5779b8e31068c7ecdac34a4bdd0142b01e607f29bbd394c174cc474",
+          "evidenceHash": "197a32c2221b50cecb7643403a0911fdeccb9bd11ae15f4d14974c6bbb4d908d"
+        }
+      ]
+    },
+    {
+      "source": "Ether Phantom stacks with itself causing multiple energy loss when removed prematurely\n* Energy loss can be applied earlier using Shatter Delusions or Drain Delusions.",
+      "text": "幽靈氣息能與自身疊加，提前移除時會造成多次能量損失。\n* 可使用幻覺粉碎或枯竭幻象，提早觸發能量損失。",
+      "reason": "核對2683810的Bug及接續備註，疊加導致提前移除多次失能；兩個技能依固定中文名稱，提早觸發不是縮短能量再生。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/notes/0",
+          "englishHash": "532ce9c16011d732f8fb6e0e5ddc2d90ad0efe6e58c837cb2bdb08917e2292ae",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        }
+      ]
+    },
+    {
+      "source": "bug: Ether Phantom stacks with itself causing multiple energy loss when removed prematurely",
+      "text": "錯誤：幽靈氣息能與自身疊加，提前移除時會造成多次能量損失。",
+      "reason": "此獨立Bug投影與同頁備註機制相同；保留錯誤標記、自身疊加及提前移除前提，不聲稱已於遊戲重現。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1644/variants/skill-version:gww:1644/notes/1",
+          "englishHash": "3ce0de31758ede479b1c10b95239aa46e079839524a4f3cf2b95d03a43e3aa41",
+          "evidenceHash": "11aff70fde7f8169ccabbd3a640e282496a3ff50833b4b928063c211dc17de37"
+        }
+      ]
+    },
+    {
+      "source": "bug: Applying or reapplying the hex on a target suffering from one or more condition(s) will trigger the Dazed effect.",
+      "text": "錯誤：對已受到一項或以上病症影響的目標施加或重新施加此降咒，都會觸發暈眩效果。",
+      "reason": "固定頁2722582的Bug門檻為一項或以上病症，與正文兩項門檻不同；修正十六進位，保留首次與重施兩種觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/notes/1",
+          "englishHash": "cff07c8d0c5d888a36392607f7431fd58fe550208f8b0c785024ec43365c98ca",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "bug: The Dazed caused by this hex is always spread to foes in the area, even if the target was already Dazed.",
+      "text": "錯誤：即使目標原本已經暈眩，此降咒造成的暈眩仍會傳播給區域內敵人。",
+      "reason": "Bug的例外在於目標已暈眩仍傳播，不是所有病症重施都觸發；保留區域敵人的傳播範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/notes/2",
+          "englishHash": "de7579297319f44f7540845201e3b28610dea8f7b584b88eaecce6a5ac245499",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "bug: The Dazed caused by this hex triggers Fragility twice upon application on the target (but not on surrounding foes).",
+      "text": "錯誤：此降咒對目標施加暈眩時，會觸發脆弱兩次；周圍敵人不會出現這項兩次觸發。",
+      "reason": "核對2722582，括號例外限定兩次觸發脆弱，不代表周圍敵人不會暈眩或完全不觸發脆弱；採可信技能名脆弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/notes/3",
+          "englishHash": "b44310a3076c075b62a7c3769345146db4e071b749cb1e89a41287e3f18e3669",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "bug: If two foes hexed with Fevered Dreams are next to each other and one of them starts suffering from a new condition, both will be Dazed.",
+      "text": "錯誤：若兩名受到惡夢傳染降咒的敵人彼此相鄰，其中一名受到新的病症時，兩者都會暈眩。",
+      "reason": "核對同頁第四項Bug，保留兩名都帶降咒、彼此相鄰與新增病症三項條件；不擴大成附近所有敵人直接暈眩。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:1568/notes/4",
+          "englishHash": "525e8d5c67cb172c07cfbac033bb46b58f0d975de1348cd6a67e8964dacd227d",
+          "evidenceHash": "062a992a8bb4642fe544b56c9d4bcdface4cfc2b7137ebfec3d154a489f008f5"
+        }
+      ]
+    },
+    {
+      "source": "* Only triggers on new conditions, re-applying a condition will not trigger the hex.",
+      "text": "* 只在新增病症時觸發；重新施加已有病症不會觸發此降咒。",
+      "reason": "PvP固定頁2738376明確排除病症重施，condition不是一般條件；保留新病症與既有病症的區別。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1568/variants/skill-version:gww:276651/notes/0",
+          "englishHash": "38136cc3e20b43059cc31a439d9d8bf71d483eb21ee4094a2cf0f374c7a3719f",
+          "evidenceHash": "ab3f34b228c3493e84e53733917934ff7d89f3bc50cafc52a528faf0b8a09793"
+        }
+      ]
+    },
+    {
+      "source": "* Applies cripple before the effects of the attack skill, which enables skills like Reap Impurities.\n* Grenth's Grasp only transfers conditions after you've successfully hit the foe.\n** If you're suffering from Weakness or Blindness, they will still apply to your attack.\n** The self-inflicted weakness from Wearying Spear is applied after the condition transfer. It won't be transferred until your next attack skill.\n* Consider using with Volley for spammable mass cripple and condition transfer.",
+      "text": "* 殘廢會在攻擊技能本身的效果之前施加，因此能讓污穢回收等技能滿足觸發條件。\n* 古蘭斯之爪只在成功命中敵人後才轉移病症。\n** 若你受到虛弱或盲目影響，這些病症仍會影響當次攻擊。\n** 衰竭之矛對自身施加的虛弱發生在病症轉移之後，要到下一次攻擊技能才會被轉移。\n* 可考慮搭配 Volley，反覆對多名敵人施加殘廢及轉移病症。",
+      "reason": "逐句核對2738881的先後時序與命中條件，修正垃圾郵件群發、癱瘓及條件；採可信技能名，Volley無固定中文證據保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4553/variants/skill-version:gww:4553/notes/0",
+          "englishHash": "8cd434828d19a1b8a20cbb1ca4c2054143df8bc402d2d9a3c444266752f461db",
+          "evidenceHash": "fb40808b3ad31b73c81a9a42f7351579d9b48d36c91c4c35ad2267bd42e07517"
+        }
+      ]
+    },
+    {
+      "source": "* Enchantments are removed from affected foes before the damage is inflicted.",
+      "text": "* 在造成傷害之前，受影響敵人的加持會被移除。",
+      "reason": "對照2724087，現譯準確保留移除敵方加持先於造成傷害的順序，保持不變。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1484/variants/skill-version:gww:1484/notes/0",
+          "englishHash": "48391f82b759bdfb01f6885e8f90f6ff0ba9bdbbd57301e9b04c76d9fc3f736a",
+          "evidenceHash": "dac2f4b12bd2ac2b3c6eb3a4bb96de655ec931c82ab9488dfc21060cec192f6b"
+        }
+      ]
+    },
+    {
+      "source": "*As with other hex removals, hexes that trigger on spell use will trigger before being removed.",
+      "text": "* 與其他降咒移除技能相同，會在施放法術時觸發的降咒，會先觸發，再被移除。",
+      "reason": "固定頁2737737表明施法觸發發生在解咒前，不能解讀為本次施法不受降咒影響；只改善重複語序，保留機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1667/variants/skill-version:gww:1667/notes/0",
+          "englishHash": "f9b8804d439988787f00739be85f6b68430de5c3cf58c9332d5176c6f2c2f0ee",
+          "evidenceHash": "331a8971a19a5c224487513d25c14ca407d10a11c77ba4c6e49978f1fc789eef"
+        }
+      ]
+    },
+    {
+      "source": "* If standing in lava under Melandru's Resilience, you will experience +1 net health regeneration and +2 energy regeneration.\n* Can be used with most skills that inflict conditions on self.\n** However, be aware that henchmen or heroes in your party will attempt to remove conditions from you. Inform human players that you don't require condition removal.",
+      "text": "* 在梅蘭朵的元氣生效期間站在熔岩中，淨體力再生為 +1，能量再生為 +2。\n* 可與大多數會對自身施加病症的技能搭配使用。\n** 不過，隊伍內的傭兵或英雄會嘗試移除你身上的病症。請告知真人隊友，你不需要移除病症。",
+      "reason": "核對2718854的熔岩淨再生與自加病症搭配；玩家指真人而非人類種族，henchmen為傭兵，移除病症會削減態勢收益。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4100/variants/skill-version:gww:4100/notes/0",
+          "englishHash": "9a7b6b8b5dacd973d5902d011a0b925e55ff98ee10513f6489d2b9d52f1aae58",
+          "evidenceHash": "3437569db9cbb9aef386502add077d76d092c8757d4c44e6f5b33a858f55167d"
+        }
+      ]
+    },
+    {
+      "source": "* Can be maintained by using Extend Enchantments or an Of Enchanting weapon upgrade.",
+      "text": "* 可使用加持延展，或帶有「附魔」的武器升級組件，讓此加持持續生效。",
+      "reason": "maintained指加持可持續覆蓋，不是維修；採可信加持延展與附魔名稱，保留兩種擇一手段，未補造數值。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4559/variants/skill-version:gww:280568/notes/0",
+          "englishHash": "a98c3014e38205e648087240759816e8e2de09d67d8f0d8af63c9eb8755cf2f9",
+          "evidenceHash": "5a0d012fcf046f4bfd222c2a3826eac303638e01d37dd695bdde78d26a57540a"
+        }
+      ]
+    },
+    {
+      "source": "* Combines well with Draw Conditions, Martyr, Cautery Signet, and Foul Feast for cleansing your party of conditions.",
+      "text": "* 可搭配狀態吸收、殉教、淨潔紋章及 Foul Feast，有效移除隊伍成員的病症。",
+      "reason": "核對2684068列出的四個配套技能，保留固定中文名稱；Foul Feast無固定中文證據保留英文，condition為病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5878/variants/skill-version:gww:5878/notes/0",
+          "englishHash": "e79e7585c96c05ce0128e02bf7b58d19b44aa5a460d8a0f04080d7f3b9770ba8",
+          "evidenceHash": "6915d7ff9eb61554f0b707442551c27dac659c0daeae31f86ce32b59beda7cfc"
+        }
+      ]
+    },
+    {
+      "source": "* After reaching the first allegiance rank, Kurzick/Luxon Supporter, level 20 characters may learn this skill from a Kurzick Bureaucrat or Luxon Scavenger for 3,000 faction.\n* The skill icon for the Kurzick version is on top, and the icon for the Luxon version is on the bottom.\n*Works well with Suffering and Ether Nightmare, and for mobs with disease",
+      "text": "* 效忠稱號達到第一級（庫茲柯／勒克森支持者）後，20 級角色可向庫茲柯理事或 Luxon Scavenger 支付 3,000 陣營值，學習此技能。\n* 庫茲柯版本的技能圖示在上方，勒克森版本在下方。\n* 可搭配苦難及 Ether Nightmare 使用，也適合對付染病的敵群。",
+      "reason": "核對2645392，學習條件同時要求稱號第一級與角色20級，3000為支付陣營值；採可信陣營及技能名，其餘未證實專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41152/variants/skill-version:gww:41152/notes/0",
+          "englishHash": "29abcb030add7b2ec74bee0c1ea4824d6718511206c69a2377c175c82fad9084",
+          "evidenceHash": "5a44b8dd67c1dda3e83cc6cdab0c2778a5c4fefc4ffd00cee1947d1049ddf7e0"
+        }
+      ]
+    },
+    {
+      "source": "* The first hex is removed after 5 seconds.",
+      "text": "* 首項降咒在 5 秒後才會被移除。",
+      "reason": "固定頁2583141明確首次移除不在施放當下，而在五秒後；修正十六進位及刪除用語，保留延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51890/variants/skill-version:gww:51890/notes/0",
+          "englishHash": "f3f1ed78d2eb6ff3592a4e00a3c6cb44c67e704607eaa49250d432d0d2c9d1ae",
+          "evidenceHash": "d6d19999b571b9b9b5d853888e55da90c3c18c766207dc3a7d673271696a866d"
+        }
+      ]
+    },
+    {
+      "source": "* Can provide defense against other damage types when used with skills that convert damage to elemental damage, such as Stone Striker, Conflagration, and Greater Conflagration.\n* The AI cannot detect a ward's presence. While remaining inside would be favourable, even flagged NPCs characters will run out of its protection whenever hit.",
+      "text": "* 搭配能將傷害轉為元素傷害的技能，例如石之打擊、火靈及 Greater Conflagration，也能防禦其他傷害類型。\n* AI 無法辨識結界的存在。即使留在結界內較有利，已用旗幟指定位置的 NPC 角色在受擊時，仍會跑出結界的保護範圍。",
+      "reason": "核對2733031，傷害轉換才使元素護甲可防其他類型；現譯失去保護漏掉NPC實際跑出範圍，修正結界及旗幟定位意義。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16245/variants/skill-version:gww:16245/notes/0",
+          "englishHash": "c6c11bb4462ba852a357fbf06befb9e93c6d839574f933c312c667285c449628",
+          "evidenceHash": "02a2f90919d014939302d71c252124f651d98914a0dbae2fe8e3c43518100852"
+        }
+      ]
+    },
+    {
+      "source": "* The AI cannot detect a ward's presence. While remaining inside would be favorable, even flagged NPCs characters will run out of its protection whenever hit.",
+      "text": "* AI 無法辨識結界的存在。即使留在結界內較有利，已用旗幟指定位置的 NPC 角色在受擊時，仍會跑出結界的保護範圍。",
+      "reason": "固定頁2686635指NPC受擊後移動離開結界，不是結界效果被攻擊解除；flagged是以旗幟指定位置，不是敵人被標記。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2193/variants/skill-version:gww:2193/notes/0",
+          "englishHash": "a46bd44adc0dca7c1c04e02dd9773b2d2e998a7b314f8a1e17f076c1592d7764",
+          "evidenceHash": "3023bc8ba8c062ef9043c515dab0df9a18f6946f271cdfb362b971ba23b0e50b"
+        }
+      ]
+    },
+    {
+      "source": "bug: Similar to Ward of Weakness, this ward spell's recharge time cannot be decreased. For example, activating this ward spell while under the effects of Glyph of Renewal or Glyph of Swiftness will consume the glyph, but the recharge time will not be decreased. However, the recharge time can be increased, e.g., by Glyph of Sacrifice.",
+      "text": "錯誤：與 Ward of Weakness 相同，此結界魔法的冷卻時間無法縮短。例如，在再生符號或 Glyph of Swiftness 生效時施放此結界，會消耗符號，但不會縮短冷卻時間。不過，冷卻時間仍能被延長，例如受到犧牲符號影響時。",
+      "reason": "核對2683940的Bug，不能縮短與仍可延長是不同方向；保留兩種縮短符號被消耗而不生效的例子，未證實專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11654/variants/skill-version:gww:11654/notes/1",
+          "englishHash": "4813398ba1c9c26532fc065e610a7d96ae88f94fc37ec67be89ba6bb36cee3b7",
+          "evidenceHash": "990bf7d78888246f185d563ddae28635a2facf1077a28f8a84bf4214d285628c"
+        }
+      ]
+    },
+    {
+      "source": "bug: Similar to Ward of Stability, this ward spell's recharge time cannot be decreased. E.g. activating this ward spell while under the effects of Glyph of Renewal or Glyph of Swiftness will consume the glyph, but the recharge time will not be decreased. However, the recharge time can be increased, e.g. by Glyph of Sacrifice.",
+      "text": "錯誤：與穩定結界相同，此結界魔法的冷卻時間無法縮短。例如，在再生符號或 Glyph of Swiftness 生效時施放此結界，會消耗符號，但不會縮短冷卻時間。不過，冷卻時間仍能被延長，例如受到犧牲符號影響時。",
+      "reason": "核對2720973，保留無法縮短、仍消耗符號及仍可延長三項規則；採可信穩定結界、再生符號、犧牲符號，未證實專名保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/notes/1",
+          "englishHash": "55b4bbf8d1c7046c5513d69d4473d91971e84416a33f09f500c3bb46d010e733",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: The weakness duration is independent of duration modifiers such as the Heavy weapon upgrade.",
+      "text": "異常：虛弱的持續時間不受持續時間修正效果影響，例如「沉重」武器升級組件。",
+      "reason": "Weakness是虛弱病症，不是弱點；固定頁2720973指時長修正不生效，沉重採可信武器升級名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51874/variants/skill-version:gww:51874/notes/2",
+          "englishHash": "d98c52be45f39b2fa0d59e4e8648eb88c4c38f5e60f9dcfdb176d3551defeed6",
+          "evidenceHash": "14a7a89925c6abdb8b471d6eb09a2336c9a57e85101fdfec3ffcb3532beaf28f"
+        }
+      ]
+    }
+  ]
+}

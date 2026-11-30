@@ -1,0 +1,670 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Spell. Target foe loses one enchantment. For every remaining enchantment, target foe is poisoned for 3…9…10 seconds.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。該敵人身上每剩餘一項加持，中毒持續時間就增加 3…9…10 秒。",
+      "reason": "Envenom Enchantments 15394/r2738923。固定簡述與備註支持按剩餘加持數累計中毒時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15394/variants/skill-version:gww:15394/description",
+          "englishHash": "f0a2a315d09be863cf02e513db200bb713e14b8150c9a75413954aed85c5301e",
+          "evidenceHash": "5f2a6ff0a27edac33dfe3997b49507c72ad4176171f63a7420dd3ddc669573d8"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe loses one enchantment. For every remaining enchantment, target foe is poisoned for [[MO:growth:0:var1]] seconds.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。該敵人身上每剩餘一項加持，中毒持續時間就增加 [[MO:growth:0:var1]] 秒。",
+      "reason": "Envenom Enchantments 15394/r2738923。固定簡述與備註支持按剩餘加持數累計中毒時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15394/variants/skill-version:gww:15394/descriptionTemplate",
+          "englishHash": "68e2fafe49a0bfcdbbf987e535141b162f91eb2544225b0f3afdae5a4f292125",
+          "evidenceHash": "5f2a6ff0a27edac33dfe3997b49507c72ad4176171f63a7420dd3ddc669573d8"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes one enchantment from target foe. Inflicts Poisoned condition (3…9…10 seconds for each remaining enchantment on that foe).",
+      "text": "咒文魔法。移除目標敵人身上的一項加持，並使其陷入中毒病症。該敵人身上每剩餘一項加持，中毒持續時間就增加 3…9…10 秒。",
+      "reason": "Envenom Enchantments 15394/r2738923。固定簡述與備註支持按剩餘加持數累計中毒時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15394/variants/skill-version:gww:15394/conciseDescription",
+          "englishHash": "544f23fcb1863702b7808d95153cb80f445453abeede44d68e72814869433672",
+          "evidenceHash": "5f2a6ff0a27edac33dfe3997b49507c72ad4176171f63a7420dd3ddc669573d8"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe loses one enchantment. If an enchantment is removed in this way, that foe also loses 4…9…10 Energy.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若以此方式移除了加持，該敵人也會失去 4…9…10 點能量。",
+      "reason": "Feedback 1649/r2720374。只有成功移除加持才使該敵人失去能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1649/variants/skill-version:gww:1649/description",
+          "englishHash": "0bda0fe4a800c8898703f9f37d9a6ef7637427048c1d7c7447f81676a3333976",
+          "evidenceHash": "7cb54d008480ae43f18ef3599d60c1c96122748cb65d28c6254bbd0d5d4711c0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe loses one enchantment. If an enchantment is removed in this way, that foe also loses [[MO:growth:0:var1]] Energy.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若以此方式移除了加持，該敵人也會失去 [[MO:growth:0:var1]] 點能量。",
+      "reason": "Feedback 1649/r2720374。只有成功移除加持才使該敵人失去能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1649/variants/skill-version:gww:1649/descriptionTemplate",
+          "englishHash": "5a44ccab5f5374785dbf81cce61b04b848185548a9ae09dfc33cd3773e1e22dd",
+          "evidenceHash": "7cb54d008480ae43f18ef3599d60c1c96122748cb65d28c6254bbd0d5d4711c0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes one enchantment. Removal effect: target foe loses 4…9…10 Energy.",
+      "text": "咒文魔法。移除一項加持。若成功移除，目標敵人失去 4…9…10 點能量。",
+      "reason": "Feedback 1649/r2720374。只有成功移除加持才使該敵人失去能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1649/variants/skill-version:gww:1649/conciseDescription",
+          "englishHash": "92e76b9e43f512fabf46bb989683e0b3093f588c59fb4f9510250cc5f224e6b7",
+          "evidenceHash": "7cb54d008480ae43f18ef3599d60c1c96122748cb65d28c6254bbd0d5d4711c0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe has more than 50% Health, that foe loses all enchantments.",
+      "text": "咒文魔法。若目標敵人的體力超過 50%，便移除該敵人身上的所有加持。",
+      "reason": "Gaze of Contempt 7052/r2726491。體力門檻嚴格高於 50%。條件成立時移除全部加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7052/variants/skill-version:gww:7052/description",
+          "englishHash": "cba2be69b69e71ccc0d17d7c2566a50e90f76c842d8bf595692b9cbf62ddac29",
+          "evidenceHash": "05572baf38ea07ad8499862d5937f057260caa5de812bf9109a59362cbdf7b08"
+        }
+      ]
+    },
+    {
+      "source": "Spell. If target foe has more than 50% Health, that foe loses all enchantments.",
+      "text": "咒文魔法。若目標敵人的體力超過 50%，便移除該敵人身上的所有加持。",
+      "reason": "Gaze of Contempt 7052/r2726491。體力門檻嚴格高於 50%。條件成立時移除全部加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7052/variants/skill-version:gww:7052/descriptionTemplate",
+          "englishHash": "cba2be69b69e71ccc0d17d7c2566a50e90f76c842d8bf595692b9cbf62ddac29",
+          "evidenceHash": "05572baf38ea07ad8499862d5937f057260caa5de812bf9109a59362cbdf7b08"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes target foe's enchantments. No effect unless this foe has more than 50% Health.",
+      "text": "咒文魔法。移除目標敵人身上的所有加持。目標敵人的體力須超過 50% 才有效。",
+      "reason": "Gaze of Contempt 7052/r2726491。體力門檻嚴格高於 50%。條件成立時移除全部加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7052/variants/skill-version:gww:7052/conciseDescription",
+          "englishHash": "fa82e4378c189e29185b2c5509cadae4f583634e8e618cc77d21613c488aaad1",
+          "evidenceHash": "05572baf38ea07ad8499862d5937f057260caa5de812bf9109a59362cbdf7b08"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes an enchantment from target foe and gain 3…13…15 Energy. For 20 seconds, Inspired Enchantment is replaced with the enchantment removed from target foe.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持，並獲得 3…13…15 點能量。靈感加持會被移除的加持取代，持續 20 秒。",
+      "reason": "Inspired Enchantment 1647/r2712896。移除、獲得能量及技能替換均依固定句保留。20 秒修飾技能替換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1647/variants/skill-version:gww:1647/description",
+          "englishHash": "cd852f3b7bf5ef07046f807a90e8428cdcea7d1a6f115e8db44bd7cd5072a920",
+          "evidenceHash": "b167570dd36e3cda04bb5ca494b25fca0395a7f56e3fd22d8f0a1dead7705a60"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes an enchantment from target foe and gain [[MO:growth:0:var1]] Energy. For 20 seconds, Inspired Enchantment is replaced with the enchantment removed from target foe.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持，並獲得 [[MO:growth:0:var1]] 點能量。靈感加持會被移除的加持取代，持續 20 秒。",
+      "reason": "Inspired Enchantment 1647/r2712896。移除、獲得能量及技能替換均依固定句保留。20 秒修飾技能替換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1647/variants/skill-version:gww:1647/descriptionTemplate",
+          "englishHash": "4a54013f8658c4d8f167d86918e4d3636df886123bc96206e86dfc88b13ba18b",
+          "evidenceHash": "b167570dd36e3cda04bb5ca494b25fca0395a7f56e3fd22d8f0a1dead7705a60"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes an enchantment from target foe. Removal effects: you gain 3…13…15 Energy; this spell is replaced with that enchantment (20 seconds).",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若成功移除，你獲得 3…13…15 點能量，且此咒文會被該加持取代，持續 20 秒。",
+      "reason": "Inspired Enchantment 1647/r2712896。移除、獲得能量及技能替換均依固定句保留。20 秒修飾技能替換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1647/variants/skill-version:gww:1647/conciseDescription",
+          "englishHash": "1b05a1f7dbbe9b92283f6b510641ac1f63e4ab0780478647fa74fbdbf854e462",
+          "evidenceHash": "b167570dd36e3cda04bb5ca494b25fca0395a7f56e3fd22d8f0a1dead7705a60"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. If target touched foe is knocked down, that foe loses one enchantment.",
+      "text": "觸碰技能。若你觸碰的目標敵人已被擊倒，便移除該敵人身上的一項加持。",
+      "reason": "Lift Enchantment 16312/r2697389。目標是使用者觸碰的敵人。移除要求該敵人處於擊倒狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16312/variants/skill-version:gww:16312/description",
+          "englishHash": "5aee07f6872825ff58689c6f0051503cbe0d0e231ce3262b9a4bbdd5e922818c",
+          "evidenceHash": "d2000c75bda2da2302dd7cb1420a3a406a7bd475407f519c4b0d9c5528cadbba"
+        }
+      ]
+    },
+    {
+      "source": "Touch Skill. If target touched foe is knocked down, that foe loses one enchantment.",
+      "text": "觸碰技能。若你觸碰的目標敵人已被擊倒，便移除該敵人身上的一項加持。",
+      "reason": "Lift Enchantment 16312/r2697389。目標是使用者觸碰的敵人。移除要求該敵人處於擊倒狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16312/variants/skill-version:gww:16312/descriptionTemplate",
+          "englishHash": "5aee07f6872825ff58689c6f0051503cbe0d0e231ce3262b9a4bbdd5e922818c",
+          "evidenceHash": "d2000c75bda2da2302dd7cb1420a3a406a7bd475407f519c4b0d9c5528cadbba"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe loses one Enchantment. If you have more Enchantments than target foe, this skill has no effect.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若你身上的加持比目標敵人多，此技能無效。",
+      "reason": "Lyssa's Balance 1684/r2683801。比較雙方身上的加持數。施法者的加持數較多時無效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1684/variants/skill-version:gww:1684/description",
+          "englishHash": "760bb7bbbb659bb74912da90ca36680f1bfad939042b347ce5dc8d27a23dabde",
+          "evidenceHash": "864242f61341debc502030ac13ff66c3280ab3ec20a96682979e29d123e9f6c0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Target foe loses one Enchantment. If you have more Enchantments than target foe, this skill has no effect.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若你身上的加持比目標敵人多，此技能無效。",
+      "reason": "Lyssa's Balance 1684/r2683801。比較雙方身上的加持數。施法者的加持數較多時無效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1684/variants/skill-version:gww:1684/descriptionTemplate",
+          "englishHash": "760bb7bbbb659bb74912da90ca36680f1bfad939042b347ce5dc8d27a23dabde",
+          "evidenceHash": "864242f61341debc502030ac13ff66c3280ab3ec20a96682979e29d123e9f6c0"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes one enchantment from target foe. No effect if you have more enchantments than this foe.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若你身上的加持比該敵人多，此技能無效。",
+      "reason": "Lyssa's Balance 1684/r2683801。比較雙方身上的加持數。施法者的加持數較多時無效。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1684/variants/skill-version:gww:1684/conciseDescription",
+          "englishHash": "80797124e4120c3b5b458cb0dd66490175bba72910dce82a9f59cdadc6afdf85",
+          "evidenceHash": "864242f61341debc502030ac13ff66c3280ab3ec20a96682979e29d123e9f6c0"
+        }
+      ]
+    },
+    {
+      "source": "Stance. Remove 1 Dervish enchantment. For 1…6…7 seconds, you attack 25% faster. If an enchantment was removed, this stance lasts twice as long.",
+      "text": "態勢。移除自身 1 項神喚使加持。持續 1…6…7 秒，你的攻擊速度提高 25%。若成功移除加持，此態勢的持續時間加倍。",
+      "reason": "Pious Fury 51901/r2645528。移除自身的神喚使加持才使態勢時長加倍。攻擊速度加成依 PvE 修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51901/variants/skill-version:gww:51901/description",
+          "englishHash": "58925f98e9cbca4b76162a5ac23768aedcf79e7f49cd3690ae775f5b45f625ca",
+          "evidenceHash": "f9aefdd077b0c2b0acf98bb54de33e6419f2d4da21df58583eda2aaafccca107"
+        }
+      ]
+    },
+    {
+      "source": "Stance. Remove 1 Dervish enchantment. For [[MO:growth:0:var1]] seconds, you attack 25% faster. If an enchantment was removed, this stance lasts twice as long.",
+      "text": "態勢。移除自身 1 項神喚使加持。持續 [[MO:growth:0:var1]] 秒，你的攻擊速度提高 25%。若成功移除加持，此態勢的持續時間加倍。",
+      "reason": "Pious Fury 51901/r2645528。移除自身的神喚使加持才使態勢時長加倍。攻擊速度加成依 PvE 修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51901/variants/skill-version:gww:51901/descriptionTemplate",
+          "englishHash": "12cf8e82602ba1c0f347a2a93d5aadeb0b92107586f5080f4742bbad466b789b",
+          "evidenceHash": "f9aefdd077b0c2b0acf98bb54de33e6419f2d4da21df58583eda2aaafccca107"
+        }
+      ]
+    },
+    {
+      "source": "Stance. Remove one Dervish enchantment. For 1…4…5 seconds, you attack 25% faster. If an enchantment was removed, this stance lasts twice as long.",
+      "text": "態勢。移除自身一項神喚使加持。持續 1…4…5 秒，你的攻擊速度提高 25%。若成功移除加持，此態勢的持續時間加倍。",
+      "reason": "Pious Fury (PvP) 280565/r2645377。移除自身的神喚使加持才使態勢時長加倍。時長依 PvP 固定修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51901/variants/skill-version:gww:280565/description",
+          "englishHash": "fdc463ef8de9ca14ea7f48733411f4c7755b23dae6eb5c7c8307fd7adbf0027f",
+          "evidenceHash": "9933b53348757a1a5c3cbd6d33a8cc5f12643cd577036444e3e5b31611f10414"
+        }
+      ]
+    },
+    {
+      "source": "Stance. Remove one Dervish enchantment. For [[MO:growth:0:var1]] seconds, you attack 25% faster. If an enchantment was removed, this stance lasts twice as long.",
+      "text": "態勢。移除自身一項神喚使加持。持續 [[MO:growth:0:var1]] 秒，你的攻擊速度提高 25%。若成功移除加持，此態勢的持續時間加倍。",
+      "reason": "Pious Fury (PvP) 280565/r2645377。移除自身的神喚使加持才使態勢時長加倍。時長依 PvP 固定修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51901/variants/skill-version:gww:280565/descriptionTemplate",
+          "englishHash": "914f6f402a63000f92186d6c75c5f065521c0d7eac486a85b3a99084c7dd13f4",
+          "evidenceHash": "9933b53348757a1a5c3cbd6d33a8cc5f12643cd577036444e3e5b31611f10414"
+        }
+      ]
+    },
+    {
+      "source": "Spell. You gain 80…136…150 Health and remove 1 Dervish enchantment. If an enchantment was removed in this way, you also lose 1…3…3 hex[es].",
+      "text": "咒文魔法。你獲得 80…136…150 點體力，並移除自身 1 項神喚使加持。若以此方式移除了加持，你也會失去 1…3…3 項降咒。",
+      "reason": "Pious Restoration 14390/r2738416。體力增加與降咒移除使用獨立成長欄。移除加持只限制降咒移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14390/variants/skill-version:gww:14390/description",
+          "englishHash": "e4fc98dac18d6227eac606f9e10eb746f5f83176f73def563e6a976258f9022a",
+          "evidenceHash": "bd635877f31499ede22a749ec60f47bf4696177e9cd50f6e0faa5ff2f1441230"
+        }
+      ]
+    },
+    {
+      "source": "Spell. You gain [[MO:growth:0:var1]] Health and remove 1 Dervish enchantment. If an enchantment was removed in this way, you also lose [[MO:growth:0:var2]] hex[es].",
+      "text": "咒文魔法。你獲得 [[MO:growth:0:var1]] 點體力，並移除自身 1 項神喚使加持。若以此方式移除了加持，你也會失去 [[MO:growth:0:var2]] 項降咒。",
+      "reason": "Pious Restoration 14390/r2738416。體力增加與降咒移除使用獨立成長欄。移除加持只限制降咒移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14390/variants/skill-version:gww:14390/descriptionTemplate",
+          "englishHash": "2aac4e33d2a3bdd05bcb96e05e6da5afa29fc192a04fd57ef3b6a0abb3c55795",
+          "evidenceHash": "bd635877f31499ede22a749ec60f47bf4696177e9cd50f6e0faa5ff2f1441230"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Gain 80…136…150 Health and remove 1 Dervish enchantment. Removal effect: lose 1…3…3 hex[es].",
+      "text": "咒文魔法。獲得 80…136…150 點體力，並移除自身 1 項神喚使加持。若成功移除，你會失去 1…3…3 項降咒。",
+      "reason": "Pious Restoration 14390/r2738416。體力增加與降咒移除使用獨立成長欄。移除加持只限制降咒移除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14390/variants/skill-version:gww:14390/conciseDescription",
+          "englishHash": "65965719bb8668c2f79dc7e74ead4007e19eee6e25d20940375328b185736f4e",
+          "evidenceHash": "bd635877f31499ede22a749ec60f47bf4696177e9cd50f6e0faa5ff2f1441230"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove 5…8…9 enchantments from target foe. For each Monk enchantment removed, you lose 55…31…25 Health.",
+      "text": "咒文魔法。移除目標敵人身上的 5…8…9 項加持。每移除一項僧侶加持，你便失去 55…31…25 點體力。",
+      "reason": "Rend Enchantments 15404/r2731707。可移除各職業的加持。只有移除僧侶加持才使施法者按項失去體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15404/variants/skill-version:gww:15404/description",
+          "englishHash": "18406840d2af15864cac55d0cfcf1419c53e84d532ca1235e9c310b5e2482085",
+          "evidenceHash": "7d8ba842cc29219949805b9c5b78012704f7c0c73125783c03164e3c42dfed0b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove [[MO:growth:0:var1]] enchantments from target foe. For each Monk enchantment removed, you lose [[MO:growth:0:var2]] Health.",
+      "text": "咒文魔法。移除目標敵人身上的 [[MO:growth:0:var1]] 項加持。每移除一項僧侶加持，你便失去 [[MO:growth:0:var2]] 點體力。",
+      "reason": "Rend Enchantments 15404/r2731707。可移除各職業的加持。只有移除僧侶加持才使施法者按項失去體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15404/variants/skill-version:gww:15404/descriptionTemplate",
+          "englishHash": "e90c5efc31b32f337aae74db4ded26a0a69d8e0921d56e5a1cb7c74d7d581c24",
+          "evidenceHash": "7d8ba842cc29219949805b9c5b78012704f7c0c73125783c03164e3c42dfed0b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes 5…8…9 enchantments from target foe. Removal cost: you lose 55…31…25 Health for each Monk enchantment removed.",
+      "text": "咒文魔法。移除目標敵人身上的 5…8…9 項加持。每移除一項僧侶加持，你便失去 55…31…25 點體力。",
+      "reason": "Rend Enchantments 15404/r2731707。可移除各職業的加持。只有移除僧侶加持才使施法者按項失去體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15404/variants/skill-version:gww:15404/conciseDescription",
+          "englishHash": "afc4f11954bf0ff302fe161c12427433ab480b79136435f5601e14f001074051",
+          "evidenceHash": "7d8ba842cc29219949805b9c5b78012704f7c0c73125783c03164e3c42dfed0b"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove an enchantment from target foe and gain 3…13…15 Energy. For 20 seconds, Revealed Enchantment is replaced with the enchantment removed from target foe.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持，並獲得 3…13…15 點能量。加持顯露會被移除的加持取代，持續 20 秒。",
+      "reason": "Revealed Enchantment 1669/r2712895。固定正文指加持顯露被取代。20 秒修飾技能替換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1669/variants/skill-version:gww:1669/description",
+          "englishHash": "a96966b4acee28fd9b41da6dcb8cc34949dd507850ed858ae048748ce59397aa",
+          "evidenceHash": "1b5ab92f150289768eda944751e07fc95a4bce6e16382af735cb80839394e274"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove an enchantment from target foe and gain [[MO:growth:0:var1]] Energy. For 20 seconds, Revealed Enchantment is replaced with the enchantment removed from target foe.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持，並獲得 [[MO:growth:0:var1]] 點能量。加持顯露會被移除的加持取代，持續 20 秒。",
+      "reason": "Revealed Enchantment 1669/r2712895。固定正文指加持顯露被取代。20 秒修飾技能替換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1669/variants/skill-version:gww:1669/descriptionTemplate",
+          "englishHash": "85d5200d009cd02f50b83a137e54cdbab57c8df4bb81228b6533cf7bb322bbf7",
+          "evidenceHash": "1b5ab92f150289768eda944751e07fc95a4bce6e16382af735cb80839394e274"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes an enchantment from target foe. Removal effects: you gain 3…13…15 Energy; this spell is replaced with that enchantment (20 seconds).",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若成功移除，你獲得 3…13…15 點能量，且此咒文會被該加持取代，持續 20 秒。",
+      "reason": "Revealed Enchantment 1669/r2712895。固定正文指加持顯露被取代。20 秒修飾技能替換。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1669/variants/skill-version:gww:1669/conciseDescription",
+          "englishHash": "1b05a1f7dbbe9b92283f6b510641ac1f63e4ab0780478647fa74fbdbf854e462",
+          "evidenceHash": "1b5ab92f150289768eda944751e07fc95a4bce6e16382af735cb80839394e274"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove 1 enchantment from target foe. If an enchantment was removed, that foe suffers from Bleeding for 5…21…25 seconds.",
+      "text": "咒文魔法。移除目標敵人身上的 1 項加持。若成功移除，該敵人陷入流血，持續 5…21…25 秒。",
+      "reason": "Rip Enchantment 15407/r2606967。流血需先移除加持。成長槽是流血時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15407/variants/skill-version:gww:15407/description",
+          "englishHash": "20e746893895594decf881353b49abfa902c6427bfa76d4e326141ecbd92f8e5",
+          "evidenceHash": "80d4fcea4fff939585d563ce9048a122c612d9505b899b24ff538a30718bc0d2"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove 1 enchantment from target foe. If an enchantment was removed, that foe suffers from Bleeding for [[MO:growth:0:var1]] seconds.",
+      "text": "咒文魔法。移除目標敵人身上的 1 項加持。若成功移除，該敵人陷入流血，持續 [[MO:growth:0:var1]] 秒。",
+      "reason": "Rip Enchantment 15407/r2606967。流血需先移除加持。成長槽是流血時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15407/variants/skill-version:gww:15407/descriptionTemplate",
+          "englishHash": "98c8d94b109f4d6c165fad76dff2846c2d4faac59f6948410d47adbe792b1742",
+          "evidenceHash": "80d4fcea4fff939585d563ce9048a122c612d9505b899b24ff538a30718bc0d2"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes 1 enchantment. Removal effect: inflicts Bleeding (5…21…25 seconds).",
+      "text": "咒文魔法。移除 1 項加持。若成功移除，造成流血，持續 5…21…25 秒。",
+      "reason": "Rip Enchantment 15407/r2606967。流血需先移除加持。成長槽是流血時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15407/variants/skill-version:gww:15407/conciseDescription",
+          "englishHash": "7bf5033a3d84a42005503a0b004b156e705ef81a9a5d86874714204bc8644677",
+          "evidenceHash": "80d4fcea4fff939585d563ce9048a122c612d9505b899b24ff538a30718bc0d2"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove an enchantment from target foe. If an enchantment is removed, that foe takes 14…83…100 damage.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若成功移除，該敵人受到 14…83…100 點傷害。",
+      "reason": "Shatter Enchantment 1503/r2727771。成長槽是目標敵人所受傷害。成功移除才造成傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1503/variants/skill-version:gww:1503/description",
+          "englishHash": "566a1fae05a05910420be18da7bbab6ea7c0f02d9d0fed015e3f0defbd399d1b",
+          "evidenceHash": "cdb6a8cd3607febea3db1cdca9845b64ae1e3d72bd1b52305c7fa89af4539bc1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove an enchantment from target foe. If an enchantment is removed, that foe takes [[MO:growth:0:var1]] damage.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若成功移除，該敵人受到 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "Shatter Enchantment 1503/r2727771。成長槽是目標敵人所受傷害。成功移除才造成傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1503/variants/skill-version:gww:1503/descriptionTemplate",
+          "englishHash": "fe3b0579e5ef15fa39aa69d29786f953cb79f9ad2c45e03c455eb783772a555f",
+          "evidenceHash": "cdb6a8cd3607febea3db1cdca9845b64ae1e3d72bd1b52305c7fa89af4539bc1"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes an enchantment from target foe. Removal effect: deals 14…83…100 damage.",
+      "text": "咒文魔法。移除目標敵人身上的一項加持。若成功移除，造成 14…83…100 點傷害。",
+      "reason": "Shatter Enchantment 1503/r2727771。成長槽是目標敵人所受傷害。成功移除才造成傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1503/variants/skill-version:gww:1503/conciseDescription",
+          "englishHash": "fb9177c7ed460a907a23b00175d067b000b9576a7aab99ae8751325fd606416f",
+          "evidenceHash": "cdb6a8cd3607febea3db1cdca9845b64ae1e3d72bd1b52305c7fa89af4539bc1"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Lose all Energy. Target foe loses one enchantment.",
+      "text": "紋章。失去所有能量。移除目標敵人身上的一項加持。",
+      "reason": "Signet of Disenchantment 1682/r2683806。能量由使用者失去。目標敵人失去一項加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1682/variants/skill-version:gww:1682/description",
+          "englishHash": "9f4b36668bd9ae176be1cb5e7c99fb752391b86e6ae157130b82457a329cc373",
+          "evidenceHash": "f5b327564703e3acebbc26639c6f3d7b8832084382f2026db19a9e88886667cf"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Lose all Energy. Target foe loses one enchantment.",
+      "text": "紋章。失去所有能量。移除目標敵人身上的一項加持。",
+      "reason": "Signet of Disenchantment 1682/r2683806。能量由使用者失去。目標敵人失去一項加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1682/variants/skill-version:gww:1682/descriptionTemplate",
+          "englishHash": "9f4b36668bd9ae176be1cb5e7c99fb752391b86e6ae157130b82457a329cc373",
+          "evidenceHash": "f5b327564703e3acebbc26639c6f3d7b8832084382f2026db19a9e88886667cf"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Removes one enchantment. You lose all Energy.",
+      "text": "紋章。移除一項加持。你會失去所有能量。",
+      "reason": "Signet of Disenchantment 1682/r2683806。能量由使用者失去。目標敵人失去一項加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1682/variants/skill-version:gww:1682/conciseDescription",
+          "englishHash": "3c032e694fdad12a7ecba84ea611268614735b33eb1fc52049b79d8b7b98648c",
+          "evidenceHash": "f5b327564703e3acebbc26639c6f3d7b8832084382f2026db19a9e88886667cf"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Remove 1 Dervish enchantment. Target foe is Crippled for 5…13…15 seconds. If an enchantment was removed, all foes in the area of your target are also Crippled and this signet recharges 75% faster.",
+      "text": "紋章。移除自身 1 項神喚使加持。目標敵人陷入殘廢，持續 5…13…15 秒。若成功移除加持，目標所在區域內的所有敵人也會陷入殘廢，且此紋章的冷卻速度提高 75%。",
+      "reason": "Signet of Pious Restraint 51906/r2739042。75% 加速及目標所在區域的群體效果均以移除加持為條件。PvE 固定修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51906/variants/skill-version:gww:51906/description",
+          "englishHash": "4c63c502dcd832ab97f482c180fa13c737d61754e47049745a7812bb1ae88cf1",
+          "evidenceHash": "e63ec0b282acb6c87ef6b8ecda3c3a3fe54a6db0d0904f8b60830e9aa6d26898"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Remove 1 Dervish enchantment. Target foe is Crippled for [[MO:growth:0:var1]] seconds. If an enchantment was removed, all foes in the area of your target are also Crippled and this signet recharges 75% faster.",
+      "text": "紋章。移除自身 1 項神喚使加持。目標敵人陷入殘廢，持續 [[MO:growth:0:var1]] 秒。若成功移除加持，目標所在區域內的所有敵人也會陷入殘廢，且此紋章的冷卻速度提高 75%。",
+      "reason": "Signet of Pious Restraint 51906/r2739042。75% 加速及目標所在區域的群體效果均以移除加持為條件。PvE 固定修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51906/variants/skill-version:gww:51906/descriptionTemplate",
+          "englishHash": "6b8ec5c4239be53bf69698899f21c733ad2cf5b07e399dcad4034516a3bbdbe3",
+          "evidenceHash": "e63ec0b282acb6c87ef6b8ecda3c3a3fe54a6db0d0904f8b60830e9aa6d26898"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Inflicts Crippled condition (5…13…15 seconds). Remove 1 of your Dervish enchantments. Removal effect: also causes Cripple to foes in the area of your target and recharges 75% faster.",
+      "text": "紋章。造成殘廢病症，持續 5…13…15 秒。移除自身 1 項神喚使加持。若成功移除，也使目標所在區域內的敵人陷入殘廢，並使此紋章的冷卻速度提高 75%。",
+      "reason": "Signet of Pious Restraint 51906/r2739042。75% 加速及目標所在區域的群體效果均以移除加持為條件。PvE 固定修訂。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51906/variants/skill-version:gww:51906/conciseDescription",
+          "englishHash": "10798873388fb1728436d46dc29df1bca882b4724f37c0215a75b630d4b32e0b",
+          "evidenceHash": "e63ec0b282acb6c87ef6b8ecda3c3a3fe54a6db0d0904f8b60830e9aa6d26898"
+        }
+      ]
+    },
+    {
+      "source": "Signet. For each hex on target foe, that foe loses one enchantment.",
+      "text": "紋章。目標敵人身上每有一項降咒，便移除其身上的一項加持。",
+      "reason": "Signet of Twilight 16273/r2739138。依同一目標的降咒數逐項移除加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16273/variants/skill-version:gww:16273/description",
+          "englishHash": "61a3ad1a3d78956c03b83979ded396ccbfe4c3dd69b29e9248a9ee1a0275709c",
+          "evidenceHash": "83cb9fd1e5e236f00dbaf0f4ec84a87a3e685660a09e75d0bb9a0467e2dd8493"
+        }
+      ]
+    },
+    {
+      "source": "Signet. For each hex on target foe, that foe loses one enchantment.",
+      "text": "紋章。目標敵人身上每有一項降咒，便移除其身上的一項加持。",
+      "reason": "Signet of Twilight 16273/r2739138。依同一目標的降咒數逐項移除加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16273/variants/skill-version:gww:16273/descriptionTemplate",
+          "englishHash": "61a3ad1a3d78956c03b83979ded396ccbfe4c3dd69b29e9248a9ee1a0275709c",
+          "evidenceHash": "83cb9fd1e5e236f00dbaf0f4ec84a87a3e685660a09e75d0bb9a0467e2dd8493"
+        }
+      ]
+    },
+    {
+      "source": "Signet. Removes one enchantment for each hex on target foe.",
+      "text": "紋章。目標敵人身上每有一項降咒，便移除其身上的一項加持。",
+      "reason": "Signet of Twilight 16273/r2739138。依同一目標的降咒數逐項移除加持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16273/variants/skill-version:gww:16273/conciseDescription",
+          "englishHash": "f2c2d85c4b15b902eb7802f4011de27b02fd4cfdef81ce3c3b88fe49ce71333c",
+          "evidenceHash": "83cb9fd1e5e236f00dbaf0f4ec84a87a3e685660a09e75d0bb9a0467e2dd8493"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove 0…2…2 enchantments from target foe. If an enchantment is removed, you steal 5…53…65 Health.",
+      "text": "咒文魔法。移除目標敵人身上的 0…2…2 項加持。若成功移除了加持，你便偷取 5…53…65 點體力。",
+      "reason": "Strip Enchantment 1776/r2684283。獨立成長槽各指移除項數及偷取體力。成功移除是偷取的條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1776/variants/skill-version:gww:1776/description",
+          "englishHash": "b2f94cf6da249c27296cc7d537340e2a3337a3ef9c8c1543a7f8419778538cfe",
+          "evidenceHash": "5cde2d3f6a54961b88e05116005e0f5c52994b5b181121b6bac3e10b8a825b52"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Remove [[MO:growth:0:var1]] enchantments from target foe. If an enchantment is removed, you steal [[MO:growth:0:var2]] Health.",
+      "text": "咒文魔法。移除目標敵人身上的 [[MO:growth:0:var1]] 項加持。若成功移除了加持，你便偷取 [[MO:growth:0:var2]] 點體力。",
+      "reason": "Strip Enchantment 1776/r2684283。獨立成長槽各指移除項數及偷取體力。成功移除是偷取的條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1776/variants/skill-version:gww:1776/descriptionTemplate",
+          "englishHash": "d50e683f49b9abf33c3bb7c6a981d0cbee5fdaaea67c81bc8f8b93fd554234e2",
+          "evidenceHash": "5cde2d3f6a54961b88e05116005e0f5c52994b5b181121b6bac3e10b8a825b52"
+        }
+      ]
+    },
+    {
+      "source": "Spell. Removes 0…2…2 enchantments from target foe. Removal effect: you steal 5…53…65 Health.",
+      "text": "咒文魔法。移除目標敵人身上的 0…2…2 項加持。若成功移除了加持，你便偷取 5…53…65 點體力。",
+      "reason": "Strip Enchantment 1776/r2684283。獨立成長槽各指移除項數及偷取體力。成功移除是偷取的條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1776/variants/skill-version:gww:1776/conciseDescription",
+          "englishHash": "b199693efb67c9e9924c7609474678c287cdf75d57bf38691ec13ef7085b795e",
+          "evidenceHash": "5cde2d3f6a54961b88e05116005e0f5c52994b5b181121b6bac3e10b8a825b52"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. You remove 1 Dervish enchantment. If an enchantment was removed, you inflict a Deep Wound for 3…9…10 seconds. You suffer from Weakness for 10 seconds if an enchantment is not removed.",
+      "text": "鐮刀攻擊技能。移除自身 1 項神喚使加持。若成功移除，你便造成重傷，持續 3…9…10 秒。若未移除加持，你會陷入虛弱，持續 10 秒。",
+      "reason": "Wearying Strike 14074/r2684212。只在移除成功時造成重傷。未移除時由使用者承受 10 秒虛弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14074/variants/skill-version:gww:14074/description",
+          "englishHash": "df8bc3c34674bfebc3d6438508db612c4d47bc7975a0e1cedcbb2104955047f8",
+          "evidenceHash": "873288212ada1ded6ccc178a7220ed198bb9379f62fd2a241b55a6e8b44ff212"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. You remove 1 Dervish enchantment. If an enchantment was removed, you inflict a Deep Wound for [[MO:growth:0:var1]] seconds. You suffer from Weakness for 10 seconds if an enchantment is not removed.",
+      "text": "鐮刀攻擊技能。移除自身 1 項神喚使加持。若成功移除，你便造成重傷，持續 [[MO:growth:0:var1]] 秒。若未移除加持，你會陷入虛弱，持續 10 秒。",
+      "reason": "Wearying Strike 14074/r2684212。只在移除成功時造成重傷。未移除時由使用者承受 10 秒虛弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14074/variants/skill-version:gww:14074/descriptionTemplate",
+          "englishHash": "0bf1ce102acacca1181ea8fdf29bc914b40f0d3623567010b2b8f9bdedaf91f4",
+          "evidenceHash": "873288212ada1ded6ccc178a7220ed198bb9379f62fd2a241b55a6e8b44ff212"
+        }
+      ]
+    },
+    {
+      "source": "Scythe Attack. Remove 1 Dervish Enchantment. Removal Effect: Inflicts Deep Wound condition (3…9…10 seconds). You are Weakened (10 seconds) if an enchantment is not lost.",
+      "text": "鐮刀攻擊技能。移除自身 1 項神喚使加持。若成功移除，造成重傷病症，持續 3…9…10 秒。若未失去加持，你會陷入虛弱，持續 10 秒。",
+      "reason": "Wearying Strike 14074/r2684212。只在移除成功時造成重傷。未移除時由使用者承受 10 秒虛弱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14074/variants/skill-version:gww:14074/conciseDescription",
+          "englishHash": "8f0e6de20f5b64874f1945d19db59878b6ab417be35951846e0f1644d7c26357",
+          "evidenceHash": "873288212ada1ded6ccc178a7220ed198bb9379f62fd2a241b55a6e8b44ff212"
+        }
+      ]
+    }
+  ]
+}

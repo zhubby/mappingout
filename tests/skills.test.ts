@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖技能查询、版本与效果类型。
- * [OUTPUT]: 验证稳定技能分面、布尔查询与嵌套效果隔离。
+ * [OUTPUT]: 验证稳定技能分面、简繁数量别名、布尔查询与效果隔离。
  * [POS]: 技能检索语义回归；测试真实解析器而非模拟查询结果。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -17,6 +17,14 @@ function variant(id:string,energy:number|null,recharge:number|null,effects:Skill
 function catalog(variants:SkillVariant[]):SkillCatalog{return {version:1,referenceVersion:'test',skills:[{id:'skill:1',name:'治疗纹章',englishName:'Healing Signet',legacyEntryIds:[],variants}],resourceIcons:[],tracks:[],coverage:{discovered:1,included:1,variants:variants.length,excluded:0,dynamicEffects:0}};}
 const options={levels:{attribute:12,titles:{}}};
 describe('skill query language',()=>{
+ it.each(['数量','數量'])('matches the displayed %s in both metric and unit value filters',(label)=>{
+  const count={...effect('cap',{fixed:1},'count'),unit:'count',axisKind:'fixed' as const};
+  const points={...effect('health',{fixed:1},'other'),axisKind:'fixed' as const};
+  const data=catalog([variant('pve',5,10,[count,points])]);
+  for(const query of [`effect:(metric:${label} unit:${label} value=1)`,`${label}=1`]){
+   expect(searchSkills(data,query,options)[0]?.effects.pve.map(e=>e.id)).toEqual(['cap']);
+  }
+ });
  it('accepts Traditional and historical numeric point units equally',()=>{
   const data=catalog([variant('pve',5,10,[])]);
   expect(searchSkills(data,'能量>=5點',options)).toEqual(searchSkills(data,'能量>=5点',options));

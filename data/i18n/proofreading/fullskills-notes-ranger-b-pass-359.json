@@ -1,0 +1,501 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "* This skill creates a Spirit of Favorable Winds.\n* Favorable Winds also lowers the arrow arc, though less than Read the Wind.\n* When used in conjunction with Read the Wind, the bonus damage stacks. Arrow arc reduction and speed increase only stack when Favorable Winds is applied last.",
+      "text": "* 此技能會創造 Spirit of Favorable Winds。\n* Favorable Winds 也會壓低箭矢彈道，幅度小於風之解讀。\n* 與風之解讀同時使用時，額外傷害會疊加。只有最後套用 Favorable Winds，壓低彈道和增加箭速的效果才會疊加。",
+      "reason": "Favorable Winds 2223/r2739626。區分傷害疊加與箭速彈道須按順序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2223/variants/skill-version:gww:2223/notes/0",
+          "englishHash": "a61abf775be10272fcf3eaf25377936ffa58811e7f73062d476cc2bf16725b3c",
+          "evidenceHash": "9bc3b245c3f8074727041477587a92bce3cd9b821dfaac93c495c74b63a2f32f"
+        }
+      ]
+    },
+    {
+      "source": "* The attack speed boost can help to land time sensitive pet attacks (Disrupting Lunge or Bestial Pounce, for example).\n\nCannot be used while activating another skill.",
+      "text": "* 攻速加成有助於在適當時機命中擾亂衝刺或野獸突襲等講求時機的寵物攻擊。\n\n啟動其他技能時無法使用。",
+      "reason": "Feral Aggression 51920/r2733285。保留攻速兩個例子和啟動限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51920/variants/skill-version:gww:51920/notes/0",
+          "englishHash": "227f1b0aa5c84564f774abcd0e92ed4eed55b0008daf88b714939a891d448ba6",
+          "evidenceHash": "a974e3c99a67e671b85b5b7b9bdc5ebf14942f51fbb09dd7ab0cd65ecff1f084"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Cannot be used while activating another skill.",
+      "text": "異常：啟動其他技能時無法使用。",
+      "reason": "Feral Aggression 51920/r2733285。不可在啟動其他技能期間使用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51920/variants/skill-version:gww:51920/notes/1",
+          "englishHash": "4b84210acaa0b85080a94554064e53004550423b6f93068b29247e3415f20ed3",
+          "evidenceHash": "a974e3c99a67e671b85b5b7b9bdc5ebf14942f51fbb09dd7ab0cd65ecff1f084"
+        }
+      ]
+    },
+    {
+      "source": "* This skill gives 1 strike of adrenaline regardless of Beast Mastery rank.",
+      "text": "* 不論野獸支配等級，此技能都會提供 1 擊怒氣。",
+      "reason": "Ferocious Strike 1254/r2733136。保留固定值和屬性無關。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1254/variants/skill-version:gww:1254/notes/0",
+          "englishHash": "247eafbbab99d49c426c28e1d29ce22cdb1310db345ead4f15a7c5e65382ed95",
+          "evidenceHash": "a1552ab98745c11f6e4392486b41cdc0f0fb16b5249f6004c3a146540bb344b1"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Fertile Season.\n* In PvE, this skill can be used before engaging groups of foes using armor-respecting damage (notably groups of elementalists and elementalist bosses), as it provides a minor anti-spike effect.",
+      "text": "* 此技能會創造 Spirit of Fertile Season。\n* 在 PvE 遭遇會造成受護甲減免傷害的敵群前可先施展，例如元素使群或元素使頭目。此技能可小幅減輕集中爆發傷害。",
+      "reason": "Fertile Season 2830/r2733142。保留模式、施放時點、傷害類型、敵群與幅度。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2830/variants/skill-version:gww:2830/notes/0",
+          "englishHash": "ae18eddcc1ebb5d37cd80ed52a84a2f71cf85c5d25edf14ecabfa2244aef5332",
+          "evidenceHash": "9a023aa55886f5a06932ae20b1aa4894cb86a6c43954d2a8c055d2a29dbfbaa3"
+        }
+      ]
+    },
+    {
+      "source": "*Works well with preparations like Ignite Arrows, Kindle Arrows, and Glass Arrows.\n*Consider using with Brutal Weapon for increased damage, since it also requires that you are not enchanted.",
+      "text": "* 可搭配爆烈箭、火箭或玻璃箭等準備技能。\n* 也可搭配殘暴武裝增加傷害，因為它也要求你未受到加持。",
+      "reason": "Forked Arrow 1241/r2683498。保留三種準備技能及武裝加成共同前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1241/variants/skill-version:gww:1241/notes/0",
+          "englishHash": "930bcd76dec1470ced0c0cfd03b32f7d532a2e0399f77be016ede1aac28601d7",
+          "evidenceHash": "a83d503e1b2cbb288022475ba1a745faa034f807cd3d03e04478ecb303a2a922"
+        }
+      ]
+    },
+    {
+      "source": "bug: Eternal Aura can be cast while under the effects of Frozen Soil.",
+      "text": "錯誤：受凍土影響時仍可施放 Eternal Aura。",
+      "reason": "Frozen Soil 6573/r2731262。保留施放例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6573/variants/skill-version:gww:6573/notes/1",
+          "englishHash": "6ad5f33f2519d1e568da82a02a027428999f13db2b9da4db6aba8cc03d4b48a9",
+          "evidenceHash": "dc951a1b9a4c47f921001abfc016fb5436bef74a97ba14762d192f6e621cefa8"
+        }
+      ]
+    },
+    {
+      "source": "bug: Does not properly convert the physical damage of certain skills (notably: Ebon Vanguard Sniper Support and Veil of Thorns). As a result, the skill chain will not trigger the conditional effects of other skills that depend on fire damage (in particular, for Intensity).",
+      "text": "錯誤：此技能無法正確轉換部分技能的物理傷害，例如 Ebon Vanguard Sniper Support 和荊棘遮罩。這類技能連段無法觸發其他技能依賴火焰傷害的條件效果，尤其是 Intensity。",
+      "reason": "Greater Conflagration 4087/r2731263。保留未轉換傷害、兩種來源及後續火焰門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4087/variants/skill-version:gww:4087/notes/2",
+          "englishHash": "80b17561bcbd88d53cdb560cdb33688ea482ace5aaf9db76a55141d12f3562ef",
+          "evidenceHash": "b0a53b96c5b972a061e1d1441711b0e0c4071087bec9be609b9524c7ae519852"
+        }
+      ]
+    },
+    {
+      "source": "* The life stealing effect is applied first, and therefore has an effect only if your pet is alive at casting.\n* This skill can be activated without having a pet. It then acts as a simple self heal.\n* This skill has no aftercast delay.",
+      "text": "* 先結算偷取體力，只有施放時寵物仍存活才會生效。\n* 沒有寵物也可啟動此技能，此時只會治療自己。\n* 此技能沒有施放後延遲。",
+      "reason": "Heal as One 2832/r2686555。保留先行結算、兩種寵物狀態及延遲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2832/variants/skill-version:gww:2832/notes/0",
+          "englishHash": "d142843ca8a4c8cf7c72038d1737b019cb5741cc2bff32af49b3b84a4d9d2d59",
+          "evidenceHash": "e8a10b5dbf4f283a62be5bedca2cd343084a0fd70b93d86c545ad3ab1fdde7b9"
+        }
+      ]
+    },
+    {
+      "source": "Although allied spirits will display this skill's animation effect, they will not be healed (since spirits are never affected by healing).",
+      "text": "友方的靈會顯示此技能的動畫效果，但不會受到治療。靈不受治療效果影響。",
+      "reason": "Healing Spring 6575/r2738061。區分動畫顯示及治療結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6575/variants/skill-version:gww:6575/notes/0",
+          "englishHash": "c4ccb96e45d7985b4f595fcf5c6eb857e260ab688ecddd6a7d3b24775c5e8239",
+          "evidenceHash": "0042f69f2ec02356ab0f693ad022766db7d2633d9caf04c6b5dfb89c466a6236"
+        }
+      ]
+    },
+    {
+      "source": "bug: Although allied spirits will display this skill's animation effect, they will not be healed (since spirits are never affected by healing).",
+      "text": "錯誤：友方的靈會顯示此技能的動畫效果，但不會受到治療。靈不受治療效果影響。",
+      "reason": "Healing Spring 6575/r2738061。保留靈、動畫及治療例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6575/variants/skill-version:gww:6575/notes/1",
+          "englishHash": "fc311c323f5756ce964d34337e479602e6a1265b939c3d47efa393bef87911d3",
+          "evidenceHash": "0042f69f2ec02356ab0f693ad022766db7d2633d9caf04c6b5dfb89c466a6236"
+        }
+      ]
+    },
+    {
+      "source": "*Pet attacks are considered attack skills.",
+      "text": "* 寵物攻擊視為攻擊技能。",
+      "reason": "Heket's Rampage 2833/r2664622。保留寵物技能歸類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2833/variants/skill-version:gww:2833/notes/0",
+          "englishHash": "faeaec153339295ae11e99b61810db4b6d10da1accd573755e4206177991b423",
+          "evidenceHash": "f3253c3036dac974623ae1b87f133e71e9b187fbb3175310a5dee7c4ccf28f72"
+        }
+      ]
+    },
+    {
+      "source": "* Incendiary Arrows is the only bow attack that can hit several foes without removing the current preparation, which can be useful to:\n**Spread conditions more easily with Apply Poison or Barbed Arrows. \n**Trigger damage from Ignite Arrows on each of several foes hit.\n**Interrupt more foes with Disrupting Accuracy.\n* The attack will also hit foes behind you, if these foes are in nearby range of the target.",
+      "text": "* Incendiary Arrows 是唯一可命中多名敵人，又不移除現有準備技能的弓術攻擊。可用來達成以下效果。\n** 用塗毒或倒刺箭更容易散佈病症。\n** 每名被命中的敵人都可觸發爆烈箭傷害。\n** 用精準中斷打斷更多敵人。\n* 你身後的敵人若也在目標的附近範圍內，仍會被擊中。",
+      "reason": "Incendiary Arrows 4092/r2727141。保持唯一性、三種用途和以目標為中心的附近範圍。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4092/variants/skill-version:gww:4092/notes/0",
+          "englishHash": "c3d6da8c31b4576d5680c42c46118e90ee91600b52b0c8848ee9a397fd6a93dc",
+          "evidenceHash": "3af1ce967461397a2af5efb1036f4d19e968880a89e9bf458b81b1c85a681a24"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Infuriating Heat.\n*Soothing can be used to stop foes gaining the advantage of Infuriating Heat.\n*At 30 seconds with zero rank in Expertise, it can be maintained by any profession.\nDoes not double adrenaline gain from all sources as stated, but rather gives one additional strike of adrenaline per attack. Despite this, it still does not stack with other skills that increase the rate of adrenaline gain, such as \"For Great Justice!\" or Weapon of Fury, but stacks additively with Mark of Fury or Dark Fury.",
+      "text": "* 此技能會創造 Spirit of Infuriating Heat。\n* 可用緩和防止敵人享有 Infuriating Heat 的好處。\n* 專精為零時仍可持續 30 秒，因此任何職業都能維持。\n技能說明寫的是所有來源的怒氣都加倍。實際是每次攻擊額外獲得一擊怒氣。儘管如此，它仍不會與「For Great Justice!」或狂暴武裝等提高怒氣獲取速度的技能疊加，但可與狂暴印記或暗黑憤怒以加法疊加。",
+      "reason": "Infuriating Heat 148278/r2738735。保留 PvE 怒氣實效、疊加分組與維持時長。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:148278/variants/skill-version:gww:148278/notes/0",
+          "englishHash": "5009955702b54768b610591f60bf6bba98dde89ba3866823cffe0d7bbe7b8c3b",
+          "evidenceHash": "fb5872c9c9dc34ce78c50fbf13b08574b26f5b7b280b0c0280b39658c22cf6b4"
+        }
+      ]
+    },
+    {
+      "source": "bug: Does not double adrenaline gain from all sources as stated, but rather gives one additional strike of adrenaline per attack. Despite this, it still does not stack with other skills that increase the rate of adrenaline gain, such as \"For Great Justice!\" or Weapon of Fury, but stacks additively with Mark of Fury or Dark Fury.",
+      "text": "錯誤：技能說明寫的是所有來源的怒氣都加倍。實際是每次攻擊額外獲得一擊怒氣。儘管如此，它仍不會與「For Great Justice!」或狂暴武裝等提高怒氣獲取速度的技能疊加，但可與狂暴印記或暗黑憤怒以加法疊加。",
+      "reason": "Infuriating Heat 148278/r2738735。保留 PvE 怒氣實效與兩種疊加分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:148278/variants/skill-version:gww:148278/notes/1",
+          "englishHash": "faa50ca0404dccf6e8f9b48ae1e45baf6af1ed9793a72f7a3809eac13e32b0c2",
+          "evidenceHash": "fb5872c9c9dc34ce78c50fbf13b08574b26f5b7b280b0c0280b39658c22cf6b4"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Infuriating Heat.\n*Soothing can be used to stop foes gaining the advantage of Infuriating Heat.\n*At 30 seconds with zero rank in Expertise, it can be maintained by any profession.",
+      "text": "* 此技能會創造 Spirit of Infuriating Heat。\n* 可用緩和防止敵人享有 Infuriating Heat 的好處。\n* 專精為零時仍可持續 30 秒，因此任何職業都能維持。",
+      "reason": "Infuriating Heat (PvP) 321772/r2738647。只保留 PvP 固定來源所列的三項。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:148278/variants/skill-version:gww:321772/notes/0",
+          "englishHash": "7ee0cbce15b7741b3ec85ebd0a6a7e9a58524655ef74b79b6bef90b605510057",
+          "evidenceHash": "19e34a7e331bd974ea520b0abce44309f95b786a7c02dc0bebe6e274798d053c"
+        }
+      ]
+    },
+    {
+      "source": "*Works well with skills that increases chance of landing a critical hit, such as \"Go for the Eyes!\" or Critical Eye.\n* In PvE, one may consider using a Bow Grip of the Assassin to increase the chance for a critical hit.",
+      "text": "* 可搭配「攻擊要害！」或致命之眼等提高暴擊機率的技能。\n* 在 PvE 中，可用 Bow Grip of the Assassin 提高暴擊機率。",
+      "reason": "Keen Arrow 1242/r2733267。保留兩種技能搭配和 PvE 武器強化。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1242/variants/skill-version:gww:1242/notes/0",
+          "englishHash": "9faccc35eb38e4bf4b1e9aaa253a5021b6e87e14d269cd7aa022f417744ce366",
+          "evidenceHash": "f97f012de30b73aa0143a886a002fa041148dbbe34f28f27919fd5165818ac60"
+        }
+      ]
+    },
+    {
+      "source": "*Synergizes well with skills that increases chance of landing a critical hit, such as \"Go for the Eyes!\" or Critical Eye.",
+      "text": "* 可搭配「攻擊要害！」或致命之眼等提高暴擊機率的技能。",
+      "reason": "Keen Arrow (PvP) 240764/r2738452。保持 PvP 技能搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1242/variants/skill-version:gww:240764/notes/0",
+          "englishHash": "d0e3530416294256ad3e1357b2ad283d6501f740a7471e7988beea68439330b2",
+          "evidenceHash": "fd69eed94f2526e08b9ca43d2fddb38d7e143de094cb0f9dd02eb851be5e16c7"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Laceration.\n* Renew the spirit when foes are under 90% health in order to get both the bleeding condition and the health degeneration.\n**Alternatively, destroy the spirit before renewing it with skills such as Spirit to Flesh or Feast of Souls to ensure your allies won't be affected.\n**Using this you can maintain both effects on a large number of foes at 10 beast mastery",
+      "text": "* 此技能會創造 Spirit of Laceration。\n* 若敵人體力低於 90%，重新召喚該靈可同時取得流血及體力衰減效果。\n** 也可先用生靈之血或生靈饗宴等技能摧毀該靈，再重新召喚，確保盟友不受影響。\n** 野獸支配 10 級時，這樣可以讓大量敵人同時持續受到兩種效果。",
+      "reason": "Lacerate 2834/r2731265。保留 90% 門檻、前後兩靈、盟友避開與屬性等級。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2834/variants/skill-version:gww:2834/notes/0",
+          "englishHash": "5a89106ffaedc23e18dd0cda2fb13ad638b0f3765ad6b4fd824ca83333f5380f",
+          "evidenceHash": "9dc612b6812443ec306d731633e459ea1b1ef3b0a9ad3d4309658ed451aa06f1"
+        }
+      ]
+    },
+    {
+      "source": "* Heroes will use this to interrupt any skill, not just spells.\n* This skill will only disable a spell if the spell is interrupted.",
+      "text": "* 英雄會用此技能中斷任何技能，包含魔法。\n* 只有成功中斷魔法，才會停用該魔法。",
+      "reason": "Magebane Shot 3642/r2646587。區分英雄中斷範圍及魔法停用條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3642/variants/skill-version:gww:3642/notes/0",
+          "englishHash": "676389d3d214a44955982e17b5a12b6177c18e811392a1ad7e3cc959f7176d85",
+          "evidenceHash": "7fc48234a6373ae108e744d4f8df7f810886b38a6bdec11ad7f9ada7d68bb35f"
+        }
+      ]
+    },
+    {
+      "source": "* Even at 0 Expertise, using this skill with a flatbow or shortbow will be as if you had +7.5 pips of energy regeneration on top of your base energy regeneration if all attacks hit.\n* Provides large potential energy returns with attacks that fire multiple arrows (such as Forked Arrow, Dual Shot, and Triple Shot).\n* Asuran Scan can eliminate the chance of missing or being blocked.",
+      "text": "* 即使專精為 0，使用平弓或短弓時，若每次攻擊都命中，就等同在基礎能量再生上增加 +7.5 格。\n* 若用雙箭、雙重箭或 Triple Shot 等射出多支箭矢的攻擊，可能返還大量能量。\n* Asuran Scan 可避免未命中或被格擋。",
+      "reason": "Marksman's Wager 4083/r2720389。保留零專精、命中假設、兩種弓、再生等效和命中保證。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4083/variants/skill-version:gww:4083/notes/0",
+          "englishHash": "978b83966d4fae8c556f2e29b72b882425da56feea05c3a5ab9bef3882b7cfa5",
+          "evidenceHash": "8153c372ffc8a5e74a099f13a7114ebd1e3b4bfe948ab3062e538d3175ceb81d"
+        }
+      ]
+    },
+    {
+      "source": "bug: The pet does not actually attack nearby foes when this skill is used, but instead deals a flat 5...20 damage to target and nearby foes in a separate packet. \n*The damage to nearby foes is not increased by Feral Aggression, \"Together as One!\" or Ebon Battle Standard of Honor. Heal as One does not cause extra life steal and Predatory Bond does not heal for each affected foe.",
+      "text": "錯誤：寵物使用此技能時不會實際攻擊附近敵人。目標及其附近敵人會收到獨立的一筆 5...20 點固定傷害。\n* Feral Aggression、「Together as One!」或 Ebon Battle Standard of Honor 不會提高對附近敵人的傷害。Heal as One 不會額外偷取體力，獵殺連結也不會按每名受影響的敵人各自治療。",
+      "reason": "Melandru's Assault 2840/r2733135。區分攻擊和單獨傷害事件，保留數列和五種互動。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2840/variants/skill-version:gww:2840/notes/1",
+          "englishHash": "a43589c2ee6850d05d9de0a6c738867af4ae2f80f076a454afe8da709fb03a7c",
+          "evidenceHash": "438fb1a0100a4b97293cab90024dbcfa61b0f1f8ed001cdee9a653aea113979a"
+        }
+      ]
+    },
+    {
+      "source": "* If both conditions are applied, crippled covers bleeding.",
+      "text": "* 若同時施加兩種病症，殘廢會覆蓋流血。",
+      "reason": "Melandru's Shot 2214/r2738341。保留兩病症同時條件和覆蓋順序。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2214/variants/skill-version:gww:2214/notes/0",
+          "englishHash": "66b90c5866c015aedb07e12b0e41ee4d77811c845ab385355075082e9680c048",
+          "evidenceHash": "6596963b750d94ab8aa502ebb850152b0949416f2d3cc77402aa73f28d77c0cb"
+        }
+      ]
+    },
+    {
+      "source": "* If both conditions are applied, crippled covers bleeding.",
+      "text": "* 若同時施加兩種病症，殘廢會覆蓋流血。",
+      "reason": "Melandru's Shot (PvP) 321737/r2738521。PvP 原文保留同一條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2214/variants/skill-version:gww:321737/notes/0",
+          "englishHash": "66b90c5866c015aedb07e12b0e41ee4d77811c845ab385355075082e9680c048",
+          "evidenceHash": "7362165d0b3c0978614af1bde955a4dc4995645f1541081e25292fad8d5e1cd8"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Muddy Terrain.\n* This skill cancels the natural Movement Speed bonus foes receive in Hard mode.\n* The \"non-spirit\" part of the description is usually unneeded since most spirits cannot move anyway (see talk page).",
+      "text": "* 此技能會創造 Spirit of Muddy Terrain。\n* 此技能會取消敵人在困難模式中本來具有的移速加成。\n* 說明中的「非靈」通常是多餘的，因為多數靈本來就無法移動。見討論頁。",
+      "reason": "Muddy Terrain 6584/r2731266。保留召喚、困難模式與不能移動的多數靈。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6584/variants/skill-version:gww:6584/notes/0",
+          "englishHash": "a36495d39084896fadfdf7ae373a8e11b8dbc7d909449ae7e8d7ac5670a3bac7",
+          "evidenceHash": "5a2dcf1fd7a23e00edc9aab08c811b62daccbfa0c210c2e5c216ea5c90d32054"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Nature's Renewal.\n* Combines well with Tranquility for an enchantment hostile environment; however, this combo has negligible effect on teardown-focused dervishes.",
+      "text": "* 此技能會創造 Spirit of Nature's Renewal。\n* 搭配寧靜可大幅限制加持，但對以移除自身加持為主的神喚使幾乎沒有影響。",
+      "reason": "Nature's Renewal 6586/r2742627。保留對加持的組合封鎖與特定配裝例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6586/variants/skill-version:gww:6586/notes/0",
+          "englishHash": "1d362d2296838b617c613e8e8bd96aff8c31df5a336733d3fbeafbe51e41409e",
+          "evidenceHash": "bc3b2090a5e88c98121433f7876cdb8f0ca4a2cd85ff52fff9a67bbe0242e157"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Nature's Renewal.\n* Combines well with Tranquility for an enchantment hostile environment; however, this combo has negligible effect on teardown-focused dervishes.",
+      "text": "* 此技能會創造 Spirit of Nature's Renewal。\n* 搭配寧靜可大幅限制加持，但對以移除自身加持為主的神喚使幾乎沒有影響。",
+      "reason": "Nature's Renewal (PvP) 321778/r2738641。PvP 固定頁保留同一配合及效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6586/variants/skill-version:gww:321778/notes/0",
+          "englishHash": "1d362d2296838b617c613e8e8bd96aff8c31df5a336733d3fbeafbe51e41409e",
+          "evidenceHash": "04c45f3705d32ae34cd0bb07c445bdacc5280488e8b2930944e3830fe814d8c6"
+        }
+      ]
+    },
+    {
+      "source": "*This skill requires your pet to be alive to activate.",
+      "text": "* 寵物必須存活，才能啟動此技能。",
+      "reason": "Never Rampage Alone 41113/r2732695。保留寵物存活前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41113/variants/skill-version:gww:41113/notes/0",
+          "englishHash": "9cf471f707f122bb3318840dcd6e53af42312a45c54d49931846922fd77d1b03",
+          "evidenceHash": "c664bf37f5e606914420278838073a60a23b65da5fe4aad3a5bedafffc80b3fb"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Pestilence.",
+      "text": "* 此技能會創造 Spirit of Pestilence。",
+      "reason": "Pestilence 6587/r2731268。保留固定召喚物名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6587/variants/skill-version:gww:6587/notes/0",
+          "englishHash": "bd16830d67f0d06aeefc9ed03930c1b15338a008c0b9a8255f70bb4645c19624",
+          "evidenceHash": "3b87e9e37e98968e9718abadb09aaf8f57d67034927ec8e890213540e0fd97ed"
+        }
+      ]
+    },
+    {
+      "source": "* Like other bow attacks, this skill's range is affected by height and by the style of bow wielded.",
+      "text": "* 如同其他弓術攻擊，此技能的射程受高度和使用的弓種影響。",
+      "reason": "Point Blank Shot 6521/r2733124。兩種射程來源皆保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6521/variants/skill-version:gww:6521/notes/0",
+          "englishHash": "1d45f9088fec52bdf2a1b43bcdcff974792a21c49da299d993a9917f505e4e58",
+          "evidenceHash": "4497e28e56160bfafc6433001bfa93cacc53205c19d02b43fc69dfe68ffe6def"
+        }
+      ]
+    },
+    {
+      "source": "*Apply Poison allows to spread poison more often and more importantly without taking the elite slot. Bring Poison Arrow only if you are planning on using another preparation.\n* Poison Arrow and Quick Shot are tied for the lowest recharge of bow attack skills that don't remove a preparation, making them potentially effective to trigger the effects of anthems, songs and damage from Expert Focus.",
+      "text": "* 塗毒能更頻繁地散佈中毒，也不會占用精英技能欄。只有打算使用其他準備技能時，才建議攜帶 Poison Arrow。\n* 在不移除準備技能的弓術攻擊中，Poison Arrow 和風速之箭並列冷卻最短，可用來觸發聖歌、歌曲效果或 Expert Focus 的傷害。",
+      "reason": "Poison Arrow 4103/r2678681。保留塗毒與替代準備取捨，併列冷卻及三種觸發。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4103/variants/skill-version:gww:4103/notes/0",
+          "englishHash": "4c941ea3ff6548a1638452381fcc4486a5f1188159dd2b5e08065cb2b0185e78",
+          "evidenceHash": "6a62ef9a089860fc6a85a7568308d1ab18a39092a88c9dcb5ef15a5609fb9846"
+        }
+      ]
+    },
+    {
+      "source": "* Only affects the nearest target when an attack hits multiple foes, e.g. using Barrage or with a Scythe.\n* Unlike Nightmare Weapon, the unsuccessful attack (e.g. missed or obstructed) is counted and discharges the skill effect.\n* The condition is applied after the strike, making it valuable as a cover condition for skills that apply more valuable conditions such as Cripple or Daze.",
+      "text": "* 以齊射或鐮刀等方式同時命中多名敵人時，只會影響最近的目標。\n* 與夢魘武裝不同，攻擊失敗時仍會計入並消耗此技能效果，例如未命中或被遮擋。\n* 病症在攻擊命中後施加，適合覆蓋殘廢或暈眩等更重要的病症。",
+      "reason": "Poison Tip Signet 51918/r2743535。保留最近目標、攻擊失敗消耗、病症時序及覆蓋例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51918/variants/skill-version:gww:51918/notes/0",
+          "englishHash": "9d205674b6c56a4e44ebb79b70bfd75afb368e42c04e20329ee6c2269f35c891",
+          "evidenceHash": "e113d0cad077255c6fcab845fa2334f1e6885243c2b2f5dbdd2e3d9b5bd1a045"
+        }
+      ]
+    },
+    {
+      "source": "* Synergy with Bestial Mauling.",
+      "text": "* 可搭配獸性之爪。",
+      "reason": "Pounce 3037/r2733202。保留搭配技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3037/variants/skill-version:gww:3037/notes/0",
+          "englishHash": "e4fcd7a75a375c63a12b485347376555f1b5941e42feb575f838fa173195f115",
+          "evidenceHash": "64b53dce91fde3cc18240f62e2000bc08d00a6819db7eb56962e2cfe60ae4388"
+        }
+      ]
+    },
+    {
+      "source": "* Penetrating Attack/Sundering Attack will deal more damage to targets with an armor rating below 80.\n* Power Shot isn't taught by the quest Choose Your Secondary Profession, it needs to be learned from Rakanja before starting that quest.",
+      "text": "* 敵人護甲低於 80 時，穿刺攻擊或割裂攻擊會造成更多傷害。\n* 「Choose Your Secondary Profession」任務不會教你強力之箭。須在開始該任務前向 Rakanja 學習。",
+      "reason": "Power Shot 2239/r2731849。保留護甲閾值及任務前時序、取得者。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2239/variants/skill-version:gww:2239/notes/0",
+          "englishHash": "a5f959115365deecebf6e77bcba8c4015f87409c1c07167ade7e72cf496e3b85",
+          "evidenceHash": "c2a48aca1fe90be004084c2f0d2b353bc3841d5d91d1e9bbcf70de9d4764f881"
+        }
+      ]
+    },
+    {
+      "source": "* If a preparation is activated while under the effect of this stance, the preparation will still benefit if this stance ends before you finish activation.\n* The only non-elite preparations with a shorter duration than recharge are Rapid Fire (if Marksmanship is below 5), Choking Gas, and Seeking Arrows.",
+      "text": "* 在此態勢有效時啟動準備技能，即使態勢先於啟動完成而結束，準備技能仍會獲得增益。\n* 持續時間短於冷卻的非精英準備技能只有三項。弓術低於 5 級時的 Rapid Fire、窒息毒氣和追蹤箭。",
+      "reason": "Practiced Stance 4086/r2732830。區分啟動開始與完成，保留三種技能及僅第一項有門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4086/variants/skill-version:gww:4086/notes/0",
+          "englishHash": "8fb66317019d62bf31ea867ba3dcd892365021e26b554df1e0637ad5dc0f2c89",
+          "evidenceHash": "25db7a3dc8b164e4c1f7e0e1c3759583a008aa3795c6e8457cf5158163788e66"
+        }
+      ]
+    },
+    {
+      "source": "* The activation time of attack skills with a fixed activation time is actually half the listed amount, so Precision Shot's is actually 0.5 second.",
+      "text": "* 有固定啟動時間的攻擊技能，實際啟動時間是所列的一半。因此，Precision Shot 實際為 0.5 秒。",
+      "reason": "Precision Shot 2242/r2733122。保留攻擊技能半程規則和時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2242/variants/skill-version:gww:2242/notes/0",
+          "englishHash": "5a2bbfb4ebe34c61663fb26c781676948c65c6aaa70c49ca0cbc7b3b4d6c5fac",
+          "evidenceHash": "631ad2e24bbab1b9f194957c1138f71da31df967cc896f288b9ba33fd04c71f0"
+        }
+      ]
+    },
+    {
+      "source": "* The health gain only occurs on a successful hit. Consider combining with Otyugh's Cry.\n* The attack speed boost can help to land time sensitive pet attacks (Disrupting Lunge or Bestial Pounce, for example).\n* This skill can be used when your pet is dead.\nContrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "* 只有成功命中時才會恢復體力。可搭配食腐獸的吶喊。\n* 攻速加成有助於在適當時機命中擾亂衝刺或野獸突襲等講求時機的寵物攻擊。\n* 寵物死亡時也可使用此技能。\n技能說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Predatory Bond 3040/r2683480。保留命中、搭配、寵物死亡時可施放與治療分類。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3040/variants/skill-version:gww:3040/notes/0",
+          "englishHash": "fd047b2f2456c8c3627b11b1339c0e062cac8eea48dfbece3b1687b732125f76",
+          "evidenceHash": "5df2641b7ed3871a8ea1178251aca697622365e2934d9cbba64d6aa58a63a36a"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "錯誤：技能說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Predatory Bond 3040/r2683480。區分兩種體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3040/variants/skill-version:gww:3040/notes/1",
+          "englishHash": "adbeb593320f391d99b68958a1fcb04ced2e4525c94a4a210a25f17e800e96f2",
+          "evidenceHash": "5df2641b7ed3871a8ea1178251aca697622365e2934d9cbba64d6aa58a63a36a"
+        }
+      ]
+    }
+  ]
+}

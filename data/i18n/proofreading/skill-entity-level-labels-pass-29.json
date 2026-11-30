@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Shambling Horror level",
+      "text": "Shambling Horror 的等級",
+      "reason": "固定中文仅有操縱爬行骸骨技能链接，不能据技能名推导实体正式名。保留完整实体英文，移除恐怖的普通词义误译。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14053/variants/skill-version:gww:14053/effects/growth:0:var1/label",
+          "englishHash": "c5ef0fe94a7d431399980916721b844502a405ae2e4dcc295c349260c1301249",
+          "evidenceHash": "d6cfe09dc5a25c539aa7e1f8cc742482a0168ac31abad3646e6fa56238b2a6c4"
+        }
+      ]
+    },
+    {
+      "source": "Jagged Horror level",
+      "text": "Jagged Horror 的等級",
+      "reason": "旧中文技能正文用鋸齒駭骨，技能名称用骸；缺直接英文实体映射且有字形冲突。保留实体英文，不把技能名静默当成实体名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14053/variants/skill-version:gww:14053/effects/growth:0:var2/label",
+          "englishHash": "9400664c9432a597697eeed5d868555b6b21540824e0fdde07b239b9ad58d20c",
+          "evidenceHash": "d6cfe09dc5a25c539aa7e1f8cc742482a0168ac31abad3646e6fa56238b2a6c4"
+        }
+      ]
+    },
+    {
+      "source": "Assassin level",
+      "text": "暗殺者的等級",
+      "reason": "固定Assassin重定向及职业正文支持暗殺者。此标签使用召唤对象的职业泛称，不添加NPC专名。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63124/variants/skill-version:gww:63124/effects/growth:0:var1/label",
+          "englishHash": "94ea4c96e040129f7d07baa117e77bbc8c6b3dd76cabb65e4b17bf01b5bf8ab3",
+          "evidenceHash": "a07f3dde2209b21bb6d08c7c220fa62e2bcd1b2e77b6c03506b6322937ff8bc7"
+        }
+      ]
+    },
+    {
+      "source": "Ice Imp level",
+      "text": "冰小惡魔的等級",
+      "reason": "固定模板和带英文目标的旅者正文均支持冰小惡魔；等级属于所创建实体。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58308/variants/skill-version:gww:58308/effects/growth:0:var1/label",
+          "englishHash": "b8f204dd0507e0476d0f78cd1f1a2049f3c6a476ca759dd22010e21826e6268c",
+          "evidenceHash": "237bb2e0beccb6381d17248435257600fe9513f51c9b90c8a7c9d5b5c7504dfe"
+        }
+      ]
+    },
+    {
+      "source": "Mursaat level",
+      "text": "馬賽特的等級",
+      "reason": "固定模板与旅者正文直接映射Mursaat为馬賽特；保留族名并明确实体等级。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58310/variants/skill-version:gww:58310/effects/growth:0:var1/label",
+          "englishHash": "23da901e7c5d6d985d5c5376f7695542efe2292c264e8b3c6c165e8aa16da516",
+          "evidenceHash": "7b02e1bd4d98a48133c951f4ea2237208b9fe803147e841d7d8d26b181f608ef"
+        }
+      ]
+    },
+    {
+      "source": "Naga Shaman level",
+      "text": "Naga Shaman 的等級",
+      "reason": "固定中文仅证明Naga种族名，无法证明Naga Shaman完整专名；不拼接薩滿或其他种族的巫醫，保留完整英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58309/variants/skill-version:gww:58309/effects/growth:0:var1/label",
+          "englishHash": "033f1485517a56a663106c7b2a1bf322abceed5ac85121f04f12478d4a9afe49",
+          "evidenceHash": "4c3e0877f6e52eb857bb4fce9c16d1391761436c3e00d5e3e644df8cd717d0be"
+        }
+      ]
+    },
+    {
+      "source": "Ruby Djinn level",
+      "text": "紅寶石巨靈的等級",
+      "reason": "固定旅者正文直接链接Ruby Djinn并显示紅寶石巨靈，保留完整名称和实体等级。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58311/variants/skill-version:gww:58311/effects/growth:0:var1/label",
+          "englishHash": "dd85e8702de58b1537e3173943694cefbfc73cc8d1e13d1c00329b4ddbe104e6",
+          "evidenceHash": "80533257504492954d0d247a25f50de6abc182e224d61a7f75d8bc8beb85104f"
+        }
+      ]
+    }
+  ]
+}

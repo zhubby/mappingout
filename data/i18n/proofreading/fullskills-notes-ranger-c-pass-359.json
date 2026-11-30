@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "*The health gain only occurs on a successful hit. Consider combining with Otyugh's Cry and Feral Aggression.\n*This skill can be used when your pet is dead.\nContrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "* 只有成功命中時才會恢復體力。可搭配食腐獸的吶喊和 Feral Aggression。\n* 寵物死亡時也可使用此技能。\n技能說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Predatory Bond (PvP) 215077/r2655975。保留 PvP 的兩個搭配及命中、死亡時可用和治療事件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3040/variants/skill-version:gww:215077/notes/0",
+          "englishHash": "02d295ec01757acafb6a455f99e948984fb1efc55a843ab9e49dac03af227467",
+          "evidenceHash": "e3c8850a848cd840607be92140bf8912dd9bc9edb45ae90431bad28e91b442a1"
+        }
+      ]
+    },
+    {
+      "source": "bug: Contrary to the descriptions, this skill causes healing and not health gain.",
+      "text": "錯誤：技能說明寫的是取得體力，但此技能實際造成治療。",
+      "reason": "Predatory Bond (PvP) 215077/r2655975。保留 PvP 獨立修訂及兩種體力結算。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3040/variants/skill-version:gww:215077/notes/1",
+          "englishHash": "adbeb593320f391d99b68958a1fcb04ced2e4525c94a4a210a25f17e800e96f2",
+          "evidenceHash": "e3c8850a848cd840607be92140bf8912dd9bc9edb45ae90431bad28e91b442a1"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Predatory Season.\n* Synergizes well with scythes or attack skills that can deal multiple attacks.\n* This skill does not reduce the effectiveness of life stealing, health regeneration or health gain, which can be used to circumvent the reduced healing.",
+      "text": "* 此技能會創造 Spirit of Predatory Season。\n* 可搭配鐮刀或能發動多次攻擊的技能。\n* 此技能不會減弱偷取體力、體力再生或直接獲得體力的效果。可用這些方式繞過治療減益。",
+      "reason": "Predatory Season 6502/r2735073。保持召喚物、攻擊類型和三個不受減益的體力機制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6502/variants/skill-version:gww:6502/notes/0",
+          "englishHash": "fcd9b0e218cbdb772dbe077e96e20621b11ca3875a0c62a6b2ef8501aa7de472",
+          "evidenceHash": "462249213fc16eb30df7efdfc1191f6d59142df49cd7c7d4ae7fa5b245aa4142"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Primal Echoes.\n* The effects of this skill are applied before the energy modifiers from Quickening Zephyr or Energizing Wind. \n* Expertise will reduce the increased cost of ranger signets. \n* This skill often ruins bonders who use Blessed Signet for energy management.",
+      "text": "* 此技能會創造 Spirit of Primal Echoes。\n* 此技能的效果會在活力微風或能量之風的能量修正前套用。\n* 專精會降低遊俠紋章增加後的消耗。\n* 依賴 Blessed Signet 調節能量來維持加持的角色，往往會受此技能嚴重影響。",
+      "reason": "Primal Echoes 6503/r2732152。保留能量時序、專精與維持加持者的例子。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6503/variants/skill-version:gww:6503/notes/0",
+          "englishHash": "9467a7fc8eb32e7cf2d77e54ecbdf6724bee91739b884d13a65ab16c149b9172",
+          "evidenceHash": "f5dc00e8ad07dca23c7f8d217073d03fa403c0fb04c53efa47f073be23b71139"
+        }
+      ]
+    },
+    {
+      "source": "* AI will use this for the damage and not the interrupt.",
+      "text": "* AI 通常為了造成傷害而使用此技能，不會考慮中斷。",
+      "reason": "Punishing Shot 2412/r2733125。保留 AI 的施放判斷。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2412/variants/skill-version:gww:2412/notes/0",
+          "englishHash": "995e0726c74a82c80ba756c6cdf72fc6cc958e5b0d5e7b0e9d01d39bd5ebf419",
+          "evidenceHash": "2d8e0e6bd661cf0493b75bf186e3930fd4ced89fdc1d6a52948fe2226bc726b1"
+        }
+      ]
+    },
+    {
+      "source": "bug: The full description omits that this skill needs your pet to be alive to activate.",
+      "text": "錯誤：完整說明省略了寵物必須存活才能啟動此技能。",
+      "reason": "Rampage as One 3950/r2667420。保留存活門檻。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3950/variants/skill-version:gww:3950/notes/1",
+          "englishHash": "6b6abb6ad6efcd838582260a2342e52172d1ed53ebe5f9025dce891a7ba61459",
+          "evidenceHash": "476724b8246818a9bee1c872378416ba8275a15d6ace60dc19c2e3a0e5c79753"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Some bow attack skills with a modified flight time or arc ignore the effect of Read the Wind on their flight time and arc but still benefit from the bonus damage, e.g. Broad Head Arrow and Called Shot. Quick Shot and Arcing Shot are exceptions to this.",
+      "text": "異常：部分弓術攻擊已改變箭矢的飛行時間或彈道，因此不受風之解讀對這兩項的影響，但仍會獲得額外傷害。闊首箭和 Called Shot 屬於這種情況。風速之箭和 Arcing Shot 則是例外。",
+      "reason": "Read the Wind 2417/r2739645。區分箭速、彈道與額外傷害，保留四個技能分組。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2417/variants/skill-version:gww:2417/notes/1",
+          "englishHash": "d497882b1da592589f746833329c832a9c1d46a3bb54378420d2f89f66aa3f7e",
+          "evidenceHash": "9fb14d5254479cae12da24d02f93c77c40c02f8744d0387de8820373cf0b26e6"
+        }
+      ]
+    },
+    {
+      "source": "* The range for this skill is much shorter than the resurrection range of Comfort Animal.\n* As of the August 6, 2009 game update and August 26, 2026 game update, Comfort Animal or Comfort Animal (PvP) can be used instead of Charm Animal for your companion to travel with you. Heal as One was updated with the February 25, 2010 game update to also have this functionality in PvE. These updates largely render Revive Animal suboptimal because of their ability to resurrect pets, mandatory bar placement for pet usage, cast time, recharge time, pet heal and range.",
+      "text": "* 此技能的範圍比 Comfort Animal 的復活距離短得多。\n* 自 2009 年 8 月 6 日及 2026 年 8 月 26 日更新後，可用 Comfort Animal 或 Comfort Animal（PvP）取代迷魅動物，讓動物夥伴同行。2010 年 2 月 25 日更新後，Heal as One 在 PvE 也具備此功能。這些技能可讓寵物復活，而且讓寵物同行本來就須在技能欄配置對應技能。再考量施放時間、冷卻、寵物治療量與距離，這些更新使 Revive Animal 大多不再是首選。",
+      "reason": "Revive Animal 6504/r2742935。保留三個更新日期、PvE 限制及技能欄和五種替代原因。 第375輪：三個更新日期完整保留。改用繁中年月日格式。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6504/variants/skill-version:gww:6504/notes/0",
+          "englishHash": "bd2c4fb21a450867834ddc191dd7dbc5dffc3a2cab643b98c15b0c0c67b7acfb",
+          "evidenceHash": "4338c4b081ed88c3171e90f651de7888f5ebe9a5d430b886b9ea190e10e0f4d9"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Roaring Winds.\n* This skill also affects chants and shouts that cost adrenaline.",
+      "text": "* 此技能會創造 Spirit of Roaring Winds。\n* 消耗怒氣的呼喊和聖歌也會受到此技能影響。",
+      "reason": "Roaring Winds 6589/r2731273。保留召喚和兩種怒氣技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6589/variants/skill-version:gww:6589/notes/0",
+          "englishHash": "9f073a52182723a0c0a6faf220ecacaf18a800ab6bbc15412aaef1c2097d377b",
+          "evidenceHash": "599ddca0506d9eb1bac37a073d7a77f5a5cb78bdab323f696893efe79d2c00d5"
+        }
+      ]
+    },
+    {
+      "source": "* Synergizes with Bestial Mauling to inflict Daze.",
+      "text": "* 可與獸性之爪搭配來使敵人暈眩。",
+      "reason": "Savage Pounce 6507/r2732686。保留搭配與病症。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6507/variants/skill-version:gww:6507/notes/0",
+          "englishHash": "640f9e328da8e58f6c9917757daa6a749bf8410161b6c7c77124a6b7a0552f30",
+          "evidenceHash": "acf61422cda257bd010f4a527c62a4bdfa163d266ff9e257601304d25554af31"
+        }
+      ]
+    },
+    {
+      "source": "* Deals additional damage even if spell interruption is prevented.\n* Normal mode foe AI will only use this skill to interrupt spells. Hero and hard mode foe AI will also use this to interrupt non-spell skills. \n*Not counting elite or adrenaline skills, Savage Shot has the shortest recharge time of all skills that can interrupt any action.",
+      "text": "* 即使魔法中斷遭到防止，也會造成額外傷害。\n* 一般模式的敵人 AI 只會用此技能中斷魔法。英雄和困難模式的敵人 AI 也會用它中斷非魔法技能。\n* 排除精英或怒氣技能後，可中斷任何動作的技能之中，Savage Shot 的冷卻最短。",
+      "reason": "Savage Shot 2414/r2733127。保留中斷、傷害、各類 AI 和冷卻比較的兩項排除。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2414/variants/skill-version:gww:2414/notes/0",
+          "englishHash": "e6e0eb2f251197f7a8f698b60343206e8fc609bd259bbccf38428bbab4472fcc",
+          "evidenceHash": "546a41a5992271a7431aea3e3f598219def5bcac39f1596107d0bae4255ad2b3"
+        }
+      ]
+    },
+    {
+      "source": "*Particularly effective when used with a Shortbow; you are guaranteed to be within earshot of a non-retreating foe, unless you have a height advantage.",
+      "text": "* 搭配短弓特別有效。若你沒有地勢高度優勢，只要敵人沒有後退，便一定在音量所及範圍內。",
+      "reason": "Screaming Shot 1234/r2733266。保留武器、非後退條件和高度例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1234/variants/skill-version:gww:1234/notes/0",
+          "englishHash": "b004f546ad2965f98ec54a3abad8883e0e75f48258c7feb019fca2f8300fbaf3",
+          "evidenceHash": "d26e59da26928fd0ca02d691c56eb70c0a7c7f3131f6b966d7072602838b7965"
+        }
+      ]
+    },
+    {
+      "source": "* Practiced Stance can be used to lengthen the skill's short duration, which is, unlike most preparations, shorter than its recharge time.",
+      "text": "* 可用 Practiced Stance 延長此技能的短持續時間。此技能持續時間短於冷卻，與大部分準備技能不同。",
+      "reason": "Seeking Arrows 2420/r2726461。保留搭配與持續時間相對關係。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2420/variants/skill-version:gww:2420/notes/0",
+          "englishHash": "9455ade4291c94100d595fb54040368beee9a3bcb94757708562b74484c77a3a",
+          "evidenceHash": "4c19fb2564fb65ec815f80d823ce728dc595e3c66e2eaf69f6aeb04fd668a025"
+        }
+      ]
+    },
+    {
+      "source": "*This skill increases average speed by 8.33% if used every time it recharges, assuming it does not get renewed.\n*Decent synergy with Greater Conflagration or Stone Striker.",
+      "text": "* 若每次冷卻完成就使用，且效果沒有更新，平均移速會提高 8.33%。\n* 可搭配 Greater Conflagration 或石之打擊。",
+      "reason": "Storm's Embrace 3644/r2608809。條件、平均數值和兩個例子均保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3644/variants/skill-version:gww:3644/notes/0",
+          "englishHash": "238ab6eaf5acc147f085726e37748b5336b655a325a34023b4283faaeefea65b",
+          "evidenceHash": "c81cb7fa01725c6ce6b21e78b5e5fad336cb918fbeb527aa280f26819c772004"
+        }
+      ]
+    },
+    {
+      "source": "* The arrow leaves the bow 0.375 seconds into this skill's activation, as attack skills hit halfway through their stated activation time.",
+      "text": "* 箭矢在此技能啟動後 0.375 秒離弦，因為攻擊技能的命中時點在所列啟動時間的一半。",
+      "reason": "Sundering Attack 2230/r2733198。保留實際時間和攻擊半程規則。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:2230/notes/0",
+          "englishHash": "e6cbd5958f34e228a2234c2a691afc871051d839d4a1b5cd167ef29ba0b04c2d",
+          "evidenceHash": "557cc5e7219e5085808d2e3fd2e08a5754339affe2550074491cf01a1357bed6"
+        }
+      ]
+    },
+    {
+      "source": "* The arrow leaves the bow 0.5 seconds into this skill's activation, as attack skills hit halfway through their stated activation time.",
+      "text": "* 箭矢在此技能啟動後 0.5 秒離弦，因為攻擊技能的命中時點在所列啟動時間的一半。",
+      "reason": "Sundering Attack (PvP) 136092/r2738465。保留 PvP 實際時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2230/variants/skill-version:gww:136092/notes/0",
+          "englishHash": "277a00920efa3d40c3805747fd671a9e0c5335afae463c4ab746384ad6cc935f",
+          "evidenceHash": "0a83eac85764d4617e57e700331925eb2952395bbef6bfb529d0caf54464f0ab"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Symbiosis.\n* Works well with party members that stack enchantments (e.g. bonders) or with party-wide enchantments (e.g. Order of the Vampire).\n* Be ready for a sudden drop in maximum and current health whenever the spirit dies or the party leaves the area.",
+      "text": "* 此技能會創造 Spirit of Symbiosis。\n* 可搭配累積多項加持的隊伍成員，例如維持加持的角色，也可搭配作用於全隊的加持，例如吸血鬼命令。\n* 靈死亡或隊伍離開範圍時，最大體力與當前體力都會突然下降。",
+      "reason": "Symbiosis 6510/r2733143。保留召喚、兩種加持搭配及兩種體力受影響。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6510/variants/skill-version:gww:6510/notes/0",
+          "englishHash": "1b79990b74748dba9a9633d7b200d2b40b14fda1fa4aad423ea16bdc851e62a7",
+          "evidenceHash": "0a0b34a45927117f134c4d14ff122dd7d9919bc9582b241e29389343538b1e09"
+        }
+      ]
+    },
+    {
+      "source": "bug: Upon reconnecting from a disconnect when having this skill active it will appear as a maintained enchantment. (See the discussion page for more information and screenshots.)",
+      "text": "錯誤：此技能生效時若斷線，重新連線後會顯示為需要維持的加持。更多說明與截圖見討論頁。",
+      "reason": "Symbiotic Bond 6511/r2733126。保留重連、顯示異常和討論頁來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6511/variants/skill-version:gww:6511/notes/1",
+          "englishHash": "2136bb7850dd2e66ff4b3a3306c26e41e308b1c7268d681e9d0057f90b0852a6",
+          "evidenceHash": "d482f64d126cdd13a986ff1d396238d33de10b92d08376cbfcada3bb9f83202b"
+        }
+      ]
+    },
+    {
+      "source": "* In Normal mode, the AI will only use this skill on a foe wielding a martial weapon (similar to Eruption and Signet of Midnight). In Hard mode, the AI will only use this skill on a martial primary profession foe wielding a martial weapon. This is similar to Blinding Flash. \n** The AI uses this skill on spirits which are immune to all conditions except burning.",
+      "text": "* 一般模式中，AI 只會對使用武鬥武器的敵人使用此技能，與 Eruption 和幽暗紋章類似。困難模式中，敵人的主職業須屬武鬥類，且正持武鬥武器，AI 才會使用，與 Blinding Flash 類似。\n** AI 也會對靈使用此技能，即使靈對著火以外的所有病症都免疫。",
+      "reason": "Throw Dirt 6522/r2684233。保留兩個模式的職業和武器差異，以及靈的著火例外。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6522/variants/skill-version:gww:6522/notes/0",
+          "englishHash": "65cc6c717ef10cad164136619e9b99621ac3ff79f94cb7ebb61842cc9c7bf83b",
+          "evidenceHash": "730eed84231e0d4ced05801327a9a04e88f6a46820f7eed7b10996550ce17f84"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Toxicity.",
+      "text": "* 此技能會創造 Spirit of Toxicity。",
+      "reason": "Toxicity 6512/r2731275。保留固定召喚物名稱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6512/variants/skill-version:gww:6512/notes/0",
+          "englishHash": "0b6f26d589aba4e2f15a26c4a53b9a1eb4009e95a209500e89314355ce3be38c",
+          "evidenceHash": "83b4d8054f9009d20c71e70bef6477464eeceec9b7c758a3495cc1875451fd0c"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Tranquility.\n* Enchantment durations are rounded down.\n* Combines well with Nature's Renewal for an enchantment hostile environment.",
+      "text": "* 此技能會創造 Spirit of Tranquility。\n* 加持的持續時間會向下取整。\n* 可搭配 Nature's Renewal，限制加持的效果。",
+      "reason": "Tranquility 6594/r2738362。保留召喚、無條件捨去和搭配。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:6594/notes/0",
+          "englishHash": "fb41427f93ec4eaf44b442b243aaed04a3acdfb1a1fc3e635401da6effe0551e",
+          "evidenceHash": "b5a50dec5b8a6beae37c1b3f07d09c86266c9b95ca294093a27eb3bccccc7533"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Tranquility.\n* Enchantment durations are rounded down.\n* Combines well with Nature's Renewal (PvP) for an enchantment hostile environment.",
+      "text": "* 此技能會創造 Spirit of Tranquility。\n* 加持的持續時間會向下取整。\n* 可搭配 Nature's Renewal（PvP），限制加持的效果。",
+      "reason": "Tranquility (PvP) 321744/r2738519。保留 PvP 版本搭配、取整和召喚。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6594/variants/skill-version:gww:321744/notes/0",
+          "englishHash": "b3ed2ab1237579b2e57d72352dc58f544c3a3d3f49fc6c46857eafcff61d03b0",
+          "evidenceHash": "254c13114b66eba41cc15ac1a25ebc73413614244398135d901d1187de298b8b"
+        }
+      ]
+    },
+    {
+      "source": "bug: The base attack damage from this skill is 50...35% less damage rather than the 40...25% stated.",
+      "text": "錯誤：此技能的基礎攻擊傷害會減少 50...35%，與說明所列的 40...25% 不同。",
+      "reason": "Triple Shot 41144/r2710816。保留實際與說明的兩個數列，限定基礎傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41144/variants/skill-version:gww:41144/notes/1",
+          "englishHash": "52668470b1d72138b19f618f6ce5d6ddaafff87a2f5dd1d2d23eae720119caa2",
+          "evidenceHash": "0c4e135b7be69a280d08562cb910d3e3663ef10d2d9687657632f0b2b64ae9be"
+        }
+      ]
+    },
+    {
+      "source": "* If Barbed Trap (which inflicts cripple) and Tripwire are both placed in the same location, a foe setting both traps off at once will only sometimes be knocked down by Tripwire.",
+      "text": "* 若荊棘陷阱和 Tripwire 設在同一位置，敵人同時觸發兩者時，Tripwire 只會有時造成擊倒。荊棘陷阱會施加殘廢。",
+      "reason": "Tripwire 6595/r2683505。保留同位置、同步觸發、偶然擊倒和殘廢來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6595/variants/skill-version:gww:6595/notes/0",
+          "englishHash": "a96780d3ac312d419a83f743c0dd42ea619a6111fca258f686fb1687e5228ac8",
+          "evidenceHash": "facdca4a130f07e8149b9d571eea1f9ccbc0c33beda3774a5e1dde25c18933ff"
+        }
+      ]
+    },
+    {
+      "source": "* This is the only trap linked to the Beast Mastery attribute.",
+      "text": "* 這是唯一連結到野獸支配的陷阱。",
+      "reason": "Viper's Nest 6515/r2683488。唯一性限於野獸支配陷阱。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6515/variants/skill-version:gww:6515/notes/0",
+          "englishHash": "f770550238c71a5f1811bf04c24816bc60d7d0f6b541145deb14b601003b265f",
+          "evidenceHash": "5de19ed2be0270b01c20f1e4defd9b721d5cfc7ef507f589b535590b1627b0fc"
+        }
+      ]
+    },
+    {
+      "source": "Although the damage is nondescript, it does trigger Mark of Pain and Winnowing, making it armor-ignoring physical damage.\nThe non-concise description is wrong, this skill will deal damage even if the projectile is blocked from another blocking source.",
+      "text": "技能說明未標出傷害類型，但此傷害會觸發痛苦印記與吹拂之風，因此屬於無視護甲的物理傷害。\n完整說明有誤。即使投射物被其他效果格擋，此技能仍會造成傷害。",
+      "reason": "Whirling Defense 6525/r2667536。保留從兩個觸發判斷傷害分類，以及其他格擋來源。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6525/variants/skill-version:gww:6525/notes/0",
+          "englishHash": "5c0cfea328ad503b271fdd4aac2c29f1907b6db3b2a6b47d715ce4e670ced522",
+          "evidenceHash": "5a9f604e7127faf9e6b09b06029de53f820249f7c6eafa064cb595f037485580"
+        }
+      ]
+    },
+    {
+      "source": "anomaly: Although the damage is nondescript, it does trigger Mark of Pain and Winnowing, making it armor-ignoring physical damage.",
+      "text": "異常：技能說明未標出傷害類型，但此傷害會觸發痛苦印記與吹拂之風，因此屬於無視護甲的物理傷害。",
+      "reason": "Whirling Defense 6525/r2667536。保留傷害分類的兩條依據。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6525/variants/skill-version:gww:6525/notes/1",
+          "englishHash": "eec538e97583f070cc3736f8d4c8467dcaf34d3d6173e2c303b71455e11aa19f",
+          "evidenceHash": "5a9f604e7127faf9e6b09b06029de53f820249f7c6eafa064cb595f037485580"
+        }
+      ]
+    },
+    {
+      "source": "bug: The non-concise description is wrong, this skill will deal damage even if the projectile is blocked from another blocking source.",
+      "text": "錯誤：完整說明有誤。即使投射物被其他效果格擋，此技能仍會造成傷害。",
+      "reason": "Whirling Defense 6525/r2667536。保留格擋例外及傷害結果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6525/variants/skill-version:gww:6525/notes/2",
+          "englishHash": "4854178c93d97910469344ee795d9009d3ca0e6e41894158c78ba572501430b1",
+          "evidenceHash": "5a9f604e7127faf9e6b09b06029de53f820249f7c6eafa064cb595f037485580"
+        }
+      ]
+    },
+    {
+      "source": "* This skill creates a Spirit of Winnowing.\nContrary to the full description, creatures in range deal +4 damage, not receive. This means that all creatures, including spirits, do take +4 damage.",
+      "text": "* 此技能會創造 Spirit of Winnowing。\n完整說明有誤。範圍內生物造成的傷害會增加 +4。它們承受的傷害並未因此直接增加。因此，包括靈在內的所有生物都可能受到這 +4 點額外傷害。",
+      "reason": "Winnowing 6597/r2732151。分開傷害產生者和接收者，保留兩個同值及靈。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6597/variants/skill-version:gww:6597/notes/0",
+          "englishHash": "0152aa6365be2071165fa6764b1c0ec80843a34606765766aaf86137499527a7",
+          "evidenceHash": "262a177ad2e0efd998fb64ef1c4791eb19dc757fb1474e723ef7fb963ca8f469"
+        }
+      ]
+    },
+    {
+      "source": "* Like other bow attacks, this skill's range is affected by height and by the style of bow wielded.",
+      "text": "* 如同其他弓術攻擊，此技能的射程受高度和使用的弓種影響。",
+      "reason": "Zojun's Shot 6527/r2733199。兩種射程來源皆保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6527/variants/skill-version:gww:6527/notes/0",
+          "englishHash": "1d45f9088fec52bdf2a1b43bcdcff974792a21c49da299d993a9917f505e4e58",
+          "evidenceHash": "768289b32e9872508ac7bf95b0a8dbbdd9acd3fa4d39f7918d36bcac70719d39"
+        }
+      ]
+    }
+  ]
+}

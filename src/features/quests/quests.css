@@ -1,5 +1,5 @@
 /* [INPUT]: 应用深绿与金色主题。
- * [OUTPUT]: 任务目录、攻略正文、加载占位与手机布局。
+ * [OUTPUT]: 任务目录、攻略正文、单行警告换行、加载占位与手机布局。
  * [POS]: 任务标签页独立样式；菜单使用全局 Select。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md */
 .quest-page { --quest-muted:#91a18b; }
@@ -82,6 +82,7 @@
 .quest-step-dot { position:absolute; left:3px; top:10px; width:4px; height:4px; background:#a99868; border-radius:50%; }
 .quest-table { max-width:100%; overflow:auto; }
 .quest-table table { width:100%; min-width:560px; border-collapse:collapse; font-size:11px; color:#afbea0; }
+.quest-table table:has(> tbody > tr:only-child > td:first-child:empty + td:last-child) { min-width:0; }
 .quest-table td { border:1px solid #34452f; padding:8px; line-height:1.8; }
 .quest-images { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
 .quest-images figure { margin:0; min-width:0; background:#111a13; border:1px solid #3b482f; border-radius:5px; overflow:hidden; }

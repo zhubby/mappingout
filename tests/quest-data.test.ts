@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定任务资料、Wiki 解析器与部署验证器。
- * [OUTPUT]: 验证主线分支、攻略复用、奖励比较符、导师占位与同级分节边界。
+ * [OUTPUT]: 验证主线分支、任务发放字段、按键与职业模板、货币数量及导航隔离。
  * [POS]: 任务资料语义回归；不以界面快照替代来源校验。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -47,6 +47,36 @@ describe('pinned quest evidence',()=>{
   });
 });
 describe('safe quest text conversion',()=>{
+  it('keeps the Alt and Shift keys from the pinned Command Training walkthrough',()=>{
+    const page=JSON.parse(fs.readFileSync('data/wiki/pages/1266.json','utf8'));
+    expect(page.revid).toBe(2659152);
+    const blocks=questSections(page).find(section=>section.id==='walkthrough-1')!.blocks;
+    expect(blocks.find(block=>block.id==='walkthrough-1-2')?.text).toContain('Hold down Alt');
+    expect(blocks.find(block=>block.id==='walkthrough-1-3')?.text).toContain('Shift + click');
+  });
+  it('keeps the pinned 1–3 platinum range separate from the unit icon default',()=>{
+    for(const [pageid,revid]of [[283691,2712398],[63349,2671299]]){
+      const page=JSON.parse(fs.readFileSync(`data/wiki/pages/${pageid}.json`,'utf8'));
+      expect(page.revid).toBe(revid);
+      expect(page.wikitext).toContain('1&ndash;3{{plat}}');
+      const text=questSections(page).flatMap(section=>section.blocks).map(block=>block.text).join('\n');
+      expect(text).toContain('1–3 platinum per run');
+      expect(text).not.toContain('1–31 platinum');
+    }
+    expect(cleanQuestText('Gain {{plat}}; 3 {{plat}}; {{plat|5}}.')).toBe('Gain 1 platinum; 3 platinum; 5 platinum.');
+    const fool=JSON.parse(fs.readFileSync('data/wiki/pages/23978.json','utf8'));
+    expect(fool.revid).toBe(2619725);
+    const note=questSections(fool).find(section=>section.id==='notes-1')!.blocks.find(block=>block.id==='notes-1-7')!.text;
+    expect(note.match(/5 platinum/g)).toHaveLength(2);
+    expect(note).not.toContain('51 platinum');
+  });
+  it('keeps the Necromancer icon distinct from No in the pinned second profession headings',()=>{
+    const page=JSON.parse(fs.readFileSync('data/wiki/pages/23069.json','utf8'));
+    const headings=questSections(page).find(section=>section.id==='walkthrough-1')!.blocks.filter(block=>block.kind==='heading').map(block=>block.text);
+    expect(headings).toContain('Necromancer Second Profession – Necromancer');
+    expect(headings).not.toContain('No Second Profession – Necromancer');
+    expect(cleanQuestText('{{no}} / {{yes}} / {{n}}')).toBe('No / Yes / Necromancer');
+  });
   it('preserves both reward comparison operators from the pinned Vizunah Square template',()=>{
     const page=JSON.parse(fs.readFileSync('data/wiki/pages/10990.json','utf8'));
     const rewards=questSections(page).find(section=>section.id==='rewards-1')!;
@@ -65,6 +95,12 @@ describe('safe quest text conversion',()=>{
     expect(cleanQuestText('Normal < 25 minutes; hard > 40 minutes.')).toBe('Normal < 25 minutes; hard > 40 minutes.');
     expect(cleanQuestText('<a href="/wiki/Time">Time</a>: &lt;25 or &gt;40; &#60;30 or &#62;50; &#x3c;35 or &#x3E;45.')).toBe('Time: <25 or >40; <30 or >50; <35 or >45.');
     expect(cleanQuestText('<span>Health</span> &le;50% and &ge;20%.')).toBe('Health ≤50% and ≥20%.');
+  });
+  it('does not parse escaped tags or decode escaped entities again after plain text conversion',()=>{
+    expect(cleanQuestText('&lt;Trainer&gt;')).toBe('<Trainer>');
+    expect(cleanQuestText('&amp;lt;25 and &amp;#91;reward]')).toBe('&lt;25 and &#91;reward]');
+    expect(cleanQuestText('<Unknown>Visible</Unknown> &#91;https://example.com]')).toBe('Visible [https://example.com]');
+    expect(cleanQuestText('[[Explosive Growth]]s<br>[[Hopping Vampire]]s <br>[[Thought Stealer]]s')).toBe('Explosive Growths\nHopping Vampires \nThought Stealers');
   });
   it('separates the pinned Sentimental Treasures overview from its access condition',()=>{
     const page=JSON.parse(fs.readFileSync('data/wiki/pages/14617.json','utf8'));
@@ -89,6 +125,16 @@ describe('safe quest text conversion',()=>{
   });
   it('removes editorial sic annotations before expanding quest prose',()=>{
     expect(cleanQuestText('Bring your charcter{{sic|character}} to the gate.')).toBe('Bring your charcter to the gate.');
+  });
+  it('removes pinned interlanguage navigation while preserving visible colon links',()=>{
+    const page=JSON.parse(fs.readFileSync('data/wiki/pages/320714.json','utf8'));
+    expect(page.revid).toBe(2741656);
+    expect(page.wikitext).toContain('[[fr:Vers le front]]');
+    const notes=questSections(page).find(section=>section.id==='notes-1')!;
+    expect(notes.blocks.map(block=>block.text)).not.toContain('fr:Vers le front');
+    expect(cleanQuestText('Guide [[fr:Vers le front]] [[de:An die Front|Deutsch]]')).toBe('Guide');
+    expect(cleanQuestText('[[:fr:Vers le front|French guide]] and [[Polymock: Defeat Dune Teardrinker]]')).toBe('French guide and Polymock: Defeat Dune Teardrinker');
+    expect(contentBlocks('A note.\n\n[[fr:Vers le front]]\n[[de:An die Front]]','notes').map(block=>block.text)).toEqual(['A note.']);
   });
   it('keeps nested Bonus dialogue out of the pinned Riverside Province guide',()=>{
     const page=JSON.parse(fs.readFileSync('data/wiki/pages/12264.json','utf8'));
@@ -131,11 +177,28 @@ describe('safe quest text conversion',()=>{
     const table=contentBlocks('{|\n|500[[Image:Gold.gif|Gold|link=Currency]]||1 [[File:Skill-point-tango-icon-20.png|18px|link=Skill point]]\n|}','reward');
     expect(table[0].cells).toEqual([['500 gold','1 skill point']]);
   });
+  it('keeps linked profession icons as table column identities without adding decorative prose',()=>{
+    const icon='[[Image:Warrior-tango-icon-20.png|link=Margonite Executioner]]';
+    const table=contentBlocks(`{|\n! Harbingers Killed !! ${icon}\n|-\n|0-1||{{yes}}\n|}`,'patrol');
+    expect(table[0].cells).toEqual([['Harbingers Killed','Margonite Executioner'],['0-1','Yes']]);
+    expect(cleanQuestText(`A patrol ${icon}.`)).toBe('A patrol .');
+    expect(contentBlocks('{|\n! [[Image:Warrior-tango-icon-20.png|link=]]\n|-\n|1\n|}','unlinked')[0].cells).toEqual([[''],['1']]);
+  });
+  it('preserves all eight enemy identities in the pinned Jennur patrol table',()=>{
+    const page=JSON.parse(fs.readFileSync('data/wiki/pages/4364.json','utf8'));
+    const table=questSections(page).flatMap(section=>section.blocks).find(block=>block.cells?.[0]?.[0]==='Harbingers Killed')!;
+    expect(table.cells?.[0]).toEqual(['Harbingers Killed','Margonite Executioner','Margonite Bowmaster','Margonite Cleric','Margonite Seer','Margonite Warlock','Margonite Sorcerer','Margonite Ascendant','Margonite Reaper']);
+    expect(table.cells?.slice(1).map(row=>row[0])).toEqual(['0-1','2-3','4-5']);
+  });
   it('expands multiline warning templates before splitting list items',()=>{
     const blocks=contentBlocks('{{bug|Do not open the gate.\n* Wait for Rurik.\n* Return if he stops.}}','warning');
     expect(blocks.map(b=>b.text)).toEqual(['Do not open the gate.','Wait for Rurik.','Return if he stops.']);
     expect(cleanQuestText('Pay {{cost|1000}}.')).toBe('Pay 1000 gold.');
     expect(cleanQuestText('Need [[Hunk of Fresh Meat|hunk[s] of fresh meat]].')).toBe('Need hunks of fresh meat.');
     expect(cleanQuestText('[[File:Route map.jpg|200px]] See [[NPC|the giver]].')).toBe('See the giver.');
+  });
+  it('displays the label of links with templated pipe separators',()=>{
+    expect(cleanQuestText('[[Lost Soul (Underworld){{pipe}}Lost Soul]]')).toBe('Lost Soul');
+    expect(cleanQuestText("[[Dragon's Throat (outpost){{!}}Dragon's Throat]]")).toBe("Dragon's Throat");
   });
 });

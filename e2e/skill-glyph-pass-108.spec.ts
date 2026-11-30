@@ -1,0 +1,127 @@
+/**
+ * [INPUT]: 第108輪固定字形預期與完整查詢完成狀態。
+ * [OUTPUT]: 六例驗證九字段、五版本、雙語查詢與三寬度。
+ * [POS]: 原位字形補正驗收；分開標籤與條件定位。
+ * [PROTOCOL]: Update this header on change, then check AGENTS.md
+ */
+import {expect,test,type BrowserContext,type Locator,type Page} from '@playwright/test';
+import {createHash} from 'node:crypto';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {texts,groups} from './skill-glyph-pass-108.fixture';
+type Locale='zh-TW'|'en';
+type PersonalWrite={operation:string;url:string};
+const dataPaths=['catalog','skills'].flatMap(dataset=>['/data/'+dataset+'.json','/data/i18n/en/'+dataset+'.json','/data/i18n/zh-TW/'+dataset+'.json']);
+const worker=(url:string)=>/^\/build\/content\.worker-[^/]+\.js$/.test(new URL(url).pathname);
+async function watchPersonal(context:BrowserContext,locale:Locale,writes:PersonalWrite[]){
+ await context.exposeBinding('__skillTextRecordWrite',(_source,event:PersonalWrite)=>writes.push(event));
+ await context.addInitScript(loc=>{
+  localStorage.setItem('mappingout.locale',loc);
+  const state=window as unknown as {__skillTextWrites:PersonalWrite[];__skillTextRecordWrite:(event:PersonalWrite)=>Promise<unknown>};state.__skillTextWrites=[];
+  const report=(operation:string)=>{const event={operation,url:location.href};state.__skillTextWrites.push(event);void state.__skillTextRecordWrite(event).catch(()=>{});};
+  for(const method of ['add','put','delete','clear'] as const){
+   const original=IDBObjectStore.prototype[method];
+   Object.defineProperty(IDBObjectStore.prototype,method,{configurable:true,writable:true,value:function(this:IDBObjectStore,...args:unknown[]){if(this.name==='personal'&&this.transaction.db.name==='mappingout')report(method);return Reflect.apply(original,this,args);}});
+  }
+  const transaction=IDBDatabase.prototype.transaction;
+  Object.defineProperty(IDBDatabase.prototype,'transaction',{configurable:true,writable:true,value:function(this:IDBDatabase,stores:string|string[],mode?:IDBTransactionMode,...args:unknown[]){if(this.name==='mappingout'&&(typeof stores==='string'?[stores]:Array.from(stores)).includes('personal')&&mode==='readwrite')report('readwrite-transaction');return Reflect.apply(transaction,this,[stores,mode,...args]);}});
+  const remove=IDBFactory.prototype.deleteDatabase;
+  Object.defineProperty(IDBFactory.prototype,'deleteDatabase',{configurable:true,writable:true,value:function(this:IDBFactory,name:string,...args:unknown[]){if(name==='mappingout')report('delete-database');return Reflect.apply(remove,this,[name,...args]);}});
+  for(const method of ['setItem','removeItem','clear'] as const){
+   const original=Storage.prototype[method];
+   Object.defineProperty(Storage.prototype,method,{configurable:true,writable:true,value:function(this:Storage,...args:unknown[]){if(this===localStorage&&(method==='clear'||args[0]!=='mappingout.locale'))report('localStorage.'+method+':'+String(args[0]??''));return Reflect.apply(original,this,args);}});
+  }
+ },locale);
+}
+async function personalSnapshot(page:Page){
+ await expect.poll(()=>page.evaluate(async()=>(await indexedDB.databases()).some(db=>db.name==='mappingout'&&db.version===3))).toBe(true);
+ const personal=await page.evaluate(async()=>new Promise((resolve,reject)=>{
+  const request=indexedDB.open('mappingout',3);request.onerror=()=>reject(request.error);
+  request.onsuccess=()=>{const db=request.result,tx=db.transaction('personal','readonly'),store=tx.objectStore('personal'),keys=store.getAllKeys(),values=store.getAll();tx.oncomplete=()=>{db.close();resolve({version:db.version,keys:keys.result,values:values.result});};tx.onerror=()=>{db.close();reject(tx.error);};};
+ }));
+ expect(personal).toEqual({version:3,keys:[],values:[]});
+ expect(await page.evaluate(()=>(window as unknown as {__skillTextWrites:PersonalWrite[]}).__skillTextWrites)).toEqual([]);
+ return personal;
+}
+async function ensureGrowthOpen(page:Page){
+ const growth=page.locator('.skill-growth');
+ if(await growth.getAttribute('open')===null)await growth.locator(':scope > summary').click();
+ await expect(growth).toHaveAttribute('open','');await expect(growth.locator(':scope > .skill-effects')).toBeVisible();
+}
+
+async function geometry(page:Page,target:Locator,width:number){
+ await page.setViewportSize({width,height:1000});await target.scrollIntoViewIfNeeded();await expect(target).toBeVisible();
+ const reading=await target.evaluate(element=>{
+  const scroll=element.closest('.feature-page') as HTMLElement,range=document.createRange();range.selectNodeContents(element);
+  const last=[...range.getClientRects()].at(-1)!;
+  scroll.scrollBy({top:Math.max(0,last.bottom-Math.min(innerHeight,scroll.getBoundingClientRect().bottom)+12),behavior:'instant'});
+  const rectangles=[...range.getClientRects()],lastLine=rectangles.at(-1)!,box=element.getBoundingClientRect(),container=scroll.getBoundingClientRect();
+  const bounds=(r:DOMRect)=>({left:r.left,right:r.right,top:r.top,bottom:r.bottom});
+  return {width:innerWidth,documentWidth:document.documentElement.scrollWidth,scrollWidth:element.scrollWidth,clientWidth:element.clientWidth,
+   container:{left:Math.max(0,container.left),right:Math.min(innerWidth,container.right),top:Math.max(0,container.top),bottom:Math.min(innerHeight,container.bottom)},
+   box:bounds(box),end:bounds(lastLine),lines:rectangles.map(bounds)};
+ });
+ expect(reading.width).toBe(width);expect(reading.documentWidth).toBeLessThanOrEqual(width+1);expect(reading.scrollWidth).toBeLessThanOrEqual(reading.clientWidth+1);
+ expect(reading.lines.length).toBeGreaterThan(0);
+ for(const line of reading.lines){expect(line.left).toBeGreaterThanOrEqual(reading.container.left-1);expect(line.right).toBeLessThanOrEqual(reading.container.right+1);}
+ expect(reading.end.top).toBeGreaterThanOrEqual(reading.container.top-1);expect(reading.end.bottom).toBeLessThanOrEqual(reading.container.bottom+1);
+ return reading;
+}
+
+
+
+function effectTarget(page:Page,field:{index:number;leaf:string}){
+ const effect=page.locator('.skill-effect').nth(field.index);
+ return field.leaf==='label'?effect.locator(':scope > div > strong').first():effect.locator('.skill-condition');
+}
+test.describe('reviewed glyph pass 108 through the real worker',()=>{
+ test.use({serviceWorkers:'block'});
+ for(const locale of ['zh-TW','en'] as const)for(const group of groups)test(`pass 108 glyph group ${group.id} in ${locale}`,async({page,context},testInfo)=>{
+  test.setTimeout(240000);
+  const writes:PersonalWrite[]=[],errors:string[]=[],http:unknown[]=[],pending:Promise<void>[]=[],packFields:unknown[]=[],queries:unknown[]=[],readings:unknown[]=[],bodies:unknown[]=[],numeric:unknown[]=[],images:unknown[]=[],restorations:unknown[]=[];
+  const packs=new Map<string,Record<string,string>>();
+  await watchPersonal(context,locale,writes);page.on('pageerror',e=>errors.push(e.message));
+  context.on('response',response=>{
+   const path=new URL(response.url()).pathname;if(!dataPaths.includes(path))return;
+   pending.push((async()=>{expect(response.status()).toBe(200);const body=await response.body();expect(body.equals(readFileSync('public'+path))).toBe(true);expect(body.equals(readFileSync('dist'+path))).toBe(true);http.push({path,sha256:createHash('sha256').update(body).digest('hex'),bytes:body.length});if(path.includes('/i18n/'))packs.set(path,JSON.parse(body.toString('utf8')).fields);})().catch(e=>{errors.push(String(e));}));
+  });
+  try{
+   for(const [sampleIndex,sample] of group.variants.entries()){
+    const idQuery='id:'+JSON.stringify(sample.variantId);
+    await page.setViewportSize({width:1440,height:1000});await page.goto('/?'+new URLSearchParams({view:'skills',skill:sample.skillId,sVersion:sample.variantId,sq:idQuery,sRank:'12'}));
+    await expect(page.locator('.skill-article')).toBeVisible({timeout:25000});await expect(page.locator('.skill-result')).toHaveCount(1);await expect(page.locator('.skill-version-card')).toHaveCount(1);await Promise.all(pending);await personalSnapshot(page);
+    for(const lang of ['en','zh-TW'] as const)for(const field of sample.fields){
+     const text=texts.find(t=>t.id===field.textId)!,expected=lang==='en'?text.en:text.zh,actual=packs.get('/data/i18n/'+lang+'/'+field.dataset+'.json')?.[field.key];packFields.push({dataset:field.dataset,key:field.key,locale:lang,expected,actual});expect(actual).toBe(expected);
+    }
+    const search=page.locator('.skill-search input');
+    for(const item of sample.searches)for(const q of [{kind:'english-positive',phrase:item.en,found:true},{kind:'chinese-positive',phrase:item.zh,found:true},{kind:'stale-chinese-negative',phrase:item.old,found:false}]){
+     await search.fill(q.found?'id:"skill-version:pass108-no-match"':idQuery);await expect(page.locator('.skill-result')).toHaveCount(q.found?0:1);
+     const query=idQuery+' '+q.phrase.split('\n').filter(Boolean).map(line=>'text:'+JSON.stringify(line)).join(' ');await search.fill(query);await expect(page.locator('.skill-result')).toHaveCount(q.found?1:0);await expect(page.locator('.skill-article')).toHaveCount(q.found?1:0);await expect(page.locator('.skill-query-error')).toHaveCount(0);expect(new URL(page.url()).searchParams.get('sq')).toBe(query);queries.push({variantId:sample.variantId,key:item.key,...q,query,actual:await page.locator('.skill-result').count()});
+    }
+    await search.fill('id:"skill-version:pass108-no-match"');await expect(page.locator('.skill-result')).toHaveCount(0);
+    await search.fill(idQuery);await expect(page.locator('.skill-result')).toHaveCount(1);await expect(page.locator('.skill-article')).toBeVisible();
+    if(sample.effectFields.length){
+     for(const mode of locale==='zh-TW'?['localized','original'] as const:['localized'] as const){
+      if(mode==='original')await page.getByRole('button',{name:'閱讀英文技能原文',exact:true}).click();
+      const contentLocale=mode==='original'?'en':locale;await ensureGrowthOpen(page);await expect(page.locator('.skill-effect')).toHaveCount(sample.effectCount);
+      const targets=sample.effectFields.map(field=>({key:field.key,expected:field[contentLocale],locator:effectTarget(page,field),effect:field}));
+      for(const target of targets){await expect(target.locator).toHaveText(target.expected);bodies.push({variantId:sample.variantId,key:target.key,mode,expected:target.expected,actual:await target.locator.textContent()});}
+      for(const width of [1440,390,320]){
+       for(const target of targets){readings.push({variantId:sample.variantId,key:target.key,mode,expected:target.expected,actual:await target.locator.textContent(),geometry:await geometry(page,target.locator,width)});
+        const actual=await page.locator('.skill-effect').nth(target.effect.index).locator('.skill-effect-number > strong').textContent();expect(actual).toBe(String(target.effect.value));numeric.push({variantId:sample.variantId,key:target.key,mode,width,effectId:target.effect.effectId,expected:target.effect.value,actual});}
+      }
+      if(sampleIndex===group.variants.length-1)for(const [targetIndex,target] of targets.entries()){
+       const measured=await geometry(page,target.locator,320),file=`pass108-group-${group.id}-${locale}-${mode}-${targetIndex}-320.png`,path=testInfo.outputPath(file);await page.screenshot({path,animations:'disabled'});images.push({path,mode,variantId:sample.variantId,key:target.key,geometry:measured,sha256:createHash('sha256').update(readFileSync(path)).digest('hex')});await testInfo.attach(file,{path,contentType:'image/png'});
+      }
+     }
+     if(locale==='zh-TW'){
+      await page.getByRole('button',{name:'閱讀中文技能說明',exact:true}).click();
+      for(const field of sample.effectFields){const actual=await effectTarget(page,field).textContent();expect(actual).toBe(field['zh-TW']);restorations.push({variantId:sample.variantId,key:field.key,expected:field['zh-TW'],actual});}
+     }
+    }
+   }
+   await Promise.all(pending);await personalSnapshot(page);expect(writes).toEqual([]);expect(errors).toEqual([]);expect(page.workers().filter(w=>worker(w.url()))).toHaveLength(1);
+  }finally{
+   await Promise.all(pending);const path=testInfo.outputPath('pass108-glyph-evidence.json');writeFileSync(path,JSON.stringify({version:1,pass:108,locale,group:group.id,packFields,queries,bodies,readings,numeric,images,restorations,http,writes,errors,testErrors:testInfo.errors.map(e=>e.message)},null,2)+'\n');await testInfo.attach('pass108-glyph-evidence',{path,contentType:'application/json'});
+  }
+ });
+});

@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Axe Attack. If Furious Axe hits, you strike for [[MO:growth:0:var1]] damage. If it is blocked you gain 3 strikes worth of adrenaline.",
+      "text": "斧術技能。如果狂怒之斧命中，你會造成 [[MO:growth:0:var1]] 點傷害。如果被格擋，你會獲得相當於 3 次命中的怒氣。",
+      "reason": "命中时由攻击者造成伤害。格挡后获得怒气。采用固定中文怒氣术语，保留三击单位。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7826/variants/skill-version:gww:7826/descriptionTemplate",
+          "englishHash": "cf8f67e140a0f331939d126b32d8dc67a3613dfeea314fc0aa0df0fa6cb9bb87",
+          "evidenceHash": "75ed7b80f8e79a244c6114519fbc91385c5a7af8db04bbb06c603c69a6b86038"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage.",
+      "text": "斧術技能。如果此攻擊命中，你會造成 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "修正攻击者与受伤者倒置。保留命中条件和原次数值符号。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5232/variants/skill-version:gww:5232/descriptionTemplate",
+          "englishHash": "de05db6415141b46d87440ca00d207f725665abdf19c94c2082a74f996f84245",
+          "evidenceHash": "8dbb210d38487d42e7cd425c5078834852b9a915a5f134c0a245b210a9780f23"
+        }
+      ]
+    },
+    {
+      "source": "Axe Attack. If this attack hits, you strike for [[MO:growth:0:var1]] damage. This axe attack has 20% armor penetration.",
+      "text": "斧術技能。如果此攻擊命中，你會造成 [[MO:growth:0:var1]] 點傷害。此斧術攻擊具有 20% 護甲穿透力。",
+      "reason": "两页同文逐绑定核对。命中造成伤害，穿透率只属于此攻击。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7830/variants/skill-version:gww:7830/descriptionTemplate",
+          "englishHash": "0cf2353337ddb230aaa99e27da58ba24a3cadfe45fcaf18b61d9c181051760fb",
+          "evidenceHash": "67a825afde98c665e825d3c469c3b61cadb8a0c4a8835891c11d6bb58148fc89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7829/variants/skill-version:gww:7829/descriptionTemplate",
+          "englishHash": "0cf2353337ddb230aaa99e27da58ba24a3cadfe45fcaf18b61d9c181051760fb",
+          "evidenceHash": "34246bb1663f602b66b78e7c74d0d4fb0677e29bd0ac4fdfaf0ae7993328651b"
+        }
+      ]
+    },
+    {
+      "source": "Bow Attack. If Marauder's Shot hits, you strike for [[MO:growth:0:var1]] damage and all your non-attack skills are disabled for 5 seconds.",
+      "text": "弓術技能。如果掠奪者射擊命中，你會造成 [[MO:growth:0:var1]] 點傷害，且你的所有非攻擊技能會停用 5 秒。",
+      "reason": "修正自身受伤误译。命中同时触发伤害与非攻击技能停用，五秒是停用时长。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2227/variants/skill-version:gww:2227/descriptionTemplate",
+          "englishHash": "d4059b80c0bde43ca584702af4874a26bc228fed663f288c2b56b2da390399b7",
+          "evidenceHash": "f505c31553eea3a2b19bdf4fc5ebd78d9f17226cf6966e4ed51f3d59cd67aa2e"
+        }
+      ]
+    },
+    {
+      "source": "Chant. For 10 seconds, the next time each ally within earshot uses an attack skill, that ally gains [[MO:growth:0:var1]] Energy.",
+      "text": "聖歌。在 10 秒內，音量所及範圍內的每個盟友，下次使用攻擊技能時會獲得 [[MO:growth:0:var1]] 點能量。",
+      "reason": "每个盟友只在下次使用攻击技能时触发。保留十秒窗口，不改成每次使用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15248/variants/skill-version:gww:15248/descriptionTemplate",
+          "englishHash": "9fe073271c514b4197d07dbefca8e3ccb8bc692ca973fa317b0cf3c523f338fb",
+          "evidenceHash": "4edc328567a92a4c51691ecf46992560e17a5a6ffcb4d3d7cb531be2fbc89249"
+        }
+      ]
+    },
+    {
+      "source": "Echo. For 15 seconds, you have [[MO:growth:0:var1]] Health regeneration. This echo is reapplied every time a chant or shout ends on you.",
+      "text": "迴響。15 秒內，你獲得 [[MO:growth:0:var1]] 格體力再生。每當你身上的聖歌或戰嚎結束時，此迴響會重新施加。",
+      "reason": "再生数值为格数。结束者是在你身上的效果，不限于你施放的技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15244/variants/skill-version:gww:240759/descriptionTemplate",
+          "englishHash": "56065c5048e17ff96aa162cd5adf0cf9be2851b3695053f88f4687ad2a0fb8b4",
+          "evidenceHash": "0749e0d1b9e6487fd0dc827933b4d47f911ec04c3f4e148f56a5380e9af5edf2"
+        }
+      ]
+    },
+    {
+      "source": "Echo. For [[MO:growth:0:var1]] seconds, target ally moves 25% faster. This echo is reapplied every time a chant or shout ends on that ally.",
+      "text": "迴響。持續 [[MO:growth:0:var1]] 秒，目標盟友的移動速度提高 25%。每當該盟友身上的聖歌或戰嚎結束時，此迴響會重新施加。",
+      "reason": "移速提高百分比与持续时间分开。重施条件是盟友身上的效果结束。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51845/variants/skill-version:gww:51845/descriptionTemplate",
+          "englishHash": "329f08664677220aea0011b09e8902cb9fb8658d7ff9e1fbab5bc438fdd96ce8",
+          "evidenceHash": "caad5e515eaaeebb4c2dae8c5c2967846cafe00e778639cf2a639c36b9c71869"
+        }
+      ]
+    },
+    {
+      "source": "Elite Axe Attack. Attack target foe and adjacent foes. Each attack that hits deals [[MO:growth:0:var1]] damage.",
+      "text": "精英斧術技能。攻擊目標敵人及與你相鄰的敵人。每次命中的攻擊造成 [[MO:growth:0:var1]] 點傷害。",
+      "reason": "固定Notes明确相邻范围以使用者为中心。每个可用目标有独立攻击；保留命中限制。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4239/variants/skill-version:gww:4239/descriptionTemplate",
+          "englishHash": "ab9be43189dba392cac7ac73c5ef0e6d33f53f1bb5e599b02891a37383438d64",
+          "evidenceHash": "734e78599ef7a2c3e74580ed1b5506c47336027419c7146bf082ee2f89837a3b"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 10 seconds, each time you cast a spell, you gain [[MO:growth:0:var1]] Energy and [[MO:growth:0:var2]] Health for each enchantment on you.",
+      "text": "精英加持魔法。持續 10 秒，你每次施放魔法時，身上每個加持會使你獲得 [[MO:growth:0:var1]] 點能量和 [[MO:growth:0:var2]] 點體力。",
+      "reason": "接收者是施法者，收益按身上加持数计算。正文gain与Notes healing差异单列保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4228/variants/skill-version:gww:136071/descriptionTemplate",
+          "englishHash": "2289fae66c769795b4211672a0bfc7f5fe608a05398f9e1f4ee4b76690124294",
+          "evidenceHash": "95317d6d2b3636a700e9fe9c35903dba1a7a97b861463ea9b56a9fa6a9f1623d"
+        }
+      ]
+    },
+    {
+      "source": "Elite Enchantment Spell. For 10 seconds, whenever target ally would take damage, that ally is healed for that amount instead, maximum [[MO:growth:0:var1]] . All your Protection Prayers are disabled for 5 seconds.",
+      "text": "精英加持魔法。在 10 秒內，目標盟友原本會受到的傷害，改為使該盟友受到等量治療，每次最多 [[MO:growth:0:var1]] 點。你的所有防護祈禱技能停用 5 秒。",
+      "reason": "伤害被治疗取代，不是承伤后再治疗。每次上限与防护祈祷停用五秒均保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4107/variants/skill-version:gww:4107/descriptionTemplate",
+          "englishHash": "96604fa0251c5481cf28a4c65a467e352f0da5591cc24fe49704afe693ee03a5",
+          "evidenceHash": "c3f36fd2046bb4148323c5b69920864d881684d5aee4199ce56c364103c4e9c3"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, target foe and all foes in the area attack, cast spells, and move 33% slower.",
+      "text": "精英降咒魔法。持續 [[MO:growth:0:var1]] 秒，目標敵人和區域內所有敵人的攻擊、施放魔法和移動都慢 33%。",
+      "reason": "PvP三种动作都受33% slower限定。保留原百分比，不换算施放时间。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1606/variants/skill-version:gww:253810/descriptionTemplate",
+          "englishHash": "37633d45fa0c772c28f44be2b57fa0ee032a18b25dc8c5efb883079623f5a80b",
+          "evidenceHash": "9fec983cca793031d4760674e371e1956d0f4d518284f9c8a115fa0d68576d88"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, target foe and all foes in the area attack, cast spells, and move 50% slower.",
+      "text": "精英降咒魔法。持續 [[MO:growth:0:var1]] 秒，目標敵人和區域內所有敵人的攻擊、施放魔法和移動都慢 50%。",
+      "reason": "PvE三种动作都受50% slower限定。保持PvP数值独立。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1606/variants/skill-version:gww:1606/descriptionTemplate",
+          "englishHash": "557c3acd73339d5ee9b4ce5457f6755fe1499924c1efafb90ae0b3f04c2684be",
+          "evidenceHash": "1b84d3ef540b7393cd9e6ceb416460102d8dfc595f90636914d091eb9d74ba51"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. For [[MO:growth:0:var1]] seconds, target foe suffers [[MO:growth:0:var2]] Health degeneration and takes [[MO:growth:0:var3]] damage while moving.",
+      "text": "精英降咒魔法。持續 [[MO:growth:0:var1]] 秒，目標敵人有 [[MO:growth:0:var2]] 格體力衰減，並在移動時受到 [[MO:growth:0:var3]] 點傷害。",
+      "reason": "体力衰减持续存在，移动只限定另一伤害。保留格数与点数差异。原文漏写每秒的情况单列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4312/variants/skill-version:gww:4312/descriptionTemplate",
+          "englishHash": "20e9872d7fe7d6baf2ae3588dde6eb2e8a28d811806dc412e6a4066b4b26ab86",
+          "evidenceHash": "67969bdd156dd7d2a0fc10adc99196746eb528d98197b99cd5c0ac9bc5202a09"
+        }
+      ]
+    },
+    {
+      "source": "Elite Hex Spell. Shadow Step to target foe. For [[MO:growth:0:var1]] seconds, that foe moves 66% slower.",
+      "text": "精英降咒魔法。以暗影步伐移至目標敵人身旁。持續 [[MO:growth:0:var1]] 秒，該敵人的移動速度降低 66%。",
+      "reason": "恢复施法者位移与敌人减速。两效果各自独立，不添加互为成功条件。采用固定中文暗影步伐。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4439/variants/skill-version:gww:4439/descriptionTemplate",
+          "englishHash": "8a17c9d03f7990a0da4503c91b2daa56e72aeefebc3a6e3848dc7e6f102f6954",
+          "evidenceHash": "f257aa0a7583d3433a2e74c2c27f666734344fb3ccfa637fc194b3462dca2399"
+        }
+      ]
+    },
+    {
+      "source": "Elite Signet. Create 3 level [[MO:growth:0:var1]] spirits. These spirits deal [[MO:growth:0:var2]] damage with attacks and die after 60 seconds.",
+      "text": "精英紋章。創造 3 個等級為 [[MO:growth:0:var1]] 的靈。這些靈以攻擊造成 [[MO:growth:0:var2]] 點傷害，並在 60 秒後死亡。",
+      "reason": "固定数量三与成长等级分开。spirits是灵，不是酒类。死亡的主语保持为灵。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/descriptionTemplate",
+          "englishHash": "db1821c174572099b5d2af8aff5ab42926c8386ed07beabb1c56d2e1e0858b7c",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        }
+      ]
+    },
+    {
+      "source": "(50% miss chance with Expertise 7 or less.)",
+      "text": "（有 50% 機率未命中，僅在專精等級為 7 或以下時適用。）",
+      "reason": "保留属性门槛与未命中结果。Notes另记fail机制，不暗改固定miss正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2694/variants/skill-version:gww:2694/effects/fixed:1/condition",
+          "englishHash": "22016bf9b4d457ab354ec3a9fee1e250ec8179fc2e0a399908bc0e58c4e25fb2",
+          "evidenceHash": "06d585090a57b874856bc77469860bc269ec3795e909baf2d0cc31c05c2c8f80"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2694/variants/skill-version:gww:2694/effects/fixed:2/condition",
+          "englishHash": "22016bf9b4d457ab354ec3a9fee1e250ec8179fc2e0a399908bc0e58c4e25fb2",
+          "evidenceHash": "06d585090a57b874856bc77469860bc269ec3795e909baf2d0cc31c05c2c8f80"
+        }
+      ]
+    },
+    {
+      "source": "All allies within earshot and below 75% Health gain 1…8…10 Energy",
+      "text": "音量所及範圍內且體力低於 75% 的所有盟友，獲得 1…8…10 點能量",
+      "reason": "体力严格低于75%限定受益盟友。两版本冷却不同，不合并版本。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:14926/effects/growth:0:var1/condition",
+          "englishHash": "94eb33fee85d996598a1cbd737fbc8503423a0d121788e16080fd84c23af9f1d",
+          "evidenceHash": "0f40747fd1d9b957f6cffa1716bd437f17b3a76d0284188385e8c1e675b3ebb8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14926/variants/skill-version:gww:207664/effects/growth:0:var1/condition",
+          "englishHash": "94eb33fee85d996598a1cbd737fbc8503423a0d121788e16080fd84c23af9f1d",
+          "evidenceHash": "e352514ecf03792c3848d7c75be16ad4ddbea20cdd1c23e5f253daf28f1440bf"
+        }
+      ]
+    },
+    {
+      "source": "All allies within its range holding an item gain 15…39…45 maximum Health and 10 maximum Energy",
+      "text": "其範圍內正手持物品的所有盟友，最大體力增加 15…39…45 點，最大能量增加 10 點",
+      "reason": "手持物品不等于背包有物品。增加的是最大值。保留原◆占位符，不捏造动态体力值。 第64輪恢復固定完整來源句；僅依原位替換◆為固定成長範圍，沿用原語義審讀且不新增覆蓋。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5097/variants/skill-version:gww:5097/effects/fixed:3/condition",
+          "englishHash": "dfa8f4af1a25ada1477b5340773857eb8ecad1a026a03edf39c55017b7287604",
+          "evidenceHash": "69261da992e4debb27775b6cc9474441d4766dca594c8fbe799e4a5209ae8d32"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5097/variants/skill-version:gww:207715/effects/fixed:3/condition",
+          "englishHash": "dfa8f4af1a25ada1477b5340773857eb8ecad1a026a03edf39c55017b7287604",
+          "evidenceHash": "8c35233d116780c82c68ac8040762fedb4ef23d2067bbc089cb92e9671e8db66"
+        }
+      ]
+    },
+    {
+      "source": "All corpses within earshot are exploited and you animate a level 1…14…17 bone horror plus one for each corpse exploited in this way",
+      "text": "利用音量所及範圍內的所有屍體，喚起一個等級 1…14…17 的 Bone Horror，並按以此方式利用的每具屍體，額外喚起一個",
+      "reason": "固定正文与Notes支持基础一个，再按尸体数增加。animate不是制作动画。生物名无独立中文证据，保留英文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4128/variants/skill-version:gww:4128/effects/growth:0:var2/condition",
+          "englishHash": "b783cfa761668de5ede01a5df05478e6640fe4b1a884b5b7e738a7fadddc6bd5",
+          "evidenceHash": "2cc6f7787d63afbd4ee47be78cd872740243643e530dc522f4aa78e1e7d884b7"
+        }
+      ]
+    },
+    {
+      "source": "All foes within its range have 15% chance to miss with ranged attacks",
+      "text": "其範圍內的所有敵人進行遠程攻擊時，有 15% 機率未命中",
+      "reason": "恢复遗漏的miss结果。仅限定敌人与远程攻击，不改成格挡。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:63118/variants/skill-version:gww:63118/effects/fixed:2/condition",
+          "englishHash": "ec9ccd41007c9a50803345d2792ef1f46f20a92f76bd35bccf453f29a4ce6ddc",
+          "evidenceHash": "028a38845c14d45b8279dc8a703f3b43cf3e40a66ccbbd0bbaa2e897b3452698"
+        }
+      ]
+    },
+    {
+      "source": "All nearby allies are healed for 30…198…240",
+      "text": "附近的所有盟友都會恢復 30…198…240 點體力",
+      "reason": "数值是治疗量，不是附近范围。保持附近盟友与治疗效果，不加入摧毁灵的另一分句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5070/variants/skill-version:gww:5070/effects/growth:0:var1/condition",
+          "englishHash": "6651c40e0cb4fd3f6a451a8b521217614631a8a64bf92ef0950399d5088ba59b",
+          "evidenceHash": "5403e08b638279b43de7fed38f2fc46b01a6a49fd301c6ac86c776d636f05597"
+        }
+      ]
+    },
+    {
+      "source": "All nearby foes are struck for 10…70…85 cold damage and move 66% slower for 3…7…8 seconds",
+      "text": "附近的所有敵人受到 10…70…85 點冰冷傷害，移動速度降低 66%，持續 3…7…8 秒",
+      "reason": "伤害量与减速持续时间分别保留。降低66%不是速度变成66%。范围仍为附近。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16257/variants/skill-version:gww:16257/effects/growth:0:var1/condition",
+          "englishHash": "caacd8cca8fab9725a58a4836ff92b22fb5ae1063d2e7a8b3053013531638135",
+          "evidenceHash": "1f6bcd6c0db6829a3a01ec86ab0537163010f97e807dbfecd7f21f451ed3f859"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16257/variants/skill-version:gww:16257/effects/growth:0:var2/condition",
+          "englishHash": "caacd8cca8fab9725a58a4836ff92b22fb5ae1063d2e7a8b3053013531638135",
+          "evidenceHash": "1f6bcd6c0db6829a3a01ec86ab0537163010f97e807dbfecd7f21f451ed3f859"
+        }
+      ]
+    },
+    {
+      "source": "All non-spirit allies within its range have a 75% chance to block incoming attacks",
+      "text": "其範圍內除靈以外的所有盟友，有 75% 機率格擋來襲的攻擊",
+      "reason": "non-spirit排除灵而非精神状态。block使用格挡，不移入灵自身承伤的另一句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:6357/effects/fixed:2/condition",
+          "englishHash": "fa8c0a3cc82cabad842c5e2afb7e76382d46da57fe01a2de6617351909c9c8f8",
+          "evidenceHash": "95e54af99af5f7998c48f6aa67c0df4083577b95ba8713fa211de607d9093a89"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6357/variants/skill-version:gww:207627/effects/fixed:4/condition",
+          "englishHash": "fa8c0a3cc82cabad842c5e2afb7e76382d46da57fe01a2de6617351909c9c8f8",
+          "evidenceHash": "8eb685165ba9bab88755c13a8dad2c2ef1d3632d8117b1e2b4386a5ed44775f0"
+        }
+      ]
+    },
+    {
+      "source": "All of your other animated undead allies are healed for 10…82…100 Health",
+      "text": "你喚起的其餘所有不死僕從，都會恢復 10…82…100 點體力",
+      "reason": "恢复animated与other。上下文排除被摧毁目标，Notes确认只治疗施法者自己的仆从。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16014/variants/skill-version:gww:16014/effects/growth:0:var1/condition",
+          "englishHash": "416904aa60b0aaeadab4600a0a32839b6ff1afc3ac992515ee073cbe32e74d9a",
+          "evidenceHash": "d60beffaa29b1854bafe985a9615a765d1158c61c1fc209fa8ae4f86f2a31a9d"
+        }
+      ]
+    },
+    {
+      "source": "All of your undead allies are healed for 30…99…116 Health",
+      "text": "你的所有不死系盟友都會恢復 30…99…116 點體力",
+      "reason": "治疗量不表示时间。盟友不限定为自己召唤，固定Notes包含其他队伍的盟方仆从。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7946/variants/skill-version:gww:7946/effects/growth:0:var1/condition",
+          "englishHash": "30afd495f440c32bd95cd50746f41841909b69bfd166801e2494d5747d6b734a",
+          "evidenceHash": "b26808f0a21007c918f6a6d8328d7071cebf840343920b020cc5a33257aad97f"
+        }
+      ]
+    },
+    {
+      "source": "All spirits you control Shadow Step to your location, and gain 60…100 Health",
+      "text": "你操控的所有靈以暗影步伐移至你的位置，並獲得 60…100 點體力",
+      "reason": "spirits不是烈酒。保留所有权、位移与获得体力，不改成治疗。暗影步伐沿用固定中文证据。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41156/variants/skill-version:gww:41156/effects/growth:0:var1/condition",
+          "englishHash": "a4d04a4503499f7896848959127a9dc9143e7d392ceadb07df85037e65c18811",
+          "evidenceHash": "0eeb701c83a89e4c29943fdcf668d98ce40e2d2596e30c799f89000b66b75d8d"
+        }
+      ]
+    },
+    {
+      "source": "Attacking foes take an additional 10…18…20 damage",
+      "text": "正在攻擊的敵人額外受到 10…18…20 點傷害",
+      "reason": "attacking修饰受伤敌人，不是施法者攻击后自伤。保留额外伤害，不新增每次命中触发。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1386/variants/skill-version:gww:1386/effects/growth:0:var2/condition",
+          "englishHash": "aa829efe35292e58035528383a522b2481f26c8eba7430a0556a283f140216f4",
+          "evidenceHash": "15969e72fe5ff36ba1ed0b689acfbd5862b7541d15c119367e49bc9d017f70b9"
+        }
+      ]
+    },
+    {
+      "source": "Chants and shouts cost 1…4…5 more Energy",
+      "text": "聖歌與戰嚎額外消耗 1…4…5 點能量",
+      "reason": "恢复两种技能类型与额外能量成本。不限定为友军或原本耗能量的技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6589/variants/skill-version:gww:6589/effects/growth:0:var2/condition",
+          "englishHash": "b68be9fbb8feb77c9800bb8b395c017f0c5160735295a383b4b77286cda0a17a",
+          "evidenceHash": "599ddca0506d9eb1bac37a073d7a77f5a5cb78bdab323f696893efe79d2c00d5"
+        }
+      ]
+    },
+    {
+      "source": "Create 3 level 1…10…12 spirits",
+      "text": "創造 3 個等級 1…10…12 的靈",
+      "reason": "三是数量，范围是每个灵的等级。恢复召唤灵的语义，不改变技能类型。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3152/variants/skill-version:gww:3152/effects/growth:0:var1/condition",
+          "englishHash": "c1802ba48133205f3fef1015361fdb1627687ff31c5f6093a5d7b634c7129af6",
+          "evidenceHash": "99b5b11a11693ed127d9a5e0e2e6668053ba9e972f7f534e0afa901b451bc624"
+        }
+      ]
+    },
+    {
+      "source": "Each attack that hits deals +10…34…40 damage",
+      "text": "每次命中的攻擊都造成 +10…34…40 點傷害",
+      "reason": "保留that hits命中条件与加号。固定Notes说明每个可用目标分别攻击。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4239/variants/skill-version:gww:4239/effects/growth:0:var1/condition",
+          "englishHash": "f99c46a72b13b2d20abf2d23407c155d5b98350696962ae48dde3c66e2809700",
+          "evidenceHash": "734e78599ef7a2c3e74580ed1b5506c47336027419c7146bf082ee2f89837a3b"
+        }
+      ]
+    },
+    {
+      "source": "For 8…18…20 seconds, that ally gains +10 armor for each Necromancer hex that was removed",
+      "text": "持續 8…18…20 秒，該盟友按本次移除的每個死靈法師降咒，獲得 +10 護甲",
+      "reason": "计算依据是本次已移除的降咒，不是以后反复移除。Notes只给+10的bug另记，不改固定正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1216/variants/skill-version:gww:1216/effects/growth:0:var1/condition",
+          "englishHash": "16cde3b4c53831fa01f245e7c4b194a182baf333135e8a2fca7c553f04e66176",
+          "evidenceHash": "cfb1cd9ab0f8b8b0d693d822dd43eb1e3006c7c3b0b601a5d807f46e43b9cca9"
+        }
+      ]
+    },
+    {
+      "source": "The caster is healed for 30…102…120 when Parasitic Bond ends",
+      "text": "寄生連結結束時，施法者恢復 30…102…120 點體力",
+      "reason": "数值为结束时给施法者的治疗量。结尾不限于自然到期，技能中文名沿用固定证据。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5182/variants/skill-version:gww:5182/effects/growth:0:var1/condition",
+          "englishHash": "3191a47af57abc401dcd8768c7cb732a6e12b81b3faa0b75629b25c32a0c97b6",
+          "evidenceHash": "bf28b6a25ba7cfce5609b44c09d1c36df5dbbb77f616ac308b40fff2b5347b1c"
+        }
+      ]
+    },
+    {
+      "source": "Health loss to foes per second",
+      "text": "敵人每秒損失的體力",
+      "reason": "foes是体力损失的对象。数值是每秒损失的体力点数，不是敌人数量。两版新增精确绑定，无旧所有权迁移。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:51860/effects/growth:0:var2/label",
+          "englishHash": "8e542c5ed73e6869e58a034eb3c88369d03e090527fe228afc97a34ae3f305bc",
+          "evidenceHash": "773e93756af74a3fdb343251d5ba03d1cca70f003533e6fd604704cdbbc6f64c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51860/variants/skill-version:gww:207518/effects/growth:0:var2/label",
+          "englishHash": "8e542c5ed73e6869e58a034eb3c88369d03e090527fe228afc97a34ae3f305bc",
+          "evidenceHash": "baf9d8e66eb8231fe6dff45f03e4576329e6b80d0f7b8402b04a50507054c6c0"
+        }
+      ]
+    }
+  ]
+}

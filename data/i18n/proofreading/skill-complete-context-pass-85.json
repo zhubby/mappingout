@@ -1,0 +1,575 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "If target foe is below 90% Health, you gain 1…3…3 strikes of adrenaline",
+      "text": "若目標敵人的體力低於 90%，你獲得 1…3…3 格怒氣。",
+      "reason": "怒氣格數不是攻擊次數；嚴格低於90%門檻，怒氣由施法者獲得。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14885/variants/skill-version:gww:14885/effects/fixed:1/label",
+          "englishHash": "4ae65935b02dccfacde923da171c073b056a587bd94c8e558c2394a4dc92f169",
+          "evidenceHash": "98f1aeeab6c866b8571653e8b17689688d12773909ed567150548048ab69ca44"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14885/variants/skill-version:gww:14885/effects/growth:0:var1/condition",
+          "englishHash": "4ae65935b02dccfacde923da171c073b056a587bd94c8e558c2394a4dc92f169",
+          "evidenceHash": "98f1aeeab6c866b8571653e8b17689688d12773909ed567150548048ab69ca44"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14885/variants/skill-version:gww:14885/effects/fixed:1/condition",
+          "englishHash": "4ae65935b02dccfacde923da171c073b056a587bd94c8e558c2394a4dc92f169",
+          "evidenceHash": "98f1aeeab6c866b8571653e8b17689688d12773909ed567150548048ab69ca44"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell or a chant, that skill is interrupted and target foe takes 30…102…120 damage",
+      "text": "若目標敵人正在施放魔法或聖歌，則中斷該技能，且目標敵人受到 30…102…120 點傷害。",
+      "reason": "魔法與聖歌均可觸發；Notes中斷被防止時仍造成傷害，不擅加成功中斷前提。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1496/variants/skill-version:gww:1496/effects/growth:0:var1/condition",
+          "englishHash": "295d7cd0ec3a6266d50344f4ba7de9d5b57fb12bc8d71563ece5021401633c9a",
+          "evidenceHash": "24a6ddf7141754f1c96019502f7e40cf49bd7eae7bb3aa21727d4162993430c6"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell or chant, that skill and all skills of the same attribute are disabled for 1…10…12 seconds and that skill is interrupted",
+      "text": "若目標敵人正在施放魔法或聖歌，該技能及其所有同屬性技能停用 1…10…12 秒，並中斷該技能。",
+      "reason": "同屬性技能屬目標敵人；Notes無屬性及PvE專用技能只停用自身，防中斷不阻止停用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1493/variants/skill-version:gww:1493/effects/growth:0:var1/condition",
+          "englishHash": "f718105eddbbfb164f377b84f5bfc25285b2547da73398ef00e9feb59241ae02",
+          "evidenceHash": "43420089a8b85c53f522f1a6c504913c2f288c078524fc0a1f15b2e0389d1f0d"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell or chant, that skill is interrupted and disabled for an additional 5…11…13 seconds",
+      "text": "若目標敵人正在施放魔法或聖歌，則中斷該技能，並額外停用 5…11…13 秒。",
+      "reason": "額外停用不是再次停用；Notes中斷被防止仍停用，正文不改為成功中斷條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51848/variants/skill-version:gww:51848/effects/growth:0:var1/condition",
+          "englishHash": "fb7ba33d98f5d64c539134bca7b17089820d44003446cf47c52b63561052039b",
+          "evidenceHash": "b09171167eb060095aff34b05c47670b286f8dbce3a7af99ddc19e1ac1aa8cd1"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell or chant, that skill is interrupted and for 4…9…10 seconds, that foe has -2 Energy degeneration",
+      "text": "若目標敵人正在施放魔法或聖歌，則中斷該技能，且在 4…9…10 秒內，該敵人承受 -2 刻度能量衰減。",
+      "reason": "負號、衰減刻度與持續時間分開；Notes防中斷時仍施加降咒，總能量損失不加入本句。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1492/variants/skill-version:gww:1492/effects/growth:0:var1/condition",
+          "englishHash": "06b9332a86ac58bc92dc13d3492bc8dbbffe648d1e757398c8242c8048de7589",
+          "evidenceHash": "9e37a4ff8fac1bfc7bbdf0a20598a3910e229e8979258017dcb8b1723572edda"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1492/variants/skill-version:gww:1492/effects/fixed:1/condition",
+          "englishHash": "06b9332a86ac58bc92dc13d3492bc8dbbffe648d1e757398c8242c8048de7589",
+          "evidenceHash": "9e37a4ff8fac1bfc7bbdf0a20598a3910e229e8979258017dcb8b1723572edda"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell or chant, that skill is interrupted and target foe gains 10…6…5 Energy",
+      "text": "若目標敵人正在施放魔法或聖歌，則中斷該技能，且目標敵人獲得 10…6…5 點能量。",
+      "reason": "能量受益者是敵人；遞減範圍保持，Notes防中斷仍回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1524/variants/skill-version:gww:1524/effects/growth:0:var1/condition",
+          "englishHash": "77667473ccf96e0b6ce4c2836e2066d3279da59c558b965c158f13ca9cc9f58e",
+          "evidenceHash": "6938bfebb8eaaf80eba946aecb2872ef19e403e203b76020e576151618842706"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell or chant, that skill is interrupted and target foe loses 3…14…17 Energy",
+      "text": "若目標敵人正在施放魔法或聖歌，則中斷該技能，且目標敵人失去 3…14…17 點能量。",
+      "reason": "敵人失去能量，不改成施法者獲得；Notes防中斷仍扣能量。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1497/variants/skill-version:gww:1497/effects/growth:0:var1/condition",
+          "englishHash": "99d46f7e925f267bc30a32d1a442e63fef2e1499d734b1924f570329b18ed045",
+          "evidenceHash": "bc448ecfacdf777ff1b1cfe786255a9af840e79a951b21cac797cc48c4fe706b"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell or chant, that skill is interrupted and you gain 1…25…31 Energy",
+      "text": "若目標敵人正在施放魔法或聖歌，則中斷該技能，且你獲得 1…25…31 點能量。",
+      "reason": "施法者獲得能量；不稱竊取，Notes防中斷仍回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1666/variants/skill-version:gww:1666/effects/growth:0:var1/condition",
+          "englishHash": "b2195fbe8cde1bc04c6c2e2161727ea766965b1e46e06a76d53612c5d01bf38c",
+          "evidenceHash": "1abbeb99f6cbd710592acb1cdd1e9291d8339e1354b6b32f9f448c3be32cedf9"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell, that spell is interrupted and disabled for 1…4…5 seconds for each signet you have equipped",
+      "text": "若目標敵人正在施放魔法，則中斷該魔法；你每裝備一項紋章，該魔法便停用 1…4…5 秒。",
+      "reason": "按裝備紋章數計算停用時間；Notes不需成功中斷仍停用，不將簡述額外前提加入正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51844/variants/skill-version:gww:51844/effects/growth:0:var1/condition",
+          "englishHash": "f74c0b083e76436689fb00efd2803e4cb596f27cfd22c4707a4aeb9e2faced2a",
+          "evidenceHash": "30453c5b213b82442c56d3ff5b9f66527c60799670747487d9af1ced310b6857"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is casting a spell, the spell is interrupted and that foe suffers 10…43…51 damage",
+      "text": "若目標敵人正在施放魔法，則中斷該魔法，且該敵人受到 10…43…51 點傷害。",
+      "reason": "受降咒時可中斷非魔法技能屬後句；Notes防中斷仍傷害，不把後句條件合併。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1505/variants/skill-version:gww:1505/effects/growth:0:var1/condition",
+          "englishHash": "223040fee8474f444ecaf5497549efc9f61f1d8863b43fbd021a89c928c0e48a",
+          "evidenceHash": "4bed2a03a8ec56f58ed9a8c02a63fe3193be983610135b88347d76beb169211f"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is knocked down, that foe is Dazed for 1…7…8 seconds",
+      "text": "若目標敵人被擊倒，該敵人陷入暈眩，持續 1…7…8 秒。",
+      "reason": "暈眩以擊倒為條件；前句命中傷害保持，不改成此技能造成擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16219/variants/skill-version:gww:16219/effects/growth:0:var2/condition",
+          "englishHash": "71ff10e34aba5b47a03ce71670de8c7f1be97f6b586b7ac75cc5ed25da4ea88d",
+          "evidenceHash": "9aa41cb4e70e840cde0805bc3a6ca3a77e59bd2fd67fa3ead62821ea5755cae5"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is not a boss, that foe and all adjacent foes are Dazed for 3…5 seconds",
+      "text": "若目標敵人不是頭目，該敵人及與其相鄰的所有敵人陷入暈眩，持續 3…5 秒。",
+      "reason": "非頭目前提只檢查目標；Notes可藉相鄰者使頭目暈眩及類頭目例外保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58312/variants/skill-version:gww:58312/effects/growth:0:var2/condition",
+          "englishHash": "443d637516dd44772adbd82164cfe1cbc8ac7b36bdced6b2edb772092f93ef66",
+          "evidenceHash": "adf10a844bb5bed39c48618e9d151f0ada735ee6075e891ad91ca949eb7306ed"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is not casting a spell or attacking, you gain 8…12…13 Energy",
+      "text": "若目標敵人既未施放魔法，也未攻擊，你獲得 8…12…13 點能量。",
+      "reason": "正文與簡述均排除施放魔法及攻擊；不能把其中一項未發生當作充分條件。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51850/variants/skill-version:gww:51850/effects/growth:0:var1/condition",
+          "englishHash": "81ba21d9370e4bae085877cc8b2f2927f8051803f2b3e47dbb303d209b810dd5",
+          "evidenceHash": "4e51ca5d42c88bf8d43fda760af5189511d094146fa9594657f215bef8c804c7"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is on fire, Steam Blinds that foe for 5…9…10 seconds and they take an additional 20…52…60 fire damage",
+      "text": "若目標敵人處於著火狀態，蒸汽使其受到盲目影響，持續 5…9…10 秒，並再受到 20…52…60 點火焰傷害",
+      "reason": "完整句沿用既有owner譯文；前句冰冷傷害與條件火焰傷害分開，沒有舊owner重寫。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16267/variants/skill-version:gww:16267/effects/growth:0:var2/condition",
+          "englishHash": "3de30bf823a0f72bbc4fbe307ce08d4869f1e0ce3ce4350c3a7471a5b5e4d9ad",
+          "evidenceHash": "6cfb866e0b6ab8214d91551c22f1fba18e1753befed811821bd203f21325cada"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is suffering from Poison, that foe takes 10…82…100 damage",
+      "text": "若目標敵人中毒，該敵人受到 10…82…100 點傷害。",
+      "reason": "中毒是既有病症前提，不是必須正受到中毒傷害；無中毒時無效果。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14840/variants/skill-version:gww:14840/effects/growth:0:var1/condition",
+          "englishHash": "08c6b7a6abf455643848f6f91e1e565a1814535112e45225642e31b86f63e75b",
+          "evidenceHash": "3e425ef52bbbfbaaef23d59db579d2b624eeb6e73e96380e680e428c15839c64"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is suffering from a Hex, that foe is Crippled for 3…13…15 seconds",
+      "text": "若目標敵人受到降咒影響，該敵人陷入殘廢，持續 3…13…15 秒。",
+      "reason": "降咒與病症分開；前句命中額外傷害保持，不將Hex譯作妖術。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14492/variants/skill-version:gww:14492/effects/growth:0:var2/condition",
+          "englishHash": "d5e86257315e34c00c896390e7347f6b750e4fac57273f35570a3b36d2efcc9d",
+          "evidenceHash": "cf2bc7fefaa2a994e8cfc3a1c93c8e8090935981057118b4a3c5f57408e26fe9"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is suffering from a Hex, you gain 5…11…13 Energy",
+      "text": "若目標敵人受到降咒影響，你獲得 5…11…13 點能量。",
+      "reason": "施法者回能以敵人受降咒為條件；前句命中傷害保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14573/variants/skill-version:gww:14573/effects/growth:0:var2/condition",
+          "englishHash": "a033a0700d3b42a2de5aaea86d2db449ee6b719f7bfae46cfbf12666dee4abb4",
+          "evidenceHash": "f680ea87fe5fa2a894cd512f71a28a542dae0329410df167ee5c32a68eeec292"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is suffering from a condition and under the effects of a hex or an enchantment, that foe suffers 30…94…110 damage",
+      "text": "若目標敵人帶有病症，且同時受到降咒或加持影響，該敵人便受到 30…94…110 點傷害",
+      "reason": "完整句沿用既有owner譯文；病症與降咒或加持須同時成立，PvE與PvP同文閉包。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4313/variants/skill-version:gww:136084/effects/growth:0:var1/condition",
+          "englishHash": "c0bc965faaf6122f99d080b209d61fbe7be2a2b25b7ca8000f27b44913d7c5fe",
+          "evidenceHash": "b03559bb0cc990d7ec76cd940171aa86f6378a82a2af37a7964c3a8627a1a8b9"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is suffering from a condition or hex, that foe suffers 60…90 damage",
+      "text": "若目標敵人受到病症或降咒影響，該敵人受到 60…90 點傷害。",
+      "reason": "病症或降咒任一即可，與Discord的雙重前提分開；稱號兩端範圍保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41103/variants/skill-version:gww:41103/effects/growth:0:var1/condition",
+          "englishHash": "fc8cf0f411cce056d16f77ef9a3cb998ea40fc31b3ecfbfcba0fcb64d1d69e53",
+          "evidenceHash": "b253f55a7f1676624db8afc53e48393b60e509e4ad99bbe38ac4f566c6870520"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is under the effect of a Water Magic hex, that foe is struck for 20…68…80 cold damage",
+      "text": "若目標敵人受到水系魔法降咒影響，該敵人受到 20…68…80 點冰冷傷害。",
+      "reason": "只限水系魔法降咒；否則減速屬後句，Notes本分支不視為降咒魔法的機制保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:16256/variants/skill-version:gww:16256/effects/growth:0:var1/condition",
+          "englishHash": "8bf8b03e5005324bffde74ba9400cd3e816b8482339dbbe9760678ef1d912559",
+          "evidenceHash": "09b61ffae2108a4cda959cb54b4cde75ab8c2d258042c37543a88560541d6af8"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is using a skill, that foe and other foes in the area are interrupted and you steal 0…4…5 Energy from all foes in the area",
+      "text": "若目標敵人正在使用技能，則中斷該敵人及其周圍區域內其他敵人的行動，且你從該區域內所有敵人身上各竊取 0…4…5 點能量。",
+      "reason": "目標須使用技能；中斷範圍與逐個敵人竊能分開，兩版本Notes防中斷仍竊能保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:1672/effects/growth:0:var1/condition",
+          "englishHash": "6dad0d954dc61355554bdd48ca94fe2e6be14b74036e7343e148951c701e3ee9",
+          "evidenceHash": "77ccf86bf383e9d16dc2011669927d0a58efeff76782102bbb6afc7a7c4a78ca"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1672/variants/skill-version:gww:321749/effects/growth:0:var1/condition",
+          "englishHash": "6dad0d954dc61355554bdd48ca94fe2e6be14b74036e7343e148951c701e3ee9",
+          "evidenceHash": "528e28319a2b064fd913d6ff1e1c709263060e4ff6b67061303d4a8f2bd5dd7d"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is using a skill, that skill is interrupted and disabled for an additional 5…11…12 seconds",
+      "text": "若目標敵人正在使用技能，則中斷該技能，並額外停用 5…11…12 秒。",
+      "reason": "自己的其他技能停用屬前句；Notes不需成功中斷仍停用，額外秒數保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1500/variants/skill-version:gww:1500/effects/growth:0:var1/condition",
+          "englishHash": "c5a65d044e258e6879f09ad269560b21c4aa6f17043b7d4c98008b7b4ab045c4",
+          "evidenceHash": "4e9ff2f346c126c442bae17c601cca49154774fbc549e88c2aaa16c0211e183d"
+        }
+      ]
+    },
+    {
+      "source": "If target foe is using a skill, that skill is interrupted and disabled for target foe and all foes in the area for an additional 5…11…12 seconds",
+      "text": "若目標敵人正在使用技能，則中斷該技能，並對目標敵人及其周圍區域內所有敵人額外停用該技能 5…11…12 秒。",
+      "reason": "停用的是同一技能，範圍對象不是全部技能；Notes防中斷仍停用保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1472/variants/skill-version:gww:1472/effects/growth:0:var1/condition",
+          "englishHash": "465b6f106fd7690c5b85e760a544188bf81a7b143c85cfd30af2f4f14b83d64b",
+          "evidenceHash": "cbfd90427636e467a126cc67407bbae6ee218000573987d58eaefe489f9a45e3"
+        }
+      ]
+    },
+    {
+      "source": "If target foe isn't near an ally, that foe suffers from Cripple and Weakness for 8 seconds",
+      "text": "若目標敵人附近沒有其盟友，該敵人陷入殘廢與虛弱，持續 8 秒。",
+      "reason": "盟友屬目標敵人一方；near範圍及兩種病症保持，Notes迷你寵物例外不擴寫正文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4265/variants/skill-version:gww:4265/effects/fixed:0/condition",
+          "englishHash": "e2478a03a5503e9705774376d6a2457edb8d83e0a8c46b682b30adf8314915ec",
+          "evidenceHash": "257548f819d47fb614579893653bfef6f9fac662481b96958c929f49b7659ae4"
+        }
+      ]
+    },
+    {
+      "source": "If target foe was already suffering from a condition, that foe suffers from Disease, Poison, and Weakness for 3…13…15 seconds",
+      "text": "若目標敵人已受到病症影響，該敵人陷入疾病、中毒與虛弱，持續 3…13…15 秒。",
+      "reason": "任一既有病症即可，不限定疾病；新施加三病症及Notes覆蓋順序保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4131/variants/skill-version:gww:4131/effects/growth:0:var1/condition",
+          "englishHash": "cceea50ad23799973addef6d9e7c273aa62d9b8ca7090f4be21ff5eafa9168ac",
+          "evidenceHash": "11fb0fb3191761328ea8a94814b6fd25a36e50fe48f8da7d986ed35cc08efa8f"
+        }
+      ]
+    },
+    {
+      "source": "If target foe was knocked down, that foe cannot attack for 5…8 seconds",
+      "text": "若目標敵人已被擊倒，該敵人在 5…8 秒內無法攻擊。",
+      "reason": "無法攻擊不等於無法使用全部技能；接觸傷害屬前句，擊倒為既有狀態。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58321/variants/skill-version:gww:58321/effects/growth:0:var2/condition",
+          "englishHash": "1008e2b0f85b2385b1e1613bef9d5697175c530e6f046871edcc5d670c23f645",
+          "evidenceHash": "c419243431212b0301a9d87b320e5b127c9294129e43376cba400e60151bd59d"
+        }
+      ]
+    },
+    {
+      "source": "If target foe was suffering from Weakness, that foe also suffers from a Deep Wound for 1…7…8 seconds",
+      "text": "若目標敵人已受到虛弱影響，該敵人也陷入重傷，持續 1…7…8 秒。",
+      "reason": "虛弱是前提、重傷是結果；前句命中傷害與Notes怒氣單位保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14639/variants/skill-version:gww:14639/effects/growth:0:var2/condition",
+          "englishHash": "ea181df4bf2ca4f8f0cd4500478102bc7ec590b44a6ab0a3855c3d85d83c34e2",
+          "evidenceHash": "c4605d9f0d8bda9c3437c1cd3977b2765c5a6d63b0c853507e5f7ff10296c8d4"
+        }
+      ]
+    },
+    {
+      "source": "If target foe's Energy reaches 0, that foe takes 15…63…75 damage and Wither ends",
+      "text": "若目標敵人的能量降至 0，該敵人受到 15…63…75 點傷害，且孱弱結束。",
+      "reason": "敵人能量歸零同時觸發傷害及降咒結束；前句體力與能量衰減不合併。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4126/variants/skill-version:gww:4126/effects/fixed:4/label",
+          "englishHash": "4ccd219d2fc8befc5f98dfe7693586864a4dee1769d1dd58d87fecbcda01fb05",
+          "evidenceHash": "983501095e2a2b9f3a7346e684d12c0fb2f1e793e1a1eea12ebb1e85f48103f2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4126/variants/skill-version:gww:4126/effects/growth:0:var3/condition",
+          "englishHash": "4ccd219d2fc8befc5f98dfe7693586864a4dee1769d1dd58d87fecbcda01fb05",
+          "evidenceHash": "983501095e2a2b9f3a7346e684d12c0fb2f1e793e1a1eea12ebb1e85f48103f2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4126/variants/skill-version:gww:4126/effects/fixed:4/condition",
+          "englishHash": "4ccd219d2fc8befc5f98dfe7693586864a4dee1769d1dd58d87fecbcda01fb05",
+          "evidenceHash": "983501095e2a2b9f3a7346e684d12c0fb2f1e793e1a1eea12ebb1e85f48103f2"
+        }
+      ]
+    },
+    {
+      "source": "If target foe's Energy reaches 0, that foe takes 5…41…50 damage and Malaise ends",
+      "text": "若目標敵人的能量降至 0，該敵人受到 5…41…50 點傷害，且萎靡不振結束。",
+      "reason": "敵人能量歸零觸發；前句施法者體力衰減與敵人能量衰減的主體分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15401/variants/skill-version:gww:15401/effects/fixed:4/label",
+          "englishHash": "fb9381414dcbc8eac8c674d91cefdd6b062308a9aff7b1c27a7cb2d43f013cfc",
+          "evidenceHash": "48d8f501019d3b00b27f7dfce9589e502d44d7f9845178a4a8ea038d014f2b1c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15401/variants/skill-version:gww:15401/effects/growth:0:var2/condition",
+          "englishHash": "fb9381414dcbc8eac8c674d91cefdd6b062308a9aff7b1c27a7cb2d43f013cfc",
+          "evidenceHash": "48d8f501019d3b00b27f7dfce9589e502d44d7f9845178a4a8ea038d014f2b1c"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15401/variants/skill-version:gww:15401/effects/fixed:4/condition",
+          "englishHash": "fb9381414dcbc8eac8c674d91cefdd6b062308a9aff7b1c27a7cb2d43f013cfc",
+          "evidenceHash": "48d8f501019d3b00b27f7dfce9589e502d44d7f9845178a4a8ea038d014f2b1c"
+        }
+      ]
+    },
+    {
+      "source": "If that action is a skill, that foe and all adjacent foes are knocked down for 2…3…3 seconds",
+      "text": "若該行動是技能，該敵人及與其相鄰的所有敵人被擊倒，持續 2…3…3 秒。",
+      "reason": "PvP相鄰範圍與期限獨立；前句中斷行動，Notes中斷被防止不擊倒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:253946/effects/growth:0:var1/condition",
+          "englishHash": "45335ca370d290d6a280700b5339b1c70ba7e8ee53b43041730aefeda6cac933",
+          "evidenceHash": "7f1e7007a4c93c377fb535da31834c5c1c19743bf380d380030440c4e756447f"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a skill, that foe and nearby foes are knocked down for 2…4…4 seconds",
+      "text": "若該行動是技能，該敵人及附近敵人被擊倒，持續 2…4…4 秒。",
+      "reason": "PvE附近範圍不改成PvP相鄰；Notes需實際中斷及永久擊倒配置屬備註。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1499/variants/skill-version:gww:1499/effects/growth:0:var1/condition",
+          "englishHash": "4beb253a25dc15ef5a9b4fb4219baa700e481ed9a95481e9c1c1512a09f246a7",
+          "evidenceHash": "afb68bb103fbc4b9149201b171436e5c6ac848ef461032aa587fcb227cb69eec"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a skill, that skill is disabled for 5…17…20 seconds, and Simple Thievery is replaced by that skill",
+      "text": "若該行動是技能，該技能停用 5…17…20 秒，且簡易竊取被該技能取代。",
+      "reason": "取代施法者此技能，停用敵人被中斷技能；Notes複製後回充及防中斷界限保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1507/variants/skill-version:gww:1507/effects/growth:0:var1/condition",
+          "englishHash": "d0018b6495c8332a85ff86584be46632c3023b3a2f23db812470b79fb44a79eb",
+          "evidenceHash": "19a70b8722acb9aac9927e6e32d49b523111aa75d48bff6e26b6abb7ecfe2426"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a skill, that skill is disabled for an additional 20 seconds",
+      "text": "若該行動是技能，該技能額外停用 20 秒。",
+      "reason": "額外時間不是再次停用；前句命中中斷行動，不能把所有行動當作技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:5231/variants/skill-version:gww:5231/effects/fixed:0/condition",
+          "englishHash": "50a5de921d8822b36925346e14bf0bacf09ad8cfb34511c48e8016310ef87105",
+          "evidenceHash": "a85b46759bcf0600f31790294553c9222406f8e60dc1f2e3540c5d3b12bcbe26"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a spell, it is disabled for 3…9…10 seconds",
+      "text": "若該行動是魔法，該魔法停用 3…9…10 秒。",
+      "reason": "限定被中斷魔法；不補造額外二字，Notes防中斷不停用保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14496/variants/skill-version:gww:14496/effects/growth:0:var1/condition",
+          "englishHash": "351e170a611d0d2b8e09025c454966b0c16987b5ea30e6373425d54998d6d3d9",
+          "evidenceHash": "6ea31697c8fb2b9003d48955655421c9c0b5bf629779b50992fc822bc3a733a3"
+        }
+      ]
+    },
+    {
+      "source": "If that action was a spell, it is disabled for an additional 10 seconds",
+      "text": "若該行動是魔法，該魔法額外停用 10 秒。",
+      "reason": "魔法以外技能可被中斷但不適用停用分支；Notes須成功中斷才停用。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3642/variants/skill-version:gww:3642/effects/fixed:0/condition",
+          "englishHash": "d8fd6a711dec06a850142cf82a1e7cd1dde700f7dbeee2736c9caac9a11ba67d",
+          "evidenceHash": "7fc48234a6373ae108e744d4f8df7f810886b38a6bdec11ad7f9ada7d68bb35f"
+        }
+      ]
+    },
+    {
+      "source": "If that action was an attack, all of that foe's attack skills are disabled for 0…2…3 seconds",
+      "text": "若該行動是攻擊，該敵人的所有攻擊技能停用 0…2…3 秒。",
+      "reason": "前提可為攻擊行動，停用對象是全部攻擊技能；不擴為全部技能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51902/variants/skill-version:gww:51902/effects/growth:0:var1/condition",
+          "englishHash": "ec279cea528e3509827362e2b346c2c6979de7000da379a2c8d0f7cc79f67877",
+          "evidenceHash": "157f88fbf13da3e7afc8e4bdcacf50f56bb955e943b82e78b3911989ff619231"
+        }
+      ]
+    },
+    {
+      "source": "If that ally is under the effects of a weapon spell, Wielder's Boon heals for an additional 15…63…75 Health",
+      "text": "若該盟友受到武器魔法影響，奮戰恩賜額外治療其 15…63…75 點體力。",
+      "reason": "武器魔法不是加持；Notes追加治療為獨立段，會再次觸發治療降咒。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4111/variants/skill-version:gww:4111/effects/growth:0:var2/condition",
+          "englishHash": "bde6a3339fe551768b0fbd48a80e5cc43317f4e885f087ad9430928b518783eb",
+          "evidenceHash": "00bea2de8408b1e4343e2dc00b4f2562654141f19554fe4ada6f143d368775ef"
+        }
+      ]
+    },
+    {
+      "source": "If that ally is under the effects of an enchantment, that ally is healed for 15…63…75 Health",
+      "text": "若該盟友受到加持影響，治療該盟友 15…63…75 點體力。",
+      "reason": "治療只以加持為前提；Notes無病症可移除仍治療，先移除後治療及靈例外保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7831/variants/skill-version:gww:7831/effects/growth:0:var1/condition",
+          "englishHash": "503c452bdedea64771f59aab175d5d477800a5107d0a1463096a64b7fd68c3d9",
+          "evidenceHash": "7c33023101b58964ac3fc7c650a3793b9a9e3ab842ee9847079935349d4855ca"
+        }
+      ]
+    },
+    {
+      "source": "If that attack hits that foe becomes Crippled for 3…13…15 seconds",
+      "text": "若該攻擊命中，該敵人陷入殘廢，持續 3…13…15 秒。",
+      "reason": "動物夥伴的攻擊命中觸發；病症期限不是技能施放時間。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2837/variants/skill-version:gww:2837/effects/growth:0:var2/condition",
+          "englishHash": "6b2198862d1e7a8dbb01a8d7dd97bbe2cf6ff3e7d40b678e09999492581b130b",
+          "evidenceHash": "a4dbfc2e11e791374cf83e3e780a88f4be6332f5d8115c938aa808386438b4be"
+        }
+      ]
+    },
+    {
+      "source": "If that attack hits, your animal companion gains 5…41…50 Health",
+      "text": "若該攻擊命中，你的動物夥伴獲得 5…41…50 點體力。",
+      "reason": "體力由動物夥伴獲得，不是主人受益，也不改為治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1244/variants/skill-version:gww:1244/effects/growth:0:var2/condition",
+          "englishHash": "f88003b81048b3d63e41a21e944ec57b7f557c68372c74fa9849047e34886a85",
+          "evidenceHash": "26ab342eaa6be769e28ce6e04c6dd47c9083c0442925d91077561672ed551262"
+        }
+      ]
+    }
+  ]
+}

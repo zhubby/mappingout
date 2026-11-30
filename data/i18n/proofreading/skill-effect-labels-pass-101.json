@@ -1,0 +1,665 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "status": "agent-reviewed-not-in-game-verified",
+  "entries": [
+    {
+      "source": "Health",
+      "text": "體力",
+      "reason": "四欄分別為最大體力、每能量結束體力損失或治療；共用標籤只稱體力，不將單一機制套用全部。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:2218/effects/fixed:1/label",
+          "englishHash": "55898449eb74fb2e348d13e5a5d84ab019bb87ea92687b50b3d3302eb409b784",
+          "evidenceHash": "097d2ae6e93fa54826a8a4dbc692af0757ada32cc62577b038ad753b869da41b"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2218/variants/skill-version:gww:274757/effects/fixed:1/label",
+          "englishHash": "55898449eb74fb2e348d13e5a5d84ab019bb87ea92687b50b3d3302eb409b784",
+          "evidenceHash": "bcf9010c42de577233ae415bb6477ab2c639d0d48790e5f571917178513665c6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3477/variants/skill-version:gww:3477/effects/fixed:4/label",
+          "englishHash": "55898449eb74fb2e348d13e5a5d84ab019bb87ea92687b50b3d3302eb409b784",
+          "evidenceHash": "7815de68f0d04751a4183b041a1a78ee222ac31c8d22619ae7c0f48493bb81eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13877/variants/skill-version:gww:13877/effects/growth:0:var1/label",
+          "englishHash": "55898449eb74fb2e348d13e5a5d84ab019bb87ea92687b50b3d3302eb409b784",
+          "evidenceHash": "3134783d5832e5b8cea458310f251fbe7cc48827e5a35657dfb4f0f413e0fc21"
+        }
+      ]
+    },
+    {
+      "source": "Nearby",
+      "text": "附近",
+      "reason": "Shockwave的附近成長表合計兩包傷害；範圍標籤保持附近，不改寫數列或碎甲先後。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/effects/growth:1:var2/label",
+          "englishHash": "a994cd47d47c8a03a904a1ff4628e8a9d0406e1e55917e8c11ec9f146134fbdc",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Spells",
+      "text": "法術次數",
+      "reason": "Signet of Illusions的數值是後續非幻術法術次數，不是法術種類或傷害。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1335/variants/skill-version:gww:1335/effects/growth:0:var1/label",
+          "englishHash": "6a0a0288ac6b0b743b5b1e8aea8ef6929f655f3abccb4d473ab297bbcddaf2b0",
+          "evidenceHash": "186951243fd0483ffca7d5e571dbc6a17a9d60e17a9cb7fae2838c63b035bc1d"
+        }
+      ]
+    },
+    {
+      "source": "+ Armor",
+      "text": "+ 元素護甲",
+      "reason": "Dryder’s Defenses只增加元素護甲；保留加成方向，不宣稱增加所有傷害類型護甲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6570/variants/skill-version:gww:6570/effects/growth:0:var2/label",
+          "englishHash": "d37465228a4decdf735d7629c9bc457dda6bd0a5ff26ccebbf7da954fca6e241",
+          "evidenceHash": "7fbf5b247fcbfd547c7eecb27d00bb12fc5db4afae49567866c980ca08af4a00"
+        }
+      ]
+    },
+    {
+      "source": "+Damage",
+      "text": "+傷害",
+      "reason": "三個攻擊或寵物攻擊的額外傷害；現有加號與傷害標籤正確，保留原文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2570/variants/skill-version:gww:2570/effects/growth:0:var1/label",
+          "englishHash": "bbad1b120a299f4f1be4a3bd93a4e4891e4c7e5ab9a320952b9193854b465d32",
+          "evidenceHash": "ae5cf36ca7f2f8135ed106b9f5f901b9dedf735edd9466e56abebadceb7de265"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:7828/variants/skill-version:gww:7828/effects/growth:0:var1/label",
+          "englishHash": "bbad1b120a299f4f1be4a3bd93a4e4891e4c7e5ab9a320952b9193854b465d32",
+          "evidenceHash": "c5a42e998ad4435fedc3ef675d52aec8ca439771464d31789c77aa3416873ff3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6509/variants/skill-version:gww:6509/effects/growth:0:var1/label",
+          "englishHash": "bbad1b120a299f4f1be4a3bd93a4e4891e4c7e5ab9a320952b9193854b465d32",
+          "evidenceHash": "a7233b35105734b60dbe918234ef506fab8d691931adc883a91af6fb63d58622"
+        }
+      ]
+    },
+    {
+      "source": "% Damage",
+      "text": "原傷害比例（%）",
+      "reason": "Intensity以原傷害的60…70%傷害區域其他敵人；數值是原傷害比例，不是傷害加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41117/variants/skill-version:gww:41117/effects/growth:0:var1/label",
+          "englishHash": "55c541f10a9538f534da9b87c4b4596abe1473f5f688e94b494a0b93550595cc",
+          "evidenceHash": "5a96b9add5245deadf886bd5e59e0a7b5743e7998d328fd045b7c90ad57bc023"
+        }
+      ]
+    },
+    {
+      "source": "% Longer",
+      "text": "延長比例（%）",
+      "reason": "Vocal Was Sogolon按比例延長戰嚎與聖歌；表值是增加的期限比例，不是延長後剩餘比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4091/variants/skill-version:gww:4091/effects/growth:0:var1/label",
+          "englishHash": "57ad9ed4bfcdc4c5e2273bc7b17f2218671d2f14fa626c93c07bc6f2c8a4e768",
+          "evidenceHash": "a0e1a6c2ec151f9c9762bbec50518a5837ea3fe039e60e78dcba8d28cbdef49e"
+        }
+      ]
+    },
+    {
+      "source": "% longer",
+      "text": "延長比例（%）",
+      "reason": "Chilling Winds延長下一個水系降咒的期限；表值是額外延長比例。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1797/variants/skill-version:gww:1797/effects/growth:0:var2/label",
+          "englishHash": "024db38dc2609afe59020950b0b9d6b211daa921451100853f3df3811fc082e4",
+          "evidenceHash": "d292094f313f147752ae1f6caa023e9d0a47002c6df127b70bcfd48e5b96d3c7"
+        }
+      ]
+    },
+    {
+      "source": "% slower",
+      "text": "移動速度降低（%）",
+      "reason": "Armor of Earth的50…21…14%是速度降低幅度，不是剩餘速度或攻擊減速。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:11193/variants/skill-version:gww:11193/effects/growth:0:var2/label",
+          "englishHash": "891d4a4e164392d870b8bdb378465d3e655cf4cdcf51bb035261b88605867d2c",
+          "evidenceHash": "a6cf302e7bb5aa4af03944df913c5f6312d9669f8a82af78a2356e10c44479ad"
+        }
+      ]
+    },
+    {
+      "source": "Adjacent",
+      "text": "相鄰",
+      "reason": "Shockwave的相鄰成長表合計三包傷害；現有範圍詞正確，保持相鄰及原數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/effects/growth:1:var1/label",
+          "englishHash": "4483e90a302fbac89673a11d85b005464a138eeb0ad17decf13277b255b11298",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Damage %",
+      "text": "承受傷害比例（%）",
+      "reason": "Primal Rage的PvE150…130…125%、PvP200…160…150%是承受原傷害比例，不是增加同等百分比；Notes泛稱double damage的差異明列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4244/variants/skill-version:gww:4244/effects/growth:0:var2/label",
+          "englishHash": "22cb9cb27e55e537f1708ecf004339eaaa9fe5d05997b9bfca4c8147df53ba11",
+          "evidenceHash": "8a93829e2b54db7aa18df5ef3e95a5298a4506fba79d955029ae1d73372614e3"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4244/variants/skill-version:gww:321797/effects/growth:0:var2/label",
+          "englishHash": "22cb9cb27e55e537f1708ecf004339eaaa9fe5d05997b9bfca4c8147df53ba11",
+          "evidenceHash": "ede552c94a7e99557dd3222e660a977ec89a4215633b3709c8cd5b4c344d8c89"
+        }
+      ]
+    },
+    {
+      "source": "Failures",
+      "text": "接觸技能失敗次數",
+      "reason": "Can’t Touch This使下幾次接觸技能失敗，表值不是失敗機率；PvE盟友／隊伍成員的來源差異與PvP僅自身範圍分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6688/variants/skill-version:gww:6688/effects/growth:0:var1/label",
+          "englishHash": "7bd31a025d29d8ecfc4d7bd9f46becaa9734f74ca20f0d69003b241ce4182a02",
+          "evidenceHash": "551858c7990383c4e2d1e6331715ac11bde7441e68c31695740f2d023fd183a8"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6688/variants/skill-version:gww:207660/effects/growth:0:var1/label",
+          "englishHash": "7bd31a025d29d8ecfc4d7bd9f46becaa9734f74ca20f0d69003b241ce4182a02",
+          "evidenceHash": "08ed957a8ce0ce12904d83a50189f348fc4b1d2df441a93da63cee5e3aa0bc42"
+        }
+      ]
+    },
+    {
+      "source": "Health %",
+      "text": "復活體力（%）",
+      "reason": "Comfort Animal兩版本的此欄為寵物復活體力比例，與另一治療欄分開。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:1258/effects/growth:0:var2/label",
+          "englishHash": "c22a3e352d4e77bb42b81665322244d25503e966f9d476ba82d3213e38cc0705",
+          "evidenceHash": "704fe9abd256916305763bc021942f3db197e10a9c0d270b6a11c744482056a6"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1258/variants/skill-version:gww:215068/effects/growth:0:var2/label",
+          "englishHash": "c22a3e352d4e77bb42b81665322244d25503e966f9d476ba82d3213e38cc0705",
+          "evidenceHash": "8e3ce4861b8b473ae1210aeaee5ff80ac4126cc1b7f545482a3e857d69c0eb28"
+        }
+      ]
+    },
+    {
+      "source": "Max foes",
+      "text": "敵人數上限",
+      "reason": "To the Limit以敵人數計算怒氣，此數值是計入的敵人數上限，不是敵人體力。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14888/variants/skill-version:gww:14888/effects/growth:0:var1/label",
+          "englishHash": "4346c9d27b8b14d4f75e7d074ba0fc916ae9fba6db56fe0efc708fa25d75299d",
+          "evidenceHash": "d7069bfab7ea21fbab32d1f8f2405b8a343deb73ada64c31d4d3ccf82ae4dc86"
+        }
+      ]
+    },
+    {
+      "source": "% Healing",
+      "text": "治療比例（%）",
+      "reason": "Imbue Health以自身當前體力為基數；Infuse Health以失去的體力為基數；共用標籤只寫治療比例，不寫治療加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6710/variants/skill-version:gww:6710/effects/growth:0:var1/label",
+          "englishHash": "764865f500a141b173c590b191e77b730c72984fb5209527fc50bea2ee0421cd",
+          "evidenceHash": "a3f54fe1f450177f0768b0e5544ed4d2b09880de685c111161b0e44ac78bc666"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1175/variants/skill-version:gww:1175/effects/growth:0:var1/label",
+          "englishHash": "764865f500a141b173c590b191e77b730c72984fb5209527fc50bea2ee0421cd",
+          "evidenceHash": "2d63f697461c814317934fc53427dc19ae4db6a6fe1e8130bb543fcc2e38964b"
+        }
+      ]
+    },
+    {
+      "source": "+ Healing",
+      "text": "+ 治療",
+      "reason": "Leader’s Comfort與Words of Comfort此欄均為額外治療；現有標籤保持。Leader’s Comfort的140上限指總治療，正文gain與Notes治療差異明列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13482/variants/skill-version:gww:13482/effects/growth:0:var2/label",
+          "englishHash": "50b741892f7bb9bc0c26db267834007ba4b9d660ee18f270f497ccfe3ab48b0a",
+          "evidenceHash": "fb09bbb8ce1446c2c3d640e6e5cb5157a1b7ba59c4ce65ff16d7b7a7e56f09d2"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2961/variants/skill-version:gww:2961/effects/growth:0:var2/label",
+          "englishHash": "50b741892f7bb9bc0c26db267834007ba4b9d660ee18f270f497ccfe3ab48b0a",
+          "evidenceHash": "7f5e006a5c52909e99c8d3ef254981abaf8a412aee27ced382906582508a9b24"
+        }
+      ]
+    },
+    {
+      "source": "Healing %",
+      "text": "基本能量消耗的治療比例（%）",
+      "reason": "Elemental Lord與Mist Form以法術基本能量消耗計算治療，非治療機率；Mist Form向下取整，PvP高於80%體力不受治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:41150/variants/skill-version:gww:41150/effects/growth:0:var2/label",
+          "englishHash": "c48f86b7c362b422ce6ef518dda58b357e50fff7f622c31d83d30145434dbb98",
+          "evidenceHash": "a400654038008cd8d44296b1488a3b9269eaea5633ef71ea78933514c3ae851a"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:4231/effects/growth:0:var2/label",
+          "englishHash": "c48f86b7c362b422ce6ef518dda58b357e50fff7f622c31d83d30145434dbb98",
+          "evidenceHash": "ac978a7709d07a508a7fe1cbf23ab97e6505ef09ef6788687952f67e8f490822"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4231/variants/skill-version:gww:293542/effects/growth:0:var2/label",
+          "englishHash": "c48f86b7c362b422ce6ef518dda58b357e50fff7f622c31d83d30145434dbb98",
+          "evidenceHash": "602cd5b31c610f8cf6f5a0f9d98c2e30b430bf26b6f7b0c845fb80b73f8cb8dc"
+        }
+      ]
+    },
+    {
+      "source": "Self heal",
+      "text": "自身治療",
+      "reason": "Ghostmirror Light與Signet of Synergy的自身治療欄；各自觸發條件分開，前者正文gain與Notes實為治療差異保留。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4102/variants/skill-version:gww:4102/effects/growth:0:var2/label",
+          "englishHash": "7c6bc140d7679e1689f2440ed4d8a1ab37fc4268f06e8cb07700e0ac0651fda8",
+          "evidenceHash": "2e72c181993d613175b6b32af0f29f97cb21583e59b9ce41acd1c61d626583f9"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15246/variants/skill-version:gww:15246/effects/growth:0:var2/label",
+          "englishHash": "7c6bc140d7679e1689f2440ed4d8a1ab37fc4268f06e8cb07700e0ac0651fda8",
+          "evidenceHash": "dee48901712bef417b37f7d2b29aece656c983553eede6289f55147431946a3a"
+        }
+      ]
+    },
+    {
+      "source": "+ Chance %",
+      "text": "致命一擊機率加成（%）",
+      "reason": "Go for the Eyes增加下一次攻擊的致命一擊機率；PvE與PvP數列分開。Notes按命中、多目標只一個受加成的差異明列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14934/variants/skill-version:gww:14934/effects/growth:0:var1/label",
+          "englishHash": "671497b067ecedf7390a31c962e626ee522e0bec762e59ebd22332f3afd805c6",
+          "evidenceHash": "8379caa9054cfb83b495b04345d5e6d9a85570d8a04a33092b778cd928f5a125"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14934/variants/skill-version:gww:207663/effects/growth:0:var1/label",
+          "englishHash": "671497b067ecedf7390a31c962e626ee522e0bec762e59ebd22332f3afd805c6",
+          "evidenceHash": "53e7631cd969627b39bc9b323180dbf80e9e923aed6ddbdec59cd967b1ff2228"
+        }
+      ]
+    },
+    {
+      "source": "Adrenaline",
+      "text": "怒氣格數上限",
+      "reason": "Make Your Time每盟友給2格怒氣，表值1…7…8是可獲得的怒氣格數上限，不是怒氣點；Notes實計所有盟友且不觸發Leadership回能。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14905/variants/skill-version:gww:14905/effects/growth:0:var1/label",
+          "englishHash": "2608729251008c9658e7d21d8041325c145bd07af6bb87c6a441153a37f79551",
+          "evidenceHash": "81c4653b454f63540e0dfa8d553b7af46ee0f03ee7678af73383c1a7b97ef92d"
+        }
+      ]
+    },
+    {
+      "source": "Percentage",
+      "text": "治療增幅（%）",
+      "reason": "Life Attunement增加受到的治療，表值14…43…50%為治療增幅，不是通用百分比或竊取體力加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:13880/variants/skill-version:gww:13880/effects/growth:0:var1/label",
+          "englishHash": "379db318f5b44fcd9880981049b2d3988232e52d9efaf01676e7acb2c0298d15",
+          "evidenceHash": "2b1b5a22dfba4bd8895d30cfca2040b5f2d23f541c50b70a6e72a8cd0ef68992"
+        }
+      ]
+    },
+    {
+      "source": "% of Damage",
+      "text": "傷害比例（%）",
+      "reason": "Pain Inverter以所受傷害的100…140%反傷；此欄是比例。每包80基礎上限不宣稱為全體總傷害上限。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58305/variants/skill-version:gww:58305/effects/growth:0:var2/label",
+          "englishHash": "e8bf0379363a6a88c84fe982554a5b49e3ee66362ff6fbc857e1aa72630de060",
+          "evidenceHash": "90e4740a5e1254078f3920c2f4f2ffb19d408629483afb2160fdcad924bfad17"
+        }
+      ]
+    },
+    {
+      "source": "+Max Health",
+      "text": "+最大體力",
+      "reason": "Vital Weapon增加最大體力；現有最大體力與加號正確，保持原文。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6328/variants/skill-version:gww:6328/effects/growth:0:var2/label",
+          "englishHash": "725b14c946f1715ff934caa636aab91b9c80ce3e3c2693da0fd5d151b5d5af44",
+          "evidenceHash": "989fb3c2ccb0cf670c7b17a00750269c338b85133c34a43958d976ab5592ea59"
+        }
+      ]
+    },
+    {
+      "source": "Energy lost",
+      "text": "失去能量",
+      "reason": "Depravity於施法成功後造成能量損失；不是遺失物件或能量回復。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4317/variants/skill-version:gww:4317/effects/growth:0:var2/label",
+          "englishHash": "3fc84f7321799f31104ea687c88ba48ed3b6ef5a250e89c7c75f92c80a10e798",
+          "evidenceHash": "aceaaca771a6eb14d96042b1ae15e1713811f4bb153af9c0aac821c0455795c7"
+        }
+      ]
+    },
+    {
+      "source": "In the area",
+      "text": "區域內",
+      "reason": "Shockwave的區域內成長表為一包傷害；使用既有區域內範圍詞，不新增機制批准。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3068/variants/skill-version:gww:3068/effects/growth:1:var3/label",
+          "englishHash": "4a10366ebf3f26907f0eadcf16c6c06c656578bdb8501e1d8c30c653b7e28e70",
+          "evidenceHash": "63f1b125346339ef619ee266a2824551661e2b633b364ba53b01af57ac8f5146"
+        }
+      ]
+    },
+    {
+      "source": "Less energy",
+      "text": "能量消耗減少",
+      "reason": "Anguished Was Lingwah減少祭祀降咒的能量消耗，不是直接回能；死亡掉落與重充異常另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6365/variants/skill-version:gww:6365/effects/growth:0:var2/label",
+          "englishHash": "04d509e2b98ca7a8ffdeb82711b1aedc05969ddcdccbaa09670b86644e12efef",
+          "evidenceHash": "9a092fb81618f3e8035c6b36c3e3f24eba348c81ee02dcf324850d2bd146ac83"
+        }
+      ]
+    },
+    {
+      "source": "Sacrifice %",
+      "text": "最大體力犧牲比例（%）",
+      "reason": "Contagion與Masochism的百分比以最大體力為基數，且為犧牲；不改為普通體力損失。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4320/variants/skill-version:gww:4320/effects/growth:0:var1/label",
+          "englishHash": "6cb26c4ef6e4ceeea250ca117bcec4ed9b3d45fbfa816c9a6055f42eff8de395",
+          "evidenceHash": "5a1384e767fe7d0cc280231ef11a78812049d7eceeecd8d4acac7c6cbc7fe5e7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51861/variants/skill-version:gww:51861/effects/growth:0:var2/label",
+          "englishHash": "6cb26c4ef6e4ceeea250ca117bcec4ed9b3d45fbfa816c9a6055f42eff8de395",
+          "evidenceHash": "1defb786a4ce4fb841954e496490ba1e94005da00fe5d358e5b08e90e12a7cf3"
+        }
+      ]
+    },
+    {
+      "source": "# of attacks",
+      "text": "攻擊次數（按命中計）",
+      "reason": "I Am the Strongest表面寫attacks，Notes明定按命中消耗；失誤與格擋不扣，鐮刀命中三敵扣三次。標籤明列差異。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:58317/variants/skill-version:gww:58317/effects/growth:0:var1/label",
+          "englishHash": "f5b837b4ed6575d594e9f00c3597fab666f5d0f2d0f73159e4024cd71bd5a05f",
+          "evidenceHash": "aa957c80a478ab1a33035da938ead1891cae7a6be990a903f751606ffdcf6cf7"
+        }
+      ]
+    },
+    {
+      "source": "+ Attributes",
+      "text": "+ 屬性",
+      "reason": "Heroic Refrain與Seven Weapons Stance均增加屬性，現有通用標籤保持；前者限主副職具備屬性，後者限武器屬性且上限20。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313308/variants/skill-version:gww:313308/effects/growth:0:var2/label",
+          "englishHash": "804b0dca31067fd3f8016569e62b9a05eaa23f2bace2f204713ec94c854955bf",
+          "evidenceHash": "ca31723f2754ee11e37d4ac9d3391776984b2e3bad7ef61a9cc060f35d5ac8f7"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:313298/variants/skill-version:gww:313298/effects/growth:0:var2/label",
+          "englishHash": "804b0dca31067fd3f8016569e62b9a05eaa23f2bace2f204713ec94c854955bf",
+          "evidenceHash": "4bae49ec2883969520b43d4bef463529cc8493895b46a25182850e14983d61a4"
+        }
+      ]
+    },
+    {
+      "source": "Duration (%)",
+      "text": "剩餘病症期限比例（%）",
+      "reason": "Plague Signet轉移病症時使用剩餘期限的100…180…200%，不是額外延長同等百分比。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4055/variants/skill-version:gww:4055/effects/growth:0:var1/label",
+          "englishHash": "0e3cc6bc64a15a26ea31dd0c737b86a327e7a9738208a6d6b7f9b03cb37723c6",
+          "evidenceHash": "f6919e6a20b4bc56e96545ac7b82468ab4c7c73d11e9b180857a61fc7e6eee22"
+        }
+      ]
+    },
+    {
+      "source": "Enchantments",
+      "text": "加持次數",
+      "reason": "Signet of Mystic Speed表值為瞬發加持的使用次數；閃現不扣次數，Notes無目標加持亦生效且重施不重置計數。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:51897/variants/skill-version:gww:51897/effects/growth:0:var1/label",
+          "englishHash": "c1949802a579f1d318ac96e46bb7202c2ff0ee088ec43831887f2307da208c17",
+          "evidenceHash": "62c6c33dde734c3444ddcac2af67ecc3ea70dfc9101296a22d701b84bdcf432a"
+        }
+      ]
+    },
+    {
+      "source": "Energy gain1",
+      "text": "獲得能量（註1）",
+      "reason": "Spirit Siphon的1是註號，不是1點能量。原註1假設靈具有完整30能量；成長表9…16…21為此假設下獲得量。困難敵靈41能量與回滿約23秒另列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4179/variants/skill-version:gww:4179/effects/growth:0:varx/label",
+          "englishHash": "edfb025cfa803d158c0c65b3bf64bee552dfa685a4a3d2845e7865f6a2017f1d",
+          "evidenceHash": "4164843f4a990887b01696ff97784af9ec8c2eee68b0673e0fb2141077ceb695"
+        }
+      ]
+    },
+    {
+      "source": "Maximum lost",
+      "text": "移除數量上限",
+      "reason": "Contemplation of Purity每失去一加持移除一降咒與一病症；此欄限制移除數量，不是最大能量或體力損失。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2900/variants/skill-version:gww:2900/effects/growth:0:var2/label",
+          "englishHash": "3db45d68cae2cde71805efca00efc7c7bf0e0436334f31873aed93fd3924d940",
+          "evidenceHash": "d1ddd9db74e9073047cf161da69219f3cf7cb73fe070c959d645d18732ed40c2"
+        }
+      ]
+    },
+    {
+      "source": "Regeneration",
+      "text": "體力再生",
+      "reason": "Blood Renewal此欄為體力再生格數，不是能量再生；結束正文gain與Notes實為治療且不觸發Scourge Healing的差異保持。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1736/variants/skill-version:gww:1736/effects/growth:0:var1/label",
+          "englishHash": "35de2da495048b4f43abec7981955ec21ffae67cedbac28944e5f00278ab06b2",
+          "evidenceHash": "2f3927982a82199f3860aae286b87683d5164ee283b701cdb8a980a4a016c31f"
+        }
+      ]
+    },
+    {
+      "source": "Total damage",
+      "text": "總傷害",
+      "reason": "四欄皆為基礎與條件額外傷害總量；持物、著火、無另一幻術降咒或武器魔法條件各自適用。現有標籤正確，不改數列。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2811/variants/skill-version:gww:2811/effects/growth:0:var3/label",
+          "englishHash": "75ab6617f3980f660c3f30b7a70b3656047d0e2f5cfe1b92227749a26d2d9984",
+          "evidenceHash": "f454982f5c455a89ef22bd918dd03056eb8ee654e00818256e4973313322286f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2400/variants/skill-version:gww:2400/effects/growth:0:var3/label",
+          "englishHash": "75ab6617f3980f660c3f30b7a70b3656047d0e2f5cfe1b92227749a26d2d9984",
+          "evidenceHash": "f8fe2ee2df7c53b9c13a897e58bf8356c4687b85666b6c5b72f10c97e744967f"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1510/variants/skill-version:gww:1510/effects/growth:0:var3/label",
+          "englishHash": "75ab6617f3980f660c3f30b7a70b3656047d0e2f5cfe1b92227749a26d2d9984",
+          "evidenceHash": "0faf2387c821c4942f5c832d0ec126d92cd32640f433cc4e7032c5102aeaadef"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6452/variants/skill-version:gww:6452/effects/growth:0:var3/label",
+          "englishHash": "75ab6617f3980f660c3f30b7a70b3656047d0e2f5cfe1b92227749a26d2d9984",
+          "evidenceHash": "6c02bbd6b42b416ecfa4fdaeb853eabf740ef2339054be34d64337d2030277a9"
+        }
+      ]
+    },
+    {
+      "source": "% Health loss",
+      "text": "最大體力損失比例（%）",
+      "reason": "Order of Apostasy每移除一僧侶加持，失去最大體力的一定比例；這是體力損失，不是犧牲。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:4307/variants/skill-version:gww:4307/effects/growth:0:var1/label",
+          "englishHash": "bb720e9dc7e5b5e50ddca0945a5a086760bc7d7fc61bb9c1bba4382de084b5ae",
+          "evidenceHash": "bace72812d0c5bcbfc24db76f12761cef19aab52222638a6bcd9f2e10fbd68cc"
+        }
+      ]
+    },
+    {
+      "source": "% less damage",
+      "text": "承受傷害降低（%）",
+      "reason": "Aura of Faith降低所承受的傷害；此欄是降低比例，不是剩餘傷害比例或護甲加成。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:2625/variants/skill-version:gww:2625/effects/growth:0:var2/label",
+          "englishHash": "479163824789e777b4ec2d60dc8de1a3805ef0c79d7829c7d8cba62d8728a437",
+          "evidenceHash": "90f9a2b52b833f1634fcbf4b1757b8d1d8a8a51f034cc8000d5004e9d66e6c6b"
+        }
+      ]
+    },
+    {
+      "source": "Affected foes",
+      "text": "影響敵人數上限",
+      "reason": "Unholy Feast兩版本均限制竊取體力的敵人數；不是無上限影響範圍，也不改為治療。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1778/variants/skill-version:gww:1778/effects/growth:0:var2/label",
+          "englishHash": "a154c94dfa7a9f344db2d0d50efa1c6ccf2db79d157e6f4d844a51307d7f9db4",
+          "evidenceHash": "e61a4748949c937bc217d97507c3a28dead9e0149e1b5c6188fdb00be654f424"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:1778/variants/skill-version:gww:221970/effects/growth:0:var2/label",
+          "englishHash": "a154c94dfa7a9f344db2d0d50efa1c6ccf2db79d157e6f4d844a51307d7f9db4",
+          "evidenceHash": "7ea131fc110e17866acd6e42352c795b8b69d41f65545738594b3881f3a5affd"
+        }
+      ]
+    },
+    {
+      "source": "Attack skills",
+      "text": "攻擊技能次數",
+      "reason": "Assassin’s Remedy表值是攻擊技能使用次數，不要求命中；PvE Notes寵物攻擊例外保留，不外推PvP遊戲實測。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14559/variants/skill-version:gww:14559/effects/growth:0:var1/label",
+          "englishHash": "93d9885219f4276bd2f039b63bd0007ae0337f313ba3332617d3121bbcb6bac9",
+          "evidenceHash": "d686dc945b080a24e017e366cd764ec134c10f0e6b5c44ec5b72feb412628d67"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:14559/variants/skill-version:gww:136101/effects/growth:0:var1/label",
+          "englishHash": "93d9885219f4276bd2f039b63bd0007ae0337f313ba3332617d3121bbcb6bac9",
+          "evidenceHash": "c76e027f500e7ac9177f1d245ee4b5f561a6f6b162d91e5ca69ad0a9d99ffff8"
+        }
+      ]
+    },
+    {
+      "source": "Energy gained",
+      "text": "獲得能量",
+      "reason": "Aria of Zeal與Scavenger Strike為條件回能；Ether Prodigy的10…34…50為持續期間累積表值。共用標籤不宣稱三欄皆瞬間回能；Ether Prodigy註1僅附每秒回能欄的無過載30秒循環假設。",
+      "bindings": [
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:15234/variants/skill-version:gww:15234/effects/growth:0:var1/label",
+          "englishHash": "321538b42e4e549e9571feae1e3ab25c7b8811b4284c80da4f0e05e23d328566",
+          "evidenceHash": "c6e32e4ce35fe1651175a34e2be11afb44e2d773edea4884d2fbe10c4904a831"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:3477/variants/skill-version:gww:3477/effects/growth:0:var2/label",
+          "englishHash": "321538b42e4e549e9571feae1e3ab25c7b8811b4284c80da4f0e05e23d328566",
+          "evidenceHash": "7815de68f0d04751a4183b041a1a78ee222ac31c8d22619ae7c0f48493bb81eb"
+        },
+        {
+          "dataset": "skills",
+          "key": "skills/skill:gww:6509/variants/skill-version:gww:6509/effects/growth:0:var2/label",
+          "englishHash": "321538b42e4e549e9571feae1e3ab25c7b8811b4284c80da4f0e05e23d328566",
+          "evidenceHash": "a7233b35105734b60dbe918234ef506fab8d691931adc883a91af6fb63d58622"
+        }
+      ]
+    }
+  ]
+}

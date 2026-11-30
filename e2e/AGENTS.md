@@ -1,7 +1,7 @@
 # e2e/
 > L2 | Parent: ../AGENTS.md
 
-app.spec.ts: 職業圖例與備份；探索版本身份、80字段舊稱與取得搜尋、13掉落摘要及38物品、窄屏捲動、HTTP 身份與零個人寫入。
+app.spec.ts: 職業圖例與備份；探索版本、80 欄舊稱、13 項掉落摘要及 38 件物品；比對 HTTP 資料與已提交的原始檔。
 explorable-prose.spec.ts: 探索複合文本72字段、武器掉落、隊員攜帶條件、任務首次完成與圖注；繁英來源搜尋、原文切換、窄屏與零個人寫入。
 duration-frequency.spec.ts: 繁英期限與病症頻率、精確效果查詢、三寬度尾端及原圖；真實worker、HTTP原字節和零個人寫入。
 nonduration-frequency.spec.ts: 繁英持續數值、命中與施法頻率；完整效果集合、三寬度、原文切換、真實worker及零個人寫入。

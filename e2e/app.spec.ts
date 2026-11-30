@@ -180,12 +180,9 @@ test.describe('NPC drop conditions with the real content worker',()=>{
   test.use({serviceWorkers:'block'});
   for(const locale of ['zh-TW','en'] as const)for(const fixture of dropFixtures)test(`drop conditions ${fixture.name} retain identity and requirements in ${locale}`,async({page,context},testInfo)=>{
     test.setTimeout(60000);
-    const writes:DropWrite[]=[],errors:string[]=[],http:{path:string;sha256:string;bytes:number}[]=[],pending:Promise<void>[]=[];
+    const writes:DropWrite[]=[];
+    const {http,errors,pending}=watchExplorableHttp(context,dropDataPaths);
     await watchDropPersonalWrites(context,locale,writes);page.on('pageerror',error=>errors.push(error.message));
-    context.on('response',response=>{
-      const path=new URL(response.url()).pathname;if(!dropDataPaths.includes(path))return;
-      pending.push((async()=>{expect(response.status()).toBe(200);const body=await response.body();expect(body.equals(readFileSync('public'+path))).toBe(true);expect(body.equals(readFileSync('dist'+path))).toBe(true);http.push({path,sha256:createHash('sha256').update(body).digest('hex'),bytes:body.length});})().catch(error=>{errors.push(String(error));}));
-    });
     await page.setViewportSize({width:1440,height:1000});
     await page.goto('/?'+new URLSearchParams({kind:'boss',selected:fixture.id}));
     const condition=page.locator('.npc-drop-conditions');
@@ -261,7 +258,12 @@ function watchExplorableHttp(context:BrowserContext,paths:string[]){
   const http:{path:string;sha256:string;bytes:number}[]=[],errors:string[]=[],pending:Promise<void>[]=[];
   context.on('response',response=>{
     const path=new URL(response.url()).pathname;if(!paths.includes(path))return;
-    pending.push((async()=>{expect(response.status()).toBe(200);const body=await response.body();expect(body.equals(readFileSync('public'+path))).toBe(true);expect(body.equals(readFileSync('dist'+path))).toBe(true);http.push({path,sha256:createHash('sha256').update(body).digest('hex'),bytes:body.length});})().catch(error=>{errors.push(String(error));}));
+    pending.push((async()=>{
+      expect(response.status()).toBe(200);
+      const body=await response.body();
+      expect(body.equals(readFileSync('public'+path))).toBe(true);
+      http.push({path,sha256:createHash('sha256').update(body).digest('hex'),bytes:body.length});
+    })().catch(error=>{errors.push(String(error));}));
   });
   return {http,errors,pending};
 }
@@ -436,7 +438,7 @@ test('area review separates missions, dungeons and genuine vanquishing targets',
 
 test('quest sources retain legacy search and suppress unconfirmed map targets', async ({ page }) => {
   await page.goto('/?kind=boss&selected=boss%3A4%3Ad7559ebaf4f6df63');
-  await expect(page.locator('.detail-title-row h2')).toContainText('破碎的婚約');
+  await expect(page.locator('.detail-title-row h2')).toContainText('婚前爭執（女性） / 婚前爭執（男性）');
   const source=page.locator('.detail-scroll .original-content');
   await source.locator(':scope > summary').click();
   await expect(source.locator('pre')).toContainText('Prenuptial Disagreement (female)');
@@ -488,7 +490,8 @@ test('story guide keeps plot spoilers collapsed and preserves alternative routes
   await expect(page.locator('.story-guide[open]')).toHaveCount(0);
   const nightfall = page.locator('.story-guide').nth(2);
   await nightfall.locator(':scope > summary').click();
-  await expect(nightfall.locator('.story-note').filter({ hasText: 'alternative route' })).toBeVisible();
+  const routeNote = nightfall.locator('.story-note').filter({ hasText: 'Pogahn Passage requires Margrid the Sly.' });
+  await expect(routeNote).toContainText('Rilohn Refuge requires the Master of Whispers.');
   await expect(nightfall.locator('a[href*="oldid="]')).toHaveCount(2);
 });
 

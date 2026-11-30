@@ -54,11 +54,12 @@ describe('container release event policy', () => {
   test('main publishes edge and a complete commit identity', () => {
     expect(createReleasePlan(input)).toMatchObject({ publish: true, formal: false, channel: 'edge', commitTag: `sha-${sha}` });
   });
-  test('formal tags bind exactly to the package version', () => {
-    expect(createReleasePlan({ ...input, ref: 'refs/tags/desktop-v1.3.1' })).toMatchObject({ publish: true, formal: true, channel: '1.3.1', version: '1.3.1' });
-    expect(() => createReleasePlan({ ...input, ref: 'refs/tags/desktop-v1.3.0' })).toThrow(/package version/);
-    expect(() => createReleasePlan({ ...input, ref: 'refs/tags/desktop-v01.3.1' })).toThrow(/version/);
-    expect(() => createReleasePlan({ ...input, ref: 'refs/tags/desktop-v1.3.1-rc.1' })).toThrow(/version/);
+  test.each(['desktop', 'container'])('%s tags bind exactly to the package version', target => {
+    const prefix = `refs/tags/${target}-v`;
+    expect(createReleasePlan({ ...input, ref: `${prefix}1.3.1` })).toMatchObject({ publish: true, formal: true, channel: '1.3.1', version: '1.3.1' });
+    expect(() => createReleasePlan({ ...input, ref: `${prefix}1.3.0` })).toThrow(/package version/);
+    expect(() => createReleasePlan({ ...input, ref: `${prefix}01.3.1` })).toThrow(/version/);
+    expect(() => createReleasePlan({ ...input, ref: `${prefix}1.3.1-rc.1` })).toThrow(/version/);
   });
   test('manual dispatch on a release tag still validates release gates without writing', () => {
     expect(createReleasePlan({ ...input, eventName: 'workflow_dispatch', ref: 'refs/tags/desktop-v1.3.1' })).toMatchObject({ formal: true, publish: false });

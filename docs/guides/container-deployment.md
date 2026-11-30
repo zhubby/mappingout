@@ -131,6 +131,7 @@ amd64 另执行浏览器验收。
 | Actions 手动运行 | 只验证，不推送镜像 |
 | `main` push | 发布 `sha-完整提交SHA`；当前 main 提交推进 `edge` |
 | `desktop-vX.Y.Z` push | 发布 `X.Y.Z` 与 `sha-完整提交SHA`；版本不低于当前 latest 时推进 `latest` |
+| `container-vX.Y.Z` push | 独立发布同版本正式镜像；只运行容器工作流 |
 
 正式标签必须与 `package.json` 版本相同，否则拒绝发布。
 正式发布沿用 `npm run check:release` 的资料、字体与版本门槛。

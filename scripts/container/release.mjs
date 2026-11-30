@@ -1,5 +1,5 @@
 /**
- * [INPUT]: 依赖 GitHub 事件、package.json、Docker CLI 与 GHCR Registry V2 接口。
+ * [INPUT]: 依赖 GitHub 事件、桌面或容器版本标签、package.json、Docker CLI 与 GHCR Registry V2 接口。
  * [OUTPUT]: 导出发布策略、原始清单读取、OCI 索引写入与双架构频道发布；提供 CI CLI。
  * [POS]: 容器发布边界。先验收 SHA 暂存清单与公开拉取，再写入版本与串行频道。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -41,8 +41,9 @@ export function createReleasePlan({ eventName, ref, repository = 'zhubby/mapping
   const image = `ghcr.io/${repository.toLowerCase()}`;
   if (!imagePattern.test(image)) throw new Error('Invalid GitHub repository identity');
   if (typeof sha !== 'string' || !/^[a-f0-9]{40}$/.test(sha)) throw new Error('Invalid full commit identity');
-  const formal = ref.startsWith('refs/tags/desktop-v');
-  const version = formal ? ref.slice('refs/tags/desktop-v'.length) : packageVersion;
+  const releaseTag = ref.match(/^refs\/tags\/(?:desktop|container)-v(.*)$/);
+  const formal = releaseTag !== null;
+  const version = releaseTag?.[1] ?? packageVersion;
   requireVersion(version);
   if (formal && version !== packageVersion) throw new Error(`Tag version ${version} differs from package version ${packageVersion}`);
   return {

@@ -1,4 +1,4 @@
-# [INPUT]: 依赖已提交的 Web 输入、原生 Linux runner 与 GITHUB_TOKEN。
+# [INPUT]: 依赖已提交的 Web 输入、桌面或容器版本标签、原生 Linux runner 与 GITHUB_TOKEN。
 # [OUTPUT]: 验收双架构镜像；push 事件发布已验收的 OCI 索引。
 # [POS]: 容器独立流水线；Pull request 与手动运行仅执行验收。
 # [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -8,7 +8,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    tags: ['desktop-v*']
+    tags: ['desktop-v*', 'container-v*']
   workflow_dispatch:
 
 permissions:

@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖 PvXwiki 攻略的语言投影、技能版本与职业图标。
- * [OUTPUT]: 呈现繁中攻略与英文原文、技能栏、变身说明、模板及固定来源。
+ * [OUTPUT]: 呈现繁中攻略、固定英文原文、校对状态、技能栏和模板。
  * [POS]: Build 目录文章，使用应用导航跳到精确技能版本。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -92,6 +92,9 @@ export default function BuildArticle({ build, skills, patch, article, status, ca
   const original = originalOf(build);
   const hasTranslation = locale === 'zh-TW' && original !== build;
   const reading = showOriginal ? original : build;
+  const translationStatus = hasTranslation
+    ? build.translationReviewed ? '繁体译文已对照英文修订校对。' : '繁体译文由机器辅助翻译，待校对。'
+    : '繁体中文译文暂不可用，当前显示英文原文。';
   async function copy(value: string, template = false) {
     try {
       await navigator.clipboard.writeText(value);
@@ -192,7 +195,7 @@ export default function BuildArticle({ build, skills, patch, article, status, ca
       {hasTranslation && <button className="quiet" aria-pressed={showOriginal} onClick={() => setShowOriginal(value => !value)}>
         <BookOpen size={15} aria-hidden="true"/>{t(showOriginal ? '阅读中文攻略' : '阅读英文原文')}
       </button>}
-      {!showOriginal && <p className="muted">{t(hasTranslation ? '繁体译文由机器辅助翻译，待校对。' : '繁体中文译文暂不可用，当前显示英文原文。')}</p>}
+      {!showOriginal && <p className="muted">{t(translationStatus)}</p>}
     </div>}
     {build.parentId && <button className="quiet" onClick={() => openBuild(build.parentId!)}>{t('查看原 Build')}</button>}
     {reading.archiveReason && <p className="build-overview" lang={reading.archiveReason === original.archiveReason ? 'en' : 'zh-TW'}>{reading.archiveReason}</p>}

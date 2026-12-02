@@ -7,7 +7,8 @@ fetch-chinese-sources.mjs: Fandom 正文及模板固定修订采集；断点续�
 translate-traditional.mjs: 可续跑繁体初稿；按范围修复术语格式、坏稿及数值词元。
 check-wiki-revisions.mjs: 对照英文基线检查 Wiki 当前修订。
 compile-content.mjs: 五套繁英投影与逐文本校对；保留旧名和来源雜湊。
-compile-builds.mjs: 绑定 Build 英文哈希，导入逐行译稿并验证术语、数值和攻略结构。
+compile-builds.mjs: 编译绑定固定英文的 Build 繁中包，采用逐篇校订字段并输出已校对篇目。
+build-proofreading.mjs: 验证 Build 篇目修订、校订字段、数值与结构，逐字核对旧模板代码。
 compile-traditional-ui.mjs: 繁体界面与新旧效果查询；属性别名合并历史查询与最终资料标签。
 english-source.mjs: 固定英文、旧武器差异与未知披露、NPC简述、PvP独立修订、日期和带符号数值校验、审校哈希。
 local-translate.py: 本地翻译模型适配。

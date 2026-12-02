@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖生产 Web 构建、固定 PvX 修订、繁中译文和本地技能库。
- * [OUTPUT]: 验证双语阅读、英文回退、技能身份、模板和离线重读。
+ * [OUTPUT]: 验证双语阅读、校对状态、英文回退、技能身份、模板和离线重读。
  * [POS]: Build 功能的真实浏览器验收。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -134,7 +134,7 @@ test('reads the Traditional Chinese guide and English original without changing 
   await page.goto('/?view=builds&build=' + encodeURIComponent(cavesId));
   const article = page.locator('.build-article');
   await expect(article.getByRole('heading', { name: '裝備', exact: true })).toHaveAttribute('lang', 'zh-TW');
-  await expect(article.getByText('繁體譯文由機器輔助翻譯，待校對。')).toBeVisible();
+  await expect(article.getByText('繁體譯文已對照英文修訂校對。')).toBeVisible();
   await expect(article.locator('.build-prose[lang="zh-TW"]').first()).toContainText(/\p{Script=Han}/u);
   const title = article.locator('#build-title');
   await expect(title).toContainText(/\p{Script=Han}/u);
@@ -161,6 +161,19 @@ test('reads the Traditional Chinese guide and English original without changing 
   await article.getByRole('button', { name: '閱讀英文原文', exact: true }).click();
   await article.locator('.build-slot').getByText('Shadow Form', { exact: true }).first().click();
   await expect(page).toHaveURL(/sVersion=skill-version%3Agww%3A4422/);
+});
+
+test('keeps the pending status for a legacy Traditional Chinese pack', async ({ page, context }) => {
+  await context.route('**/data/i18n/zh-TW/builds.json', async route => {
+    const response = await route.fetch();
+    const legacyPack = await response.json();
+    delete legacyPack.reviewedBuildIds;
+    await route.fulfill({ response, json: legacyPack });
+  });
+  await page.goto('/?view=builds&build=' + encodeURIComponent(cavesId));
+  const article = page.locator('.build-article');
+  await expect(article.getByText('繁體譯文由機器輔助翻譯，待校對。')).toBeVisible();
+  await expect(article.getByRole('button', { name: '閱讀英文原文', exact: true })).toBeVisible();
 });
 
 test('opens the fixed English guide when the Traditional Chinese pack is unavailable', async ({ page, context }) => {

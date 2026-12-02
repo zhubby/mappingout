@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖资料 JSON、双语语言包、字段目录与 HTTP 可用 SHA-256。
- * [OUTPUT]: 提供聚合下载进度、原始资料、语言投影与 Build 原文回退。
+ * [OUTPUT]: 提供聚合下载进度、语言投影、Build 校对状态与原文回退。
  * [POS]: 内容读取 worker；下载、校验和投影都远离主线程。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -183,6 +183,10 @@ async function loadBuilds(request: ContentWorkerRequest, report: ProgressReporte
     const fields = validateBuildLanguagePack(original, pack, hash);
     report({ phase: 'projecting', resource: 'builds' });
     const data = structuredClone(original);
+    const reviewedIds = new Set(pack.reviewedBuildIds);
+    for (const build of data.builds) {
+      if (reviewedIds.has(build.id)) build.translationReviewed = true;
+    }
     for (const field of fields) {
       let object = data as unknown as Record<string | number, unknown>;
       for (const part of field.path.slice(0, -1)) object = object[part] as typeof object;

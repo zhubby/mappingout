@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定 Build 目录、攻略链接及技能栏占位符。
- * [OUTPUT]: 提供繁中字段路径和结构校验。
+ * [OUTPUT]: 提供繁中字段路径、结构校验和已校对篇目校验。
  * [POS]: Build 译文编译、分发校验和运行投影共用的字段目录。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -49,6 +49,7 @@ export interface BuildLanguagePack {
   locale: 'zh-TW';
   dataset: 'builds';
   sourceHash: string;
+  reviewedBuildIds?: string[];
   fields: Record<string, string>;
 }
 
@@ -66,6 +67,14 @@ export function validateBuildLanguagePack(catalog: BuildCatalog, pack: BuildLang
   }
   const fields = buildFields(catalog).filter(({ key }) => Object.hasOwn(pack.fields, key));
   if (!fields.length || Object.keys(pack.fields).length !== fields.length) throw Error('Invalid Build translation keys');
+  if (pack.reviewedBuildIds !== undefined) {
+    const translatedIds = new Set(fields.map(({ path }) => catalog.builds[path[1] as number].id));
+    if (!Array.isArray(pack.reviewedBuildIds) ||
+        new Set(pack.reviewedBuildIds).size !== pack.reviewedBuildIds.length ||
+        pack.reviewedBuildIds.some(id => !translatedIds.has(id))) {
+      throw Error('Invalid Build proofreading IDs');
+    }
+  }
   for (const { key, path, text } of fields) {
     const translated = pack.fields[key];
     const hasName = path.at(-1) === 'title' || path.at(-1) === 'name';

@@ -1,6 +1,6 @@
 /**
- * [INPUT]: 依赖版本、五套资料、Build 双语目录与发布例外。
- * [OUTPUT]: 计算发布指纹并执行审校、许可及完整性门禁。
+ * [INPUT]: 依赖版本、五套资料、Build 双语目录、逐篇校对记录与发布例外。
+ * [OUTPUT]: 计算发布指纹并校验审校、许可与 Build 校订投影。
  * [POS]: 正式发布校验；资料变更使旧例外失效。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -10,14 +10,19 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {validateI18n} from './validate-i18n.mjs';
+import {buildFields, validateBuildLanguagePack} from '../../src/i18n/build-fields.ts';
+import {indexBuildProofreading} from '../i18n/build-proofreading.mjs';
 
 const root = projectRoot;
+const buildSource = 'public/data/builds.json';
+const buildTranslation = 'public/data/i18n/zh-TW/builds.json';
+const buildProofreading = 'data/i18n/build-proofreading.json';
 export const releaseInputs = [
   ...['catalog', 'armor', 'calendar', 'quests', 'skills'].flatMap(dataset => [
     `public/data/${dataset}.json`, `data/i18n/baseline/${dataset}.json`,
     ...['en', 'zh-TW'].map(locale => `public/data/i18n/${locale}/${dataset}.json`),
   ]),
-  'public/data/builds.json', 'public/data/i18n/zh-TW/builds.json',
+  buildSource, buildTranslation, buildProofreading,
   'data/i18n/review.json', 'data/i18n/wiki-current-revisions.json',
   'public/fonts/manifest.json', 'src/i18n/en.json', 'src/i18n/zh-TW.json',
   'data/i18n/chinese-sources.json', 'data/i18n/huiji-sources.json',
@@ -51,6 +56,26 @@ export function checkRelease(directory = root) {
   const readJson = file => JSON.parse(fs.readFileSync(path.join(directory, file), 'utf8'));
   const version = readJson('package.json').version;
   if (version !== readJson('desktop/tauri.conf.json').version) validation.errors.push('Desktop and package versions differ');
+  const rawBuilds = fs.readFileSync(path.join(directory, buildSource));
+  const catalog = JSON.parse(rawBuilds);
+  const sourceHash = createHash('sha256').update(rawBuilds).digest('hex');
+  const fields = buildFields(catalog);
+  const pack = readJson(buildTranslation);
+  validateBuildLanguagePack(catalog, pack, sourceHash);
+  const records = readJson(buildProofreading);
+  const {corrections, reviewed, remaining} = indexBuildProofreading(catalog, fields, records, sourceHash);
+  validation.stats.buildsReviewed = reviewed;
+  validation.stats.buildsRemaining = remaining;
+  if (remaining) validation.errors.push(`${remaining} PvX Build guides still require proofreading`);
+  if (pack.reviewedBuildIds?.length !== reviewed ||
+      records.entries.some(({ id }, index) => pack.reviewedBuildIds[index] !== id)) {
+    validation.errors.push('Build language pack proofreading IDs differ from review records');
+  }
+  for (const {key, text} of fields) {
+    if (corrections.has(key) && (pack.fields[key] ?? text) !== corrections.get(key)) {
+      validation.errors.push('Build proofreading correction differs: ' + key);
+    }
+  }
   const exceptionPath = path.join(directory, 'data/i18n/release-exception.json');
   const exception = fs.existsSync(exceptionPath) ? readJson('data/i18n/release-exception.json') : null;
   return {...validation, ...applyReleaseException({version, findings: validation.errors, fingerprint: releaseFingerprint(directory), exception})};

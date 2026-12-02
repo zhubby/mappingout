@@ -3,6 +3,7 @@
 
 baseline/: 固定英文文本、修订、字段与证据哈希。
 builds-zh-TW-drafts.json: Build 繁中术语和按英文片段哈希绑定的待审译稿。
+build-proofreading.json: 绑定英文目录和固定修订的 Build 逐篇校对记录与修改。
 proofreading/: 繁英逐文本语义校对；区分代理审读与游戏内实证。
 chinese-sources.json: Fandom 中文页面、模板、修订与采集断点。
 huiji-sources.json: 灰机渲染表格名称与技能编号摘录；不冒充原始正文。

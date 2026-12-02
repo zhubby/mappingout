@@ -4,8 +4,9 @@
 index.ts: 语言偏好、界面文案与本机错误翻译。
 zh-TW.json: 繁体中文界面文案与稳定占位符。
 en.json: 英文界面文案与实体等级缩写；键与中文一致。
-content.ts: worker客戶端、異步雙語投影、地圖與版本內取得及NPC掉落搜尋、譯名證據與已訪問路徑。
-content.worker.ts: 资料流读取、并行下载量聚合、超时、哈希和字段校验、语言投影。
+content.ts: worker客戶端、異步雙語投影、原文、查詢索引和已訪問路徑。
+content.worker.ts: 资料流读取、下载量聚合、双语校验及 Build 原文回退。
+build-fields.ts: Build 翻译字段、占位符顺序和固定来源哈希校验。
 content-fields.ts: 稳定实体路径与可翻译字段提取；同盟地點與掉落條件各自翻譯，完整地點原文保持獨立。
 attributes.ts: 属性标识、别名与语言标签。
 attribute-labels.json: 属性中英文标签。

@@ -8,6 +8,7 @@ pages/: 按 pageid 保存原始 wikitext 与修订元数据。
 revisions/: 修订核对证据。
 material-icons.json: 33 种材料的原图、物品修订与 ArenaNet 声明。
 profession-icons.json: 十职业图形修订、GFDL 声明与缩图校验值。
+pvx-builds.json: PvXwiki 页面原文、固定修订、引用模板展开及授权声明。
 armor-images.json: 护甲预览图来源与输出清单。
 armor-discovery.json: 护甲页面发现范围。
 quest-discovery.json: 任务候选、分类、来源目录与排除证据。

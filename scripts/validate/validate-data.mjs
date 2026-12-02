@@ -1,5 +1,5 @@
 /**
- * [INPUT]: 依赖完整公共资料、地图、功能和任务验证器。
+ * [INPUT]: 依赖完整公共资料、PvX 构筑目录和共用资料验证器。
  * [OUTPUT]: 拒绝缺失资源、错误引用和不完整的部署资料。
  * [POS]: Web 与桌面构建的公共资料入口。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -12,6 +12,7 @@ import { jpegSize } from '../legacy/format.mjs';
 import { validateFeatureData } from './validate-features.mjs';
 import { validateQuestData } from './validate-quests.mjs';
 import { validateSkillData } from './validate-skills.mjs';
+import { validateBuildData } from './validate-builds.mjs';
 
 const web = projectRoot;
 const kinds = ['skill', 'boss', 'green', 'collector', 'pet', 'treasure', 'zone'];
@@ -104,7 +105,8 @@ export async function validateDeploymentData(publicDir = path.join(web, 'public'
   const features=await validateFeatureData(publicDir,catalog);
   const quests=await validateQuestData(publicDir, directory);
   const skills=await validateSkillData(publicDir, directory);
-  return { campaigns: catalog.campaigns.length, maps: regions.size, records: entries.size, images: images.size, sourceIssues: report.issues.length, counts, ...features, quests, skills };
+  const builds = await validateBuildData(publicDir, directory);
+  return { campaigns: catalog.campaigns.length, maps: regions.size, records: entries.size, images: images.size, sourceIssues: report.issues.length, counts, ...features, quests, skills, builds };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

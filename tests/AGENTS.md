@@ -8,7 +8,7 @@ npc-alliance-locations.test.ts: NPC 同盟地点完整行、祖先与重复拒�
 npc-drop-conditions.test.ts: 掉落身份與條件分離、雙語物品搜尋、固定修訂、篡改拒絕及雙語折疊。
 container-release.test.ts: 容器事件分流、OCI 索引 HTTP 协议、公开拉取门禁与单调频道聚合。
 data.test.ts: 资料转换、引用与地图输入校验。
-deployment.test.ts: 构建输入、入口与图标预缓存、全量离线清单和部署规则。
+deployment.test.ts: 构建输入、入口与图标预缓存、含 PvX 目录的全量离线清单和部署规则。
 desktop-release.test.ts: 三平台版本、安装盘、签名与下载地址的发布聚合回归。
 desktop-updates.test.ts: 启动更新、延期安装与重启数据屏障。
 domain.test.ts: 查询、当前角色进度索引与隔离。
@@ -33,10 +33,11 @@ chinese-sources.test.ts: 中文身份與固定修訂回歸；涵蓋fragment總�
 proofreading.test.ts: 逐文本绑定、动态效果身份与重复次数、冲突及代理审读边界。
 release-exception.test.ts: 发布例外的版本与输入绑定。
 resources.test.ts: 签名资源构建与发布行为。
-service-worker.test.ts: 安装、已访问资料交接、路径拒绝、全量离线与消息 API。
+service-worker.test.ts: 安装、已访问的繁英资料和 PvX 目录交接、路径拒绝、全量离线与消息 API。
 wiki.test.ts: Wiki 转换、跨行取得注释、NPC 服务单元格、链接管道、实体解码及来源约束。
 weapon-evidence.test.ts: 需求子句边界、固定版本等级、旧别名与严格身份拒绝；显示评估不以能量猜型。
 project-paths.test.ts: 非根目录 CLI、空格路径、桌面环境与显式 Wiki 证据根回归。
+pvx-skills.test.ts: 固定配装模板、技能槽顺序和 PvE／PvP 技能身份回归。
 fixtures/: 固定签名资源与测试输入。
 
 [PROTOCOL]: Update this header on change, then check AGENTS.md

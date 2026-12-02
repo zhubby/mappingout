@@ -1,11 +1,11 @@
 {
   "checkedAt": "2026-11-23T04:23:21.606Z",
-  "referenceHash": "01972e6f793657db5b32e9c3e9af0d4f2cf79ae95e6fcc938de02cb23b900737",
-  "checked": 6899,
+  "referenceHash": "d409940a6796a443905408172795aaae9eba57c255640de6763b169ddf59cb49",
+  "checked": 6901,
   "changed": [],
   "errors": [],
-  "checkMethod": "same-day-prior-complete-check-plus-incremental-online-readback",
-  "composedAt": "2026-11-23T11:13:56.042Z",
+  "checkMethod": "prior-complete-check-plus-incremental-online-readbacks",
+  "composedAt": "2026-12-02T07:07:20.850Z",
   "coverageSegments": [
     {
       "checkMethod": "committed-complete-online-check",
@@ -35,7 +35,31 @@
         304724
       ],
       "evidence": "data/i18n/wiki-revision-notes-2026-11-23.json#/incrementalOnlineCheck"
+    },
+    {
+      "checkMethod": "incremental-online-readback",
+      "checkedAt": "2026-12-02T07:07:20.850Z",
+      "checked": 2,
+      "referenceHash": "0ae22a5707e26a3f245d796f3b0454907ab112edfc9fbbd712f8ac21b3b9c1ca",
+      "pageids": [
+        2955,
+        17633
+      ],
+      "checks": [
+        {
+          "title": "Resurrection Chant",
+          "pageid": 2955,
+          "revid": 2742451,
+          "revisedAt": "2026-10-09T21:28:07Z"
+        },
+        {
+          "title": "Sunspear Rebirth Signet",
+          "pageid": 17633,
+          "revid": 2687564,
+          "revisedAt": "2023-06-18T13:59:29Z"
+        }
+      ]
     }
   ],
-  "coverageEvidence": "data/i18n/wiki-revision-notes-2026-11-23.json"
+  "coverageEvidence": "data/i18n/wiki-current-revisions.json#/coverageSegments"
 }

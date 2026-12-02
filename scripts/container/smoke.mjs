@@ -52,7 +52,7 @@ assert.equal(catalog.headers.get('cache-control'), revalidate);
 const data = await catalog.json();
 assert.equal(data.campaigns.length, 4);
 assert.equal(data.regions.length, 20);
-for (const path of ['/data/armor.json', '/data/calendar.json', '/data/quests.json', '/data/skills.json', '/data/i18n/en/skills.json', '/data/i18n/zh-TW/quests.json']) {
+for (const path of ['/data/armor.json', '/data/calendar.json', '/data/quests.json', '/data/skills.json', '/data/builds.json', '/data/i18n/zh-TW/builds.json', '/data/i18n/en/skills.json', '/data/i18n/zh-TW/quests.json']) {
   const response = await request(path, { method: 'HEAD' });
   assert.match(response.headers.get('content-type') || '', /application\/json/);
   assert.equal(response.headers.get('cache-control'), revalidate);
@@ -78,6 +78,8 @@ for (const font of fonts.fonts.filter(font => font.file)) {
 }
 const license = await request('/licenses/gfdl-1.3.txt');
 assert.ok((await license.text()).includes('GNU Free Documentation License'));
+const buildLicense = await request('/licenses/pvxwiki.txt');
+assert.ok((await buildLicense.text()).includes('https://creativecommons.org/licenses/by-nc-sa/2.5/'));
 
 const worker = await request('/sw.js');
 assert.match(worker.headers.get('content-type') || '', /javascript/);

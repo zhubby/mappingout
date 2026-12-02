@@ -59,6 +59,8 @@
 }
 @media(max-width:800px) { :root:lang(en) .workspace { display:flex; } }
 @media(max-width:500px) {
+  .module-nav { flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; }
+  .module-nav button { flex:1 0 auto; padding-inline:7px; white-space:nowrap; }
   .topbar .brand { flex:1; }
   .topbar nav { flex:1 1 100%; justify-content:space-between; }
   .top-divider { display:none; }

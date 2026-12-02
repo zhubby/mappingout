@@ -1,6 +1,6 @@
 /**
- * [INPUT]: 依赖桌面构建、五套离线资料和资源签名构建器。
- * [OUTPUT]: 校验任务图及技能图标后拆分程序和独立资源包。
+ * [INPUT]: 依赖桌面构建、繁英资料、PvX 攻略和资源签名构建器。
+ * [OUTPUT]: 校验离线资料、任务图及技能图标后拆分程序和独立资源包。
  * [POS]: 桌面前端构建收尾；保留旧资源在运行期的兼容入口。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -12,7 +12,7 @@ const root = projectRoot;
 const dist = path.join(root, 'dist-desktop');
 // Shared resources are signed and installed independently of the executable.
 for (const name of ['sw.js', '_headers']) await fs.rm(path.join(dist, name), { force: true });
-for (const name of ['index.html', 'data/catalog.json', 'data/armor.json', 'data/calendar.json', 'data/quests.json', 'data/skills.json', 'licenses/gfdl-1.3.txt']) {
+for (const name of ['index.html', 'data/catalog.json', 'data/armor.json', 'data/calendar.json', 'data/quests.json', 'data/skills.json', 'data/builds.json', 'data/i18n/zh-TW/builds.json', 'licenses/gfdl-1.3.txt', 'licenses/pvxwiki.txt']) {
   await fs.access(path.join(dist, name));
 }
 for (const locale of ['zh-TW','en']) for (const dataset of ['catalog','armor','calendar','quests','skills']) {

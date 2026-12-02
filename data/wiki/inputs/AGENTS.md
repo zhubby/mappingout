@@ -6,6 +6,7 @@ additional-item-reviews.json: 补充物品身份输入；独特武器逐条绑�
 boss-disambiguation.json: 同名 Boss 区分规则。
 boss-reviews.json: Boss 人工审查输入。
 collector-reviews.json: 收藏家人工审查输入。
+pvx-skill-aliases.json: PvX 配装简称、使用修订及渲染技能的游戏 ID。
 quest-reviews.json: 任务审查输入。
 reviewed-content.json: 已审查对象校订输入。
 reward-reviews.json: 奖励校订输入。

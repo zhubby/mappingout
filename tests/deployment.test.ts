@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖构建校验、公共资料与离线缓存生成器。
- * [OUTPUT]: 验证构建拒绝缺失资源并预缓存任务及技能媒体。
+ * [OUTPUT]: 验证构建拒绝缺失资源并列出任务、技能及 PvX 离线资料。
  * [POS]: 分发输入与缓存回归；隔离目录的整库复制与校验共用 30 秒时限。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -93,9 +93,10 @@ describe('bundled deployment data', { timeout: 30000 }, () => {
     await fs.mkdir(path.join(dir,'assets/materials'));await fs.writeFile(path.join(dir,'assets/materials/iron-ingot.png'),'icon');
     await fs.writeFile(path.join(dir,'data/quests.json'),'{}');await fs.mkdir(path.join(dir,'assets/quests'));await fs.writeFile(path.join(dir,'assets/quests/1-abcdef.webp'),'route');
     await fs.writeFile(path.join(dir,'data/skills.json'),'{}');await fs.mkdir(path.join(dir,'assets/skill-library'));await fs.mkdir(path.join(dir,'assets/skill-resources'));await fs.writeFile(path.join(dir,'assets/skill-library/123.jpg'),'skill');await fs.writeFile(path.join(dir,'assets/skill-resources/energy.png'),'resource');
+    await fs.writeFile(path.join(dir,'data/builds.json'),'{}');
     const result=await finalizeBuild(dir);
     expect(result.precache).toEqual(['build/content.worker-123.js','build/main-123.css','build/main-123.js']);
-    expect(result.offlineAssets).toEqual(expect.arrayContaining(['data/catalog.json','data/armor.json','data/calendar.json','data/quests.json','data/skills.json','build/armor-123.js','assets/materials/iron-ingot.png','assets/quests/1-abcdef.webp','assets/skill-library/123.jpg','assets/skill-resources/energy.png']));
+    expect(result.offlineAssets).toEqual(expect.arrayContaining(['data/catalog.json','data/armor.json','data/calendar.json','data/quests.json','data/skills.json','data/builds.json','build/armor-123.js','assets/materials/iron-ingot.png','assets/quests/1-abcdef.webp','assets/skill-library/123.jpg','assets/skill-resources/energy.png']));
     expect(result.offlineAssets.some(name=>name==='AGENTS.md'||name.endsWith('/AGENTS.md'))).toBe(false);
     expect(JSON.parse(await fs.readFile(path.join(dir,'offline-assets.json'),'utf8'))).toEqual(result.offlineAssets);
   });

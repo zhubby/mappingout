@@ -1,6 +1,6 @@
 {
   "name": "mappingout-web",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -19,6 +19,8 @@
     "wiki:images:quests": "node scripts/wiki/fetch/fetch-quest-images.mjs",
     "wiki:translate:quests": "node scripts/i18n/translate-quests.mjs",
     "wiki:fetch:skills": "node scripts/wiki/fetch/fetch-skill-library.mjs",
+    "wiki:fetch:builds": "node scripts/wiki/fetch/fetch-pvx-builds.mjs",
+    "wiki:compile:builds": "node scripts/wiki/compile/compile-pvx-builds.mjs",
     "wiki:compile:skills": "node scripts/wiki/compile/compile-skill-library.mjs",
     "wiki:images:skills": "node scripts/wiki/fetch/fetch-skill-library-images.mjs",
     "wiki:translate:skills": "node scripts/i18n/translate-quests.mjs --skills",
@@ -53,6 +55,7 @@
     "validate:i18n": "node scripts/validate/validate-i18n.mjs",
     "i18n:audit": "node scripts/i18n/audit-content.mjs",
     "i18n:compile": "node scripts/i18n/compile-content.mjs",
+    "i18n:compile:builds": "node scripts/i18n/compile-builds.mjs",
     "i18n:compile:ui": "node scripts/i18n/compile-traditional-ui.mjs",
     "i18n:fetch:chinese": "node scripts/i18n/fetch-chinese-sources.mjs",
     "i18n:translate:traditional": "node scripts/i18n/translate-traditional.mjs",

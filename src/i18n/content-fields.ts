@@ -1,11 +1,17 @@
 /**
  * [INPUT]: 依赖稳定资料实体和各模块可翻译字段的边界。
- * [OUTPUT]: 提供雙語字段路徑；同盟地點與掉落條件各自翻譯。
+ * [OUTPUT]: 提供共用资料路径及五套校对资料的双语字段。
  * [POS]: 内容投影、编译与来源审计共用的字段目录。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
 export type Dataset = 'catalog' | 'armor' | 'calendar' | 'quests' | 'skills';
+export type ContentDataset = Dataset | 'builds';
 export const datasets: Dataset[] = ['catalog', 'armor', 'calendar', 'quests', 'skills'];
+export function contentPaths(dataset: ContentDataset, locale?: 'en' | 'zh-TW'): string[] {
+  const source = `data/${dataset}.json`;
+  if (dataset === 'builds') return locale === 'zh-TW' ? [source, 'data/i18n/zh-TW/builds.json'] : [source];
+  return [source, `data/i18n/zh-TW/${dataset}.json`, `data/i18n/en/${dataset}.json`];
+}
 export interface TextField { key: string; path: (string | number)[]; source: string; english?: string }
 const schemas: Record<Dataset, string[]> = {
   catalog: [

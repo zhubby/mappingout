@@ -15,6 +15,7 @@ function resourceLabel(resource?:string):string {
   switch(resource?.split('/').at(-1)?.replace(/\.json$/,'')){
     case 'catalog':return t('世界地图');
     case 'skills':return t('技能资料');
+    case 'builds':return t('Build');
     case 'quests':return t('任务攻略');
     case 'armor':return t('护甲制作');
     case 'calendar':return t('活动日历');

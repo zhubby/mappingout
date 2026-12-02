@@ -1,7 +1,7 @@
 # ui/
 > L2 | Parent: ../AGENTS.md
 
-DataStatus.tsx: 展示聚合下载量、三步阶段与失败重试。
+DataStatus.tsx: 展示含 Build 的资料名、聚合下载量、阶段与重试。
 data-status.css: 提供资料进度条、指南针动效、窄屏与减弱动效样式。
 LocalDocument.tsx: 读取并展示本地 JSON 或许可文本。
 Select.tsx: 提供统一外观、键盘选择和触摸选择的 Select。

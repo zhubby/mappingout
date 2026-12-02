@@ -191,7 +191,8 @@ features.spec.ts: 双语职业与材料图标、已访问资源离线和计划�
 i18n.spec.ts: 简体偏好迁移、繁英界面、来源状态、字体及手机截图。
 loading.spec.ts: 真实 HTTP 字节流进度、繁英窄屏、减弱动效与失败重试。
 worker.spec.ts: Workers 分发验收入口，复用 distribution.ts。
-distribution.ts: Workers 与容器共用 HTTP、404、首次地图离线和缓存升级断言。
+builds.spec.ts: PvX 双语攻略、英文回退、技能导航、变身与窄屏离线阅读。
+distribution.ts: Workers 与容器共用 HTTP、PvX 双语分发、404、首次地图离线和缓存升级断言。
 container.spec.ts: HTTP Crypto 缺失、分发特性和同一 origin 重建后的角色保留。
 select.ts: 通过可见选项操作自定义菜单的共用测试步骤。
 dropdowns.spec.ts: 三级地图导航、空值联动、键盘与手机边界回归。

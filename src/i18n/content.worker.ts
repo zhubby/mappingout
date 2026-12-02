@@ -1,18 +1,20 @@
 /**
  * [INPUT]: 依赖资料 JSON、双语语言包、字段目录与 HTTP 可用 SHA-256。
- * [OUTPUT]: 提供聚合下载进度、校验后的原始资料和语言投影。
+ * [OUTPUT]: 提供聚合下载进度、原始资料、语言投影与 Build 原文回退。
  * [POS]: 内容读取 worker；下载、校验和投影都远离主线程。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
-import { contentFields, type Dataset } from './content-fields';
+import { contentFields, contentPaths, type ContentDataset, type Dataset } from './content-fields';
 import { projectContent, type ContentBundle, type ContentProgress, type LanguagePack } from './content';
 import type { Locale } from './index';
 import { sha256Hex } from '../shared/browserCrypto';
+import { validateBuildLanguagePack, type BuildLanguagePack } from './build-fields';
+import type { BuildCatalog } from '../shared/contracts/builds';
 
 export const CONTENT_IDLE_TIMEOUT_MS=30_000;
 export const CONTENT_RESOURCE_TIMEOUT_MS=5*60_000;
 
-export interface ContentWorkerRequest { id:number; dataset:Dataset; locale?:Locale; baseUrl:string }
+export interface ContentWorkerRequest { id:number; dataset:ContentDataset; locale?:Locale; baseUrl:string }
 interface ContentWorkerSuccess<T> { id:number; type:'success'; result:T }
 interface ContentWorkerFailure { id:number; type:'error'; error:string }
 interface ContentWorkerProgress { id:number; type:'progress'; progress:ContentProgress }
@@ -25,6 +27,7 @@ interface ResourceReadProgress { loadedBytes:number; totalBytes?:number }
 interface ResourceReadOptions { idleTimeoutMs?:number; resourceTimeoutMs?:number }
 
 const bundles=new Map<Dataset,Promise<ContentWorkerBundle<unknown>>>();
+const buildSources = new Map<string, Promise<{ data: BuildCatalog; hash: string }>>();
 
 function reportError(error:unknown):string {
   return error instanceof Error?error.message:String(error);
@@ -102,7 +105,7 @@ export async function readTextResource(
 }
 
 async function fetchAndVerify(dataset:Dataset,baseUrl:string,report:ProgressReporter,fetcher:Fetcher):Promise<ContentWorkerBundle<unknown>> {
-  const paths=[`${dataset}.json`,`i18n/zh-TW/${dataset}.json`,`i18n/en/${dataset}.json`];
+  const paths=contentPaths(dataset).map(path=>path.slice('data/'.length));
   const resources=paths.map(()=>({loadedBytes:0,totalBytes:undefined as number|undefined,complete:false}));
   const reportDownload=(index?:number)=>report({
     phase:'fetching',resource:index===undefined?dataset:paths[index],
@@ -148,6 +151,50 @@ function loadBundle(dataset:Dataset,baseUrl:string,report:ProgressReporter,fetch
   return pending;
 }
 
+async function loadBuilds(request: ContentWorkerRequest, report: ProgressReporter, fetcher: Fetcher) {
+  const paths = contentPaths('builds', request.locale);
+  function read(path: string, index: number) {
+    return readTextResource(request.baseUrl + path, progress => report({
+      phase: 'fetching', resource: path.slice('data/'.length), resourceCount: paths.length,
+      resourceIndex: index + 1, completedResources: index, ...progress,
+    }), fetcher);
+  }
+  const url = request.baseUrl + paths[0];
+  let source = buildSources.get(url);
+  if (!source) {
+    source = read(paths[0], 0).then(async text => {
+      report({ phase: 'verifying', resource: 'builds.json' });
+      const data = JSON.parse(text) as BuildCatalog;
+      if (data?.version !== 1 || !Array.isArray(data.builds)) throw Error('Invalid Build catalog');
+      return { data, hash: await sha256Hex(text) };
+    }).catch(error => {
+      buildSources.delete(url);
+      throw error;
+    });
+    buildSources.set(url, source);
+  }
+  const { data: original, hash } = await source;
+  if (!request.locale) return;
+  if (request.locale === 'en') return { data: original };
+
+  try {
+    const pack = JSON.parse(await read(paths[1], 1)) as BuildLanguagePack;
+    report({ phase: 'verifying', resource: paths[1].slice('data/'.length) });
+    const fields = validateBuildLanguagePack(original, pack, hash);
+    report({ phase: 'projecting', resource: 'builds' });
+    const data = structuredClone(original);
+    for (const field of fields) {
+      let object = data as unknown as Record<string | number, unknown>;
+      for (const part of field.path.slice(0, -1)) object = object[part] as typeof object;
+      object[field.path.at(-1)!] = pack.fields[field.key];
+    }
+    return { data, original };
+  } catch {
+    // 旧桌面资料包与离线缓存仍可打开英文原文。
+    return { data: original };
+  }
+}
+
 export async function handleContentRequest(
   request:ContentWorkerRequest,
   postMessage:(message:ContentWorkerReply<unknown>)=>void,
@@ -155,6 +202,11 @@ export async function handleContentRequest(
 ):Promise<void> {
   const report=(progress:ContentProgress)=>postMessage({id:request.id,type:'progress',progress});
   try{
+    if(request.dataset==='builds'){
+      const result = await loadBuilds(request, report, fetcher);
+      postMessage({id:request.id,type:'success',result});
+      return;
+    }
     const bundle=await loadBundle(request.dataset,request.baseUrl,report,fetcher);
     if(!request.locale){
       postMessage({id:request.id,type:'success',result:undefined});

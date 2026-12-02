@@ -1,12 +1,12 @@
 /**
  * [INPUT]: 依赖技能投影、只读轴标签、等级上下文与翻译来源说明。
- * [OUTPUT]: 展示版本、成长与全部取得攻略；标签随原文切换。
+ * [OUTPUT]: 展示版本、成长、取得攻略和使用此技能的 Build 入口。
  * [POS]: 技能百科只读文章；攻略名称不依赖任务资料加载。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
 import TranslationNotice from '../../shared/ui/TranslationNotice';
 import {useMemo,useState} from 'react';
-import {BookOpen,ExternalLink,MapPin,Copy} from 'lucide-react';
+import {BookOpen,ExternalLink,MapPin,Copy,Swords} from 'lucide-react';
 import {t,useLocale} from '../../i18n';
 import {originalOf} from '../../i18n/content';
 import {attributeId} from '../../i18n/attributes';
@@ -14,6 +14,7 @@ import {professionById} from '../../shared/game/professions';
 import {SourceLink} from '../../shared/ui/WikiDetails';
 import Select from '../../shared/ui/Select';
 import {skillParamKeys} from './params';
+import {buildFilters} from '../builds/params';
 import {EffectValue,SkillDescription,SkillResources,effectLabel,modeLabel,skillAsset,skillAxisLabel,skillAxisLabels} from './skill-ui';
 import type {LibrarySkill,SkillCatalog,SkillLevels,SkillMatch,SkillVariant} from '../../shared/contracts/skills';
 import type { Catalog } from '../../shared/contracts/catalog';
@@ -51,6 +52,7 @@ export default function SkillDetails({skill,data,catalog,levels,match,params,pat
   <header className="skill-title"><img className="skill-portrait" src={skillAsset(variant.image)} alt={skill.name} width="72" height="72"/><div><span className="eyebrow">{t('技能百科')}</span><h2 id="skill-title">{skill.name}</h2>{locale==='zh-TW'&&<p lang="en">{skill.englishName}</p>}<div className="skill-byline">{profession&&<img src={profession.icon} alt=""/>}<span>{profession?.name||t('通用技能')} · {variant.attribute}</span></div></div></header>
   <div className="skill-detail-controls">{skill.variants.length>1&&<><Select aria-label={t('显示版本')} value={variant.id} options={match.variants.map(v=>({value:v.id,label:modeLabel(v)}))} onValueChange={sVersion=>patch({sVersion})}/><label><input type="checkbox" checked={compare} onChange={e=>patch({sCompare:e.target.checked?'yes':''})}/>{t('对照 PvE／PvP')}</label></>}<button className="quiet" title={t('复制技能链接')} onClick={copy}><Copy size={14}/>{t('复制技能链接')}</button>{copied&&<span role="status">{copied}</span>}</div>
   {locale==='zh-TW'&&<div className="skill-reading"><button className="quiet" aria-pressed={original} onClick={()=>setOriginal(!original)}>{original?t('阅读中文技能说明'):t('阅读英文技能原文')}</button>{!original&&<TranslationNotice value={skill}/>}</div>}
+  <button className="quiet" onClick={()=>patch({...buildFilters,view:'builds',build:'',bReturn:'',bSkill:skill.id})}><Swords size={14}/>{t('查看使用此技能的 Build')}</button>
   <div className={`skill-versions${compare?' compare':''}`}>{versions.map(v=><Version key={v.id} variant={v} levels={levels} data={data} matched={(match.effects[v.id]||[]).map(e=>e.id)} original={original} axisLabels={axisLabels}/>)}</div>
   {!!content.acquisition.length&&<section className="skill-acquisition"><h3><BookOpen size={15}/>{t('获取技能')}</h3>{content.acquisition.map((source,index)=><div key={index}>
    <p>{source.text}</p><div className="skill-acquisition-links">

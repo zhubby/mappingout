@@ -1,5 +1,5 @@
 /**
- * [INPUT]: 依赖版本、五套资料的发布输入与既有发布例外。
+ * [INPUT]: 依赖版本、五套资料、Build 双语目录与发布例外。
  * [OUTPUT]: 计算发布指纹并执行审校、许可及完整性门禁。
  * [POS]: 正式发布校验；资料变更使旧例外失效。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -17,6 +17,7 @@ export const releaseInputs = [
     `public/data/${dataset}.json`, `data/i18n/baseline/${dataset}.json`,
     ...['en', 'zh-TW'].map(locale => `public/data/i18n/${locale}/${dataset}.json`),
   ]),
+  'public/data/builds.json', 'public/data/i18n/zh-TW/builds.json',
   'data/i18n/review.json', 'data/i18n/wiki-current-revisions.json',
   'public/fonts/manifest.json', 'src/i18n/en.json', 'src/i18n/zh-TW.json',
   'data/i18n/chinese-sources.json', 'data/i18n/huiji-sources.json',

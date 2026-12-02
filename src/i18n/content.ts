@@ -1,10 +1,10 @@
 /**
  * [INPUT]: 依赖资料 worker、语言目录与 React 可消费的进度回调。
- * [OUTPUT]: 提供繁英投影、地圖與版本內取得及NPC掉落搜尋、進度與譯名證據。
+ * [OUTPUT]: 提供繁英投影、Build 原文、检索文本、进度与译名证据。
  * [POS]: 全应用资料读取边界；校验和投影都在 worker 内执行。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
-import { contentFields, type Dataset } from './content-fields';
+import { contentFields, contentPaths, type ContentDataset, type Dataset } from './content-fields';
 import type { Locale } from './index';
 
 interface NameSource { kind:string; references:{site:string;title:string;revid:number;revisionUrl:string}[] }
@@ -16,12 +16,12 @@ export type ContentPhase = 'fetching' | 'verifying' | 'projecting';
 export interface ContentProgress { phase: ContentPhase; resource?: string; resourceIndex?: number; resourceCount?: number; completedResources?: number; loadedBytes?: number; totalBytes?: number }
 export interface ContentReadyDetail { paths: string[] }
 export function resolveContentBaseUrl(baseUrl:string,currentUrl:string):string { return new URL(baseUrl,currentUrl).href; }
-interface WorkerRequest { id: number; dataset: Dataset; locale?: Locale; baseUrl: string }
+interface WorkerRequest { id: number; dataset: ContentDataset; locale?: Locale; baseUrl: string }
 interface WorkerSuccess<T> { id: number; type: 'success'; result: T }
 interface WorkerFailure { id: number; type: 'error'; error: string }
 interface WorkerProgress { id: number; type: 'progress'; progress: ContentProgress }
 type WorkerReply<T> = WorkerSuccess<T> | WorkerFailure | WorkerProgress;
-interface ProjectionResult<T> { data: T; original: T }
+interface ProjectionResult<T> { data: T; original?: T }
 interface RequestEntry<T> { promise: Promise<T>; listeners: Set<(progress: ContentProgress) => void>; latest?: ContentProgress }
 const requests=new Map<string,RequestEntry<void>>();
 const projectionRequests=new Map<string,RequestEntry<unknown>>();
@@ -66,7 +66,7 @@ function getWorker():Worker {
   return worker;
 }
 
-function requestWorker<T>(dataset:Dataset,locale:Locale|undefined,onProgress?:(progress:ContentProgress)=>void):Promise<T> {
+function requestWorker<T>(dataset:ContentDataset,locale:Locale|undefined,onProgress?:(progress:ContentProgress)=>void):Promise<T> {
   return new Promise((resolve,reject)=>{
     const id=++nextRequestId;
     pendingRequests.set(id,{resolve:resolve as (value:unknown)=>void,reject,progress:onProgress});
@@ -151,16 +151,19 @@ export function loadContent(dataset:Dataset,onProgress?:(progress:ContentProgres
   return cachedRequest(requests,dataset,report=>requestWorker<void>(dataset,undefined,report),onProgress);
 }
 
-export function loadContentProjection<T>(dataset:Dataset,locale:Locale,onProgress?:(progress:ContentProgress)=>void):Promise<T> {
+export function loadContentProjection<T>(dataset:ContentDataset,locale:Locale,onProgress?:(progress:ContentProgress)=>void):Promise<T> {
   const key=`${dataset}:${locale}`;
+  const buildChinese = dataset === 'builds' && locale === 'zh-TW';
   const pending=cachedRequest(projectionRequests,key,async report=>{
     const result=await requestWorker<ProjectionResult<T>>(dataset,locale,report);
     linkOriginals(result.data,result.original);
+    if (buildChinese && !result.original) projectionRequests.delete(key);
     return result.data;
   },onProgress);
   return pending.then(data=>{
+    const cachedLocale = buildChinese && data && typeof data === 'object' && !originals.has(data) ? 'en' : locale;
     if(typeof window!=='undefined')window.dispatchEvent(new CustomEvent<ContentReadyDetail>('mappingout:content-ready',{detail:{
-      paths:[`data/${dataset}.json`,`data/i18n/zh-TW/${dataset}.json`,`data/i18n/en/${dataset}.json`],
+    paths:contentPaths(dataset,cachedLocale),
     }}));
     return data as T;
   });

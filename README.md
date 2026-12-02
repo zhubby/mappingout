@@ -30,7 +30,8 @@ Use it in your browser or as a Tauri desktop app. No account required.
 ## Features
 
 - **World atlas** — Explore 20 maps with searchable skills, bosses, equipment, collectors, pets, and treasures.
-- **Skill library** — Search 1,319 skills by profession, resources, and effects; compare PvE/PvP versions.
+- **Skill library** — Search 1,321 skills by profession, resources, and effects and compare PvE/PvP versions.
+- **Build library** — Read PvXwiki builds and archives in English or draft Traditional Chinese, copy in-game templates, and jump between skill bars and the skill library.
 - **Quest guides** — Browse missions, prerequisites, rewards, and route maps; record progress for each character.
 - **Armor workshop** — Compare armor, calculate materials and costs, and track crafting plans.
 - **Activity calendar** — Follow Zaishen rotations, Nicholas the Traveler, and weekly bonuses across time zones.

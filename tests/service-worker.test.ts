@@ -105,12 +105,14 @@ describe('offline shell and cache failures',()=>{
     const cached=w.base+'data/catalog.json';
     w.stored.set(cached,new Response('cached'));
     w.network.mockImplementation(async request=>new Response(request.url));
-    await w.cacheVisited(['data/catalog.json','data/quests.json','build/QuestGuides-abc.js']);
-    expect(w.network.mock.calls.map(([request])=>request.url)).toEqual([w.base+'data/quests.json',w.base+'build/QuestGuides-abc.js']);
+    await w.cacheVisited(['data/catalog.json','data/quests.json','data/builds.json','data/i18n/zh-TW/builds.json','build/QuestGuides-abc.js']);
+    expect(w.network.mock.calls.map(([request])=>request.url)).toEqual([w.base+'data/quests.json',w.base+'data/builds.json',w.base+'data/i18n/zh-TW/builds.json',w.base+'build/QuestGuides-abc.js']);
     expect(w.stored.has(w.base+'data/quests.json')).toBe(true);
+    expect(w.stored.has(w.base+'data/builds.json')).toBe(true);
+    expect(w.stored.has(w.base+'data/i18n/zh-TW/builds.json')).toBe(true);
     expect(w.stored.has(w.base+'build/QuestGuides-abc.js')).toBe(true);
-    await w.cacheVisited(['../outside.json','/data/armor.json','https://other.test/data/armor.json','//other.test/data/armor.json','data/../armor.json','data/%2e%2e/armor.json','data/armor.json?download=1','data/armor.json#fragment','data/unknown.json','assets/maps/1-1.jpg','data/i18n/zh-CN/catalog.json']);
-    expect(w.network).toHaveBeenCalledTimes(2);
+    await w.cacheVisited(['../outside.json','/data/armor.json','https://other.test/data/armor.json','//other.test/data/armor.json','data/../armor.json','data/%2e%2e/armor.json','data/armor.json?download=1','data/armor.json#fragment','data/unknown.json','assets/maps/1-1.jpg','data/i18n/zh-CN/catalog.json','data/i18n/en/builds.json']);
+    expect(w.network).toHaveBeenCalledTimes(4);
   });
   it('deduplicates concurrent visited requests and tolerates network or cache failures',async()=>{
     const w=worker();

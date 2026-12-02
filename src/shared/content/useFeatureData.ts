@@ -7,9 +7,9 @@
 import { useEffect, useState } from 'react';
 import { useLocale } from '../../i18n';
 import { loadContentProjection, type ContentProgress } from '../../i18n/content';
-import type { Dataset } from '../../i18n/content-fields';
+import type { ContentDataset } from '../../i18n/content-fields';
 interface FeatureDataState<T> { key: string; data?: T; error?: string; progress?: ContentProgress }
-export function useFeatureData<T>(filename: string,enabled=true) {
+export function useFeatureData<T>(filename: `${ContentDataset}.json`,enabled=true) {
   const locale=useLocale();
   const [state,setState]=useState<FeatureDataState<T>>(),[retry,setRetry]=useState(0);
   const key=`${filename}:${locale}:${retry}:${enabled}`;
@@ -17,7 +17,7 @@ export function useFeatureData<T>(filename: string,enabled=true) {
     let live=true;
     setState({key});
     if(enabled){
-      void loadContentProjection<T>(filename.replace('.json','') as Dataset,locale,progress=>{if(live)setState({key,progress});}).then(data=>{
+      void loadContentProjection<T>(filename.replace('.json','') as ContentDataset,locale,progress=>{if(live)setState({key,progress});}).then(data=>{
         if(live)setState({key,data});
       }).catch(error=>{
         if(live)setState({key,error:error instanceof Error?error.message:String(error)});

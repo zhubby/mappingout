@@ -16,10 +16,10 @@ const dispatcher = proxy ? new ProxyAgent(proxy) : undefined;
 const apiRoot = 'https://wiki.guildwars.com/api.php';
 const userAgent = 'MappingOutDataReview/1.0 (https://github.com/zhubby/mappingout; read-only reference verification)';
 let lastRequest = 0;
-export async function api(parameters) {
+export async function api(parameters, endpoint = apiRoot) {
   const elapsed = Date.now() - lastRequest;
   if (elapsed < 400) await new Promise(resolve => setTimeout(resolve, 400 - elapsed));
-  const url = new URL(apiRoot);
+  const url = new URL(endpoint);
   for (const [key, value] of Object.entries({ format: 'json', formatversion: 2, maxlag: 5, ...parameters })) url.searchParams.set(key, String(value));
   let error;
   for (let attempt = 0; attempt < 4; attempt++) {

@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖 Playwright、生产分发服务和浏览器离线缓存。
- * [OUTPUT]: 注册响应头、404、首次地图离线与缓存升级回归。
+ * [OUTPUT]: 注册响应头、PvX 双语攻略分发、404、首次地图离线与缓存升级回归。
  * [POS]: Workers 与容器共用分发契约；部署入口只选择服务。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -59,6 +59,20 @@ export function distributionTests() {
     expect(catalog.headers()['content-type']).toContain('application/json');
     expect(catalog.headers()['cache-control']).toBe('public, max-age=0, must-revalidate');
     expect((await catalog.json()).campaigns).toHaveLength(4);
+    const builds = await request.get('/data/builds.json');
+    expect(builds.status()).toBe(200);
+    expect(builds.headers()['content-type']).toContain('application/json');
+    expect(builds.headers()['cache-control']).toBe('public, max-age=0, must-revalidate');
+    const buildCatalog = await builds.json();
+    expect(buildCatalog.version).toBe(1);
+    expect(buildCatalog.builds.length).toBeGreaterThan(0);
+    const buildTranslation = await request.get('/data/i18n/zh-TW/builds.json');
+    expect(buildTranslation.status()).toBe(200);
+    expect(buildTranslation.headers()['content-type']).toContain('application/json');
+    expect(buildTranslation.headers()['cache-control']).toBe('public, max-age=0, must-revalidate');
+    const offlineManifest = await request.get('/offline-assets.json');
+    expect(offlineManifest.status()).toBe(200);
+    expect(await offlineManifest.json()).toEqual(expect.arrayContaining(['data/builds.json', 'data/i18n/zh-TW/builds.json', 'licenses/pvxwiki.txt']));
     const report = await request.get('/data/report.json');
     expect(report.status()).toBe(200);
     expect(report.headers()['cache-control']).toBe('public, max-age=0, must-revalidate');

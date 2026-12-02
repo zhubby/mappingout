@@ -1,11 +1,11 @@
 /**
  * [INPUT]: 依赖双语技能资料、查询范例文案、表达式规则和导航。
- * [OUTPUT]: 提供全技能筛选、可分享等级上下文和版本详情。
+ * [OUTPUT]: 提供全技能筛选、可分享等级上下文、版本详情和 Build 返回入口。
  * [POS]: 职业技能懒加载标签页；不读取或写入角色技能记录。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
 import {useEffect,useMemo,useState} from 'react';
-import {Search,Sparkles,SlidersHorizontal,X,ChevronRight} from 'lucide-react';
+import {ArrowLeft,Search,Sparkles,SlidersHorizontal,X,ChevronRight} from 'lucide-react';
 import { DataStatus } from '../../shared/ui/DataStatus';
 import { useFeatureData } from '../../shared/content/useFeatureData';
 import { type FeatureProps } from '../../shared/contracts/feature';
@@ -37,6 +37,7 @@ export default function SkillLibrary({catalog,params,patch,navigateZone,manageRe
  if(error||!data)return <main className="feature-page skill-load"><DataStatus error={error} retry={retry} progress={progress}/>{error&&<><p>{t('技能资料未安装；请更新离线资源后重试。')}</p>{manageResources&&<button className="primary" onClick={manageResources}>{t('打开资源管理')}</button>}</>}</main>;
  const visible=matches.slice(0,limit);if(selected&&!visible.includes(selected))visible.push(selected);
  return <main className="feature-page skill-page">
+  {params.bReturn&&<button className="quiet" onClick={()=>patch({view:'builds',build:params.bReturn,bReturn:''})}><ArrowLeft size={15}/>{t('返回 Build')}</button>}
   <header className="feature-heading"><div><span className="eyebrow">{t('每一种技艺，皆有来处')}</span><h1><Sparkles size={25}/>{t('职业技能')}</h1><p>{data.skills.length.toLocaleString()} {t('技能')} · PvE / PvP · {t('高级检索')}</p></div><div className="skill-rank-control"><SlidersHorizontal size={16}/><label>{t('属性等级')}<input aria-label={t('属性等级')} type="number" min="0" max="20" value={levels.attribute} onChange={e=>patch({sRank:e.target.value})}/></label><small>{t('数值按当前等级计算')}</small></div></header>
   <div className="skill-searchbar"><label className="skill-search"><Search size={18}/><input type="text" aria-label={t('搜索技能')} placeholder={t('Healing Signet · 职业:战士 治疗>=150')} value={query} spellCheck={false} onChange={e=>patch({sq:e.target.value})}/>{query&&<button aria-label={t('清空搜索')} onClick={()=>patch({sq:''})}><X size={15}/></button>}</label><Select aria-label={t('技能版本')} value={params.sMode||''} options={[{value:'',label:t('全部版本')},{value:'pve',label:'PvE'},{value:'pvp',label:'PvP'}]} onValueChange={sMode=>patch({sMode})}/><Select aria-label={t('排序')} value={params.sSort||'relevance'} options={[{value:'relevance',label:t('相关度')},{value:'name',label:t('名称排序')},{value:'energy',label:t('能量从低到高')},{value:'recharge',label:t('冷却从短到长')},{value:'-effect',label:t('效果值从高到低')}]} onValueChange={sSort=>patch({sSort})}/></div>
   {queryError!==undefined&&<p role="alert" className="skill-query-error">{t('查询语法错误：第 {{position}} 个字符。',{position:queryError+1})} {t('继续显示上一次有效查询的结果。')}</p>}

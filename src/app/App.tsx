@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖按需资料投影、个人存储、菜单、离线准备与桌面更新。
- * [OUTPUT]: 提供地图、功能标签、离线准备入口和个人记录交互。
+ * [OUTPUT]: 提供地图、Build 与其他功能标签、离线准备入口和个人记录交互。
  * [POS]: 应用界面编排；所有个人写入经过同一重启屏障。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -24,6 +24,7 @@ import { AutoBackup } from '../platform/auto-backup';
 import {PersonalQueue} from '../platform/restart';
 import Select from '../shared/ui/Select';
 import {skillParamKeys} from '../features/skills/params';
+import {buildParamKeys} from '../features/builds/params';
 import {desktopUpdates, useDesktopUpdates} from '../platform/desktop-updates';
 import { DesktopUpdateProgress, DesktopUpdatePrompt, updateMessage } from '../features/desktop/DesktopUpdates';
 import { useFeatureData } from '../shared/content/useFeatureData';
@@ -38,10 +39,11 @@ const ArmorWorkshop=lazy(()=>import('../features/armor/ArmorWorkshop'));
 const ActivityCalendar=lazy(()=>import('../features/calendar/ActivityCalendar'));
 const QuestGuides=lazy(()=>import('../features/quests/QuestGuides'));
 const SkillLibrary=lazy(()=>import('../features/skills/SkillLibrary'));
+const BuildLibrary=lazy(()=>import('../features/builds/BuildLibrary'));
 const DesktopPanel=lazy(()=>import('../features/desktop/DesktopPanel'));
 const LocalDocument=lazy(()=>import('../shared/ui/LocalDocument'));
 const OfflinePreparation=lazy(()=>import('../platform/OfflinePreparation'));
-const featureKeys=['view','armor','offer','parts','aProfession','aCampaign','aRating','aCategory','aq','date','cKind','cq','tz','activity','quest','qChapter','qMode','qKind','qStatus','qRegion','qq',...skillParamKeys];
+const featureKeys=['view','armor','offer','parts','aProfession','aCampaign','aRating','aCategory','aq','date','cKind','cq','tz','activity','quest','qChapter','qMode','qKind','qStatus','qRegion','qq',...skillParamKeys,...buildParamKeys];
 function readFeatureParams(){const search=new URLSearchParams(location.search);return Object.fromEntries(featureKeys.filter(k=>search.has(k)).map(k=>[k,search.get(k)!]));}
 type Dialog = { type: 'characters' } | { type: 'backup'; backup?: Backup } | { type: 'note'; note: Note } | { type: 'report' } | { type: 'offline' } | { type: 'story' } | { type: 'desktop' } | { type: 'document'; url: string } | null;
 function today() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
@@ -52,11 +54,11 @@ export default function App() {
   useEffect(()=>{void syncDesktopLocale().catch(console.error);},[locale]);
   const [filters,setFilters] = useState<Filters>(() => readFilters(location.search)), [dialog,setDialog] = useState<Dialog>(null), [message,setMessage] = useState('');
   const [featureParams,setFeatureParams]=useState<Record<string,string>>(readFeatureParams);
-  const view=featureParams.view==='armor'||featureParams.view==='calendar'||featureParams.view==='quests'||featureParams.view==='skills'?featureParams.view:'atlas';
+  const view=featureParams.view==='armor'||featureParams.view==='calendar'||featureParams.view==='quests'||featureParams.view==='skills'||featureParams.view==='builds'?featureParams.view:'atlas';
   const catalogRequest=useFeatureData<Catalog>('catalog.json',view==='atlas'||view==='armor'||view==='skills'||dialog?.type==='story');
   const catalog=catalogRequest.data;
   const [state,setState] = useState<Personal>(emptyPersonal), [ready,setReady] = useState(false);
-  const Feature=view==='armor'?ArmorWorkshop:view==='quests'?QuestGuides:view==='skills'?SkillLibrary:ActivityCalendar;
+  const Feature=view==='armor'?ArmorWorkshop:view==='quests'?QuestGuides:view==='skills'?SkillLibrary:view==='builds'?BuildLibrary:ActivityCalendar;
   const patchFeature=useCallback((values:Record<string,string>)=>setFeatureParams(previous=>({...previous,...values})),[]);
   const [focus,setFocus] = useState<Place>(), [focusKey,setFocusKey] = useState(0), [noteMode,setNoteMode] = useState(false), [mobile,setMobile] = useState<'map'|'search'|'detail'>('map'), [limit,setLimit] = useState(60), [treasureDate,setTreasureDate] = useState(today), [storageError,setStorageError] = useState('');
   const [zoneToNavigate,setZoneToNavigate] = useState('');
@@ -208,8 +210,8 @@ export default function App() {
     onFocusCapture={isDesktop ? event => setEditing(editingTarget(event.target)) : undefined}
     onBlurCapture={isDesktop ? event => setEditing(editingTarget(event.relatedTarget)) : undefined}>
     <header className="topbar"><a className="brand" href={import.meta.env.BASE_URL}><span className="brand-mark"><Compass size={28} strokeWidth={1.3}/></span><span><strong>{t("MAPPING")}<span>{t("OUT")}</span></strong><small>{t("泰瑞亚探索志")}</small></span></a><div className="top-divider"/><div className="top-title"><span>{t("GUILD WARS")}</span><span>{t("你的下一段冒险，从这里开始。")}</span></div><nav><label className="language-selector"><span>{t("语言")}</span><Select aria-label="Language / 語言" value={locale} onValueChange={value => setLocale(value as 'zh-TW' | 'en')} options={[{value:'zh-TW',label:'繁體中文'},{value:'en',label:'English'}]}/></label>{!!catalog?.stories?.length && <button className="quiet" onClick={() => setDialog({type:'story'})}><BookOpen size={16}/><span>{t("剧情指南")}</span></button>}{!isDesktop&&<button className="quiet" aria-label={t('离线资料准备')} onClick={()=>setDialog({type:'offline'})}><Download size={16}/><span>{t('离线资料准备')}</span></button>}{isDesktop && <button className="quiet" onClick={() => setDialog({type:'desktop'})} aria-label={t("客户端设置")}><SlidersHorizontal size={16}/><span>{t("客户端")}</span></button>}<span className="local-status"><span className="live-dot"/>{t("本地资料库")}</span><button className="quiet" onClick={() => setDialog({type:'backup'})}><Download size={16}/><span>{t("数据备份")}</span></button><button className="character-button" onClick={() => setDialog({type:'characters'})}><UserRound size={16}/>{character?.name || t("创建探索者")}<ChevronDown size={13}/></button></nav></header>
-    <nav className="module-nav" aria-label={t("主要功能")}>{[['atlas',t("世界地图")],['quests',t("任务攻略")],['skills',t("职业技能")],['armor',t("护甲制作")],['calendar',t("活动日历")]].map(([key,label])=><button key={key} aria-current={view===key?'page':undefined} className={view===key?'active':''} onClick={()=>patchFeature({view:key})}>{label}</button>)}</nav>
-    {view!=='atlas'?(view==='quests'||view==='calendar'||catalog?<Suspense fallback={<DataStatus/>}><Feature catalog={catalog as Catalog} personal={state} update={update} params={featureParams} patch={patchFeature} manageCharacters={()=>setDialog({type:'characters'})} manageResources={isDesktop?()=>setDialog({type:'desktop'}):undefined} navigateZone={navigateZone}/></Suspense>:<DataStatus error={catalogRequest.error} retry={catalogRequest.retry} progress={catalogRequest.progress}/>):catalog&&region?<div className="workspace">
+    <nav className="module-nav" aria-label={t("主要功能")}>{[['atlas',t("世界地图")],['quests',t("任务攻略")],['skills',t("职业技能")],['builds',t("Build")],['armor',t("护甲制作")],['calendar',t("活动日历")]].map(([key,label])=><button key={key} aria-current={view===key?'page':undefined} className={view===key?'active':''} onClick={()=>patchFeature({view:key})}>{label}</button>)}</nav>
+    {view!=='atlas'?(view==='quests'||view==='calendar'||view==='builds'||catalog?<Suspense fallback={<DataStatus/>}><Feature catalog={catalog as Catalog} personal={state} update={update} params={featureParams} patch={patchFeature} manageCharacters={()=>setDialog({type:'characters'})} manageResources={isDesktop?()=>setDialog({type:'desktop'}):undefined} navigateZone={navigateZone}/></Suspense>:<DataStatus error={catalogRequest.error} retry={catalogRequest.retry} progress={catalogRequest.progress}/>):catalog&&region?<div className="workspace">
       <aside className={`search-panel ${mobile === 'search' ? 'mobile-visible' : ''}`}>
         <div className="search-box"><Search size={17}/><input aria-label={t("搜索资料")} placeholder={t("技能、Boss、装备或地点…")} value={filters.q} onChange={e => patch({q:e.target.value})}/>{filters.q && <button aria-label={t("清空搜索")} onClick={() => patch({q:''})}><X size={14}/></button>}<kbd>⌕</kbd></div>
         <div className="kind-tabs" aria-label={t("资料类型")}><button className={!filters.kind ? 'active' : ''} onClick={() => patch({kind:''})}>{t("全部")}</button>{kinds.map(k => <button key={k} className={`${filters.kind === k ? 'active' : ''} tab-${k}`} onClick={() => patch({kind:k})}>{kindNames[k]}</button>)}</div>

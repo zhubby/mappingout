@@ -1,6 +1,6 @@
 /**
  * [INPUT]: 依赖固定技能页、成长模板、相邻脚注与备注编译。
- * [OUTPUT]: 提供可学习判定、备注证据和脚注配对后的成长轴。
+ * [OUTPUT]: 提供含复活技能的可学习判定、备注证据和脚注配对后的成长轴。
  * [POS]: 成长模板与脚注使用同一去注释文本；备注与成长共用受限算术。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
  */
@@ -16,7 +16,7 @@ export function skillEligibility(page,categories=[]) {
  const fields=templates(page.wikitext,'Skill infobox')[0]?.fields;
  if(!fields)return {included:false,reason:'No skill infobox'};
  if(categories.some(c=>/Historical content|Skill histories|Removed skills|Unimplemented skills|Monster skills|Bonus Mission Pack skills|Snow fighting skills|Celestial skills|Temporary skills|Disguise skills/.test(c)))return {included:false,reason:'Historical, monster or temporary category'};
- if(plainText(fields.special)&&!/^duplicate$/i.test(plainText(fields.special)))return {included:false,reason:`Special skill: ${plainText(fields.special)}`};
+ if(plainText(fields.special)&&!/^(duplicate|resurrection)$/i.test(plainText(fields.special)))return {included:false,reason:`Special skill: ${plainText(fields.special)}`};
  if(/^(title|party bonus|blessing)$/i.test(plainText(fields.type)))return {included:false,reason:'Passive effect'};
  if(professions[plainText(fields.profession)]>0)return {included:true,reason:'Current profession skill'};
  if(['Resurrection Signet','Signet of Capture'].includes(page.title))return {included:true,reason:'Learnable common skill'};

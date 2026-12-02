@@ -1,5 +1,5 @@
 /**
- * [INPUT]: 依赖构建版本、启动资源、已访问资料路径与离线清单。
+ * [INPUT]: 依赖构建版本、启动资源、已访问资料和离线清单。
  * [OUTPUT]: 缓存启动壳、已访问资源和用户手动准备的全量资料。
  * [POS]: Web 缓存生命周期边界；缓存失败不阻断在线响应。
  * [PROTOCOL]: Update this header on change, then check AGENTS.md
@@ -113,7 +113,8 @@ async function prepareOffline(port, controller) {
 async function cacheVisited(paths) {
   if (!Array.isArray(paths) || paths.length > 100) return;
   const valid = [...new Set(paths.filter(path => typeof path === 'string'
-    && (/^data\/(?:i18n\/(?:zh-TW|en)\/)?(?:catalog|armor|calendar|quests|skills)\.json$/.test(path)
+    && (path === 'data/builds.json' || path === 'data/i18n/zh-TW/builds.json'
+      || /^data\/(?:i18n\/(?:zh-TW|en)\/)?(?:catalog|armor|calendar|quests|skills)\.json$/.test(path)
       || /^build\/[A-Za-z0-9_.-]+\.(?:js|css)$/.test(path))))];
   let cache;
   try { cache = await caches.open(CACHE); }
